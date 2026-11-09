@@ -1,5 +1,7 @@
 # Wave 15-17 queue: 30 more dossiers (2026-11-09, afternoon)
 
+[~] = built but held back for a sourcing pass.
+
 Ranked by plain-text mentions on existing pages with no wrestler page to link
 to. Same rolling process as docs/WAVE-QUEUE-50.md. [ ] queued, [>] running, [x] committed.
 
@@ -11,7 +13,7 @@ to. Same rolling process as docs/WAVE-QUEUE-50.md. [ ] queued, [>] running, [x] 
 [>] paige | NXT women's champion first, Divas title on debut, neck injury retirement, AEW Saraya
 [>] dean-malenko | Man of 1,000 Holds, ECW TV, WCW cruiserweight and US titles, Radicalz
 [>] test | Corporate Test, tag titles, IC and Hardcore, ECW brand, died 2009
-[>] logan-paul | WWE US Champion, WrestleMania matches, Prime, celebrity-to-wrestler
+[~] logan-paul | HOLD: headline-only sourcing, birth date/place missing; re-research when the fetch budget resets. | WWE US Champion, WrestleMania matches, Prime, celebrity-to-wrestler
 [>] alexa-bliss | five-time women's champion, Fiend era, return 2025
 [>] darby-allin | AEW TNT titles, Sting partnership, Everest climb
 [>] rhyno | ECW world and TV titles, Gore, WWF Hardcore, US title, politics
