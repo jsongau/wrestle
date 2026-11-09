@@ -211,7 +211,7 @@ ROWS = [
     dict(result="L", date="2025-08-24", promo="AEW", type="tag", landmark=True,
          event="Forbidden Door", opponent="Brodido",
          stip="Three-way tag. Ended a 214-day reign", title="AEW World Tag Team Championship"),
-    dict(result="W", date="2025-10-12", promo="AEW", type="tag",
+    dict(result="W", date="2025-10-18", promo="AEW", type="tag",
          event="WrestleDream", opponent="The Demand",
          stip="Tornado trios, with MVP & Shelton Benjamin. Earned a trios title shot", title=""),
     dict(result="L", date="2025-10-22", promo="AEW", type="tag",
