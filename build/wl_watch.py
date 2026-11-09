@@ -38,7 +38,8 @@ def matches_for(slug):
     href = "/wrestlers/%s/" % slug
     out = [m for m in _matches()
            if m.get("video", {}).get("id") and m.get("video", {}).get("channel") in OFFICIAL
-           and any(p.get("href") == href for p in m.get("participants", []))]
+           and (any(p.get("href") == href for p in m.get("participants", []))
+                or href in m.get("also", []))]   # "also": a wrestler sharing a combined participant slot
     out.sort(key=lambda m: (-(m.get("rating") or 0), m.get("rank") or 999))
     return out
 
@@ -51,7 +52,6 @@ def _stars(r):
 
 def _card(m, slug):
     vid = m["video"]["id"]
-    others = [p["name"] for p in m["participants"] if p.get("href") != "/wrestlers/%s/" % slug]
     label = "Play %s, %s %s (official video)" % (m["title"], m["event"], m.get("year", ""))
     page = os.path.exists(os.path.join(ROOT, "matches", m["slug"], "index.html"))
     title = esc(m["title"])

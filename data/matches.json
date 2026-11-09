@@ -708,7 +708,7 @@
   "participants": [
    {
     "name": "Sami Zayn",
-    "href": null,
+    "href": "/wrestlers/sami-zayn/",
     "winner": true
    },
    {
@@ -745,7 +745,7 @@
   "participants": [
    {
     "name": "Bayley",
-    "href": null,
+    "href": "/wrestlers/bayley/",
     "winner": true
    },
    {
@@ -959,7 +959,10 @@
   },
   "tier": "classic",
   "_order": 160,
-  "rank": 26
+  "rank": 26,
+  "also": [
+   "/wrestlers/ronda-rousey/"
+  ]
  },
  {
   "slug": "sasha-banks-vs-bianca-belair-wm37-2021",
@@ -967,7 +970,7 @@
   "participants": [
    {
     "name": "Bianca Belair",
-    "href": null,
+    "href": "/wrestlers/bianca-belair/",
     "winner": true
    },
    {

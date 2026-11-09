@@ -7,7 +7,7 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 
 ## Demand (named most often on existing pages without a page)
 [x] barry-windham | Four Horsemen, NWA/WCW tag and US titles, WWF Widowmaker/Stalker, Hall of Fame 2012
-[>] ronda-rousey | UFC to WWE, Raw women's title, WrestleMania 35 main event, 2022 SmackDown run, exit
+[x] ronda-rousey | UFC to WWE, Raw women's title, WrestleMania 35 main event, 2022 SmackDown run, exit
 [x] victoria | WWE women's champion 2002 and 2004, Trish feud, TNA Tara
 [>] chavo-guerrero | Guerrero family, cruiserweight titles, ECW title 2008, Lucha Underground, AAA
 [ ] hiroshi-tanahashi | Ace of NJPW, 8x IWGP heavyweight, NJPW president 2023, retirement Jan 4 2026
@@ -15,7 +15,7 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [x] molly-holly | Mighty Molly, women's titles, Hardcore title, WrestleMania XX head shave, Hall of Fame 2021
 [>] alberto-del-rio | Mexican aristocrat, WWE and World Heavyweight titles, 2011 Rumble and MITB, AAA, Alberto El Patron
 [>] cesaro | Kings of Wrestling, tag titles, Andre battle royal 2014, Claudio Castagnoli in AEW/BCC, ROH world title
-[>] william-regal | Lord Steven Regal, WCW TV titles, King of the Ring 2008, NXT GM, AEW, WWE return
+[x] william-regal | Lord Steven Regal, WCW TV titles, King of the Ring 2008, NXT GM, AEW, WWE return
 [x] kofi-kingston | New Day, KofiMania WrestleMania 35 WWE title, record tag reigns, Rumble feats
 [>] jerry-lawler | The King, Memphis, Andy Kaufman, commentary, 2012 heart attack, 2023 stroke, Hall of Fame 2007
 [ ] swerve-strickland | Isaiah Scott, Lucha Underground, NXT, AEW world title 2024, Mogul Embassy
@@ -42,10 +42,10 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 ## Tag team division
 [x] billy-gunn | New Age Outlaws, Smoking Gunns, King of the Ring 1999, record tag reigns, AEW Ass Boys
 [x] road-dogg | New Age Outlaws, Jesse James, Hardcore and IC titles, WWE producer, Hall of Fame 2019 (D-Generation X)
-[ ] x-pac | 1-2-3 Kid, Syxx in nWo, DX, X-Pac, tag titles with Kane, Hall of Fame 2019 (DX)
+[>] x-pac | 1-2-3 Kid, Syxx in nWo, DX, X-Pac, tag titles with Kane, Hall of Fame 2019 (DX)
 [ ] scotty-2-hotty | Too Cool, the Worm, tag titles with Rikishi, light heavyweight title
 [x] rikishi | Fatu, Headshrinkers, Too Cool, Stink Face, 2000 Austin hit-and-run reveal, Hall of Fame 2015, father of the Usos
-[ ] big-e | New Day, NXT title, WWE title cash-in 2021, neck injury 2022
+[>] big-e | New Day, NXT title, WWE title cash-in 2021, neck injury 2022
 [ ] xavier-woods | New Day, King of the Ring 2021, UpUpDownDown, PhD
 [ ] jimmy-uso | The Usos, record SmackDown tag reign, Bloodline, Jey split
 [ ] montez-ford | Street Profits, tag titles, NXT tag titles, Bianca Belair's husband
