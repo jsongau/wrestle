@@ -28,10 +28,10 @@ to. Same rolling process as docs/WAVE-QUEUE-50.md. [ ] queued, [>] running, [x] 
 [x] jack-swagger | ECW title, MITB 2010, World Heavyweight title, Real Americans, MMA (Bellator)
 [x] jbl | Bradshaw, APA with Faarooq, WWE champion 2004-05, commentary
 [x] carlito | Cool, US and IC titles, LWO, 2023 return
-[ ] pac | Adrian Neville and PAC, NXT champion, cruiserweight, AEW All-Atlantic; legends rule (died 2026 per Lore Feed; verify)
+[>] pac | Adrian Neville and PAC, NXT champion, cruiserweight, AEW All-Atlantic; legends rule (died 2026 per Lore Feed; verify)
 [>] greg-valentine | The Hammer, IC title, Dreamer Fire? (verify), Hart Foundation rivalry
 [x] the-great-khali | World Heavyweight champion 2007, Punjabi Prison, Hall of Fame 2021
 [x] tito-santana | IC champion, Strike Force, Hall of Fame 2004, WrestleMania I
-[ ] the-iron-sheik | WWF champion 1983, Hogan loss, Twitter era, died 2023
-[ ] minoru-suzuki | Pancrase, Suzuki-gun, NEVER and IC titles, AEW/ROH
-[ ] dragon-lee | AAA, ROH TV, NJPW, WWE US and Speed titles, Dragon Lee in WWE 2024-26
+[x] the-iron-sheik | WWF champion 1983, Hogan loss, Twitter era, died 2023
+[>] minoru-suzuki | Pancrase, Suzuki-gun, NEVER and IC titles, AEW/ROH
+[>] dragon-lee | AAA, ROH TV, NJPW, WWE US and Speed titles, Dragon Lee in WWE 2024-26
