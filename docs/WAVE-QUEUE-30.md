@@ -6,9 +6,9 @@ Ranked by plain-text mentions on existing pages with no wrestler page to link
 to. Same rolling process as docs/WAVE-QUEUE-50.md. [ ] queued, [>] running, [x] committed.
 
 [x] johnny-gargano | NXT TakeOver era, Johnny Wrestling, NXT and NA titles, DIY with Ciampa, 2024 return
-[>] tommaso-ciampa | DIY, NXT Champion, the Gargano feud, Psycho Killer, main roster tag titles
+[x] tommaso-ciampa | DIY, NXT Champion, the Gargano feud, Psycho Killer, main roster tag titles
 [x] scott-steiner | Big Poppa Pump, Steiner Brothers, WCW world title, 2002-03 Triple H feud, TNA, Bron Breakker's uncle
-[>] rick-steiner | Steiner Brothers, Michigan amateur, WCW/WWF/NJPW tag titles, TV title, Hall of Fame 2022
+[x] rick-steiner | Steiner Brothers, Michigan amateur, WCW/WWF/NJPW tag titles, TV title, Hall of Fame 2022
 [x] hangman-page | AEW world champion, Bullet Club, the Elite, Swerve feud
 [x] paige | NXT women's champion first, Divas title on debut, neck injury retirement, AEW Saraya
 [x] dean-malenko | Man of 1,000 Holds, ECW TV, WCW cruiserweight and US titles, Radicalz
