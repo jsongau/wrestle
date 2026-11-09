@@ -8,7 +8,7 @@ Jay: "Go more". New wrestlers with no page yet. Same Ross brief (docs/ROSS-BRIEF
 [x] kerry-von-erich | NWA title 1984, Texas Tornado, WCCW, IC title, died 1993
 [x] junkyard-dog | Mid-South, Thump, WrestleMania 2, Hall of Fame 2004, died 1998
 [x] sgt-slaughter | WWF champion 1991, Cobra Clutch, G.I. Joe, Hall of Fame 2004
-[>] jim-neidhart | The Anvil, Hart Foundation tag titles, New Foundation, died 2018
+[x] jim-neidhart | The Anvil, Hart Foundation tag titles, New Foundation, died 2018
 [x] honky-tonk-man | longest IC reign (454 days), Elvis gimmick, Hall of Fame 2019
 [x] paul-heyman | ECW owner, Heyman Guy, Lesnar and Reigns advocate, Hall of Fame 2024
 [x] bobby-heenan | The Brain, Heenan Family, commentary with Monsoon, Hall of Fame 2004, died 2017
@@ -19,7 +19,7 @@ Jay: "Go more". New wrestlers with no page yet. Same Ross brief (docs/ROSS-BRIEF
 [>] ricochet | Lucha Underground, NXT NA, IC and US titles, AEW
 [>] andrade | El Idolo, NXT champion, AEW, WWE return 2024
 [>] karrion-kross | NXT champion twice, Final Testament, Scarlett
-[ ] ilja-dragunov | NXT UK champion, NXT champion, Unbesiegbar
+[>] ilja-dragunov | NXT UK champion, NXT champion, Unbesiegbar
 [ ] roxanne-perez | NXT women's champion, Rok-C ROH, Prodigy
 [ ] zelina-vega | Queen Zelina, Queen's Crown, US women's title, LWO
 [ ] kairi-sane | Mae Young Classic, NXT women's, Damage CTRL, tag titles
