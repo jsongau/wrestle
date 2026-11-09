@@ -45,13 +45,13 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [>] x-pac | 1-2-3 Kid, Syxx in nWo, DX, X-Pac, tag titles with Kane, Hall of Fame 2019 (DX)
 [>] scotty-2-hotty | Too Cool, the Worm, tag titles with Rikishi, light heavyweight title
 [x] rikishi | Fatu, Headshrinkers, Too Cool, Stink Face, 2000 Austin hit-and-run reveal, Hall of Fame 2015, father of the Usos
-[>] big-e | New Day, NXT title, WWE title cash-in 2021, neck injury 2022
+[x] big-e | New Day, NXT title, WWE title cash-in 2021, neck injury 2022
 [x] xavier-woods | New Day, King of the Ring 2021, UpUpDownDown, PhD
 [>] jimmy-uso | The Usos, record SmackDown tag reign, Bloodline, Jey split
 [x] montez-ford | Street Profits, tag titles, NXT tag titles, Bianca Belair's husband
-[>] angelo-dawkins | Street Profits, Raw and SmackDown tag titles
+[x] angelo-dawkins | Street Profits, Raw and SmackDown tag titles
 [>] shelton-benjamin | Team Angle, World's Greatest Tag Team, IC and US titles, ROH, AEW Hurt Syndicate
-[>] charlie-haas | Team Angle, World's Greatest Tag Team, WWE tag titles, ROH
+[x] charlie-haas | Team Angle, World's Greatest Tag Team, WWE tag titles, ROH
 [>] ricky-morton | Rock 'n' Roll Express, NWA tag titles, Midnight Express rivalry, Hall of Fame 2017
 [>] bobby-eaton | Midnight Express, Sweet Stan Lane and Dennis Condrey eras, NWA tag titles, died 2021
 
