@@ -52,7 +52,7 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [x] angelo-dawkins | Street Profits, Raw and SmackDown tag titles
 [x] shelton-benjamin | Team Angle, World's Greatest Tag Team, IC and US titles, ROH, AEW Hurt Syndicate
 [x] charlie-haas | Team Angle, World's Greatest Tag Team, WWE tag titles, ROH
-[>] ricky-morton | Rock 'n' Roll Express, NWA tag titles, Midnight Express rivalry, Hall of Fame 2017
+[x] ricky-morton | Rock 'n' Roll Express, NWA tag titles, Midnight Express rivalry, Hall of Fame 2017
 [x] bobby-eaton | Midnight Express, Sweet Stan Lane and Dennis Condrey eras, NWA tag titles, died 2021
 
 ## More legends and modern
@@ -60,5 +60,5 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [>] beth-phoenix | Glamazon, women's and Divas titles, Royal Rumble 2010 entry, Hall of Fame 2017, Edge
 [x] bray-wyatt | Wyatt Family, The Fiend, WWE and Universal titles, Firefly Fun House, died August 2023
 [>] ken-shamrock | UFC pioneer, World's Most Dangerous Man, WWF IC title, King of the Ring 1998, NWA-TNA world title
-[>] mvp | US title 2007-08 record reign, VIP Lounge, Hurt Business, AEW Hurt Syndicate manager
+[x] mvp | US title 2007-08 record reign, VIP Lounge, Hurt Business, AEW Hurt Syndicate manager
 [>] tully-blanchard | Four Horsemen, Brain Busters with Arn Anderson, WWF tag titles 1988, Hall of Fame 2012
