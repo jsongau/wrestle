@@ -514,7 +514,9 @@ RW = {"W": "rw-w", "L": "rw-l", "D": "rw-d", "NC": "rw-n"}
 _LINK_SKIP = {"the-ringmaster", "stunning-steve-austin", "mean-mark-callous",
               "the-american-badass", "chris-benoit"}
 # Ring names that differ from the page title: name -> slug
-_LINK_ALIASES = {"Dolph Ziggler": "nic-nemeth", "Ron Killings": "r-truth",
+_LINK_ALIASES = {"Taz": "taz", "Tazz": "taz", "Sandman": "the-sandman", "The Sandman": "the-sandman",
+                 "Scotty Flamingo": "raven", "Johnny Polo": "raven", "Chainsaw Charlie": "terry-funk",
+                 "Joseph Park": "abyss", "Dolph Ziggler": "nic-nemeth", "Ron Killings": "r-truth",
                  "Theory": None, "Miss Hancock": "stacy-keibler",
                  "Stone Cold": None, "Steve Austin": "stone-cold-steve-austin",
                  "Daniel Bryan": "daniel-bryan", "Bryan Danielson": "daniel-bryan",

@@ -30,3 +30,10 @@ Report back (concise, under 400 words): sections emitted, record row count, FAQ 
 - Legends: for a subject who has died, state the death plainly and respectfully (date, cause only if officially reported), with sources. No speculation, no sensational detail. Status lines describe legacy (Hall of Fame, tributes), never invented activity.
 - Persona pages that already exist as separate folders (e.g. /wrestlers/diesel/ for Kevin Nash) are not yours; mention them, do not edit them.
 - If the subject has a sibling or partner with a tag-team page (e.g. /tag-teams/the-hart-foundation/), link it from the factions slot.
+
+## Wave 8 addenda (2026-11-09): ECW and TNA originals
+- New pages (no existing page to harvest). Create data/<slug>.md and build/wldata/<snake>.py from scratch; model them on build/wldata/ted_dibiase.py, build/wldata/bobby_lashley.py and data/ted-dibiase.md (latest complete examples).
+- Web budget is shared and runs out fast: prefer WebSearch; cap WebFetch at about 10 calls; open the pages that carry the most facts (Wikipedia, WWE.com profile, an obituary or a long feature) first. Tag anything confirmed only by a headline as such and flag it ⚑. Never fill a gap from memory.
+- ECW pages to link where relevant: /promotions/ecw/, /titles/ecw-world-championship/, /tag-teams/dudley-boyz/, /wrestlers/bully-ray/, /wrestlers/d-von/, /wrestlers/spike-dudley/, /promotions/tna/, /promotions/nwa/. ls first.
+- Chris Benoit: never link him (standing site rule). Mention a Benoit bout only if it is a career-defining fact, in plain text, no feature card.
+- If the subject wrestled under other names (Tazz, Scotty Flamingo, Chris Parks), list them in personas; the site's link aliases are added by Mike afterwards. Put the alias names in your report.
