@@ -290,7 +290,7 @@ DATA = dict(
 
         "After the release he worked everywhere at once. He beat David Finlay for NJPW's IWGP "
         "Global Heavyweight Championship on February 23, 2024 in Sapporo. He won the vacant AAA "
-        "Mega Championship from Alberto El Patron on April 27, 2024 in Monterrey. He won the TNA "
+        "Mega Championship in a match with Alberto El Patron on April 27, 2024 in Monterrey. He won the TNA "
         "World title on July 20, 2024. For a week in 2024 he held two of those belts at once, and "
         "for four weeks he held two others. "
         '<span class="pull" aria-hidden="true"><span class="pull-fig">105</span>'

@@ -93,7 +93,7 @@ ROWS = [
          stip="Shoot-style rules, WrestleMania 41 week; wins with the Sharpshooter", title=""),
     dict(result="L", date="2025-05-17", promo="NWA",
          event="Crockett Cup", opponent="Kenzie Paige",
-         stip="Singles; Gail Kim referees", title="NWA World Women's Championship"),
+         stip="Singles", title="NWA World Women's Championship"),
     dict(result="L", date="2025-07-09", promo="WWE",
          event="WWE Evolve", opponent="Kali Armstrong",
          stip="Singles", title="Evolve Women's Championship"),
