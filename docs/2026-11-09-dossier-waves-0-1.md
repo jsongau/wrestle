@@ -51,3 +51,30 @@
 - Jay: "make sure to increase crawlability amongst all". Built build/wl_links.py, the single linking engine, and wired it into every generator plus link_sitewide.py for hand pages. Generated output is never hand-edited.
 - Jay: "allow all the scraping and stop prompting me". Added WebSearch and WebFetch to ~/.claude/settings.json allow list (cloud workspace only; read-only tools). Builds, commits and pushes still follow the deploy protocol.
 - Traps: (1) possessive and event names produced false links ("Razor's Edge", "Over the Edge"); guarded. (2) A first linker pass ran before the guards existed, so hand pages were reset to HEAD and re-linked. (3) Briefs can carry false premises (The Hurricane "recent AEW/TNA work" was wrong); agents are told to correct the brief first.
+
+## Batch 4: video embeds + 64 new dossiers (afternoon, 2026-11-09)
+
+### What changed
+- Watch strip (build/wl_watch.py): every dossier whose wrestler is in data/matches.json shows up to six official-video cards (YouTube facade, plays in place, our rating, Meltzer, gallery rank, match link). Generated pages get it from build_dossier.py; the five hand-built dossiers get it between WATCH markers. matches.json gained an "also" list for shared participant slots.
+- 64 new sourced dossiers: Waves 7-8 (Miz, Jarrett, RVD, Torrie, Dreamer, Raven, Funk, Taz, Sandman, Sabu, Abyss) and the full 50-wrestler queue (docs/WAVE-QUEUE-50.md, all [x]). Bob Backlund, Big John Studd and Shane McMahon end sitewide 404s.
+- 11 top dossiers corrected to current status (Cody, Seth, Roman, Orton, Gunther, Asuka, Bayley, Bianca, Mercedes, Becky, Rhea); Lita/Trish corrected.
+- /titles/world-heavyweight-championship/ now covers the original 2002-2013 title (55 reigns). /tag-teams/the-street-profits/ is new; tag-teams hub JSON-LD repaired.
+- Born to Be Wired 1997 match page fixed (Sabu won, ECW Arena).
+
+### Decisions
+- Rolling fan-out capped at 20 agents, one wrestler each; a 50-wide burst was rejected because the shared web-fetch budget would have produced headline-only sourcing.
+- No bare "MVP" alias (would link award names). No Benoit links anywhere (standing rule).
+- Allegations and legal matters: at most two neutral, sourced sentences, outcome only where reported. Pending Jay's keep/cut call on Tommy Dreamer (June 2026 allegations), Montez Ford (October 2026 civil suit) and 2 Cold Scorpio (2026 conviction).
+
+### Traps found (and the fix)
+- Pages still being written leaked into links and search. Fix: build/pending.sh computes WL_PENDING from untracked pages, modules and fact files; _name_index() and build_search_index.py skip those slugs. Recompute it right before the search index step.
+- New pages were orphans. Fix: build/register_wrestlers.py <slugs> adds roster cards (A-Z) and sitemap entries. Pass explicit slugs.
+- build_dossier.py load_all() crashed on half-written modules; it now skips them.
+- Link collisions guarded: Ted DiBiase Jr. (PAGE_NOLINK), Brian Pillman Jr., Owen Hart Cup, IWGP IC/US titles, ZERO1 title, Team Taz, Ultimate Christian Wrestling, Victoria place names, Razor Ramon HG, promotion chips in record tables.
+- A shared file edited by a parallel agent (tag-teams hub, sitemap) must not be committed half-done; stage around it.
+
+### Next steps
+1. Mary's final art batch (18 pieces) then rebuild those dossiers; New Jack, Balls Mahoney, Justin Credible, 2 Cold Scorpio, Ken Shamrock and Mike Awesome still need art.
+2. Verify the Triple H vs Steiner video IDs (oEmbed, WWE author), embed, fill build/relive.py, run build_relive.py for the homepage spotlight.
+3. Hand-page fixes queued in the agent reports: CM Punk's Miz rows, AJ Styles 2010 TNA date and SummerSlam 2023 row, Edge All In London date, ECW title page champion cards and lineage, Sheamus "five-time with Cesaro" count.
+4. Deploy when Jay says so.
