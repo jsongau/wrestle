@@ -35,12 +35,12 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [>] jerry-lynn | ECW world champion 2001, RVD series, TNA X Division, ROH world title, Hall of Fame (TNA)
 [>] lance-storm | ECW tag titles, WCW US and Canadian titles, WWF IC, Storm Wrestling Academy
 [ ] masato-tanaka | FMW, ECW world title 1999, Mike Awesome feud, ZERO1, NJPW Never Openweight title
-[ ] tajiri | ECW TV title, WWE cruiserweight, the green mist, Japanese Buzzsaw, WWE return 2016
+[>] tajiri | ECW TV title, WWE cruiserweight, the green mist, Japanese Buzzsaw, WWE return 2016
 [ ] 2-cold-scorpio | ECW TV title, WCW, WWF Flash Funk, NOAH
 [ ] justin-credible | Impact Players with Lance Storm, ECW tag titles, WWF Aldo Montoya
 
 ## Tag team division
-[>] billy-gunn | New Age Outlaws, Smoking Gunns, King of the Ring 1999, record tag reigns, AEW Ass Boys
+[x] billy-gunn | New Age Outlaws, Smoking Gunns, King of the Ring 1999, record tag reigns, AEW Ass Boys
 [x] road-dogg | New Age Outlaws, Jesse James, Hardcore and IC titles, WWE producer, Hall of Fame 2019 (D-Generation X)
 [ ] x-pac | 1-2-3 Kid, Syxx in nWo, DX, X-Pac, tag titles with Kane, Hall of Fame 2019 (DX)
 [ ] scotty-2-hotty | Too Cool, the Worm, tag titles with Rikishi, light heavyweight title
