@@ -21,5 +21,5 @@ Jay: "Go more". New wrestlers with no page yet. Same Ross brief (docs/ROSS-BRIEF
 [x] karrion-kross | NXT champion twice, Final Testament, Scarlett
 [x] ilja-dragunov | NXT UK champion, NXT champion, Unbesiegbar
 [x] roxanne-perez | NXT women's champion, Rok-C ROH, Prodigy
-[>] zelina-vega | Queen Zelina, Queen's Crown, US women's title, LWO
-[>] kairi-sane | Mae Young Classic, NXT women's, Damage CTRL, tag titles
+[x] zelina-vega | Queen Zelina, Queen's Crown, US women's title, LWO
+[x] kairi-sane | Mae Young Classic, NXT women's, Damage CTRL, tag titles
