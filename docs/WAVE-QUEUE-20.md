@@ -12,11 +12,11 @@ Jay: "Go more". New wrestlers with no page yet. Same Ross brief (docs/ROSS-BRIEF
 [x] honky-tonk-man | longest IC reign (454 days), Elvis gimmick, Hall of Fame 2019
 [>] paul-heyman | ECW owner, Heyman Guy, Lesnar and Reigns advocate, Hall of Fame 2024
 [>] bobby-heenan | The Brain, Heenan Family, commentary with Monsoon, Hall of Fame 2004, died 2017
-[>] toni-storm | AEW women's champion, Timeless, NXT UK, Stardom
+[x] toni-storm | AEW women's champion, Timeless, NXT UK, Stardom
 [>] orange-cassidy | Freshly Squeezed, AEW International title, Best Friends
 [ ] eddie-kingston | Mad King, ROH world, NJPW Strong, Continental Crown
 [>] jay-white | Switchblade, IWGP heavyweight, Bullet Club leader, AEW
-[ ] ricochet | Lucha Underground, NXT NA, IC and US titles, AEW
+[>] ricochet | Lucha Underground, NXT NA, IC and US titles, AEW
 [ ] andrade | El Idolo, NXT champion, AEW, WWE return 2024
 [ ] karrion-kross | NXT champion twice, Final Testament, Scarlett
 [ ] ilja-dragunov | NXT UK champion, NXT champion, Unbesiegbar
