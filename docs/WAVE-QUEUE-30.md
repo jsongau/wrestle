@@ -27,7 +27,7 @@ to. Same rolling process as docs/WAVE-QUEUE-50.md. [ ] queued, [>] running, [x] 
 [x] jimmy-snuka | Superfly, cage dive 1983, legends rule plus a factual neutral note on the 2015 charge and 2017 dismissal
 [>] jack-swagger | ECW title, MITB 2010, World Heavyweight title, Real Americans, MMA (Bellator)
 [x] jbl | Bradshaw, APA with Faarooq, WWE champion 2004-05, commentary
-[>] carlito | Cool, US and IC titles, LWO, 2023 return
+[x] carlito | Cool, US and IC titles, LWO, 2023 return
 [ ] pac | Adrian Neville and PAC, NXT champion, cruiserweight, AEW All-Atlantic; legends rule (died 2026 per Lore Feed; verify)
 [ ] greg-valentine | The Hammer, IC title, Dreamer Fire? (verify), Hart Foundation rivalry
 [>] the-great-khali | World Heavyweight champion 2007, Punjabi Prison, Hall of Fame 2021
