@@ -545,7 +545,7 @@ _LINK_ALIASES = {"Taz": "taz", "Tazz": "taz", "Sandman": "the-sandman", "The San
 _NAME_RE = None
 _NAME_MAP = {}
 # Team / title names that differ from the page <title>: name -> site path
-_HUB_ALIASES = {"Steiner Brothers": "/tag-teams/the-steiner-brothers/",
+_HUB_ALIASES = {"Steiner Brothers": "/tag-teams/the-steiner-brothers/", "The Street Profits": "/tag-teams/the-street-profits/", "Street Profits": "/tag-teams/the-street-profits/",
                 "Rick Steiner": "/tag-teams/the-steiner-brothers/",
                 "Scott Steiner": "/tag-teams/the-steiner-brothers/",
                 "The Revival": "/tag-teams/ftr/", "FTR": "/tag-teams/ftr/",
