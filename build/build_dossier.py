@@ -665,7 +665,7 @@ _PROTECT = ["Over the Edge", "Cutting Edge", "Razor's Edge", "Razor&#x27;s Edge"
             "Queen Victoria", "Victoria, British Columbia", "Victoria, BC", "Victoria Road", "Lake Victoria",
             "Owen Hart Cup", "Owen Hart Foundation",
             "IWGP Intercontinental Championship", "IWGP United States Championship",
-            "IWGP United States Heavyweight Championship", "IWGP Intercontinental title", "Team Taz"]
+            "IWGP United States Heavyweight Championship", "IWGP Intercontinental title", "Team Taz", "Razor Ramon HG", "Razor Ramon Hard Gay"]
 # Regex protections: another promotion's "World Heavyweight Championship" (CWA, UWA,
 # AWA, International...) must not link to WWE's current title page.
 _PROTECT_RX = [r"(?<![A-Za-z])(?:(?!WCW |ECW |TNA )[A-Z]{2,5}|International|Universal|Unified) World Heavyweight Championship",

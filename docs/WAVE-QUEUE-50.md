@@ -30,7 +30,7 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [x] shane-douglas | The Franchise, threw down the NWA title 1994, ECW world champion, Triple Threat
 [ ] new-jack | ECW hardcore, Gangstas, Danbury, handle the 2000 Mass Transit incident factually only if needed, died 2021
 [ ] balls-mahoney | ECW chair-shot brawler, tag titles with Axl Rotten, died 2016
-[ ] mike-awesome | ECW world champion, jumped to WCW holding the belt 2000, Masato Tanaka feud, died 2007
+[>] mike-awesome | ECW world champion, jumped to WCW holding the belt 2000, Masato Tanaka feud, died 2007
 [>] al-snow | Head, ECW, WWF Hardcore titles, tag titles with Mankind, Tough Enough trainer, OVW owner
 [x] jerry-lynn | ECW world champion 2001, RVD series, TNA X Division, ROH world title, Hall of Fame (TNA)
 [x] lance-storm | ECW tag titles, WCW US and Canadian titles, WWF IC, Storm Wrestling Academy
