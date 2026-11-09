@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="rdg-t" id="rdg-r">
+<title id="rdg-t">A vintage stage microphone in DX green and black with sound arcs answering from left and right over a diagonal stripe ground</title>
+<style>
+#rdg-r .rdg-sw{animation:rdg-sw 12s ease-in-out infinite}
+@keyframes rdg-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#rdg-r .rdg-ar0{animation:rdg-a 7s ease-out infinite;animation-delay:0s}
+#rdg-r .rdg-ar1{animation:rdg-a 7s ease-out infinite;animation-delay:0.3s}
+#rdg-r .rdg-ar2{animation:rdg-a 7s ease-out infinite;animation-delay:0.7s}
+#rdg-r .rdg-al0{animation:rdg-a 7s ease-out infinite;animation-delay:2.6s}
+#rdg-r .rdg-al1{animation:rdg-a 7s ease-out infinite;animation-delay:3s}
+#rdg-r .rdg-al2{animation:rdg-a 7s ease-out infinite;animation-delay:3.3s}
+@keyframes rdg-a{0%,100%{opacity:.15}8%{opacity:1}36%{opacity:.15}}
+#rdg-r .rdg-mc{transform-origin:150px 240px;animation:rdg-mc 9s ease-in-out infinite}
+@keyframes rdg-mc{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+#rdg-r .rdg-sp{animation:rdg-sp 14s linear infinite}
+@keyframes rdg-sp{to{transform:translateX(-40px)}}
+#rdg-r .rdg-lt{animation:rdg-lt 7s ease-in-out infinite}
+@keyframes rdg-lt{0%,100%{opacity:0.5}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#rdg-r,#rdg-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="rdg-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="rdg-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="rdg-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="rdg-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="rdg-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="rdg-gg" cx=".5" cy=".34" r=".55"><stop offset="0" stop-color="#00c765" stop-opacity=".38"/><stop offset="1" stop-color="#00c765" stop-opacity="0"/></radialGradient>
+<pattern id="rdg-dp" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><rect width="20" height="20" fill="#04120a"/><rect width="8" height="20" fill="#1f7a4a" fill-opacity=".35"/></pattern>
+<radialGradient id="rdg-mg" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#e8eaed"/><stop offset=".6" stop-color="#9aa2ad"/><stop offset="1" stop-color="#2b3038"/></radialGradient>
+<linearGradient id="rdg-hg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2b3038"/><stop offset=".5" stop-color="#14161d"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<clipPath id="rdg-hc"><circle cx="150" cy="110" r="29"/></clipPath>
+<clipPath id="rdg-sc"><rect x="12" y="200" width="276" height="80"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#rdg-g)"/>
+<rect width="300" height="300" fill="url(#rdg-gg)"/>
+<g clip-path="url(#rdg-sc)"><rect class="rdg-sp" x="0" y="200" width="340" height="80" fill="url(#rdg-dp)"/></g>
+<path d="M12 200H288" stroke="#25d366" stroke-opacity=".55" stroke-width="1.4"/>
+<path class="rdg-ar0" d="M184.7 84.9A44 44 0 0 1 184.7 139.1" fill="none" stroke="#25d366" stroke-width="4.0" stroke-linecap="round"/><path class="rdg-ar1" d="M198.9 73.8A62 62 0 0 1 198.9 150.2" fill="none" stroke="#25d366" stroke-width="3.4" stroke-linecap="round"/><path class="rdg-ar2" d="M213 62.7A80 80 0 0 1 213 161.3" fill="none" stroke="#25d366" stroke-width="2.8" stroke-linecap="round"/><path class="rdg-al0" d="M115.3 84.9A44 44 0 0 0 115.3 139.1" fill="none" stroke="#58d98f" stroke-width="4.0" stroke-linecap="round"/><path class="rdg-al1" d="M101.1 73.8A62 62 0 0 0 101.1 150.2" fill="none" stroke="#58d98f" stroke-width="3.4" stroke-linecap="round"/><path class="rdg-al2" d="M87 62.7A80 80 0 0 0 87 161.3" fill="none" stroke="#58d98f" stroke-width="2.8" stroke-linecap="round"/>
+<g class="rdg-mc"><path d="M150 236C150 256 120 252 112 266" fill="none" stroke="#2b3038" stroke-width="4" stroke-linecap="round"/>
+<path d="M136 146L164 146L158 236Q150 242 142 236Z" fill="url(#rdg-hg)" stroke="#25d366" stroke-width="1.6"/>
+<rect x="138" y="168" width="24" height="6" fill="#25d366"/><rect x="140" y="186" width="20" height="3" fill="#00964b"/>
+<rect x="132" y="134" width="36" height="14" rx="4" fill="#14161d" stroke="#9aa2ad"/>
+<circle cx="150" cy="110" r="29" fill="url(#rdg-mg)"/>
+<g clip-path="url(#rdg-hc)"><path d="M124 80V140M131 80V140M138 80V140M145 80V140M152 80V140M159 80V140M166 80V140M173 80V140M120 86H180M120 93H180M120 100H180M120 107H180M120 114H180M120 121H180M120 128H180M120 135H180" stroke="#2b3038" stroke-width="1.6"/></g>
+<circle cx="150" cy="110" r="29" fill="none" stroke="#e8eaed" stroke-width="2"/>
+<path d="M121 110H179" stroke="#25d366" stroke-width="3"/>
+<circle class="rdg-lt" cx="150" cy="162" r="2.4" fill="#58d98f"/></g>
+<rect width="300" height="280" fill="url(#rdg-h)"/>
+<g clip-path="url(#rdg-c)"><g transform="skewX(-16)"><rect class="rdg-sw" x="-60" y="0" width="70" height="300" fill="url(#rdg-s)"/></g></g>
+<rect width="300" height="400" fill="url(#rdg-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

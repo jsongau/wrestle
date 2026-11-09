@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="bwn-t" id="bwn-r">
+<title id="bwn-t">A dark cowboy hat over four rising gold pillars that light up in a four-count, a rope lariat spinning around them and a Texas sunset star</title>
+<style>
+#bwn-r .bwn-sw{animation:bwn-sw 12s ease-in-out infinite}
+@keyframes bwn-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#bwn-r .bwn-p0{animation:bwn-p 8s ease-in-out infinite;animation-delay:0s}
+#bwn-r .bwn-p1{animation:bwn-p 8s ease-in-out infinite;animation-delay:0.5s}
+#bwn-r .bwn-p2{animation:bwn-p 8s ease-in-out infinite;animation-delay:0.9s}
+#bwn-r .bwn-p3{animation:bwn-p 8s ease-in-out infinite;animation-delay:1.4s}
+@keyframes bwn-p{0%,100%{opacity:.5}10%,40%{opacity:1}}
+#bwn-r .bwn-ro{stroke-dasharray:12 6;animation:bwn-ro 6s linear infinite}
+@keyframes bwn-ro{to{stroke-dashoffset:-144}}
+#bwn-r .bwn-lp{transform-origin:150px 156px;animation:bwn-lp 8s ease-in-out infinite}
+@keyframes bwn-lp{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+#bwn-r .bwn-ht{transform-origin:150px 80px;animation:bwn-ht 10s ease-in-out infinite}
+@keyframes bwn-ht{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+#bwn-r .bwn-st{animation:bwn-st 8s ease-in-out infinite}
+@keyframes bwn-st{0%,100%{opacity:0.45}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#bwn-r,#bwn-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="bwn-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="bwn-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="bwn-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="bwn-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="bwn-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="bwn-gg" cx=".5" cy=".66" r=".55"><stop offset="0" stop-color="#e6683c" stop-opacity=".42"/><stop offset="1" stop-color="#e6683c" stop-opacity="0"/></radialGradient>
+<linearGradient id="bwn-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2cc4b"/><stop offset=".6" stop-color="#b8912b"/><stop offset="1" stop-color="#3c3213"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#bwn-g)"/>
+<rect width="300" height="300" fill="url(#bwn-gg)"/>
+<path d="M14 236H286" stroke="#e6683c" stroke-opacity=".6" stroke-width="1.4"/><path d="M44 244H256M84 252H216" stroke="#e6683c" stroke-opacity=".25"/>
+<path class="bwn-st" d="M248 37L251.5 47.1L262.3 47.4L253.7 53.9L256.8 64.1L248 58L239.2 64.1L242.3 53.9L233.7 47.4L244.5 47.1Z" fill="#f2cc4b" stroke="#f7e08a" stroke-linejoin="round"/>
+<g class="bwn-lp"><path class="bwn-ro" d="M46 156A104 24 0 0 1 254 156" fill="none" stroke="#a97b48" stroke-width="3.4" stroke-linecap="round"/></g>
+<rect class="bwn-p0" x="106" y="142" width="22" height="92" rx="11" fill="url(#bwn-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect class="bwn-p1" x="134" y="122" width="22" height="112" rx="11" fill="url(#bwn-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect class="bwn-p2" x="162" y="128" width="22" height="106" rx="11" fill="url(#bwn-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect class="bwn-p3" x="190" y="150" width="22" height="84" rx="11" fill="url(#bwn-pg)" stroke="#f7e08a" stroke-width="1.3"/>
+<g class="bwn-lp"><path class="bwn-ro" d="M254 156A104 24 0 0 1 46 156" fill="none" stroke="#d8b078" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M254 156C266 176 262 206 282 228" fill="none" stroke="#d8b078" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="254" cy="157" rx="5" ry="7" fill="none" stroke="#e0be93" stroke-width="2.4"/></g>
+<g class="bwn-ht"><ellipse cx="150" cy="84" rx="72" ry="12" fill="#1e222a" stroke="#9aa2ad" stroke-width="1.4"/>
+<path d="M112 84C110 56 120 38 134 42C142 44 146 50 150 50C154 50 158 44 166 42C180 38 190 56 188 84Z" fill="#2b3038" stroke="#9aa2ad" stroke-width="1.4"/>
+<path d="M112 76C130 82 170 82 188 76" fill="none" stroke="#d4af37" stroke-width="4"/></g>
+<rect width="300" height="280" fill="url(#bwn-h)"/>
+<g clip-path="url(#bwn-c)"><g transform="skewX(-16)"><rect class="bwn-sw" x="-60" y="0" width="70" height="300" fill="url(#bwn-s)"/></g></g>
+<rect width="300" height="400" fill="url(#bwn-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

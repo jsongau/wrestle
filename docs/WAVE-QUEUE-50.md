@@ -10,21 +10,21 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [x] ronda-rousey | UFC to WWE, Raw women's title, WrestleMania 35 main event, 2022 SmackDown run, exit
 [x] victoria | WWE women's champion 2002 and 2004, Trish feud, TNA Tara
 [x] chavo-guerrero | Guerrero family, cruiserweight titles, ECW title 2008, Lucha Underground, AAA
-[ ] hiroshi-tanahashi | Ace of NJPW, 8x IWGP heavyweight, NJPW president 2023, retirement Jan 4 2026
-[ ] konosuke-takeshita | DDT, AEW, NJPW G1, AEW International title, Don Callis Family
+[x] hiroshi-tanahashi | Ace of NJPW, 8x IWGP heavyweight, NJPW president 2023, retirement Jan 4 2026
+[x] konosuke-takeshita | DDT, AEW, NJPW G1, AEW International title, Don Callis Family
 [x] molly-holly | Mighty Molly, women's titles, Hardcore title, WrestleMania XX head shave, Hall of Fame 2021
 [x] alberto-del-rio | Mexican aristocrat, WWE and World Heavyweight titles, 2011 Rumble and MITB, AAA, Alberto El Patron
 [x] cesaro | Kings of Wrestling, tag titles, Andre battle royal 2014, Claudio Castagnoli in AEW/BCC, ROH world title
 [x] william-regal | Lord Steven Regal, WCW TV titles, King of the Ring 2008, NXT GM, AEW, WWE return
 [x] kofi-kingston | New Day, KofiMania WrestleMania 35 WWE title, record tag reigns, Rumble feats
 [x] jerry-lawler | The King, Memphis, Andy Kaufman, commentary, 2012 heart attack, 2023 stroke, Hall of Fame 2007
-[ ] swerve-strickland | Isaiah Scott, Lucha Underground, NXT, AEW world title 2024, Mogul Embassy
-[ ] nia-jax | Raw women's title 2018, Queen of the Ring 2024, WWE Women's Championship 2024
+[x] swerve-strickland | Isaiah Scott, Lucha Underground, NXT, AEW world title 2024, Mogul Embassy
+[x] nia-jax | Raw women's title 2018, Queen of the Ring 2024, WWE Women's Championship 2024
 [x] mickie-james | Trish feud, WrestleMania 22, WWE women's titles, TNA Knockouts titles, Hall of Fame
-[ ] gail-kim | WWE women's title on debut 2003, TNA Knockouts first champion, TNA Hall of Fame 2016
+[x] gail-kim | WWE women's title on debut 2003, TNA Knockouts first champion, TNA Hall of Fame 2016
 [x] shane-mcmahon | Shane O'Mac, Here Comes the Money, falls off Hell in a Cell, WrestleMania matches, WCW 2001 storyline
-[ ] bob-backlund | WWF champion 1978-1983, Mr. Backlund 1994 heel turn, crossface chicken wing, Hall of Fame 2013
-[ ] big-john-studd | WWF giant, Andre bodyslam challenge, 1989 Royal Rumble winner, Hall of Fame 2004, died 1995
+[x] bob-backlund | WWF champion 1978-1983, Mr. Backlund 1994 heel turn, crossface chicken wing, Hall of Fame 2013
+[x] big-john-studd | WWF giant, Andre bodyslam challenge, 1989 Royal Rumble winner, Hall of Fame 2004, died 1995
 
 ## ECW
 [x] shane-douglas | The Franchise, threw down the NWA title 1994, ECW world champion, Triple Threat
@@ -59,6 +59,6 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [>] mark-henry | World's Strongest Man, Olympics, Hall of Pain 2011 world title, Hall of Fame 2018, AEW
 [>] beth-phoenix | Glamazon, women's and Divas titles, Royal Rumble 2010 entry, Hall of Fame 2017, Edge
 [x] bray-wyatt | Wyatt Family, The Fiend, WWE and Universal titles, Firefly Fun House, died August 2023
-[ ] ken-shamrock | UFC pioneer, World's Most Dangerous Man, WWF IC title, King of the Ring 1998, NWA-TNA world title
+[>] ken-shamrock | UFC pioneer, World's Most Dangerous Man, WWF IC title, King of the Ring 1998, NWA-TNA world title
 [>] mvp | US title 2007-08 record reign, VIP Lounge, Hurt Business, AEW Hurt Syndicate manager
 [>] tully-blanchard | Four Horsemen, Brain Busters with Arn Anderson, WWF tag titles 1988, Hall of Fame 2012

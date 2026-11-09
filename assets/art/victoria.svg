@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="vic-t" id="vic-r">
+<title id="vic-t">A red medallion crowned by a black widow's-peak point, a crescent moon and a backflip arc that leaves the corner post and lands in a red splash</title>
+<style>
+#vic-r .vic-sw{animation:vic-sw 12s ease-in-out infinite}
+@keyframes vic-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#vic-r .vic-k{stroke-dasharray:100 100;animation:vic-k 9s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes vic-k{0%{stroke-dashoffset:100}40%,76%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#vic-r .vic-hit{transform-box:fill-box;transform-origin:center;animation:vic-hit 9s ease-out infinite}
+@keyframes vic-hit{0%,38%{transform:scale(.4);opacity:0}41%{opacity:.95}68%,100%{transform:scale(1.5);opacity:0}}
+#vic-r .vic-md{animation:vic-md 8s ease-in-out infinite}
+@keyframes vic-md{0%,100%{opacity:.75}50%{opacity:1}}
+#vic-r .vic-sp{transform-origin:150px 150px;animation:vic-sp 14s linear infinite}
+@keyframes vic-sp{to{transform:rotate(360deg)}}
+#vic-r .vic-mn{animation:vic-mn 10s ease-in-out infinite}
+@keyframes vic-mn{0%,100%{opacity:0.7}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#vic-r,#vic-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="vic-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="vic-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="vic-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="vic-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="vic-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="vic-gg" cx=".5" cy=".42" r=".55"><stop offset="0" stop-color="#7a0f16" stop-opacity=".85"/><stop offset="1" stop-color="#7a0f16" stop-opacity="0"/></radialGradient>
+<radialGradient id="vic-mg" cx=".5" cy=".62" r=".6"><stop offset="0" stop-color="#ff4d55"/><stop offset=".6" stop-color="#c8102e"/><stop offset="1" stop-color="#4d131d"/></radialGradient>
+<linearGradient id="vic-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#e11d2a" stop-opacity=".15"/><stop offset="1" stop-color="#ff9aa1"/></linearGradient>
+<mask id="vic-mm"><rect width="300" height="300" fill="#fff"/><circle cx="62" cy="50" r="18" fill="#000"/></mask>
+<clipPath id="vic-mc"><circle cx="150" cy="150" r="48"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#vic-g)"/>
+<rect width="300" height="300" fill="url(#vic-gg)"/>
+<g class="vic-mn"><circle cx="52" cy="58" r="20" fill="#e8eaed" mask="url(#vic-mm)"/></g>
+<path d="M262 140V250" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/>
+<path d="M262 160H188M262 190H200M262 220H212" stroke="#e11d2a" stroke-opacity=".6" stroke-width="2.4"/>
+<rect x="256" y="138" width="12" height="16" rx="3" fill="#8f1219"/>
+<path d="M18 244H282" stroke="#e11d2a" stroke-opacity=".4" stroke-width="1.4"/>
+<g class="vic-sp"><circle cx="150" cy="150" r="60" fill="none" stroke="#e11d2a" stroke-opacity=".5" stroke-width="1.2" stroke-dasharray="2 7"/></g>
+<g class="vic-md"><circle cx="150" cy="150" r="48" fill="url(#vic-mg)"/>
+<g clip-path="url(#vic-mc)"><path d="M96 96H204V122C186 124 166 134 150 172C134 134 114 124 96 122Z" fill="#0a0b0d"/>
+<path d="M96 122C114 124 134 134 150 172C166 134 186 124 204 122" fill="none" stroke="#ff9aa1" stroke-opacity=".5" stroke-width="1.4"/></g>
+<circle cx="150" cy="150" r="48" fill="none" stroke="#ff4d55" stroke-width="2.4"/><circle cx="150" cy="150" r="53" fill="none" stroke="#0a0b0d" stroke-width="4"/></g>
+<path d="M262 142C262 0 60 10 92 236" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/>
+<path class="vic-k" pathLength="100" d="M262 142C262 0 60 10 92 236" fill="none" stroke="url(#vic-kg)" stroke-width="4" stroke-linecap="round"/>
+<g class="vic-hit"><path d="M106 238L128 238M104.1 245L114.5 251M99 250.1L110 269.2M92 252L92 264M85 250.1L74 269.2M79.9 245L69.5 251M78 238L56 238M79.9 231L69.5 225M85 225.9L74 206.8M92 224L92 212M99 225.9L110 206.8M104.1 231L114.5 225" stroke="#ff4d55" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#vic-h)"/>
+<g clip-path="url(#vic-c)"><g transform="skewX(-16)"><rect class="vic-sw" x="-60" y="0" width="70" height="300" fill="url(#vic-s)"/></g></g>
+<rect width="300" height="400" fill="url(#vic-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
