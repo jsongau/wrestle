@@ -43,7 +43,7 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [x] billy-gunn | New Age Outlaws, Smoking Gunns, King of the Ring 1999, record tag reigns, AEW Ass Boys
 [x] road-dogg | New Age Outlaws, Jesse James, Hardcore and IC titles, WWE producer, Hall of Fame 2019 (D-Generation X)
 [>] x-pac | 1-2-3 Kid, Syxx in nWo, DX, X-Pac, tag titles with Kane, Hall of Fame 2019 (DX)
-[ ] scotty-2-hotty | Too Cool, the Worm, tag titles with Rikishi, light heavyweight title
+[>] scotty-2-hotty | Too Cool, the Worm, tag titles with Rikishi, light heavyweight title
 [x] rikishi | Fatu, Headshrinkers, Too Cool, Stink Face, 2000 Austin hit-and-run reveal, Hall of Fame 2015, father of the Usos
 [>] big-e | New Day, NXT title, WWE title cash-in 2021, neck injury 2022
 [>] xavier-woods | New Day, King of the Ring 2021, UpUpDownDown, PhD
