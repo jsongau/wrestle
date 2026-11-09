@@ -33,5 +33,5 @@ to. Same rolling process as docs/WAVE-QUEUE-50.md. [ ] queued, [>] running, [x] 
 [x] the-great-khali | World Heavyweight champion 2007, Punjabi Prison, Hall of Fame 2021
 [x] tito-santana | IC champion, Strike Force, Hall of Fame 2004, WrestleMania I
 [x] the-iron-sheik | WWF champion 1983, Hogan loss, Twitter era, died 2023
-[>] minoru-suzuki | Pancrase, Suzuki-gun, NEVER and IC titles, AEW/ROH
+[x] minoru-suzuki | Pancrase, Suzuki-gun, NEVER and IC titles, AEW/ROH
 [x] dragon-lee | AAA, ROH TV, NJPW, WWE US and Speed titles, Dragon Lee in WWE 2024-26

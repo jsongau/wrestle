@@ -6,13 +6,13 @@ Jay: "Go more". New wrestlers with no page yet. Same Ross brief (docs/ROSS-BRIEF
 [x] ultimate-warrior | WrestleMania VI over Hogan, IC and WWF titles, WCW 1998, Hall of Fame 2014, died 2014
 [x] bruno-sammartino | WWWF champion 1963-71 and 1973-77, Madison Square Garden, Hall of Fame 2013, died 2018
 [>] kerry-von-erich | NWA title 1984, Texas Tornado, WCCW, IC title, died 1993
-[ ] junkyard-dog | Mid-South, Thump, WrestleMania 2, Hall of Fame 2004, died 1998
+[>] junkyard-dog | Mid-South, Thump, WrestleMania 2, Hall of Fame 2004, died 1998
 [ ] sgt-slaughter | WWF champion 1991, Cobra Clutch, G.I. Joe, Hall of Fame 2004
 [ ] jim-neidhart | The Anvil, Hart Foundation tag titles, New Foundation, died 2018
-[ ] honky-tonk-man | longest IC reign (454 days), Elvis gimmick, Hall of Fame 2019
-[ ] paul-heyman | ECW owner, Heyman Guy, Lesnar and Reigns advocate, Hall of Fame 2024
+[>] honky-tonk-man | longest IC reign (454 days), Elvis gimmick, Hall of Fame 2019
+[>] paul-heyman | ECW owner, Heyman Guy, Lesnar and Reigns advocate, Hall of Fame 2024
 [ ] bobby-heenan | The Brain, Heenan Family, commentary with Monsoon, Hall of Fame 2004, died 2017
-[ ] toni-storm | AEW women's champion, Timeless, NXT UK, Stardom
+[>] toni-storm | AEW women's champion, Timeless, NXT UK, Stardom
 [ ] orange-cassidy | Freshly Squeezed, AEW International title, Best Friends
 [ ] eddie-kingston | Mad King, ROH world, NJPW Strong, Continental Crown
 [ ] jay-white | Switchblade, IWGP heavyweight, Bullet Club leader, AEW
