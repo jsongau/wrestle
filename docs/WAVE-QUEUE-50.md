@@ -32,7 +32,7 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [ ] balls-mahoney | ECW chair-shot brawler, tag titles with Axl Rotten, died 2016
 [ ] mike-awesome | ECW world champion, jumped to WCW holding the belt 2000, Masato Tanaka feud, died 2007
 [ ] al-snow | Head, ECW, WWF Hardcore titles, tag titles with Mankind, Tough Enough trainer, OVW owner
-[ ] jerry-lynn | ECW world champion 2001, RVD series, TNA X Division, ROH world title, Hall of Fame (TNA)
+[>] jerry-lynn | ECW world champion 2001, RVD series, TNA X Division, ROH world title, Hall of Fame (TNA)
 [>] lance-storm | ECW tag titles, WCW US and Canadian titles, WWF IC, Storm Wrestling Academy
 [ ] masato-tanaka | FMW, ECW world title 1999, Mike Awesome feud, ZERO1, NJPW Never Openweight title
 [ ] tajiri | ECW TV title, WWE cruiserweight, the green mist, Japanese Buzzsaw, WWE return 2016
