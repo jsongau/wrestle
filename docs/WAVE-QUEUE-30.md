@@ -15,12 +15,12 @@ to. Same rolling process as docs/WAVE-QUEUE-50.md. [ ] queued, [>] running, [x] 
 [>] test | Corporate Test, tag titles, IC and Hardcore, ECW brand, died 2009
 [~] logan-paul | HOLD: headline-only sourcing, birth date/place missing; re-research when the fetch budget resets. | WWE US Champion, WrestleMania matches, Prime, celebrity-to-wrestler
 [>] alexa-bliss | five-time women's champion, Fiend era, return 2025
-[>] darby-allin | AEW TNT titles, Sting partnership, Everest climb
+[x] darby-allin | AEW TNT titles, Sting partnership, Everest climb
 [>] rhyno | ECW world and TV titles, Gore, WWF Hardcore, US title, politics
 [>] john-morrison | Johnny Nitro, MNM, ECW title, Lucha Underground Johnny Mundo, IC titles
 [>] harley-race | eight-time NWA champion, King Harley, WWF King of the Ring, died 2019
 [>] adam-cole | Undisputed Era, NXT longest champion, ROH three-time, AEW
-[>] naomi | Funkadactyls, SmackDown women's titles, Trinity in TNA, 2025 cash-in
+[x] naomi | Funkadactyls, SmackDown women's titles, Trinity in TNA, 2025 cash-in
 [>] carmelo-hayes | NXT Champion, NA title, Melo Don't Miss, main roster
 [>] chelsea-green | WWE Women's US first champion, TNA Knockouts, viral heel
 [>] lyra-valkyria | NXT women's champion, IC women's first, Raw
