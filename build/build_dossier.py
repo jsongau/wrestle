@@ -607,6 +607,7 @@ PAGE_NOLINK = {
     "cm-punk":     {"/wrestlers/ted-dibiase/"},
     "cody-rhodes": {"/wrestlers/ted-dibiase/"},
     "randy-orton": {"/wrestlers/ted-dibiase/"},
+    "kofi-kingston": {"/wrestlers/ted-dibiase/"},
 }
 
 _PENDING = set(x for x in os.environ.get("WL_PENDING", "").split(",") if x)
