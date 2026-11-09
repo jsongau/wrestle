@@ -28,7 +28,7 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 
 ## ECW
 [x] shane-douglas | The Franchise, threw down the NWA title 1994, ECW world champion, Triple Threat
-[>] new-jack | ECW hardcore, Gangstas, Danbury, handle the 2000 Mass Transit incident factually only if needed, died 2021
+[x] new-jack | ECW hardcore, Gangstas, Danbury, handle the 2000 Mass Transit incident factually only if needed, died 2021
 [x] balls-mahoney | ECW chair-shot brawler, tag titles with Axl Rotten, died 2016
 [x] mike-awesome | ECW world champion, jumped to WCW holding the belt 2000, Masato Tanaka feud, died 2007
 [x] al-snow | Head, ECW, WWF Hardcore titles, tag titles with Mankind, Tough Enough trainer, OVW owner
@@ -36,7 +36,7 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [x] lance-storm | ECW tag titles, WCW US and Canadian titles, WWF IC, Storm Wrestling Academy
 [x] masato-tanaka | FMW, ECW world title 1999, Mike Awesome feud, ZERO1, NJPW Never Openweight title
 [x] tajiri | ECW TV title, WWE cruiserweight, the green mist, Japanese Buzzsaw, WWE return 2016
-[>] 2-cold-scorpio | ECW TV title, WCW, WWF Flash Funk, NOAH
+[x] 2-cold-scorpio | ECW TV title, WCW, WWF Flash Funk, NOAH
 [x] justin-credible | Impact Players with Lance Storm, ECW tag titles, WWF Aldo Montoya
 
 ## Tag team division
