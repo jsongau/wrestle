@@ -36,7 +36,7 @@ def link_page(html, rel_path):
         rel = rel[: -len("index.html")].strip("/")
     parts = rel.split("/")
     bd._SELF = parts[1] if (len(parts) == 2 and parts[0] == "wrestlers") else "/%s/" % rel
-    bd._NOLINK = NOLINK.get(rel, set())
+    bd._NOLINK = NOLINK.get(rel, set()) | bd.PAGE_NOLINK.get(bd._SELF, set())
     h0 = html.find('<header class="site-header nav7"')
     start = html.find("</header>", h0) + 9 if h0 >= 0 else html.find("<body")
     end = html.rfind("<footer")

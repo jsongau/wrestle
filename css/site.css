@@ -5163,3 +5163,43 @@ table.raf-card tbody tr:last-child td{border-bottom:none}
 /* the art sits inside .ev-hero__inner (position:relative): anchor to that box's edge */
 .ev-hero .ev-hero__inner > .hero-art{right:0}
 @media (max-width:760px){.ev-hero .ev-hero__inner > .hero-art{right:-12vw}}
+
+/* ==========================================================================
+   Watch strip: "The matches to see" on wrestler dossiers (build/wl_watch.py).
+   Cards hold a click-to-play YouTube facade (js/main.js). The 16:9 box is
+   reserved by .embed, so pressing play swaps the poster for the player with
+   no layout shift. Scroll-snap row on phones, grid from tablet up.
+   ========================================================================== */
+.watch{margin:44px 0 8px;padding:22px 0 6px;border-top:1px solid rgba(212,175,55,.22)}
+.watch-rule{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.watch-rule::before{content:"";flex:0 0 34px;height:2px;background:linear-gradient(90deg,#d4af37,transparent)}
+.watch-k{font-family:'Oswald',var(--font-cond,sans-serif);font-weight:600;font-size:11.5px;letter-spacing:.34em;text-transform:uppercase;color:#d4af37;white-space:nowrap}
+.watch-line{flex:1 1 auto;height:1px;background:rgba(255,255,255,.1)}
+.watch-src{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:#828a96;white-space:nowrap}
+.watch-h{font-family:'Oswald',var(--font-cond,sans-serif);font-weight:700;font-size:clamp(24px,2.2vw,30px);text-transform:uppercase;letter-spacing:.02em;margin:0 0 6px;color:#f4f5f7}
+.watch-lead{color:rgba(244,245,247,.72);font-size:15px;line-height:1.6;margin:0 0 18px;max-width:68ch}
+.watch-lead a{color:#f2cc4b;border-bottom:1px solid rgba(242,204,75,.3)}
+.watch-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.wt-card{background:#101117;border:1px solid rgba(255,255,255,.08);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s ease,transform .2s ease}
+.wt-card:hover{border-color:rgba(212,175,55,.45);transform:translateY(-2px)}
+.wt-card .embed{border-radius:0}
+.wt-kind{position:absolute;left:10px;top:10px;padding:3px 8px;border-radius:3px;background:rgba(0,0,0,.72);color:#f4f5f7;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase}
+.wt-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:5px}
+.wt-ev{margin:0;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#828a96}
+.wt-ev i{font-style:normal;color:#d4af37}
+.wt-title{margin:0;font-family:'Oswald',var(--font-cond,sans-serif);font-weight:600;font-size:17px;line-height:1.25;color:#f4f5f7}
+.wt-title a{color:inherit;border-bottom:1px solid rgba(242,204,75,.3)}
+.wt-title a:hover{color:#f2cc4b;border-color:#f2cc4b}
+.wt-meta{margin:2px 0 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font-size:12.5px;color:rgba(244,245,247,.66)}
+.wt-stars{color:#f2cc4b;letter-spacing:.06em;font-size:14px}
+.wt-rank{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10.5px;letter-spacing:.06em;color:#828a96}
+.wt-card .facade:focus-visible{outline:2px solid #f2cc4b;outline-offset:-2px}
+@media (max-width:640px){
+  .watch-grid{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:82%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+  .wt-card{scroll-snap-align:start}
+  .wt-card:hover{transform:none}
+}
+@media (prefers-reduced-motion:reduce){.wt-card{transition:none}.wt-card:hover{transform:none}}
+.wt-card .embed{position:relative;min-height:0}
+.wt-card .embed>.facade{position:absolute;inset:0}
+.wt-card .facade__poster{position:absolute;inset:0;width:100%;height:100%}

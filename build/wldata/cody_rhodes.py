@@ -103,7 +103,7 @@ for _r in ROWS:
     if _r.pop("opponent_html", False):
         _slug = {"Roman Reigns": "roman-reigns", "Seth Rollins": "seth-rollins",
                  "John Cena": "john-cena", "CM Punk": "cm-punk",
-                 "Dustin Rhodes": "dustin-rhodes"}[_r["opponent"]]
+                 "Dustin Rhodes": "goldust"}[_r["opponent"]]
         _r["opponent"] = '<a class="opp-link" href="/wrestlers/%s/">%s</a>' % (_slug, _r["opponent"])
         _r["opponent_html"] = True
 
@@ -305,7 +305,7 @@ DATA = dict(
         dict(rating="4.0", event="WrestleMania 38 Night 1", opponent="Seth Rollins",
              stip="Singles — the surprise return", url="/wrestlers/seth-rollins/"),
         dict(rating="4.0", event="AEW Double or Nothing 2019", opponent="Dustin Rhodes",
-             stip="Singles — brother vs. brother", url="/wrestlers/dustin-rhodes/"),
+             stip="Singles — brother vs. brother", url="/wrestlers/goldust/"),
     ],
     signature_count_word="three",
 

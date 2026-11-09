@@ -532,7 +532,7 @@ _LINK_ALIASES = {"Dolph Ziggler": "nic-nemeth", "Ron Killings": "r-truth",
                  "The Giant": "big-show", "Paul Wight": "big-show",
                  "Andr\u00e9 the Giant": "andre-the-giant", "Andr&#xe9; the Giant": "andre-the-giant",
                  "Curt Hennig": "mr-perfect", "Sid Vicious": "sycho-sid", "Sid Justice": "sycho-sid",
-                 "Dustin Rhodes": "goldust", "Christian Cage": "christian", "Joan Laurer": "chyna"}
+                 "Dustin Rhodes": "goldust", "Sasha Banks": "mercedes-mone", "Io Shirai": "iyo-sky", "Christian Cage": "christian", "Joan Laurer": "chyna"}
 _NAME_RE = None
 _NAME_MAP = {}
 # Team / title names that differ from the page <title>: name -> site path
@@ -594,6 +594,14 @@ _SELF = None
 # Per-page opt-outs: targets a page must never link (a name used for someone else).
 # Set by wl_links.link_page() from build/wl_links.py's NOLINK map.
 _NOLINK = set()
+# Wrestler pages where a name means someone else. Every "Ted DiBiase" on these
+# pages is Ted DiBiase Jr. (Legacy era, 2008-2011), who has no page of his own.
+PAGE_NOLINK = {
+    "john-cena":   {"/wrestlers/ted-dibiase/"},
+    "cm-punk":     {"/wrestlers/ted-dibiase/"},
+    "cody-rhodes": {"/wrestlers/ted-dibiase/"},
+    "randy-orton": {"/wrestlers/ted-dibiase/"},
+}
 
 def _name_index():
     global _NAME_RE
@@ -636,10 +644,11 @@ def _name_index():
 # Phrases that CONTAIN a linkable name but are not that wrestler: event and move
 # names. They are masked before linking and restored after.
 _PROTECT = ["Over the Edge", "Cutting Edge", "Razor's Edge", "Razor&#x27;s Edge",
-            "Sting Like a Butterfly", "Tables, Ladders", "No Way Out", "Kane&#x27;s debut", "Extreme Elimination Chamber", "Giant Killer", "giant killer"]
+            "Sting Like a Butterfly", "Tables, Ladders", "No Way Out", "Kane&#x27;s debut", "Extreme Elimination Chamber", "Giant Killer", "giant killer",
+            "Ted DiBiase Jr", "Ted DiBiase, Jr", "DiBiase Jr"]
 # Regex protections: another promotion's "World Heavyweight Championship" (CWA, UWA,
 # AWA, International...) must not link to WWE's current title page.
-_PROTECT_RX = [r"(?<![A-Za-z])(?:(?!WCW |ECW |TNA )[A-Z]{2,5}|International|Universal) World Heavyweight Championship",
+_PROTECT_RX = [r"(?<![A-Za-z])(?:(?!WCW |ECW |TNA )[A-Z]{2,5}|International|Universal|Unified) World Heavyweight Championship",
                # "Christian" the faith, not Christian the wrestler
                r"(?:[Bb]orn-again|[Dd]evout|[Ee]vangelical|[Pp]racticing|[Dd]evoted|[Ff]ellow|\b[Aa]) Christians?\b",
                r"\bChristian (?:faith|ministry|minister|music|values|church|school|life|beliefs|author|conversion)\b"]
@@ -661,7 +670,7 @@ def autolink(escaped_text):
     seen = set()
     def sub(m):
         nm = _html.unescape(m.group(1)); slug = _NAME_MAP.get(nm)
-        if not slug or slug == _SELF or slug in seen:
+        if not slug or slug == _SELF or slug in seen or _href(slug) in _NOLINK:
             return m.group(0)
         seen.add(slug)
         return '<a class="opp-link" href="%s">%s</a>' % (_href(slug), m.group(1))
@@ -1037,7 +1046,9 @@ def sec_slot10(n, a):
         '<article class="fac-card"><span class="fac-era">%s</span><h3 class="fac-name">%s</h3>'
         '<p class="fac-mem">%s</p><p class="fac-desc">%s</p></article>'
         % (c["era"], esc(c["name"]), esc(c["members"]), esc(c["desc"])) for c in s.get("cards", []))
-    return (sec_h(n, "mma") + lead(s["lead"]) + tiles(s["stats"]) +
+    h = sec_h(n, "mma")
+    if s.get("h2"): h = h.replace("<h2>%s</h2>" % SEC_META["mma"][0], "<h2>%s</h2>" % s["h2"])
+    return (h + lead(s["lead"]) + tiles(s["stats"]) +
             ('<div class="fac-grid">%s</div>' % gym if gym else "") +
             '<div class="rec2-scroll"><table class="rec2-table"><thead><tr><th>Res</th><th>Date</th>'
             '<th>Event</th><th>Opponent</th><th>Method</th><th>Notes</th></tr></thead><tbody>%s'
@@ -1201,7 +1212,16 @@ def jsonld(a, secs):
 # mention of each known wrestler that the page does not already link anywhere.
 # Tag-aware: never inside an existing <a>, a heading, <script>/<style>, <button>,
 # <summary>, <th> or an attribute. One link per wrestler per page, never the subject.
-_PROSE_SKIP = re.compile(r"<(a|h1|h2|h3|h4|script|style|title|button|summary|th|nav|label|option|select|textarea|code|pre|svg)\b", re.I)
+_PROSE_SKIP = re.compile(r"<(a|h1|h2|h3|h4|script|style|title|button|summary|th|nav|label|option|select|textarea|code|pre|svg|span(?=\s+class=\"pchip))\b", re.I)
+
+_WATCH_MOD = None
+def _wl_watch():
+    global _WATCH_MOD
+    if _WATCH_MOD is None:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("wl_watch", os.path.join(ROOT, "build", "wl_watch.py"))
+        _WATCH_MOD = importlib.util.module_from_spec(spec); spec.loader.exec_module(_WATCH_MOD)
+    return _WATCH_MOD
 
 def prose_autolink(chunks):
     rx = _name_index()
@@ -1230,8 +1250,9 @@ def prose_autolink(chunks):
     return "".join(out).split("\x00")
 
 def page(a):
-    global _SELF
+    global _SELF, _NOLINK
     _SELF = a["slug"]
+    _NOLINK = PAGE_NOLINK.get(a["slug"], set())
     secs = sections_for(a)
     band = theme_band(a)
     u = "%s/wrestlers/%s/" % (BASE, a["slug"])
@@ -1239,6 +1260,11 @@ def page(a):
     for i, sid in enumerate(secs, 1):
         body_secs.append(BUILDERS[sid](i, a))
     body_secs = prose_autolink(body_secs)
+    # Watch strip (data/matches.json): unnumbered, after the record and
+    # signature sections, added after autolinking so its titles stay as-is.
+    wb = _wl_watch().watch_band(a["slug"], a["name"])
+    if wb and "titles" in secs:
+        body_secs.insert(secs.index("titles"), wb)
     covered = [SEC_META[s][0].replace("&amp;", "and") for s in secs
                if s in ("titles", "factions", "before", "mma", "feats", "career", "rivalries")]
     title = "%s: %s, %s | Wrestle Lore" % (a["name"], a["epithet"], a["hook"])
@@ -1303,7 +1329,13 @@ def load_all():
     for f in sorted(os.listdir(d)):
         if not f.endswith(".py") or f.startswith("_"): continue
         spec = importlib.util.spec_from_file_location(f[:-3], os.path.join(d, f))
-        m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+        m = importlib.util.module_from_spec(spec)
+        try:
+            spec.loader.exec_module(m)
+        except Exception as e:  # a module mid-write by a research agent
+            print("  skip %s (does not load: %s)" % (f, e)); continue
+        if not hasattr(m, "DATA"):
+            print("  skip %s (no DATA yet)" % f); continue
         out[m.DATA["slug"]] = m.DATA
     return out
 

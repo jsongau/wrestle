@@ -35,6 +35,14 @@ Needs a decision from Jay (not queued):
 - Trap: build/build_roster.py is STALE. It regenerates /wrestlers/ from scratch and deletes the current design (1,161 lines). Do not run it; add roster cards by patch.
 
 ## Fix queue found by this wave (verified, not yet done)
+
+Batch 3 module corrections reported by Ross (apply, rebuild, commit):
+- asuka.py: age 45 (b. Sep 26, 1981); status "inactive since May 2026, still with WWE by her own account"; 510 days vs Sep 6 2017 end conflict; Rumble feat says she eliminated all 29 (false); drop unsourced "third Triple Crown", CBS MOTY, "longest streak of modern era". Details: data/asuka.md "Corrections for the module".
+- bayley.py: back on Raw since Sep 7 2026; 2 tag reigns with Banks, not 1; Raw/WWE title is one lineage (merge rows); WM41 attacker was Becky Lynch; July 18 finish wording; drop the WM42 storm-out claim. data/bayley.md.
+- bianca_belair.py: WM36 loss to Charlotte never happened; WM41 was a triple threat with Sky and Ripley; son born Aug 2026. data/bianca-belair.md.
+- mercedes_mone.py: five Raw reigns (world_titles 7); IWGP title lost to Mayu Iwatani in the ring; status is AEW Women's World Champion since All In London Aug 30 2026. data/mercedes-mone.md.
+- Crosslinks still to add on hand/other pages: Lashley (drew-mcintyre, vince-mcmahon, TNA/AEW hubs, title pages; ECW title page says 2007 only, held 2006 and 2007); Nakamura (seth-rollins, cody-rhodes, US/IC title pages); DiBiase (undertaker Million Dollar Team, steiner-brothers, razor-ramon SummerSlam 1993); Andre (bret-hart WM2 battle royal, undisputed title 1988 line).
+- wrestlers/triple-h: page is 1773px wide at a 1440 viewport (mega7 timeline panel overflows); pre-existing, check overflow-x on the hand page.
 - SITEWIDE 404s from components/meganav.html on all 566 pages: /titles/nxt-championship/, /tag-teams/ftr/, /tag-teams/the-steiner-brothers/.
 - 13 generated pages link a /data/<slug>.md that does not exist: asuka bayley becky-lynch bianca-belair cody-rhodes gunther lita mercedes-mone randy-orton rhea-ripley roman-reigns seth-rollins trish-stratus. Fixed for real by the .md backfill waves.
 - Stale facts (per Ross research, verify before editing): /titles/ lists Breakker & Theory as World Tag champs (lost Crown Jewel Nov 7 2026); /titles/tna-world-championship/ says Nic Nemeth is champion (Leon Slater since Bound for Glory Oct 11 2026); build/wldata/jeff_hardy.py misses the Jun 28 2026 Slammiversary tag win, the Aug 23 Lockdown loss and the syX reveal, and counts 3 TNA tag reigns instead of 5; /promotions/njpw/ should say Tsuji's second IWGP reign.
@@ -63,3 +71,13 @@ Needs a decision from Jay (not queued):
 - Signature-card matcher linked Owen's WrestleMania X card to /matches/bret-hart-vs-austin-wm13/ (wrong match); matcher needs a year check.
 - titles/intercontinental-championship: add Razor Ramon (first four-time champion), British Bulldog (SummerSlam 1992), Owen Hart (1997 reigns).
 - 2026-11-09 07:01: session agent ceiling is 20 concurrent. Running: tag batch (9), Wave 3 (8), Wave 4 started (lex-luger, big-show, chyna). QUEUED to launch as slots free: mr-perfect, bam-bam-bigelow, dusty-rhodes, roddy-piper, Mary Wave 4 art (7 SVGs: lex-luger, big-show, chyna, mr-perfect, bam-bam-bigelow (prefix bm-), dusty-rhodes, roddy-piper).
+
+## Demand queue (computed 2026-11-09 from every dossier's record table)
+New wrestler pages are chosen by how often a name with NO page appears as an opponent across dossiers (count / number of dossiers). Rerun the census after each wave; new pages create new demand.
+- Wave 7 (launched): the-miz (21/15), jeff-jarrett (21/10), rob-van-dam (9/9), torrie-wilson (9/3, Stacy Keibler cluster), tommy-dreamer (8/4, ECW/Dudleys cluster)
+- Wave 8 (queued): barry-windham (9/6, also a dead link), ronda-rousey (9/4), victoria (9/4), chavo-guerrero (8/6), hiroshi-tanahashi (8/5), konosuke-takeshita (8/5), molly-holly (10/2)
+- Wave 9 (queued): alberto-del-rio, cesaro, abyss, william-regal, kofi-kingston, jerry-lawler, swerve-strickland, nia-jax, dragon-lee, mickie-james, gail-kim
+- Dead-link pages to build: shane-mcmahon, bob-backlund, big-john-studd
+- Team pages (next tag wave): the-smoking-gunns, beer-money, the-street-profits, the-nemeths, the-system
+- Aliases instead of pages: Sasha Banks -> mercedes-mone, Io Shirai -> iyo-sky, Dustin Rhodes -> goldust
+- Excluded by standing policy: chris-benoit

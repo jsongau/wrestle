@@ -24,6 +24,7 @@ for slug in HAND:
     if not os.path.isfile(p):
         continue
     bd._SELF = slug
+    bd._NOLINK = bd.PAGE_NOLINK.get(slug, set())
     s = open(p, encoding="utf-8").read()
     n = [0]
     def sub(m):

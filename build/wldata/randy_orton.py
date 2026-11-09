@@ -310,7 +310,7 @@ DATA = dict(
                  name="The Legacy",
                  members="Randy Orton, Cody Rhodes, Ted DiBiase Jr., briefly Manu and Sim Snuka",
                  desc="Orton's own group, organised around multigenerational lineage — Orton with a "
-                      "father, uncle and grandfather in the business, DiBiase with Ted DiBiase Sr., Rhodes "
+                      "father, uncle and grandfather in the business, DiBiase with <a href=\"/wrestlers/ted-dibiase/\">Ted DiBiase Sr.</a>, Rhodes "
                       "with Dusty Rhodes. Rhodes and DiBiase had first teamed as Priceless in June 2008. "
                       "The stable underwrote Orton's dominant 2009: the Royal Rumble win and three "
                       "separate WWE Championship reigns, plus two World Tag Team Championships for Rhodes "
