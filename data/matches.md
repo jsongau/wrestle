@@ -96,10 +96,10 @@ A curated dataset of 30 landmark professional wrestling matches spanning WWF/WWE
 ## 7. Terry Funk vs. Sabu (Barbed Wire)
 - **Slug:** terry-funk-vs-sabu-born-to-be-wired-1997
 - **Participants:** Terry Funk vs. Sabu
-- **Event & Date:** ECW Born to Be Wired — August 9, 1997 (Hammonton, NJ)
+- **Event & Date:** ECW Born to Be Wired — August 9, 1997 (ECW Arena, Philadelphia)
 - **Promotion:** ECW
 - **Match type:** Barbed Wire ropes match — ECW World Heavyweight Championship
-- **Result:** Terry Funk won the ECW World Heavyweight Championship
+- **Result:** Sabu pinned Terry Funk at 20:38 to win the ECW World Heavyweight Championship (Born to Be Wired, Wikipedia; ECW champions list)
 - **Critical rating:** Meltzer ~3.75–4★ (as a spectacle/hardcore piece)
 - **Why it matters:** The defining image of ECW's ultraviolent identity — barbed wire replacing the ropes, wrestlers hopelessly tangled, Sabu tearing open his bicep and taping it shut mid-match to continue. A 53-year-old Funk winning the title in this environment showcased the courage and lunacy that made ECW a cult phenomenon. It is the promotion's most-cited hardcore classic.
 - **Video:** Yes — WWE owns the ECW library; available on WWE Network/Peacock.
