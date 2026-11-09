@@ -41,7 +41,7 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 
 ## Tag team division
 [>] billy-gunn | New Age Outlaws, Smoking Gunns, King of the Ring 1999, record tag reigns, AEW Ass Boys
-[ ] road-dogg | New Age Outlaws, Jesse James, Hardcore and IC titles, WWE producer, Hall of Fame 2019 (D-Generation X)
+[>] road-dogg | New Age Outlaws, Jesse James, Hardcore and IC titles, WWE producer, Hall of Fame 2019 (D-Generation X)
 [ ] x-pac | 1-2-3 Kid, Syxx in nWo, DX, X-Pac, tag titles with Kane, Hall of Fame 2019 (DX)
 [ ] scotty-2-hotty | Too Cool, the Worm, tag titles with Rikishi, light heavyweight title
 [>] rikishi | Fatu, Headshrinkers, Too Cool, Stink Face, 2000 Austin hit-and-run reveal, Hall of Fame 2015, father of the Usos
