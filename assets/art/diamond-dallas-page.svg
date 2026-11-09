@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="ddp-t" id="ddp-r">
+<title id="ddp-t">Two hands closing into a diamond sign, a diamond cutter arc and a bang burst under WCW purple and gold</title>
+<style>
+#ddp-r .ddp-sw{animation:ddp-sw 12s ease-in-out infinite}
+@keyframes ddp-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#ddp-r .ddp-hl{animation:ddp-hl 8s cubic-bezier(.6,0,.2,1) infinite}
+#ddp-r .ddp-hr{animation:ddp-hr 8s cubic-bezier(.6,0,.2,1) infinite}
+@keyframes ddp-hl{0%,12%{transform:translateX(-16px);opacity:.5}40%,80%{transform:translateX(0);opacity:1}100%{transform:translateX(-16px);opacity:.5}}
+@keyframes ddp-hr{0%,12%{transform:translateX(16px);opacity:.5}40%,80%{transform:translateX(0);opacity:1}100%{transform:translateX(16px);opacity:.5}}
+#ddp-r .ddp-fc{animation:ddp-fc 8s ease-in-out infinite}
+@keyframes ddp-fc{0%,100%{opacity:0.15}50%{opacity:0.7}}
+#ddp-r .ddp-cl{transform-box:fill-box;transform-origin:center;animation:ddp-cl 8s ease-out infinite}
+@keyframes ddp-cl{0%,38%{transform:scale(.4);opacity:0}41%{opacity:.95}68%,100%{transform:scale(1.5);opacity:0}}
+#ddp-r .ddp-k{stroke-dasharray:100 100;animation:ddp-k 10s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes ddp-k{0%{stroke-dashoffset:100}40%,78%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#ddp-r .ddp-bg{transform-box:fill-box;transform-origin:center;animation:ddp-bg 10s ease-out infinite}
+@keyframes ddp-bg{0%,40%{transform:scale(.4);opacity:0}43%{opacity:.95}70%,100%{transform:scale(1.5);opacity:0}}
+#ddp-r .ddp-tw{animation:ddp-tw 7s ease-in-out infinite}
+@keyframes ddp-tw{0%,100%{opacity:0.1}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#ddp-r,#ddp-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="ddp-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="ddp-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="ddp-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="ddp-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="ddp-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="ddp-pg" cx=".5" cy=".34" r=".5"><stop offset="0" stop-color="#6b21a8" stop-opacity=".55"/><stop offset="1" stop-color="#6b21a8" stop-opacity="0"/></radialGradient>
+<linearGradient id="ddp-dg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a855f7" stop-opacity=".35"/><stop offset="1" stop-color="#6b21a8" stop-opacity=".1"/></linearGradient>
+<linearGradient id="ddp-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#a855f7" stop-opacity=".15"/><stop offset="1" stop-color="#e2b13c"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#ddp-g)"/>
+<rect width="300" height="300" fill="url(#ddp-pg)"/>
+<path d="M150 50L214 128L150 208L86 128Z" fill="url(#ddp-dg)"/>
+<path class="ddp-fc" d="M150 54L118 128L150 204L182 128ZM86 128H214M118 128L150 54M182 128L150 54" fill="none" stroke="#c084fc" stroke-width="1"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g class="ddp-hl"><path d="M146 208L86 128L146 50" stroke="#6b21a8" stroke-width="13"/><path d="M146 208L86 128L146 50" stroke="#e2b13c" stroke-width="4"/></g>
+<g class="ddp-hr"><path d="M154 208L214 128L154 50" stroke="#6b21a8" stroke-width="13"/><path d="M154 208L214 128L154 50" stroke="#e2b13c" stroke-width="4"/></g></g>
+<g class="ddp-cl"><path d="M155 46L168 46M154 48.9L158.9 52.5M151.5 50.8L155.6 63.1M148.5 50.8L146.6 56.5M146 48.9L135.4 56.6M145 46L139 46M146 43.1L135.4 35.4M148.5 41.2L146.6 35.5M151.5 41.2L155.6 28.9M154 43.1L158.9 39.5" stroke="#f2cc4b" stroke-width="1.6" stroke-linecap="round"/></g>
+<circle cx="150" cy="128" r="4" fill="#f2cc4b"/>
+<path class="ddp-tw" style="animation-delay:-0s" d="M70 65L71.6 70L70 75L68.4 70Z" fill="#c084fc"/><path class="ddp-tw" style="animation-delay:-1.7s" d="M232 79L233.6 84L232 89L230.4 84Z" fill="#c084fc"/><path class="ddp-tw" style="animation-delay:-3.4s" d="M60 185L61.6 190L60 195L58.4 190Z" fill="#c084fc"/><path class="ddp-tw" style="animation-delay:-5.1s" d="M240 191L241.6 196L240 201L238.4 196Z" fill="#c084fc"/><path class="ddp-tw" style="animation-delay:-6.8s" d="M196 41L197.6 46L196 51L194.4 46Z" fill="#c084fc"/>
+<g fill="none" stroke-linecap="round">
+<path d="M262 34C246 150 160 196 56 238" stroke="#fff" stroke-opacity=".1" stroke-width="3"/>
+<path class="ddp-k" pathLength="100" d="M262 34C246 150 160 196 56 238" stroke="url(#ddp-kg)" stroke-width="4"/>
+<path d="M38 252h44" stroke="#fff" stroke-opacity=".35"/></g>
+<g class="ddp-bg"><path d="M81.7 241.6L65.7 243.2L73.4 257.3L60.1 248.2L56.9 264L52.6 248.5L40 258.5L46.7 243.8L30.6 243.4L45.1 236.5L33 225.8L48.6 229.8L46.3 213.9L55.6 227L64 213.3L62.8 229.3L78 224.2L66.8 235.7Z" fill="#e2b13c" fill-opacity=".85" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M67.9 239.7L60.4 240.3L64 246.9L57.9 242.6L56.4 250L54.5 242.8L48.6 247.5L51.8 240.6L44.3 240.5L51 237.3L45.4 232.4L52.7 234.3L51.5 226.9L55.8 233L59.7 226.6L59.1 234.1L66.2 231.6L60.9 237Z" fill="#fff"/></g>
+<circle cx="56" cy="238" r="3.4" fill="#fff"/>
+<rect width="300" height="280" fill="url(#ddp-h)"/>
+<g clip-path="url(#ddp-c)"><g transform="skewX(-16)"><rect class="ddp-sw" x="-60" y="0" width="70" height="300" fill="url(#ddp-s)"/></g></g>
+<rect width="300" height="400" fill="url(#ddp-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
