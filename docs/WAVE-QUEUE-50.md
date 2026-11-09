@@ -57,8 +57,8 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 
 ## More legends and modern
 [x] mark-henry | World's Strongest Man, Olympics, Hall of Pain 2011 world title, Hall of Fame 2018, AEW
-[>] beth-phoenix | Glamazon, women's and Divas titles, Royal Rumble 2010 entry, Hall of Fame 2017, Edge
+[x] beth-phoenix | Glamazon, women's and Divas titles, Royal Rumble 2010 entry, Hall of Fame 2017, Edge
 [x] bray-wyatt | Wyatt Family, The Fiend, WWE and Universal titles, Firefly Fun House, died August 2023
 [>] ken-shamrock | UFC pioneer, World's Most Dangerous Man, WWF IC title, King of the Ring 1998, NWA-TNA world title
 [x] mvp | US title 2007-08 record reign, VIP Lounge, Hurt Business, AEW Hurt Syndicate manager
-[>] tully-blanchard | Four Horsemen, Brain Busters with Arn Anderson, WWF tag titles 1988, Hall of Fame 2012
+[x] tully-blanchard | Four Horsemen, Brain Busters with Arn Anderson, WWF tag titles 1988, Hall of Fame 2012

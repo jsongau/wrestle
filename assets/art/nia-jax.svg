@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="njx-t" id="njx-r">
+<title id="njx-t">A purple and gold hibiscus turning slowly while a heavy gold leap arc leaves the corner post and crashes into a purple splash</title>
+<style>
+#njx-r .njx-sw{animation:njx-sw 12s ease-in-out infinite}
+@keyframes njx-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#njx-r .njx-fw{transform-origin:120px 140px;animation:njx-fw 14s linear infinite}
+@keyframes njx-fw{to{transform:rotate(72deg)}}
+#njx-r .njx-k{stroke-dasharray:100 100;animation:njx-k 8s cubic-bezier(.5,0,.85,.45) infinite}
+@keyframes njx-k{0%{stroke-dashoffset:100}38%,76%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#njx-r .njx-hit{transform-box:fill-box;transform-origin:center;animation:njx-hit 8s ease-out infinite}
+@keyframes njx-hit{0%,36%{transform:scale(.4);opacity:0}39%{opacity:.95}66%,100%{transform:scale(1.5);opacity:0}}
+#njx-r .njx-w1{transform-box:fill-box;transform-origin:center;animation:njx-w 8s ease-out infinite}
+@keyframes njx-w{0%,36%{transform:scale(.2);opacity:0}38%{opacity:.9}70%,100%{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){#njx-r,#njx-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="njx-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="njx-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="njx-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="njx-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="njx-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="njx-gg" cx=".5" cy=".4" r=".55"><stop offset="0" stop-color="#6b21a8" stop-opacity=".7"/><stop offset="1" stop-color="#6b21a8" stop-opacity="0"/></radialGradient>
+<radialGradient id="njx-pg" cx=".5" cy="1" r="1"><stop offset="0" stop-color="#7e478b"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#e2c6ff"/></radialGradient>
+<linearGradient id="njx-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><clipPath id="njx-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#njx-k)"><rect width="300" height="400" fill="url(#njx-g)"/>
+<rect width="300" height="300" fill="url(#njx-gg)"/>
+<path d="M252 86V226" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="246" y="84" width="12" height="16" rx="3" fill="#6b21a8"/>
+<path d="M252 112H180M252 142H190M252 172H200" stroke="#a855f7" stroke-opacity=".55" stroke-width="2.2"/>
+<path d="M18 220H282" stroke="#a855f7" stroke-opacity=".45" stroke-width="1.4"/>
+<g class="njx-fw"><path transform="rotate(0 120 140)" d="M120 140C104 118 106 92 120 86C134 92 136 118 120 140Z" fill="url(#njx-pg)" stroke="#f2cc4b" stroke-width="1.2"/><path transform="rotate(72 120 140)" d="M120 140C104 118 106 92 120 86C134 92 136 118 120 140Z" fill="url(#njx-pg)" stroke="#f2cc4b" stroke-width="1.2"/><path transform="rotate(144 120 140)" d="M120 140C104 118 106 92 120 86C134 92 136 118 120 140Z" fill="url(#njx-pg)" stroke="#f2cc4b" stroke-width="1.2"/><path transform="rotate(216 120 140)" d="M120 140C104 118 106 92 120 86C134 92 136 118 120 140Z" fill="url(#njx-pg)" stroke="#f2cc4b" stroke-width="1.2"/><path transform="rotate(288 120 140)" d="M120 140C104 118 106 92 120 86C134 92 136 118 120 140Z" fill="url(#njx-pg)" stroke="#f2cc4b" stroke-width="1.2"/></g>
+<circle cx="120" cy="140" r="9" fill="#d4af37" stroke="#f7e08a"/><path d="M120 140L136 118" stroke="#f2cc4b" stroke-width="2"/><circle cx="137" cy="116" r="3" fill="#f7e08a"/>
+<path d="M252 84C232 -6 96 10 78 214" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="njx-k" pathLength="100" d="M252 84C232 -6 96 10 78 214" fill="none" stroke="url(#njx-kg)" stroke-width="5" stroke-linecap="round"/>
+<ellipse class="njx-w1" cx="78" cy="218" rx="46" ry="7" fill="none" stroke="#c084fc" stroke-width="1.6"/>
+<g class="njx-hit"><path d="M100 216L85.5 218.7L94.9 230.1L82 222.9L81.8 237.7L76.6 223.9L67 235.1L71.9 221.1L57.3 223.5L70 216L57.3 208.5L71.9 210.9L67 196.9L76.6 208.1L81.8 194.3L82 209.1L94.9 201.9L85.5 213.3Z" fill="#a855f7" fill-opacity=".85"/><path d="M102.4 224.9L115.6 229.7M91 238.5L98 250.6M73.5 241.6L71.1 255.4M58.1 232.7L47.4 241.7M52 216L38 216M58.1 199.3L47.4 190.3M73.5 190.4L71.1 176.6M91 193.5L98 181.4M102.4 207.1L115.6 202.3" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#njx-h)"/>
+<g clip-path="url(#njx-c)"><g transform="skewX(-16)"><rect class="njx-sw" x="-60" y="0" width="70" height="300" fill="url(#njx-s)"/></g></g>
+<rect width="300" height="400" fill="url(#njx-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

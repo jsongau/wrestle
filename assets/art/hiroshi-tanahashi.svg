@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="htn-t" id="htn-r">
+<title id="htn-t">A long gold High Fly Flow arc leaving a blue corner post, a sun-gold streak sweeping overhead and six air guitar strings shivering under a gold pick</title>
+<style>
+#htn-r .htn-sw{animation:htn-sw 12s ease-in-out infinite}
+@keyframes htn-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#htn-r .htn-k{stroke-dasharray:100 100;animation:htn-k 8s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes htn-k{0%{stroke-dashoffset:100}36%,74%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#htn-r .htn-hit{transform-box:fill-box;transform-origin:center;animation:htn-hit 8s ease-out infinite}
+@keyframes htn-hit{0%,34%{transform:scale(.4);opacity:0}37%{opacity:.95}64%,100%{transform:scale(1.5);opacity:0}}
+#htn-r .htn-s0,#htn-r .htn-s1,#htn-r .htn-s2{animation:htn-s 8s linear infinite}
+#htn-r .htn-s1{animation-delay:.08s}#htn-r .htn-s2{animation-delay:.16s}
+@keyframes htn-s{0%,58%,74%,100%{transform:translateY(0)}60%,64%,68%{transform:translateY(1.6px)}62%,66%,70%{transform:translateY(-1.6px)}}
+#htn-r .htn-pk{animation:htn-pk 8s ease-in-out infinite}
+@keyframes htn-pk{0%,52%,80%,100%{transform:translateY(-30px)}62%{transform:translateY(16px)}}
+#htn-r .htn-hr{transform-origin:270px 40px;animation:htn-hr 10s ease-in-out infinite}
+@keyframes htn-hr{0%,100%{transform:rotate(0)}50%{transform:rotate(-4deg)}}
+@media (prefers-reduced-motion:reduce){#htn-r,#htn-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="htn-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="htn-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="htn-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="htn-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="htn-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="htn-gg" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#1e73be" stop-opacity=".6"/><stop offset="1" stop-color="#1e73be" stop-opacity="0"/></radialGradient>
+<linearGradient id="htn-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<linearGradient id="htn-hg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f7e08a"/><stop offset=".5" stop-color="#f2cc4b"/><stop offset="1" stop-color="#d4af37"/></linearGradient><clipPath id="htn-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#htn-k)"><rect width="300" height="400" fill="url(#htn-g)"/>
+<rect width="300" height="300" fill="url(#htn-gg)"/>
+<g class="htn-hr"><path d="M150 52C196 26 246 30 274 58C244 46 204 48 168 62Z" fill="url(#htn-hg)" fill-opacity=".85"/>
+<path d="M176 66C210 52 244 54 270 70M190 74C220 64 246 66 266 80" fill="none" stroke="#f2cc4b" stroke-opacity=".6" stroke-width="1.6" stroke-linecap="round"/></g>
+<path d="M44 82V214" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="38" y="80" width="12" height="16" rx="3" fill="#1e73be"/>
+<path d="M44 108H120M44 138H112M44 168H104" stroke="#5aa9ff" stroke-opacity=".55" stroke-width="2"/>
+<path d="M44 80C80 -6 214 0 234 160" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="htn-k" pathLength="100" d="M44 80C80 -6 214 0 234 160" fill="none" stroke="url(#htn-kg)" stroke-width="4.4" stroke-linecap="round"/>
+<g class="htn-hit"><path d="M244 164L264 164M242.7 169L253.1 175M239 172.7L249 190M234 174L234 186M229 172.7L219 190M225.3 169L214.9 175M224 164L204 164M225.3 159L214.9 153M229 155.3L219 138M234 154L234 142M239 155.3L249 138M242.7 159L253.1 153" stroke="#f2cc4b" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect x="60" y="186" width="196" height="46" rx="4" fill="#0a0b0d" fill-opacity=".5"/>
+<path d="M64 186V232M252 186V232" stroke="#9aa2ad" stroke-width="2"/>
+<path class="htn-s0" d="M64 192H252" stroke="#f2cc4b" stroke-width="2.00"/><path class="htn-s1" d="M64 199H252" stroke="#f2cc4b" stroke-width="1.82"/><path class="htn-s2" d="M64 206H252" stroke="#f2cc4b" stroke-width="1.64"/><path class="htn-s0" d="M64 213H252" stroke="#c9ccd2" stroke-width="1.46"/><path class="htn-s1" d="M64 220H252" stroke="#c9ccd2" stroke-width="1.28"/><path class="htn-s2" d="M64 227H252" stroke="#c9ccd2" stroke-width="1.10"/>
+<g class="htn-pk"><path d="M170 196L190 196L180 216Z" fill="#d4af37" stroke="#f7e08a" stroke-width="1.2" stroke-linejoin="round"/></g>
+<rect width="300" height="280" fill="url(#htn-h)"/>
+<g clip-path="url(#htn-c)"><g transform="skewX(-16)"><rect class="htn-sw" x="-60" y="0" width="70" height="300" fill="url(#htn-s)"/></g></g>
+<rect width="300" height="400" fill="url(#htn-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

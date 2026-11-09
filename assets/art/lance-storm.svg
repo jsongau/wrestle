@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="lst-t" id="lst-r">
+<title id="lst-t">Red Mountie stripes with gold piping at the edges, an eleven-point red starburst turning slowly and a white single-leg crab knot tracing itself below</title>
+<style>
+#lst-r .lst-sw{animation:lst-sw 12s ease-in-out infinite}
+@keyframes lst-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#lst-r .lst-sb{transform-origin:150px 92px;animation:lst-sb 12s ease-in-out infinite}
+@keyframes lst-sb{0%,100%{transform:rotate(-6deg) scale(1)}50%{transform:rotate(6deg) scale(1.05)}}
+#lst-r .lst-k{stroke-dasharray:100 100;animation:lst-k 9s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes lst-k{0%{stroke-dashoffset:100}42%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#lst-r .lst-kn{transform-origin:150px 196px;animation:lst-kn 9s ease-in-out infinite}
+@keyframes lst-kn{0%,40%,100%{transform:scale(1)}48%{transform:scale(.93)}56%{transform:scale(1)}}
+#lst-r .lst-cr{animation:lst-cr 6s ease-in-out infinite}
+@keyframes lst-cr{0%,100%{opacity:0.5}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#lst-r,#lst-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="lst-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="lst-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="lst-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="lst-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="lst-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="lst-gg" cx=".5" cy=".3" r=".55"><stop offset="0" stop-color="#c8102e" stop-opacity=".5"/><stop offset="1" stop-color="#c8102e" stop-opacity="0"/></radialGradient>
+<radialGradient id="lst-bb" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff4d55" stop-opacity=".9"/><stop offset="1" stop-color="#ff4d55" stop-opacity="0"/></radialGradient>
+<linearGradient id="lst-kg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9aa1"/><stop offset="1" stop-color="#fff"/></linearGradient><clipPath id="lst-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#lst-k)"><rect width="300" height="400" fill="url(#lst-g)"/>
+<rect width="300" height="300" fill="url(#lst-gg)"/>
+<rect x="18" y="14" width="26" height="286" fill="#c8102e" fill-opacity=".6"/><path d="M31 14V300" stroke="#f2cc4b" stroke-width="3"/><rect x="256" y="14" width="26" height="286" fill="#c8102e" fill-opacity=".6"/><path d="M269 14V300" stroke="#f2cc4b" stroke-width="3"/>
+<path d="M18 250H282" stroke="#f2cc4b" stroke-opacity=".45" stroke-width="1.4"/>
+<g class="lst-sb"><path d="M150 32L157.3 67.1L182.4 41.5L169.6 75L204.6 67.1L175.7 88.3L209.4 100.5L173.7 102.8L195.3 131.3L164.1 113.9L166.9 149.6L150 118L133.1 149.6L135.9 113.9L104.7 131.3L126.3 102.8L90.6 100.5L124.3 88.3L95.4 67.1L130.4 75L117.6 41.5L142.7 67.1Z" fill="#c8102e" stroke="#ff9aa1" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M150 60L153.9 78.6L167.3 65.1L160.6 82.8L179.1 78.7L163.9 90L181.7 96.6L162.7 97.8L174.2 113L157.6 103.8L159 122.7L150 106L141 122.7L142.4 103.8L125.8 113L137.3 97.8L118.3 96.6L136.1 90L120.9 78.7L139.4 82.8L132.7 65.1L146.1 78.6Z" fill="#e11d2a"/>
+<circle class="lst-cr" cx="150" cy="92" r="9" fill="url(#lst-bb)"/><circle cx="150" cy="92" r="5" fill="#fff"/></g>
+<g class="lst-kn"><path d="M150 181L156.5 181.4L162.9 182.6L168.9 184.5L174.4 187.1L179.3 190.3L183.5 194L186.8 198L189.2 202.3L190.6 206.6L191 210.9L190.5 214.9L189 218.5L186.6 221.6L183.4 224.1L179.5 225.9L175 226.8L170.2 226.9L165 226L159.7 224.2L154.5 221.6L149.5 218.1L144.8 213.9L140.6 208.9L137 203.5L134.1 197.7L131.9 191.6L130.6 185.4L130.1 179.3L130.4 173.5L131.5 168L133.4 163.1L135.8 158.9L138.9 155.5L142.3 153L146.1 151.5L150 151L153.9 151.5L157.7 153L161.1 155.5L164.2 158.9L166.6 163.1L168.5 168L169.6 173.5L169.9 179.3L169.4 185.4L168.1 191.6L165.9 197.7L163 203.5L159.4 208.9L155.2 213.9L150.5 218.1L145.5 221.6L140.3 224.2L135 226L129.8 226.9L125 226.8L120.5 225.9L116.6 224.1L113.4 221.6L111 218.5L109.5 214.9L109 210.9L109.4 206.6L110.8 202.3L113.2 198L116.5 194L120.7 190.3L125.6 187.1L131.1 184.5L137.1 182.6L143.5 181.4Z" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="lst-k" pathLength="100" d="M150 181L156.5 181.4L162.9 182.6L168.9 184.5L174.4 187.1L179.3 190.3L183.5 194L186.8 198L189.2 202.3L190.6 206.6L191 210.9L190.5 214.9L189 218.5L186.6 221.6L183.4 224.1L179.5 225.9L175 226.8L170.2 226.9L165 226L159.7 224.2L154.5 221.6L149.5 218.1L144.8 213.9L140.6 208.9L137 203.5L134.1 197.7L131.9 191.6L130.6 185.4L130.1 179.3L130.4 173.5L131.5 168L133.4 163.1L135.8 158.9L138.9 155.5L142.3 153L146.1 151.5L150 151L153.9 151.5L157.7 153L161.1 155.5L164.2 158.9L166.6 163.1L168.5 168L169.6 173.5L169.9 179.3L169.4 185.4L168.1 191.6L165.9 197.7L163 203.5L159.4 208.9L155.2 213.9L150.5 218.1L145.5 221.6L140.3 224.2L135 226L129.8 226.9L125 226.8L120.5 225.9L116.6 224.1L113.4 221.6L111 218.5L109.5 214.9L109 210.9L109.4 206.6L110.8 202.3L113.2 198L116.5 194L120.7 190.3L125.6 187.1L131.1 184.5L137.1 182.6L143.5 181.4Z" fill="none" stroke="url(#lst-kg)" stroke-width="4.6" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#lst-h)"/>
+<g clip-path="url(#lst-c)"><g transform="skewX(-16)"><rect class="lst-sw" x="-60" y="0" width="70" height="300" fill="url(#lst-s)"/></g></g>
+<rect width="300" height="400" fill="url(#lst-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

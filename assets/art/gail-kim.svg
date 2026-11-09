@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="gkm-t" id="gkm-r">
+<title id="gkm-t">A red and gold butterfly fluttering at the center of a gold spinning kick ring that snaps shut into a red starburst</title>
+<style>
+#gkm-r .gkm-sw{animation:gkm-sw 12s ease-in-out infinite}
+@keyframes gkm-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#gkm-r .gkm-wl,#gkm-r .gkm-wr{transform-origin:150px 132px;animation:gkm-w 6s ease-in-out infinite}
+@keyframes gkm-w{0%,50%,100%{transform:scaleX(1)}25%,75%{transform:scaleX(.72)}}
+#gkm-r .gkm-bf{animation:gkm-bf 9s ease-in-out infinite}
+@keyframes gkm-bf{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+#gkm-r .gkm-k{stroke-dasharray:100 100;animation:gkm-k 9s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes gkm-k{0%{stroke-dashoffset:100}34%,74%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#gkm-r .gkm-hit{transform-box:fill-box;transform-origin:center;animation:gkm-hit 9s ease-out infinite}
+@keyframes gkm-hit{0%,32%{transform:scale(.4);opacity:0}35%{opacity:.95}62%,100%{transform:scale(1.5);opacity:0}}
+#gkm-r .gkm-fl{animation:gkm-fl 6s ease-in-out infinite}
+@keyframes gkm-fl{0%,100%{opacity:0.1}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#gkm-r,#gkm-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="gkm-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="gkm-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="gkm-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="gkm-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="gkm-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="gkm-gg" cx=".5" cy=".4" r=".55"><stop offset="0" stop-color="#c8102e" stop-opacity=".55"/><stop offset="1" stop-color="#c8102e" stop-opacity="0"/></radialGradient>
+<linearGradient id="gkm-wg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4d55"/><stop offset=".6" stop-color="#c8102e"/><stop offset="1" stop-color="#7a0f16"/></linearGradient>
+<linearGradient id="gkm-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><clipPath id="gkm-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#gkm-k)"><rect width="300" height="400" fill="url(#gkm-g)"/>
+<rect width="300" height="300" fill="url(#gkm-gg)"/>
+<path d="M18 248H282" stroke="#f2cc4b" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M66 150A88 88 0 1 1 106 226" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="gkm-k" pathLength="100" d="M66 150A88 88 0 1 1 106 226" fill="none" stroke="url(#gkm-kg)" stroke-width="4.6" stroke-linecap="round"/>
+<g class="gkm-hit"><path d="M125.6 230.2L111.8 230L116.9 242.8L107.3 232.9L101.8 245.6L102 231.8L89.2 236.9L99.1 227.3L86.4 221.8L100.2 222L95.1 209.2L104.7 219.1L110.2 206.4L110 220.2L122.8 215.1L112.9 224.7Z" fill="#e11d2a" fill-opacity=".9"/><path d="M125.9 239.4L135.8 246.1M110.6 249.6L112.9 261.3M92.6 245.9L85.9 255.8M82.4 230.6L70.7 232.9M86.1 212.6L76.2 205.9M101.4 202.4L99.1 190.7M119.4 206.1L126.1 196.2M129.6 221.4L141.3 219.1" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/></g>
+<g class="gkm-bf"><g class="gkm-wl"><g><path d="M150 130C126 82 78 70 76 104C74 132 118 142 150 132Z" fill="url(#gkm-wg)" stroke="#f2cc4b" stroke-width="1.6" stroke-linejoin="round"/><path d="M150 134C128 150 102 176 116 194C130 206 146 172 150 136Z" fill="url(#gkm-wg)" stroke="#f2cc4b" stroke-width="1.4" stroke-linejoin="round"/><path d="M146 126C126 106 102 96 88 104M146 138C134 156 124 176 120 188" fill="none" stroke="#7a0f16" stroke-width="1.4"/><circle cx="98" cy="108" r="5" fill="#f2cc4b"/></g></g><g class="gkm-wr"><g transform="matrix(-1 0 0 1 300 0)"><path d="M150 130C126 82 78 70 76 104C74 132 118 142 150 132Z" fill="url(#gkm-wg)" stroke="#f2cc4b" stroke-width="1.6" stroke-linejoin="round"/><path d="M150 134C128 150 102 176 116 194C130 206 146 172 150 136Z" fill="url(#gkm-wg)" stroke="#f2cc4b" stroke-width="1.4" stroke-linejoin="round"/><path d="M146 126C126 106 102 96 88 104M146 138C134 156 124 176 120 188" fill="none" stroke="#7a0f16" stroke-width="1.4"/><circle cx="98" cy="108" r="5" fill="#f2cc4b"/></g></g>
+<path d="M150 112V176" stroke="#d4af37" stroke-width="6" stroke-linecap="round"/><path d="M150 112C146 100 140 94 134 92M150 112C154 100 160 94 166 92" fill="none" stroke="#f2cc4b" stroke-width="1.4"/></g>
+<path class="gkm-fl" style="animation-delay:-0s" d="M52 56L53.8 62L52 68L50.2 62ZM46 62L52 60.2L58 62L52 63.8Z" fill="#f2cc4b"/><path class="gkm-fl" style="animation-delay:-1.1s" d="M250 61L251.5 66L250 71L248.5 66ZM245 66L250 64.5L255 66L250 67.5Z" fill="#f2cc4b"/><path class="gkm-fl" style="animation-delay:-2.2s" d="M262 176L263.2 180L262 184L260.8 180ZM258 180L262 178.8L266 180L262 181.2Z" fill="#f2cc4b"/><path class="gkm-fl" style="animation-delay:-3.3s" d="M150 26L151.2 30L150 34L148.8 30ZM146 30L150 28.8L154 30L150 31.2Z" fill="#f2cc4b"/>
+<rect width="300" height="280" fill="url(#gkm-h)"/>
+<g clip-path="url(#gkm-c)"><g transform="skewX(-16)"><rect class="gkm-sw" x="-60" y="0" width="70" height="300" fill="url(#gkm-s)"/></g></g>
+<rect width="300" height="400" fill="url(#gkm-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

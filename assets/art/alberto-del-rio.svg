@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="adr-t" id="adr-r">
+<title id="adr-t">Two gold limbs crossed and locked behind a navy aristocrat crest under a small crown, a low gold-lined coupe gliding in below</title>
+<style>
+#adr-r .adr-sw{animation:adr-sw 12s ease-in-out infinite}
+@keyframes adr-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#adr-r .adr-la{transform-origin:150px 124px;animation:adr-la 8s ease-in-out infinite}
+#adr-r .adr-lb{transform-origin:150px 124px;animation:adr-lb 8s ease-in-out infinite}
+@keyframes adr-la{0%,100%{transform:rotate(-5deg)}40%,60%{transform:rotate(0)}}
+@keyframes adr-lb{0%,100%{transform:rotate(5deg)}40%,60%{transform:rotate(0)}}
+#adr-r .adr-hit{transform-box:fill-box;transform-origin:center;animation:adr-hit 8s ease-out infinite}
+@keyframes adr-hit{0%,36%{transform:scale(.4);opacity:0}39%{opacity:.95}66%,100%{transform:scale(1.5);opacity:0}}
+#adr-r .adr-car{animation:adr-car 8s cubic-bezier(.2,.7,.3,1) infinite}
+@keyframes adr-car{0%{transform:translateX(-200px)}35%,85%{transform:translateX(0);opacity:1}100%{transform:translateX(0);opacity:0}}
+#adr-r .adr-gl{animation:adr-gl 8s ease-in-out infinite}
+@keyframes adr-gl{0%,30%{transform:translateX(-70px)}60%,100%{transform:translateX(90px)}}
+#adr-r .adr-hl{animation:adr-hl 8s ease-in-out infinite}
+@keyframes adr-hl{0%,100%{opacity:0.4}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#adr-r,#adr-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="adr-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="adr-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="adr-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="adr-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="adr-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="adr-gg" cx=".5" cy=".38" r=".6"><stop offset="0" stop-color="#2e5fa3" stop-opacity=".6"/><stop offset="1" stop-color="#2e5fa3" stop-opacity="0"/></radialGradient>
+<linearGradient id="adr-lb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".5" stop-color="#d4af37"/><stop offset="1" stop-color="#8c6f1c"/></linearGradient>
+<linearGradient id="adr-sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e5fa3"/><stop offset="1" stop-color="#0e1014"/></linearGradient>
+<clipPath id="adr-sc"><path d="M150 52L200 68V124C200 164 176 186 150 198C124 186 100 164 100 124V68Z"/></clipPath><clipPath id="adr-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#adr-k)"><rect width="300" height="400" fill="url(#adr-g)"/>
+<rect width="300" height="300" fill="url(#adr-gg)"/>
+<path d="M18 244H282" stroke="#d4af37" stroke-opacity=".45" stroke-width="1.4"/>
+<g class="adr-la"><g transform="rotate(40 150 124)"><rect x="40" y="117" width="220" height="14" rx="7" fill="url(#adr-lb)" stroke="#f7e08a" stroke-width="1"/><circle cx="46" cy="124" r="10" fill="#d4af37" stroke="#f7e08a"/><circle cx="254" cy="124" r="10" fill="#d4af37" stroke="#f7e08a"/></g></g><g class="adr-lb"><g transform="rotate(-40 150 124)"><rect x="40" y="117" width="220" height="14" rx="7" fill="url(#adr-lb)" stroke="#f7e08a" stroke-width="1"/><circle cx="46" cy="124" r="10" fill="#d4af37" stroke="#f7e08a"/><circle cx="254" cy="124" r="10" fill="#d4af37" stroke="#f7e08a"/></g></g>
+<g class="adr-hit"><path d="M222 124L242 124M212.4 160L222.7 166M186 186.4L196 203.7M150 196L150 208M114 186.4L104 203.7M87.6 160L77.3 166M78 124L58 124M87.6 88L77.3 82M114 61.6L104 44.3M150 52L150 40M186 61.6L196 44.3M212.4 88L222.7 82" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/></g>
+<path d="M150 52L200 68V124C200 164 176 186 150 198C124 186 100 164 100 124V68Z" fill="url(#adr-sh)" stroke="#d4af37" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M150 52V198M100 108H200" stroke="#7a5c12" stroke-width="1.6"/>
+<path d="M114 140L150 166L186 140" fill="none" stroke="#f2cc4b" stroke-width="3.4" stroke-linejoin="round"/>
+<path d="M125 77L127.4 82.8L133.6 83.2L128.8 87.2L130.3 93.3L125 90L119.7 93.3L121.2 87.2L116.4 83.2L122.6 82.8ZM175 77L177.4 82.8L183.6 83.2L178.8 87.2L180.3 93.3L175 90L169.7 93.3L171.2 87.2L166.4 83.2L172.6 82.8Z" fill="#f2cc4b"/>
+<g clip-path="url(#adr-sc)"><g transform="skewX(-22)"><rect class="adr-gl" x="150" y="40" width="16" height="170" fill="#fff" fill-opacity=".22"/></g></g>
+<path d="M118 48L114 24L132 38L150 18L168 38L186 24L182 48Z" fill="#d4af37" stroke="#f7e08a" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M120 44H180" stroke="#7a5c12" stroke-width="1.4"/><circle cx="150" cy="34" r="3" fill="#1e73be"/>
+<g class="adr-car"><path d="M66 240L72 228Q78 222 92 222L118 220L136 208Q142 204 154 204H186Q196 204 204 212L216 220L232 222Q242 224 242 232L240 240Z" fill="#0e1014" stroke="#d4af37" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M138 218L150 210H184L196 218Z" fill="#1e222a" stroke="#9aa2ad"/><path d="M76 230H236" stroke="#d4af37" stroke-opacity=".6"/>
+<circle cx="98" cy="240" r="9" fill="#14161d" stroke="#9aa2ad" stroke-width="2"/><circle cx="210" cy="240" r="9" fill="#14161d" stroke="#9aa2ad" stroke-width="2"/>
+<circle cx="98" cy="240" r="3" fill="#d4af37"/><circle cx="210" cy="240" r="3" fill="#d4af37"/>
+<path class="adr-hl" d="M240 228h8" stroke="#f7e08a" stroke-width="3" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#adr-h)"/>
+<g clip-path="url(#adr-c)"><g transform="skewX(-16)"><rect class="adr-sw" x="-60" y="0" width="70" height="300" fill="url(#adr-s)"/></g></g>
+<rect width="300" height="400" fill="url(#adr-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

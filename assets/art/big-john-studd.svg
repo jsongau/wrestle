@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="bjs-t" id="bjs-r">
+<title id="bjs-t">A giant footprint pressed into the ground, a huge red and white body slam arc landing in a shockwave and a tied gold money bag resting in the corner</title>
+<style>
+#bjs-r .bjs-sw{animation:bjs-sw 12s ease-in-out infinite}
+@keyframes bjs-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#bjs-r .bjs-k{stroke-dasharray:100 100;animation:bjs-k 12s cubic-bezier(.5,0,.6,1) infinite}
+@keyframes bjs-k{0%{stroke-dashoffset:100}40%,78%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#bjs-r .bjs-hit{transform-box:fill-box;transform-origin:center;animation:bjs-hit 12s ease-out infinite}
+@keyframes bjs-hit{0%,38%{transform:scale(.4);opacity:0}41%{opacity:.95}68%,100%{transform:scale(1.5);opacity:0}}
+#bjs-r .bjs-w1{transform-box:fill-box;transform-origin:center;animation:bjs-w 12s ease-out infinite}
+@keyframes bjs-w{0%,38%{transform:scale(.2);opacity:0}40%{opacity:.8}64%,100%{transform:scale(1.5);opacity:0}}
+#bjs-r .bjs-bg{transform-origin:72px 170px;animation:bjs-bg 10s ease-in-out infinite}
+@keyframes bjs-bg{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+#bjs-r .bjs-fp{animation:bjs-fp 12s ease-in-out infinite}
+@keyframes bjs-fp{0%,100%{opacity:0.55}50%{opacity:0.9}}
+@media (prefers-reduced-motion:reduce){#bjs-r,#bjs-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="bjs-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="bjs-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="bjs-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="bjs-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="bjs-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="bjs-gg" cx=".5" cy=".4" r=".55"><stop offset="0" stop-color="#c8102e" stop-opacity=".45"/><stop offset="1" stop-color="#c8102e" stop-opacity="0"/></radialGradient>
+<linearGradient id="bjs-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="bjs-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#e8eaed" stop-opacity=".15"/><stop offset="1" stop-color="#fff"/></linearGradient><clipPath id="bjs-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#bjs-k)"><rect width="300" height="400" fill="url(#bjs-g)"/>
+<rect width="300" height="300" fill="url(#bjs-gg)"/>
+<path d="M18 238H282" stroke="#e8eaed" stroke-opacity=".45" stroke-width="1.4"/>
+<g class="bjs-fp" transform="rotate(10 150 130)"><path d="M150 36C186 36 196 70 192 104C188 132 178 146 178 166C178 196 170 222 150 222C130 222 122 196 122 166C122 146 112 132 108 104C104 70 114 36 150 36Z" fill="#c8102e" fill-opacity=".22" stroke="#ff9aa1" stroke-opacity=".7" stroke-width="2"/>
+<path d="M126.0 60H174M126.0 74H174M126.0 88H174M126.0 102H174M126.0 116H174M126.0 130H174M134 170H166M134 182H166M134 194H166M134 206H166" stroke="#ff9aa1" stroke-opacity=".45" stroke-width="3" stroke-linecap="round"/></g>
+<path d="M44 232C44 14 252 14 244 232" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="bjs-k" pathLength="100" d="M44 232C44 14 252 14 244 232" fill="none" stroke="url(#bjs-kg)" stroke-width="5" stroke-linecap="round"/>
+<ellipse class="bjs-w1" cx="244" cy="236" rx="36" ry="6" fill="none" stroke="#e8eaed" stroke-width="1.4"/>
+<g class="bjs-hit"><path d="M230.8 227.2L213.9 221.1M233.8 222.4L226.5 215.5M238.5 219.1L231.3 202.6M244 218L244 208M249.5 219.1L256.7 202.6M254.2 222.4L261.5 215.5M257.2 227.2L274.1 221.1" stroke="#ff4d55" stroke-width="2.2" stroke-linecap="round"/></g>
+<g class="bjs-bg"><g transform="translate(72 196)"><path d="M-24 -40L-10 -28H10L24 -40L14 -48H-14Z" fill="url(#bjs-bg)" stroke="#f7e08a" stroke-width="1.2" stroke-linejoin="round"/><path d="M-10 -28C-46 -14 -44 34 0 34C44 34 46 -14 10 -28Z" fill="url(#bjs-bg)" stroke="#f7e08a" stroke-width="1.6" stroke-linejoin="round"/><path d="M-12 -27H12" stroke="#c8102e" stroke-width="4" stroke-linecap="round"/><circle cx="0" cy="6" r="11" fill="none" stroke="#7a5c12" stroke-width="2"/><path d="M0 -1V13" stroke="#7a5c12" stroke-width="2"/></g></g>
+<rect width="300" height="280" fill="url(#bjs-h)"/>
+<g clip-path="url(#bjs-c)"><g transform="skewX(-16)"><rect class="bjs-sw" x="-60" y="0" width="70" height="300" fill="url(#bjs-s)"/></g></g>
+<rect width="300" height="400" fill="url(#bjs-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

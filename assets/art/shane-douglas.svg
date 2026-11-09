@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="sdg-t" id="sdg-r">
+<title id="sdg-t">A black triangle edged in gold beneath a small gold crown, and a gold title belt flung down along an arc that lands flat with a slap</title>
+<style>
+#sdg-r .sdg-sw{animation:sdg-sw 12s ease-in-out infinite}
+@keyframes sdg-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#sdg-r .sdg-oc{stroke-dasharray:100 100;animation:sdg-oc 10s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes sdg-oc{0%{stroke-dashoffset:100}30%,84%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#sdg-r .sdg-bt{transform-origin:200px 224px;animation:sdg-bt 8s cubic-bezier(.5,0,.9,.5) infinite}
+@keyframes sdg-bt{0%{transform:translate(-130px,-190px) rotate(-60deg);opacity:0}6%{opacity:1}34%{transform:translate(0,0) rotate(0)}36%{transform:translateY(-4px)}40%,88%{transform:translate(0,0);opacity:1}100%{transform:translate(0,0);opacity:0}}
+#sdg-r .sdg-tr{stroke-dasharray:100 100;animation:sdg-tr 8s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes sdg-tr{0%{stroke-dashoffset:100}34%,60%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#sdg-r .sdg-hit{transform-box:fill-box;transform-origin:center;animation:sdg-hit 8s ease-out infinite}
+@keyframes sdg-hit{0%,33%{transform:scale(.4);opacity:0}36%{opacity:.95}63%,100%{transform:scale(1.5);opacity:0}}
+#sdg-r .sdg-cw{animation:sdg-cw 7s ease-in-out infinite}
+@keyframes sdg-cw{0%,100%{opacity:0.7}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#sdg-r,#sdg-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="sdg-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="sdg-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="sdg-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="sdg-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="sdg-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="sdg-gg" cx=".5" cy=".4" r=".55"><stop offset="0" stop-color="#d4af37" stop-opacity=".3"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="sdg-gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="sdg-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><clipPath id="sdg-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#sdg-k)"><rect width="300" height="400" fill="url(#sdg-g)"/>
+<rect width="300" height="300" fill="url(#sdg-gg)"/>
+<path d="M18 234H282" stroke="#d4af37" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M150 66L226 194H74Z" fill="#0a0b0d" stroke="#d4af37" stroke-opacity=".25" stroke-width="3" stroke-linejoin="round"/>
+<path class="sdg-oc" pathLength="100" d="M150 66L226 194H74Z" fill="none" stroke="#f2cc4b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M150 98L198 180H102Z" fill="none" stroke="#7a5c12" stroke-width="1.4" stroke-linejoin="round"/>
+<g class="sdg-cw"><path d="M124 58L118 30L138 44L150 24L162 44L182 30L176 58Z" fill="url(#sdg-gd)" stroke="#f7e08a" stroke-width="1.2" stroke-linejoin="round"/></g>
+<path class="sdg-tr" pathLength="100" d="M70 34C150 30 200 120 200 214" fill="none" stroke="url(#sdg-kg)" stroke-width="2.4" stroke-dasharray="100 100" stroke-linecap="round"/>
+<g class="sdg-hit"><path d="M145.5 200.2L128.6 194M157.8 180.2L150.5 173.3M177 166.7L169.9 150.2M200 162L200 152M223 166.7L230.1 150.2M242.2 180.2L249.5 173.3M254.5 200.2L271.4 194" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/></g>
+<g class="sdg-bt"><g transform="translate(200 224)"><rect x="-50" y="-7" width="100" height="14" rx="7" fill="#3c3213" stroke="#d4af37" stroke-width="1.4"/><path d="M-44 0H44" stroke="#d4af37" stroke-opacity=".6" stroke-dasharray="2 3"/><rect x="-40" y="-9" width="14" height="18" rx="3" fill="url(#sdg-gd)"/><rect x="26" y="-9" width="14" height="18" rx="3" fill="url(#sdg-gd)"/><ellipse rx="20" ry="15" fill="url(#sdg-gd)" stroke="#f7e08a" stroke-width="1.4"/><ellipse rx="12" ry="8" fill="none" stroke="#7a5c12" stroke-width="1.4"/></g></g>
+<rect width="300" height="280" fill="url(#sdg-h)"/>
+<g clip-path="url(#sdg-c)"><g transform="skewX(-16)"><rect class="sdg-sw" x="-60" y="0" width="70" height="300" fill="url(#sdg-s)"/></g></g>
+<rect width="300" height="400" fill="url(#sdg-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
