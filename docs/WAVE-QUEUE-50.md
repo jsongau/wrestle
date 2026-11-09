@@ -16,7 +16,7 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [>] alberto-del-rio | Mexican aristocrat, WWE and World Heavyweight titles, 2011 Rumble and MITB, AAA, Alberto El Patron
 [>] cesaro | Kings of Wrestling, tag titles, Andre battle royal 2014, Claudio Castagnoli in AEW/BCC, ROH world title
 [>] william-regal | Lord Steven Regal, WCW TV titles, King of the Ring 2008, NXT GM, AEW, WWE return
-[>] kofi-kingston | New Day, KofiMania WrestleMania 35 WWE title, record tag reigns, Rumble feats
+[x] kofi-kingston | New Day, KofiMania WrestleMania 35 WWE title, record tag reigns, Rumble feats
 [>] jerry-lawler | The King, Memphis, Andy Kaufman, commentary, 2012 heart attack, 2023 stroke, Hall of Fame 2007
 [ ] swerve-strickland | Isaiah Scott, Lucha Underground, NXT, AEW world title 2024, Mogul Embassy
 [ ] nia-jax | Raw women's title 2018, Queen of the Ring 2024, WWE Women's Championship 2024
@@ -33,7 +33,7 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [ ] mike-awesome | ECW world champion, jumped to WCW holding the belt 2000, Masato Tanaka feud, died 2007
 [ ] al-snow | Head, ECW, WWF Hardcore titles, tag titles with Mankind, Tough Enough trainer, OVW owner
 [ ] jerry-lynn | ECW world champion 2001, RVD series, TNA X Division, ROH world title, Hall of Fame (TNA)
-[ ] lance-storm | ECW tag titles, WCW US and Canadian titles, WWF IC, Storm Wrestling Academy
+[>] lance-storm | ECW tag titles, WCW US and Canadian titles, WWF IC, Storm Wrestling Academy
 [ ] masato-tanaka | FMW, ECW world title 1999, Mike Awesome feud, ZERO1, NJPW Never Openweight title
 [ ] tajiri | ECW TV title, WWE cruiserweight, the green mist, Japanese Buzzsaw, WWE return 2016
 [ ] 2-cold-scorpio | ECW TV title, WCW, WWF Flash Funk, NOAH
