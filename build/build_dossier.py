@@ -663,7 +663,9 @@ _PROTECT = ["Over the Edge", "Cutting Edge", "Razor's Edge", "Razor&#x27;s Edge"
             "Sting Like a Butterfly", "Tables, Ladders", "No Way Out", "Kane&#x27;s debut", "Extreme Elimination Chamber", "Giant Killer", "giant killer",
             "Ted DiBiase Jr", "Ted DiBiase, Jr", "DiBiase Jr", "Brian Pillman Jr",
             "Queen Victoria", "Victoria, British Columbia", "Victoria, BC", "Victoria Road", "Lake Victoria",
-            "Owen Hart Cup", "Owen Hart Foundation"]
+            "Owen Hart Cup", "Owen Hart Foundation",
+            "IWGP Intercontinental Championship", "IWGP United States Championship",
+            "IWGP United States Heavyweight Championship", "IWGP Intercontinental title"]
 # Regex protections: another promotion's "World Heavyweight Championship" (CWA, UWA,
 # AWA, International...) must not link to WWE's current title page.
 _PROTECT_RX = [r"(?<![A-Za-z])(?:(?!WCW |ECW |TNA )[A-Z]{2,5}|International|Universal|Unified) World Heavyweight Championship",
