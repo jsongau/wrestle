@@ -8,11 +8,11 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 ## Demand (named most often on existing pages without a page)
 [x] barry-windham | Four Horsemen, NWA/WCW tag and US titles, WWF Widowmaker/Stalker, Hall of Fame 2012
 [>] ronda-rousey | UFC to WWE, Raw women's title, WrestleMania 35 main event, 2022 SmackDown run, exit
-[>] victoria | WWE women's champion 2002 and 2004, Trish feud, TNA Tara
+[x] victoria | WWE women's champion 2002 and 2004, Trish feud, TNA Tara
 [>] chavo-guerrero | Guerrero family, cruiserweight titles, ECW title 2008, Lucha Underground, AAA
 [ ] hiroshi-tanahashi | Ace of NJPW, 8x IWGP heavyweight, NJPW president 2023, retirement Jan 4 2026
 [ ] konosuke-takeshita | DDT, AEW, NJPW G1, AEW International title, Don Callis Family
-[>] molly-holly | Mighty Molly, women's titles, Hardcore title, WrestleMania XX head shave, Hall of Fame 2021
+[x] molly-holly | Mighty Molly, women's titles, Hardcore title, WrestleMania XX head shave, Hall of Fame 2021
 [>] alberto-del-rio | Mexican aristocrat, WWE and World Heavyweight titles, 2011 Rumble and MITB, AAA, Alberto El Patron
 [>] cesaro | Kings of Wrestling, tag titles, Andre battle royal 2014, Claudio Castagnoli in AEW/BCC, ROH world title
 [>] william-regal | Lord Steven Regal, WCW TV titles, King of the Ring 2008, NXT GM, AEW, WWE return
@@ -31,10 +31,10 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [ ] new-jack | ECW hardcore, Gangstas, Danbury, handle the 2000 Mass Transit incident factually only if needed, died 2021
 [ ] balls-mahoney | ECW chair-shot brawler, tag titles with Axl Rotten, died 2016
 [ ] mike-awesome | ECW world champion, jumped to WCW holding the belt 2000, Masato Tanaka feud, died 2007
-[ ] al-snow | Head, ECW, WWF Hardcore titles, tag titles with Mankind, Tough Enough trainer, OVW owner
+[>] al-snow | Head, ECW, WWF Hardcore titles, tag titles with Mankind, Tough Enough trainer, OVW owner
 [>] jerry-lynn | ECW world champion 2001, RVD series, TNA X Division, ROH world title, Hall of Fame (TNA)
 [>] lance-storm | ECW tag titles, WCW US and Canadian titles, WWF IC, Storm Wrestling Academy
-[ ] masato-tanaka | FMW, ECW world title 1999, Mike Awesome feud, ZERO1, NJPW Never Openweight title
+[>] masato-tanaka | FMW, ECW world title 1999, Mike Awesome feud, ZERO1, NJPW Never Openweight title
 [>] tajiri | ECW TV title, WWE cruiserweight, the green mist, Japanese Buzzsaw, WWE return 2016
 [ ] 2-cold-scorpio | ECW TV title, WCW, WWF Flash Funk, NOAH
 [ ] justin-credible | Impact Players with Lance Storm, ECW tag titles, WWF Aldo Montoya
@@ -56,7 +56,7 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [ ] bobby-eaton | Midnight Express, Sweet Stan Lane and Dennis Condrey eras, NWA tag titles, died 2021
 
 ## More legends and modern
-[ ] mark-henry | World's Strongest Man, Olympics, Hall of Pain 2011 world title, Hall of Fame 2018, AEW
+[>] mark-henry | World's Strongest Man, Olympics, Hall of Pain 2011 world title, Hall of Fame 2018, AEW
 [ ] beth-phoenix | Glamazon, women's and Divas titles, Royal Rumble 2010 entry, Hall of Fame 2017, Edge
 [x] bray-wyatt | Wyatt Family, The Fiend, WWE and Universal titles, Firefly Fun House, died August 2023
 [ ] ken-shamrock | UFC pioneer, World's Most Dangerous Man, WWF IC title, King of the Ring 1998, NWA-TNA world title

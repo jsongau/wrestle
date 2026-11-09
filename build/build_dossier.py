@@ -520,7 +520,7 @@ _LINK_ALIASES = {"Taz": "taz", "Tazz": "taz", "Sandman": "the-sandman", "The San
                  "Alexis Laree": "mickie-james", "B.G. James": "road-dogg", "BG James": "road-dogg",
                  "RVD": "rob-van-dam", "A.J. Styles": "aj-styles", "Hak": None, "Shane O'Mac": "shane-mcmahon",
                  "Lord Steven Regal": "william-regal", "Claudio Castagnoli": "cesaro", "Tara": None,
-                 "Mighty Molly": "molly-holly", "Alberto El Patron": "alberto-del-rio", "Dolph Ziggler": "nic-nemeth", "Ron Killings": "r-truth",
+                 "Mighty Molly": "molly-holly", "Miss Madness": "molly-holly", "Alberto El Patron": "alberto-del-rio", "Dolph Ziggler": "nic-nemeth", "Ron Killings": "r-truth",
                  "Theory": None, "Miss Hancock": "stacy-keibler",
                  "Stone Cold": None, "Steve Austin": "stone-cold-steve-austin",
                  "Daniel Bryan": "daniel-bryan", "Bryan Danielson": "daniel-bryan",
@@ -658,7 +658,8 @@ def _name_index():
 # names. They are masked before linking and restored after.
 _PROTECT = ["Over the Edge", "Cutting Edge", "Razor's Edge", "Razor&#x27;s Edge",
             "Sting Like a Butterfly", "Tables, Ladders", "No Way Out", "Kane&#x27;s debut", "Extreme Elimination Chamber", "Giant Killer", "giant killer",
-            "Ted DiBiase Jr", "Ted DiBiase, Jr", "DiBiase Jr", "Brian Pillman Jr"]
+            "Ted DiBiase Jr", "Ted DiBiase, Jr", "DiBiase Jr", "Brian Pillman Jr",
+            "Queen Victoria", "Victoria, British Columbia", "Victoria, BC", "Victoria Road", "Lake Victoria"]
 # Regex protections: another promotion's "World Heavyweight Championship" (CWA, UWA,
 # AWA, International...) must not link to WWE's current title page.
 _PROTECT_RX = [r"(?<![A-Za-z])(?:(?!WCW |ECW |TNA )[A-Z]{2,5}|International|Universal|Unified) World Heavyweight Championship",
