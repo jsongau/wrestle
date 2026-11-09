@@ -21,9 +21,9 @@ to. Same rolling process as docs/WAVE-QUEUE-50.md. [ ] queued, [>] running, [x] 
 [>] harley-race | eight-time NWA champion, King Harley, WWF King of the Ring, died 2019
 [>] adam-cole | Undisputed Era, NXT longest champion, ROH three-time, AEW
 [x] naomi | Funkadactyls, SmackDown women's titles, Trinity in TNA, 2025 cash-in
-[>] carmelo-hayes | NXT Champion, NA title, Melo Don't Miss, main roster
+[x] carmelo-hayes | NXT Champion, NA title, Melo Don't Miss, main roster
 [>] chelsea-green | WWE Women's US first champion, TNA Knockouts, viral heel
-[>] lyra-valkyria | NXT women's champion, IC women's first, Raw
+[x] lyra-valkyria | NXT women's champion, IC women's first, Raw
 [>] jimmy-snuka | Superfly, cage dive 1983, legends rule plus a factual neutral note on the 2015 charge and 2017 dismissal
 [ ] jack-swagger | ECW title, MITB 2010, World Heavyweight title, Real Americans, MMA (Bellator)
 [ ] jbl | Bradshaw, APA with Faarooq, WWE champion 2004-05, commentary

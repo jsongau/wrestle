@@ -523,7 +523,7 @@ _LINK_ALIASES = {"Taz": "taz", "Tazz": "taz", "Sandman": "the-sandman", "The San
                  "Mighty Molly": "molly-holly", "Miss Madness": "molly-holly", "Kerwin White": "chavo-guerrero", "Chavo Guerrero Jr.": "chavo-guerrero",
                  "Chavo Guerrero Jr": "chavo-guerrero", "Dos Caras Jr.": "alberto-del-rio", "Alberto El Patrón": "alberto-del-rio",
                  "La Felina": "gail-kim", "Mr. Backlund": "bob-backlund", "Sean Waltman": "x-pac", "1-2-3 Kid": "x-pac", "Syxx": "x-pac",
-                 "Ettore Ewen": "big-e", "Antonio Cesaro": "cesaro", "Dean Douglas": "shane-douglas", "Lt. Loco": "chavo-guerrero", "Mr. J.L.": "jerry-lynn", "Austin Creed": "xavier-woods", "Lightning Kid": "x-pac", "Syxx-Pac": "x-pac", "Sexual Chocolate": "mark-henry", "Big E Langston": "big-e", "Richard Morton": "ricky-morton", "Montel Vontavious Porter": "mvp", "Beth Copeland": "beth-phoenix", "Aldo Montoya": "justin-credible", "Flash Funk": "2-cold-scorpio", "Trinity Fatu": "naomi", "Too Cold Scorpio": "2-cold-scorpio", "Boo Bradley": "balls-mahoney", "The Glamazon": "beth-phoenix", "Scotty Too Hotty": "scotty-2-hotty", "Beautiful Bobby": "bobby-eaton", "Consequences Creed": "xavier-woods", "Alberto El Patron": "alberto-del-rio", "Dolph Ziggler": "nic-nemeth", "Ron Killings": "r-truth",
+                 "Ettore Ewen": "big-e", "Antonio Cesaro": "cesaro", "Dean Douglas": "shane-douglas", "Lt. Loco": "chavo-guerrero", "Mr. J.L.": "jerry-lynn", "Austin Creed": "xavier-woods", "Lightning Kid": "x-pac", "Syxx-Pac": "x-pac", "Sexual Chocolate": "mark-henry", "Big E Langston": "big-e", "Richard Morton": "ricky-morton", "Montel Vontavious Porter": "mvp", "Beth Copeland": "beth-phoenix", "Aldo Montoya": "justin-credible", "Flash Funk": "2-cold-scorpio", "Trinity Fatu": "naomi", "Aoife Valkyrie": "lyra-valkyria", "Too Cold Scorpio": "2-cold-scorpio", "Boo Bradley": "balls-mahoney", "The Glamazon": "beth-phoenix", "Scotty Too Hotty": "scotty-2-hotty", "Beautiful Bobby": "bobby-eaton", "Consequences Creed": "xavier-woods", "Alberto El Patron": "alberto-del-rio", "Dolph Ziggler": "nic-nemeth", "Ron Killings": "r-truth",
                  "Theory": None, "Miss Hancock": "stacy-keibler",
                  "Stone Cold": None, "Steve Austin": "stone-cold-steve-austin",
                  "Daniel Bryan": "daniel-bryan", "Bryan Danielson": "daniel-bryan",
@@ -666,7 +666,8 @@ _PROTECT = ["Over the Edge", "Cutting Edge", "Razor's Edge", "Razor&#x27;s Edge"
             "Owen Hart Cup", "Owen Hart Foundation",
             "IWGP Intercontinental Championship", "IWGP United States Championship",
             "IWGP United States Heavyweight Championship", "IWGP Intercontinental title", "Team Taz", "Razor Ramon HG", "Razor Ramon Hard Gay",
-            "Ultimate Christian Wrestling", "ZERO1 World Heavyweight Championship", "NWA Intercontinental Tag"]
+            "Ultimate Christian Wrestling", "ZERO1 World Heavyweight Championship", "NWA Intercontinental Tag",
+            "Christian Casanova", "Christian Brigham", "Raven Creed"]
 # Regex protections: another promotion's "World Heavyweight Championship" (CWA, UWA,
 # AWA, International...) must not link to WWE's current title page.
 _PROTECT_RX = [r"(?<![A-Za-z])(?:(?!WCW |ECW |TNA )[A-Z]{2,5}|International|Universal|Unified) World Heavyweight Championship",
