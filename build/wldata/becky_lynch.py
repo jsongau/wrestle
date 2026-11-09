@@ -11,7 +11,8 @@ with its own seven-row match table, and the research file verifies no career cou
 """
 
 # ----------------------------------------------------------------- record rows
-# All seven bouts are carried from the existing page. No match has been added.
+# Seven bouts carried from the existing page, plus five 2026 bouts added on
+# 2026-11-09 from data/becky-lynch.md.
 # Escaped fields (event / opponent / stip / title) use literal punctuation, because
 # the generator HTML-escapes them; entities are used only in raw-HTML fields.
 ROWS = [
@@ -33,8 +34,7 @@ ROWS = [
          title="Raw Women's Championship"),
     dict(result="W", date="2019-10-06", promo="WWE",
          event="Hell in a Cell", opponent="Sasha Banks",
-         stip="Hell in a Cell — the previous dossier also recorded this opponent as Charlotte Flair; "
-              "unresolved",
+         stip="Hell in a Cell",
          title="Raw Women's Championship"),
     dict(result="L", date="2022-04-02", promo="WWE", landmark=True,
          event="WrestleMania 38", opponent="Bianca Belair", opponent_html=True,
@@ -43,6 +43,26 @@ ROWS = [
     dict(result="W", date="2023-09-02", promo="WWE",
          event="Payback", opponent="Trish Stratus",
          stip="Singles — Legend vs. The Man", title=""),
+    dict(result="L", date="2026-02-28", promo="WWE",
+         event="Elimination Chamber", opponent="AJ Lee",
+         stip="Singles — loses by submission; second IC reign ends",
+         title="Women's Intercontinental Championship"),
+    dict(result="W", date="2026-04-18", promo="WWE", landmark=True,
+         event="WrestleMania 42 Night 1", opponent="AJ Lee",
+         stip="Singles — her third IC reign begins",
+         title="Women's Intercontinental Championship"),
+    dict(result="L", date="2026-05-31", promo="WWE",
+         event="Clash in Italy", opponent="Sol Ruca",
+         stip="Singles — the 43-day third reign ends",
+         title="Women's Intercontinental Championship"),
+    dict(result="L", date="2026-10-10", promo="WWE", type="tag",
+         event="Money in the Bank", opponent="Liv Morgan & Stephanie Vaquer",
+         stip="Triple threat — Morgan pins champion Vaquer after Lynch pulls the referee; Lynch not pinned",
+         title="Women's World Championship"),
+    dict(result="W", date="2026-10-26", promo="WWE",
+         event="Raw — Fresno", opponent="Liv Morgan",
+         stip="Wins by disqualification when The Judgment Day interferes; the title does not change on a DQ",
+         title="Women's World Championship"),
 ]
 
 # opponent_html rows carry a real <a>, so the escaping path is not used on them
@@ -92,8 +112,9 @@ DATA = dict(
     hero_tag="Limerick, Ireland &middot; <em>Independents &middot; NXT &middot; WWE &middot; "
              "2002&ndash;present</em>",
     now_label="NOW",
-    now_bold="Back on Raw, no title, no match signed",
-    now_tail=" &middot; returned August 3, 2026 to chase Liv Morgan&rsquo;s Women&rsquo;s World Championship",
+    now_bold="On Raw, no title",
+    now_tail=" &middot; beat Liv Morgan by DQ in a Women&rsquo;s World title match on October 26, 2026; "
+             "Morgan keeps the belt",
     hstats=[
         dict(value="7",   x=True,  label="World Titles"),
         dict(value="398", x=False, label="Day Title Reign"),
@@ -143,8 +164,8 @@ DATA = dict(
         '<span class="pull-cap">her age at her November 11, 2002 debut, trained by Fergal Devitt &mdash; later Finn B&aacute;lor</span></span>'
         "As <b>Rebecca Knox</b> she worked the European and North "
         "American independents, winning the inaugural ECCW SuperGirls Championship in 2005 and the World "
-        "Queens of Chaos Championship, and briefly worked as Komeera. A head injury took roughly six years "
-        "out of her career; she was an Aer Lingus flight attendant, took a degree from Dublin Institute of "
+        "Queens of Chaos Championship, and briefly worked as Komeera. A head injury led to a hiatus from "
+        "September 2006, with sporadic matches in 2008, 2012 and 2013; in that time she was an Aer Lingus flight attendant, took a degree from Dublin Institute of "
         "Technology and studied at the Gaiety School of Acting before signing with WWE in April 2013. She "
         "came up through NXT as one of the four the press christened the Four Horsewomen, won the inaugural "
         "SmackDown Women&rsquo;s Championship on September 11, 2016, and then spent two years as the "
@@ -165,7 +186,12 @@ DATA = dict(
         "reigns. She lost it to Sol Ruca at Clash in Italy on May 31, 2026, went off television for the "
         "summer &mdash; her exact final match of that run is not verified by any source in this file &mdash; "
         "and came back on the August 3, 2026 Raw to confront Women&rsquo;s World Champion Liv Morgan "
-        "alongside Stephanie Vaquer. No match has been signed.",
+        "alongside Stephanie Vaquer. She refereed Vaquer&rsquo;s title win over Morgan at a live event "
+        "in Santiago, Chile on September 12; her October 5 No. 1 contender match with Morgan ended "
+        "without a winner (a no contest per Fightful, a double disqualification per Bleacher Report); "
+        "at Money in the Bank on October 10 she pulled the referee to stop Vaquer&rsquo;s pin and Morgan "
+        "won the title; and on the October 26 Raw she beat Morgan by disqualification in a title match, "
+        "so Morgan kept the belt. She was not on the Crown Jewel card on November 7.",
     ],
 
     # ---------------------------------------------------------------- 02 record
@@ -182,13 +208,13 @@ DATA = dict(
             ("398",       "Longest reign (days)"),
             ("2019",      "Royal Rumble winner"),
         ],
-        lead=("Seven bouts &mdash; a highlight subset, not a career count. These are the rows carried over "
-              "from the previous Becky Lynch dossier; the research file compiled for this rebuild verifies "
+        lead=("Twelve bouts &mdash; a highlight subset, not a career count. Seven are carried over from the "
+              "previous Becky Lynch dossier and five 2026 bouts come from the research file, which verifies "
               "title changes, dates and reign lengths but not a full match ledger, so no career "
-              "win&ndash;loss total is published here rather than guessed. Two live conflicts are printed "
+              "win&ndash;loss total is published here rather than guessed. One live conflict is printed "
               "in the rows themselves: WrestleMania 35 is dated April 7, 2019 by Wikipedia&rsquo;s event "
-              "article and April 8 by the title-change tables, and the October 6, 2019 Hell in a Cell "
-              "opponent was recorded two different ways on the old page. Filter by match type, tap any "
+              "article and April 8 by the title-change tables. The October 6, 2019 Hell in a Cell "
+              "opponent was Sasha Banks, for the Raw Women's Championship. Filter by match type, tap any "
               "column header to sort, and turn spoilers on to reveal results."),
         rows=ROWS,
     ),
@@ -197,8 +223,7 @@ DATA = dict(
     signature_lead=("The three bouts the previous dossier singled out, with its ratings as published. One "
                     "caution carried forward: that page described the Hell in a Cell bout as the first "
                     "women&rsquo;s Hell in a Cell match, which is wrong &mdash; that was Sasha Banks vs. "
-                    "Charlotte Flair on October 30, 2016 &mdash; and it named two different opponents for "
-                    "the 2019 match."),
+                    "Charlotte Flair on October 30, 2016. The 2019 opponent was Sasha Banks."),
     signature=[
         dict(rating="5.0", event="WrestleMania 35", opponent="Ronda Rousey & Charlotte Flair",
              stip="Winner Takes All triple threat — both world titles"),
@@ -242,14 +267,17 @@ DATA = dict(
                      "&mdash; the longest in the title&rsquo;s history</b>, ended November 17, 2025 by "
                      "<b>Maxxine Dupri</b> (SmackDown Hotel&rsquo;s table and a Sports Illustrated "
                      "headline; two automated reads of Wikipedia returned two different, both wrong, "
-                     "champions for that date) &middot; 2026, won on the January 5 Raw, 54 days &middot; "
-                     "2026, won at WrestleMania 42 on April 18, <b>43 days &mdash; the shortest in the "
+                     "champions for that date) &middot; 2026, won from Maxxine Dupri on the January 5 Raw, lost "
+                     "to AJ Lee by submission at Elimination Chamber on February 28, 54 days &middot; "
+                     "2026, won from AJ Lee at WrestleMania 42 on April 18, <b>43 days &mdash; the shortest in the "
                      "title&rsquo;s history</b>, lost to Sol Ruca at Clash in Italy"),
             dict(ic="T", name="WWE Women's Tag Team Championship", count="2",
                  sub="2023, with Lita, won on the February 27 Raw &mdash; <b>42 days</b> (SmackDown Hotel) "
-                     "or <b>41</b> (Khel Now) &middot; 2025, with Lyra Valkyria, won at WrestleMania 41 on "
-                     "April 20 &mdash; <b>1 day</b>, the shortest reign in the title&rsquo;s history, "
-                     "logged by WWE as less than a day; Lynch turned on Valkyria as it ended"),
+                     "or <b>41</b> (Khel Now), lost to Liv Morgan and Raquel Rodriguez on April 10, 2023 "
+                     "&middot; 2025, with Lyra Valkyria, won at WrestleMania 41 on April 20 &mdash; <b>1 "
+                     "day</b>, the shortest reign in the title&rsquo;s history, logged by WWE as less than "
+                     "a day; lost to Morgan and Rodriguez on the April 21 Raw, and Lynch turned on "
+                     "Valkyria as it ended"),
             dict(ic="N", name="NXT Women's Championship", count="1",
                  sub="2023 &middot; def. Tiffany Stratton on the September 12 NXT in Orlando &middot; 42 "
                      "days &middot; lost to Lyra Valkyria on October 24, 2023"),
@@ -289,16 +317,18 @@ DATA = dict(
                       "B.A.D. and Team Bella; the name was a retitle after an earlier one was dropped. The "
                       "feud won the Wrestling Observer Newsletter's Worst Feud of the Year award for 2015, "
                       "which is the honest verdict on it."),
-            dict(era="WWE &middot; 2025&ndash;26 &middot; membership disputed",
+            dict(era="WWE &middot; August&ndash;October 2025 &middot; membership disputed",
                  name="The Vision",
                  members="Seth Rollins, Paul Heyman, Bron Breakker, Bronson Reed, Logan Paul, Austin Theory "
                          "— and, disputed, Becky Lynch",
                  desc="Include with the flag attached. Multiple outlets reported Lynch aligning with "
                       "Rollins' Heyman-managed faction after helping him retain the World Heavyweight "
                       "Championship at Clash in Paris in late August 2025, and Pro Wrestling Fandom lists "
-                      "her as a member. Wikipedia's article on The Vision does not list her in its member "
-                      "table. That is an open conflict between publishers, not a settled fact, and it is "
-                      "published here as one."),
+                      "her as a member. The strongest evidence is her own \"#TheVision\" post after Clash in "
+                      "Paris (Wrestling Inc). Wikipedia's article on The Vision does not list her in its "
+                      "member table. The alignment ended once The Vision turned on Rollins on the October "
+                      "13, 2025 Raw. That is an open conflict between publishers, not a settled fact, and "
+                      "it is published here as one."),
         ],
     ),
 
@@ -311,19 +341,18 @@ DATA = dict(
                  desc="The independent-circuit run across Europe and North America, begun at fifteen. "
                       "Finishers of the era were Hard Knox, a leg-hook sitout suplex slam, and the "
                       "Bexploder. She won the inaugural ECCW SuperGirls Championship in 2005 and briefly "
-                      "worked under the name Komeera in 2004, before a head injury took roughly six years "
-                      "out of her career."),
+                      "worked under the name Komeera in 2004, before a head injury led to a hiatus from "
+                      "September 2006, broken only by sporadic matches in 2008, 2012 and 2013."),
             dict(mono="LK", era="WWE &middot; 2016&ndash;18", name="The Irish Lass Kicker",
                  desc="The steampunk-goggles main-roster babyface and inaugural SmackDown Women's "
                       "Champion. Sympathetic underdog framing — the version of the character WWE kept "
                       "losing with, and the reason the 2018 turn landed as hard as it did. The Dis-arm-her "
                       "had replaced the Four-Leg Clover as her finish on July 1, 2014."),
-            dict(mono="TM", era="WWE &middot; 2018&ndash;20, 2021/22&ndash;present", name="The Man",
+            dict(mono="TM", era="WWE &middot; 2018&ndash;20, 2022&ndash;present", name="The Man",
                  desc="Charlotte Flair was inserted into her SummerSlam 2018 title match; Lynch attacked "
                       "her afterwards, the crowd cheered the attacker, and WWE rewrote the character "
                       "around the reaction. The Man-handle Slam was added as a second finisher on January "
-                      "1, 2019. Wikipedia dates the nickname 2018–2020 and 2021–present; SmackDown Hotel "
-                      "dates the second stint from 2022 — a minor conflict, unresolved."),
+                      "1, 2019. Wikipedia dates the nickname 2018–2020 and again after her 2022 face turn."),
             dict(mono="BT", era="WWE &middot; 2021&ndash;22", name="Big Time Becks",
                  desc="The heel reinvention on returning at SummerSlam 2021: Hollywood-styled, arrogant, "
                       "wealth-flaunting, and introduced by beating Bianca Belair in roughly 26 seconds. It "
@@ -334,18 +363,19 @@ DATA = dict(
 
     # ---------------------------------------------------------------- 07 career
     career=dict(
-        lead="Limerick to the main event, with six years missing in the middle.",
+        lead="Limerick to the main event, with a long hiatus in the middle.",
         rows=[
             dict(year="2002", title="Debuts at fifteen",
                  desc="Debuts November 11, 2002 as Rebecca Knox, trained by Fergal Devitt — later Finn "
                       "Bálor — and Paul Tracey, with further training at NWA UK Hammerlock."),
             dict(year="2005", title="Inaugural independent champion",
                  desc="Wins the first ECCW SuperGirls Championship and later the World Queens of Chaos "
-                      "Championship. A head injury then keeps her out of wrestling for roughly six years, "
-                      "spent as an Aer Lingus flight attendant and at the Gaiety School of Acting."),
+                      "Championship. A head injury leads to a hiatus from September 2006, with sporadic "
+                      "matches in 2008, 2012 and 2013; she works as an Aer Lingus flight attendant and "
+                      "studies at the Gaiety School of Acting."),
             dict(year="2013", title="Signs with WWE",
-                 desc="Joins in April 2013 and debuts as Becky Lynch on August 29, 2013 in NXT, on an "
-                      "Irish-dancing entrance and the Four-Leg Clover."),
+                 desc="Joins in April 2013 and debuts as Becky Lynch in NXT, on an Irish-dancing "
+                      "entrance and the Four-Leg Clover."),
             dict(year="2016", title="Inaugural SmackDown Women's Champion",
                  desc="Wins the new title on September 11, 2016 at Backlash and holds it 84 days."),
             dict(year="2018", title="The turn",
@@ -371,10 +401,14 @@ DATA = dict(
                  desc="Returns at WrestleMania 41 to win the tag titles with Lyra Valkyria, then turns on "
                       "her a day later; wins the Women's Intercontinental Championship at Money in the "
                       "Bank on June 7 and holds it a record 163 days."),
-            dict(year="2026", title="A third IC reign, then a summer away",
-                 desc="Regains the IC title on the January 5 Raw and again at WrestleMania 42; loses it to "
-                      "Sol Ruca on May 31; goes off television for the summer, with no verified final "
-                      "match; returns August 3 to challenge Liv Morgan."),
+            dict(year="2026", title="A third IC reign, a summer away, then Liv Morgan",
+                 desc="Regains the IC title from Maxxine Dupri on the January 5 Raw, loses it to AJ Lee "
+                      "at Elimination Chamber on February 28, and wins it back from Lee at WrestleMania "
+                      "42; loses it to Sol Ruca on May 31; goes off television for the summer, with no "
+                      "verified final match; returns August 3 to challenge Liv Morgan. Referees "
+                      "Stephanie Vaquer's title win over Morgan in Chile on September 12, loses the "
+                      "Money in the Bank triple threat on October 10 when Morgan wins the title, and "
+                      "beats Morgan by DQ in a title match on the October 26 Raw."),
         ],
     ),
 
@@ -419,9 +453,11 @@ DATA = dict(
                  desc="Morgan took the Women's World Championship from Lynch on May 25, 2024 at King and "
                       "Queen of the Ring, ending the 33-day reign. It restarted on August 3, 2026, when "
                       "Lynch returned to confront Morgan over infrequent defenses — calling her a "
-                      "\"glorified valet\" — with Stephanie Vaquer laying claim to the same title shot. On "
-                      "the August 17 Raw, Lynch threw Morgan into the barricade. This is her live "
-                      "storyline."),
+                      "\"glorified valet\" — with Stephanie Vaquer laying claim to the same title shot. "
+                      "Their October 5 No. 1 contender match ended without a winner, Lynch's referee "
+                      "pull at Money in the Bank on October 10 helped Morgan take the title from "
+                      "Vaquer, and Lynch beat Morgan by DQ in a title match on the October 26 Raw, so "
+                      "the belt stayed with Morgan."),
         ],
     ),
 
@@ -432,10 +468,9 @@ DATA = dict(
         rows=[
             dict(when="2024", title="Becky Lynch: The Man: Not Your Average Average Girl", kind="Book",
                  desc="Her memoir, published by Gallery Books in 2024. It won the Wrestling Observer "
-                      "Newsletter's Best Pro Wrestling Book award for 2024. A New York Times bestseller "
-                      "claim also circulates; it came back from only one automated read in the research "
-                      "for this file and is single-sourced, so it is reported here as unconfirmed rather "
-                      "than stated."),
+                      "Newsletter's Best Pro Wrestling Book award for 2024, and made the New York Times "
+                      "bestseller list in April 2024 (F4W, Fightful; Wikipedia dates it April 14, "
+                      "2024)."),
             dict(when="2026", title="Star Trek: Starfleet Academy", kind="TV",
                  desc="Plays Lieutenant Ya across two episodes — her most substantial scripted television "
                       "role to date."),
@@ -601,17 +636,19 @@ DATA = dict(
             q="Is Becky Lynch a champion right now, and where is she?",
             a="No. She lost the WWE Women&rsquo;s Intercontinental Championship to Sol Ruca at Clash in "
               "Italy on <b>May 31, 2026</b>, ending her third reign at 43 days; that title has since "
-              "passed to Raquel Rodriguez. Lynch is on <b>Raw</b>. She was off television through the "
-              "summer of 2026 &mdash; her exact final match of that run is not verified &mdash; and "
-              "returned on the <b>August 3, 2026</b> Raw to confront Women&rsquo;s World Champion Liv "
-              "Morgan alongside Stephanie Vaquer. No match has been signed.",
+              "passed to Raquel Rodriguez, who beat Sol Ruca for it on the July 27, 2026 Raw. Lynch is on "
+              "<b>Raw</b>. She returned on the August 3, 2026 Raw to go after Liv Morgan&rsquo;s "
+              "Women&rsquo;s World Championship, lost the Money in the Bank triple threat on October 10 "
+              "when Morgan won the title, and beat Morgan by disqualification in a title match on the "
+              "<b>October 26, 2026</b> Raw. Titles do not change on a DQ, so Morgan kept it. She "
+              "was not on the Crown Jewel card on November 7.",
             q_ld="Is Becky Lynch a champion right now?",
             a_ld="No. Becky Lynch lost the WWE Women's Intercontinental Championship to Sol Ruca at Clash "
                  "in Italy on May 31, 2026, ending her third reign at 43 days, and that title has since "
-                 "passed to Raquel Rodriguez. Becky Lynch is on Raw. She was off WWE television through "
-                 "the summer of 2026 and returned on the August 3, 2026 episode of Raw to confront "
-                 "Women's World Champion Liv Morgan alongside Stephanie Vaquer. No match has been "
-                 "announced."),
+                 "passed to Raquel Rodriguez on July 27, 2026. Becky Lynch is on Raw. She returned on "
+                 "August 3, 2026, lost a Women's World Championship triple threat at Money in the Bank "
+                 "on October 10, 2026 when Liv Morgan won the title, and beat Morgan by disqualification "
+                 "in a title match on Raw on October 26, 2026, so Morgan kept the championship."),
         dict(
             q="Was the Four Horsewomen a real stable?",
             a="No &mdash; and this is worth separating carefully, because the framing itself is "
@@ -633,8 +670,10 @@ DATA = dict(
             q="Is Becky Lynch a member of The Vision?",
             a="Reported, but not settled. Multiple news outlets reported her aligning with Seth "
               "Rollins&rsquo; Paul Heyman-managed faction after she helped him retain the World "
-              "Heavyweight Championship at Clash in Paris in late August 2025, and Pro Wrestling Fandom "
-              "lists her as a member. <b>Wikipedia&rsquo;s article on The Vision does not list her in its "
+              "Heavyweight Championship at Clash in Paris in late August 2025, she posted "
+              "&ldquo;#TheVision&rdquo; herself, and Pro Wrestling Fandom lists her as a member. The "
+              "alignment ran until The Vision turned on Rollins on the October 13, 2025 Raw. "
+              "<b>Wikipedia&rsquo;s article on The Vision does not list her in its "
               "member table.</b> That is a live disagreement between publishers rather than a fact this "
               "page can confirm, so it is published with the flag attached rather than asserted.",
             q_ld="Is Becky Lynch a member of The Vision?",
@@ -655,7 +694,8 @@ DATA = dict(
         dict(label="Height", value="5&#8242;6&#8243;", sub="168 cm"),
         dict(label="Weight", value="135 lb", sub="61 kg &middot; WWE.com lists no weight"),
         dict(label="Debut", value="November 11, 2002", sub="at fifteen, as Rebecca Knox"),
-        dict(label="WWE debut", value="August 29, 2013", sub="NXT, after signing in April 2013"),
+        dict(label="WWE debut", value="NXT", sub="signed April 2013 &middot; debut reported as August "
+             "29, 2013, but a 2024 anniversary headline points to 2014; not confirmed"),
         dict(label="Trained by", value="Fergal Devitt &middot; Paul Tracey",
              sub="NWA UK Hammerlock"),
         dict(label="Finishers", value="Dis-arm-her &middot; Man-handle Slam",
@@ -664,7 +704,7 @@ DATA = dict(
         dict(label="Brand", value="Raw"),
         dict(label="Also known as",
              value="The Man &middot; The Irish Lass Kicker &middot; Becky Two Belts &middot; Big Time "
-                   "Becks &middot; Rebecca Knox"),
+                   "Becks &middot; Rebecca Knox &middot; La Luchadora"),
     ],
 
     # ---------------------------------------------------------------- JSON-LD
@@ -676,7 +716,7 @@ DATA = dict(
     weight_kg=61,
     ld=dict(
         alternateName=["Rebecca Quin", "The Man", "The Irish Lass Kicker", "Becky Two Belts",
-                       "Big Time Becks", "Rebecca Knox", "Komeera"],
+                       "Big Time Becks", "Rebecca Knox", "Komeera", "La Luchadora"],
         award=["SmackDown Women's Championship / Women's World Championship (5 reigns, inaugural champion)",
                "Raw Women's Championship / WWE Women's Championship (2 reigns)",
                "WWE Women's Intercontinental Championship (3 reigns, the most of anyone, including both "
@@ -706,7 +746,9 @@ DATA = dict(
                     "match and handed Ronda Rousey her first pinfall loss. She holds both the longest and "
                     "the shortest reigns in the history of the WWE Women's Intercontinental Championship, "
                     "at 163 and 43 days, and the most reigns with it. Born Rebecca Quin in Limerick, she "
-                    "debuted in 2002 as Rebecca Knox and signed with WWE in 2013.",
+                    "debuted in 2002 as Rebecca Knox and signed with WWE in 2013. In October 2026 she "
+                    "beat Liv Morgan by disqualification in a Women's World Championship match on Raw, "
+                    "with no title change.",
         sameAs=["https://x.com/BeckyLynchWWE",
                 "https://www.instagram.com/beckylynchwwe/",
                 "https://en.wikipedia.org/wiki/Becky_Lynch",

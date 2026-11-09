@@ -78,6 +78,10 @@ ROWS = [
          event="SmackDown", opponent="Drew McIntyre",
          stip="Three Stages of Hell — ends a 159-day reign",
          title="Undisputed WWE Championship"),
+    dict(result="L", date="2025-10-11", promo="WWE", opponent_html=True,
+         event="Crown Jewel — Perth", opponent="Seth Rollins",
+         stip="Singles — Rollins' first singles win over him",
+         title="Crown Jewel Championship"),
     dict(result="W", date="2026-03-06", promo="WWE",
          event="SmackDown", opponent="Drew McIntyre",
          stip="Singles — third reign begins", title="Undisputed WWE Championship"),
@@ -96,6 +100,12 @@ ROWS = [
          event="SummerSlam Night 1 — U.S. Bank Stadium", opponent="CM Punk", opponent_html=True,
          stip="Singles — Randy Orton returns and hits the RKO",
          title="Undisputed WWE Championship"),
+    dict(result="L", date="2026-09-06", promo="WWE",
+         event="Sunday Night's Main Event", opponent="Randy Orton",
+         stip="Singles — Orton wins after a low blow", title=""),
+    dict(result="W", date="2026-11-07", promo="WWE", landmark=True,
+         event="Crown Jewel — Riyadh", opponent="Randy Orton",
+         stip="Last Man Standing — finished with a punt kick", title=""),
 ]
 
 # opponent_html rows carry a real <a> so the escaping path is not used on them
@@ -109,12 +119,12 @@ for _r in ROWS:
 
 PULSE = dict(
  handle="CodyRhodes",
- lead=("What he is posting, as it happens. His X account is active and curated here from "
+ lead=("What he is posting, as it happens. His X account is active, and posts are picked by hand from "
        "press-verified posts &mdash; every quote is verbatim, every card links the original "
        "post. His family life lives on Instagram; the Orton feud, notably, he has not "
        "posted about at all. Newest first."),
  foot=("Follow live: <a href=\"https://x.com/CodyRhodes\" target=\"_blank\" rel=\"noopener\">"
-       "@CodyRhodes on X</a> &middot; curated by hand &middot; quotes verbatim from the linked posts "
+       "@CodyRhodes on X</a> &middot; picked by hand &middot; quotes verbatim from the linked posts "
        "&middot; no engagement counts shown because we refuse to fake them"),
  cards=[
   dict(x_url="https://x.com/CodyRhodes/status/2087977889421525411", date="Aug 13 &middot; 2026", wide=True,
@@ -198,7 +208,7 @@ DATA = dict(
     hero_tag="Rhodes Family &middot; <em>OVW &middot; ROH &middot; NWA &middot; AEW &middot; WWE &middot; 2006&ndash;present</em>",
     now_label="NOW",
     now_bold="Untitled — SmackDown",
-    now_tail=" &middot; third reign ended June 27, 2026; faces Randy Orton at Sunday Night&rsquo;s Main Event, September 6",
+    now_tail=" &middot; beat Randy Orton in a Last Man Standing match at Crown Jewel, November 7, 2026",
     hstats=[
         dict(value="3",   x=True,  label="Undisputed WWE Reigns"),
         dict(value="650", x=False, label="Days as WWE Champion"),
@@ -222,8 +232,7 @@ DATA = dict(
         "He is the only person to have been an executive "
         "vice president of All Elite Wrestling and then the top babyface of WWE. Between 2023 and 2026 "
         "he won back-to-back Royal Rumbles, main-evented four consecutive WrestleManias, topped the "
-        "PWI 500 in consecutive years, and took the Wrestling Observer Newsletter&rsquo;s Wrestler of "
-        "the Year for 2024. The concrete claim is simpler than the mythology: he took a character WWE "
+        "PWI 500 in 2024 and 2025. The concrete claim is simpler than the mythology: he took a character WWE "
         "had discarded and turned it into the company&rsquo;s most bankable act, and he did it by "
         "leaving first.",
 
@@ -284,7 +293,7 @@ DATA = dict(
             ("34th",     "Triple Crown"),
         ],
         lead=("Twenty-two documented bouts &mdash; every world title change, the WrestleMania main "
-              "events and the nights that redirected the career. <b>This is a curated ledger, not a "
+              "events and the nights that redirected the career. <b>This is a selected ledger, not a "
               "career count:</b> the 22 in the counter is the number of rows on this page, not the "
               "number of matches he has wrestled. Cagematch is JavaScript-gated and could not be read "
               "for this file, and the previous edition of this profile carried a &ldquo;78&ndash;38&rdquo; "
@@ -340,21 +349,21 @@ DATA = dict(
             dict(ic="T", name="AEW TNT Championship", count="3",
                  sub="Inaugural champion &middot; def. Lance Archer at Double or Nothing, May 23, 2020, "
                      "belt presented by Mike Tyson &middot; a record three reigns per Wikipedia &middot; "
-                     "third reign def. Sammy Guevara on the December 25, 2021 Rampage, lost back to him "
-                     "in a January 26, 2022 ladder match &middot; the second reign&rsquo;s end date is "
-                     "not verified, and this file&rsquo;s sources give conflicting dates for the "
-                     "reign-one/reign-two changeover, so neither is published as a match row"),
+                     "first reign ended August 22, 2020 against Brodie Lee &middot; second reign def. Brodie Lee "
+                     "in a dog collar match on Dynamite, October 7, 2020, lost to Darby Allin at Full "
+                     "Gear, November 7, 2020 &middot; third reign def. Sammy Guevara on the December 25, "
+                     "2021 Rampage, lost back to him in a January 26, 2022 ladder match"),
             dict(ic="R", name="ROH World Championship", count="1",
-                 sub="def. Christopher Daniels at Best in the World, June 23, 2017 &middot; loss date and "
-                     "reign length not verified"),
+                 sub="def. Christopher Daniels at Best in the World, June 23, 2017 &middot; lost to Dalton "
+                     "Castle at Final Battle, December 15, 2017"),
             dict(ic="N", name="NWA Worlds Heavyweight Championship", count="1",
                  sub="def. Nick Aldis at All In, September 1, 2018 &mdash; on the 10,000-seat show he "
-                     "co-promoted &middot; loss date and reign length not verified"),
+                     "co-promoted &middot; lost it back to Aldis at the NWA 70th Anniversary Show, October 21, 2018"),
             dict(ic="I", name="WWE Intercontinental Championship", count="2",
                  sub="2011&ndash;12 &middot; reign count confirmed by WWE.com and Wikipedia; exact win and "
                      "loss dates were not verified for this file, so no reign lengths are claimed"),
             dict(ic="J", name="IWGP United States Heavyweight Championship", count="1",
-                 sub="2018 &middot; dates not verified"),
+                 sub="def. Kenny Omega at The New Beginning in Sapporo, January 28, 2018"),
             dict(ic="G", name="WWE tag team championships", count="?",
                  sub="<b>The sources contradict each other, including within one page.</b> WWE.com&rsquo;s "
                      "Superstar profile lists World Tag Team Champion (x3), WWE Tag Team Champion, Raw Tag "
@@ -363,10 +372,11 @@ DATA = dict(
                      "World Tag Team Championship reigns (2007&ndash;08, with Hardcore Holly and Ted DiBiase "
                      "Jr.); prowrestling.fandom says three World Tag and three WWE Tag. The &ldquo;Raw Tag "
                      "Team Champion (x4)&rdquo; line matches no reign this file could identify. "
-                     "<b>Best supported: two World Tag Team reigns in 2007&ndash;08</b>, plus one WWE Tag "
-                     "Team Championship &mdash; taken with Goldust from Seth Rollins and Roman Reigns in a "
-                     "No-DQ match on the October 14, 2013 Raw, the only reign independently verified here. "
-                     "No single total is published because no defensible one exists yet."),
+                     "<b>WWE Tag Team Championship: at least two reigns.</b> WWE.com records Rhodes and Drew "
+                     "McIntyre winning it in the Tag Team Turmoil match at Night of Champions on September "
+                     "19, 2010, and he took it again with Goldust from Seth Rollins and Roman Reigns in a "
+                     "No-DQ match on the October 14, 2013 Raw. The World Tag Team count is still two or "
+                     "three depending on the source, so no single total is published."),
             dict(ic="S", name="ROH World Six-Man Tag Team Championship", count="1",
                  sub="2018, with the Young Bucks &middot; dates not verified"),
             dict(ic="O", name="OVW Heavyweight, Television, Southern Tag Team", count="1 / 1 / 2",
@@ -501,8 +511,9 @@ DATA = dict(
                  desc="Peaked in the 2009–10 Legacy breakup and is live again in 2026. Orton was both "
                       "Rhodes’ storyline mentor and one of his real trainers, which gives the feud a "
                       "mentor-betrays-student spine WWE keeps returning to. Orton’s return RKO at SummerSlam "
-                      "on August 1, 2026 cost Rhodes the Undisputed WWE Championship and set their September "
-                      "6 match at Sunday Night’s Main Event."),
+                      "on August 1, 2026 cost Rhodes the Undisputed WWE Championship. Orton beat him after a low "
+                      "blow at Sunday Night’s Main Event on September 6, 2026, and Rhodes won the Last Man "
+                      "Standing rematch at Crown Jewel in Riyadh on November 7, 2026."),
             dict(name="John Cena", slug="john-cena",
                  desc="Peaked at WrestleMania 41 and SummerSlam 2025. Cena beat Rhodes on April 20, 2025 to "
                       "win a record 17th world championship, ending the 378-day reign; Rhodes beat him back "
@@ -517,7 +528,9 @@ DATA = dict(
                  desc="Peaked at WrestleMania 38. Rollins was the surprise opponent for the WWE return on "
                       "April 2, 2022, and they wrestled a three-match series that year, including the Hell "
                       "in a Cell match Rhodes worked with a torn pectoral tendon. The feud’s job was to "
-                      "re-establish him as a main-event WWE act within weeks of leaving AEW, and it did."),
+                      "re-establish him as a main-event WWE act within weeks of leaving AEW, and it did. "
+                      "Rollins got his first singles win over him at Crown Jewel in Perth on October 11, "
+                      "2025, taking the Crown Jewel Championship."),
             dict(name="Drew McIntyre",
                  desc="Peaked January to March 2026. McIntyre took the Undisputed WWE Championship in a "
                       "Three Stages of Hell match on the January 9, 2026 SmackDown and lost it back on March "
@@ -532,7 +545,8 @@ DATA = dict(
         lead="Beyond the ring.",
         rows=[
             dict(when="2026", title="Street Fighter", kind="Film",
-                 desc="Plays Guile in Paramount’s adaptation, out October 16, 2026, alongside Roman Reigns "
+                 desc="Plays Guile in Paramount’s adaptation, which opened October 16, 2026 and led the box "
+                      "office with $51.1 million worldwide in its first weekend. The cast includes Roman Reigns "
                       "as Akuma, Andrew Koji as Ryu, Noah Centineo as Ken, Callina Liang as Chun-Li, David "
                       "Dastmalchian as M. Bison, Jason Momoa as Blanka and 50 Cent as Balrog. He took "
                       "roughly a month away from television to film it."),
@@ -581,10 +595,8 @@ DATA = dict(
                      "history and the longest since 1988, closed out at WrestleMania XL."),
             dict(name="PWI 500 number one in 2024 and 2025",
                  sub="Back-to-back. Sports Illustrated reported this made him only the fourth wrestler ever "
-                     "to repeat at number one. The 2026 list had not been published as of August 23, 2026; "
-                     "it normally appears in September."),
-            dict(name="Wrestling Observer Newsletter Wrestler of the Year, 2024",
-                 sub="Ahead of Will Ospreay, who took Most Outstanding Wrestler the same year."),
+                     "to repeat at number one. The 2026 list came out in September 2026 with MJF at number "
+                     "one and Rhodes in the top ten."),
             dict(name="Record three-time AEW TNT Champion, and the title’s first",
                  sub="Inaugural champion on May 23, 2020, beating Lance Archer at Double or Nothing with "
                      "Mike Tyson presenting the belt. The first reign ran a near-weekly open challenge, "
@@ -656,14 +668,15 @@ DATA = dict(
             a="Three. April 7, 2024 from Roman Reigns, a 378-day reign; August 3, 2025 from John Cena, 159 "
               "days; and March 6, 2026 from Drew McIntyre, 113 days &mdash; 650 days combined. He is not "
               "champion now: Sami Zayn took the title from him in a triple threat at Night of Champions on "
-              "June 27, 2026, and CM Punk has held it since July 6, 2026.",
+              "June 27, 2026. CM Punk won it on July 6, 2026, and Sami Zayn took it from Punk on the "
+              "September 11, 2026 SmackDown. Zayn is champion as of November 9, 2026.",
             q_ld="How many times has Cody Rhodes won the WWE Championship?",
             a_ld="Cody Rhodes has held the Undisputed WWE Championship three times: from April 7, 2024, "
                  "won from Roman Reigns, a reign of 378 days; from August 3, 2025, won from John Cena, 159 "
                  "days; and from March 6, 2026, won from Drew McIntyre, 113 days. That is 650 days "
-                 "combined. Cody Rhodes is not the champion as of August 2026 — Sami Zayn won the title "
-                 "from him in a triple threat at Night of Champions on June 27, 2026, and CM Punk has held "
-                 "it since July 6, 2026."),
+                 "combined. Cody Rhodes is not the champion as of November 9, 2026. Sami Zayn won the title "
+                 "from him in a triple threat at Night of Champions on June 27, 2026, CM Punk won it on "
+                 "July 6, 2026, and Sami Zayn took it back from Punk on the September 11, 2026 SmackDown."),
         dict(
             q="Was Cody Rhodes ever AEW World Champion?",
             a="No. He was the inaugural and record three-time TNT Champion, but he never held AEW&rsquo;s "
@@ -701,14 +714,14 @@ DATA = dict(
         dict(
             q="Is Cody Rhodes leaving WWE for Hollywood?",
             a="No departure has been announced. He plays Guile in Paramount&rsquo;s <i>Street Fighter</i>, "
-              "out October 16, 2026, and took roughly a month off television to shoot it. He is booked on "
-              "WWE television through at least September 6, 2026, when he faces Randy Orton at Sunday "
-              "Night&rsquo;s Main Event.",
+              "which opened October 16, 2026, and took roughly a month off television to shoot it. He is "
+              "still wrestling for WWE: he beat Randy Orton in a Last Man Standing match at Crown Jewel "
+              "on November 7, 2026.",
             q_ld="Is Cody Rhodes leaving WWE for Hollywood?",
             a_ld="No. Cody Rhodes has not announced any departure from WWE. He plays Guile in Paramount's "
                  "Street Fighter, released October 16, 2026, and took roughly a month away from television "
-                 "to film it. Cody Rhodes is booked on WWE television through at least September 6, 2026, "
-                 "when he faces Randy Orton at Sunday Night's Main Event."),
+                 "to film it. Cody Rhodes is still wrestling for WWE and beat Randy Orton in a Last Man "
+                 "Standing match at Crown Jewel in Riyadh on November 7, 2026."),
     ],
 
     # ---------------------------------------------------------------- rail
@@ -752,13 +765,12 @@ DATA = dict(
                "NWA Worlds Heavyweight Championship (1 reign)",
                "IWGP United States Heavyweight Championship (1 reign)",
                "World Tag Team Championship (2 reigns, 2007–08)",
-               "WWE Tag Team Championship (with Goldust, 2013)",
+               "WWE Tag Team Championship (with Drew McIntyre, 2010; with Goldust, 2013)",
                "Royal Rumble winner (2023, 2024 — back-to-back)",
                "King of the Ring winner (2025)",
                "Crown Jewel Championship (2024, inaugural winner)",
                "WWE Triple Crown Champion (34th)",
-               "Pro Wrestling Illustrated 500 number one (2024, 2025)",
-               "Wrestling Observer Newsletter Wrestler of the Year (2024)"],
+               "Pro Wrestling Illustrated 500 number one (2024, 2025)"],
         knowsAbout=["Professional wrestling", "All Elite Wrestling", "The Legacy",
                     "Rhodes wrestling family", "WWE", "Championship wrestling",
                     "Wrestling promotion and booking"],
@@ -771,8 +783,9 @@ DATA = dict(
                     "Heavyweight Championships, co-promoted All In in 2018 and co-founded All Elite "
                     "Wrestling in 2019 as an executive vice president and record three-time TNT Champion, "
                     "then returned to WWE at WrestleMania 38 in 2022. He won the Royal Rumble in 2023 and "
-                    "2024, topped the PWI 500 in 2024 and 2025, and was the Wrestling Observer "
-                    "Newsletter's 2024 Wrestler of the Year.",
+                    "2024 and topped the PWI 500 in 2024 and 2025. His third WWE title reign ended at "
+                    "Night of Champions on June 27, 2026, and he beat Randy Orton in a Last Man Standing "
+                    "match at Crown Jewel on November 7, 2026.",
         sameAs=["https://x.com/codyrhodes",
                 "https://www.instagram.com/americannightmarecody/",
                 "https://en.wikipedia.org/wiki/Cody_Rhodes",

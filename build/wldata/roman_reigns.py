@@ -85,10 +85,23 @@ ROWS = [
     dict(result="W", date="2026-04-19", promo="WWE", landmark=True,
          event="WrestleMania 42 Night 2 — Allegiant Stadium", opponent="CM Punk", opponent_html=True,
          stip="Singles — ★★★★★ (Meltzer)", title="World Heavyweight Championship"),
+    dict(result="W", date="2026-05-31", promo="WWE",
+         event="Clash in Italy", opponent="Jacob Fatu",
+         stip="Tribal Combat", title=""),
     dict(result="W", date="2026-08-02", promo="WWE", landmark=True,
          event="SummerSlam Night 2 — U.S. Bank Stadium", opponent="Seth Rollins", opponent_html=True,
          stip="Singles — pinfall; ESPN framed it as the end of the rivalry",
          title="World Heavyweight Championship"),
+    dict(result="W", date="2026-09-14", promo="WWE",
+         event="Raw — Mexico City", opponent="Penta",
+         stip="Singles — Raw main event", title="World Heavyweight Championship"),
+    dict(result="W", date="2026-10-10", promo="WWE",
+         event="Money in the Bank", opponent="LA Knight",
+         stip="Singles", title="World Heavyweight Championship"),
+    dict(result="W", date="2026-11-07", promo="WWE", landmark=True,
+         event="Crown Jewel — Riyadh", opponent="Sami Zayn",
+         stip="Champion vs. champion — both kept their brand titles",
+         title="Crown Jewel Championship"),
 ]
 
 # opponent_html rows carry a real <a> so the escaping path is not used on them
@@ -139,7 +152,7 @@ DATA = dict(
     hero_tag="Anoa&rsquo;i Family Bloodline &middot; <em>FCW &middot; WWE &middot; 2010&ndash;present</em>",
     now_label="NOW",
     now_bold="World Heavyweight Champion",
-    now_tail=" &middot; 126 days into a first reign, and a villain again",
+    now_tail=" &middot; 204 days into a first reign on November 9, 2026, and the 2026 Crown Jewel Champion",
     hstats=[
         dict(value="7",    x=True,  label="World Titles"),
         dict(value="1316", x=False, label="Day Universal Reign"),
@@ -201,10 +214,12 @@ DATA = dict(
         '<span class="pull" aria-hidden="true"><span class="pull-fig pull-fig--sm">5&nbsp;STARS</span>'
         '<span class="pull-cap">Meltzer&rsquo;s full rating for the WrestleMania 42 win over CM Punk</span></span>'
         "He retained "
-        "against Rollins at SummerSlam on August 2 and has since drifted back to villainy; the August 3, "
+        "against Rollins at SummerSlam on August 2, Penta in Mexico City on September 14 and LA Knight at "
+        "Money in the Bank on October 10, then beat Undisputed WWE Champion Sami Zayn for the Crown Jewel "
+        "Championship in Riyadh on November 7. He has also drifted back to villainy; the August 3, "
         "2026 Raw, where he endorsed Jacob Fatu maiming Royce Keys, is the segment most reports treat as "
         "the turn, though TheSmackDownHotel&rsquo;s database dates the switch to June and WWE has "
-        "announced nothing. He also plays Akuma in Paramount&rsquo;s <i>Street Fighter</i>, out October 16, 2026.",
+        "announced nothing. He also plays Akuma in Paramount&rsquo;s <i>Street Fighter</i>, which opened October 16, 2026.",
     ],
 
     # ---------------------------------------------------------------- 02 record
@@ -222,7 +237,7 @@ DATA = dict(
             ("11",        "WrestleMania main events"),
         ],
         lead=("Twenty-five documented bouts &mdash; every title change, the WrestleMania main events and "
-              "the matches that turned the character. This is a curated ledger, not a complete career "
+              "the matches that turned the character. This is a selected ledger, not a complete career "
               "count: Cagematch is JavaScript-gated and could not be read for this file, so no career "
               "win&ndash;loss total is published here rather than guessed. Filter by match type, tap any "
               "column header to sort, and turn spoilers on to reveal results."),
@@ -266,8 +281,13 @@ DATA = dict(
                      "as the final Universal Champion; the belt was retired rather than passed on"),
             dict(ic="H", name="World Heavyweight Championship", count="1",
                  sub="2026&ndash; &middot; def. CM Punk at WrestleMania 42 Night 2, Allegiant Stadium "
-                     "&middot; 126 days as of August 23, 2026 &middot; next defense Raw, Mexico City, "
-                     "September 14, 2026"),
+                     "&middot; 204 days on November 9, 2026 (computed from April 19) &middot; defenses over Seth "
+                     "Rollins (SummerSlam, August 2), Penta (Raw, Mexico City, September 14) and LA Knight "
+                     "(Money in the Bank, October 10)"),
+            dict(ic="C", name="Crown Jewel Championship", count="1",
+                 sub="2026 &middot; def. Undisputed WWE Champion Sami Zayn in the champion vs. champion "
+                     "match at Crown Jewel, Riyadh, November 7, 2026 &middot; both men kept their brand "
+                     "titles"),
             dict(ic="I", name="WWE Intercontinental Championship", count="1",
                  sub="2017&ndash;18 &middot; def. The Miz on Raw, lost it back to him &middot; 63 days"),
             dict(ic="S", name="WWE United States Championship", count="1",
@@ -303,7 +323,7 @@ DATA = dict(
                  desc="Built on the real Anoa’i lineage — the “acknowledge me” framing borrows from actual "
                       "Samoan wrestling hierarchy. It carried WWE’s main-event storyline for four straight "
                       "years, produced the 2023 Jey Uso and Sami Zayn arcs, and split into a civil war when "
-                      "Solo Sikoa claimed leadership in April 2024. As of August 2026 the group is Reigns, "
+                      "Solo Sikoa claimed leadership in April 2024. In August 2026 the group was Reigns, "
                       "both Usos and Jacob Fatu; the Usos were named captains on the August 17 Raw and Solo "
                       "refused to rejoin, turning on Reigns alongside LA Knight."),
             dict(era="WWE &middot; 2024&ndash;25",
@@ -372,8 +392,13 @@ DATA = dict(
                  desc="Wins the January 31 Royal Rumble, then beats CM Punk at WrestleMania 42 on April 19 "
                       "in a five-star match."),
             dict(year="2026", title="Bloodline rebuilt, heel again",
-                 desc="Retains against Seth Rollins at SummerSlam on August 2; endorses Jacob Fatu’s "
-                      "violence on the August 3 Raw; Solo Sikoa turns on him on August 17."),
+                 desc="Faces Jacob Fatu at Backlash on May 9 and beats him in Tribal Combat at Clash in Italy "
+                      "on May 31. Retains against Seth Rollins at SummerSlam on August 2; endorses Jacob "
+                      "Fatu’s violence on the August 3 Raw; Solo Sikoa turns on him on August 17."),
+            dict(year="2026", title="Defenses and the Crown Jewel win",
+                 desc="Retains against Penta on Raw in Mexico City on September 14 and LA Knight at Money "
+                      "in the Bank on October 10, then beats Sami Zayn for the Crown Jewel Championship in "
+                      "Riyadh on November 7."),
         ],
     ),
 
@@ -420,10 +445,11 @@ DATA = dict(
         lead="Beyond the ring.",
         rows=[
             dict(when="2026", title="Street Fighter", kind="Film",
-                 desc="Plays Akuma in Paramount’s adaptation, out October 16, 2026, alongside Cody Rhodes "
+                 desc="Plays Akuma in Paramount’s adaptation, which opened October 16, 2026 and took $51.1 "
+                      "million worldwide in its first weekend. The cast includes Cody Rhodes "
                       "as Guile, Andrew Koji as Ryu, Noah Centineo as Ken, Callina Liang as Chun-Li, David "
-                      "Dastmalchian as M. Bison, Jason Momoa as Blanka and 50 Cent as Balrog. He was "
-                      "written off television from August to September 2025 to film it."),
+                      "Dastmalchian as M. Bison, Jason Momoa as Blanka and 50 Cent as Balrog. He took "
+                      "time away from television in 2025 to film it."),
             dict(when="2019", title="Fast & Furious Presents: Hobbs & Shaw", kind="Film",
                  desc="Cameo as Mateo Hobbs, brother to Dwayne Johnson’s character — his first theatrical "
                       "film appearance."),
@@ -469,8 +495,7 @@ DATA = dict(
             dict(name="2x Royal Rumble winner, eleven years apart",
                  sub="2015 and January 31, 2026 — the second of which he cashed in at WrestleMania 42."),
             dict(name="PWI 500 number one in 2016 and 2022",
-                 sub="The 2026 list had not been published as of August 23, 2026; it normally appears in "
-                     "September."),
+                 sub="He was left off the 2026 list, published in September 2026 with MJF at number one."),
             dict(name="Five stars from Dave Meltzer, once",
                  sub="vs. CM Punk, WrestleMania 42 Night 2, April 19, 2026 — the highest-rated match of his "
                      "career. On the same card Oba Femi vs. Brock Lesnar drew four stars and the "
@@ -540,15 +565,16 @@ DATA = dict(
             q="What championship does Roman Reigns hold right now?",
             a="The World Heavyweight Championship, his first reign, won from CM Punk in the main event of "
               "WrestleMania 42 Night 2 on April 19, 2026 at Allegiant Stadium. He retained it against Seth "
-              "Rollins at SummerSlam on August 2, 2026, and his next announced defense is on Raw in Mexico "
-              "City on September 14, 2026, against the winner of a luchador tournament announced by Rey "
-              "Mysterio.",
+              "Rollins at SummerSlam on August 2, 2026, Penta on Raw in Mexico City on September 14 and LA "
+              "Knight at Money in the Bank on October 10. He also won the Crown Jewel Championship from "
+              "Sami Zayn on November 7, 2026.",
             q_ld="What championship does Roman Reigns hold right now?",
             a_ld="Roman Reigns holds the World Heavyweight Championship, his first reign with that title, "
                  "won from CM Punk in the main event of WrestleMania 42 Night 2 on April 19, 2026 at "
                  "Allegiant Stadium in Las Vegas. Roman Reigns retained it against Seth Rollins at "
-                 "SummerSlam on August 2, 2026, and his next announced defense is on Raw in Mexico City on "
-                 "September 14, 2026."),
+                 "SummerSlam on August 2, 2026, Penta on Raw in Mexico City on September 14, 2026 and LA "
+                 "Knight at Money in the Bank on October 10, 2026. He also beat Sami Zayn for the Crown "
+                 "Jewel Championship on November 7, 2026 in Riyadh."),
         dict(
             q="Did Roman Reigns turn heel again?",
             a="He is being presented as a villain, but there has been no on-air turn. The closest marker is "
@@ -564,13 +590,13 @@ DATA = dict(
         dict(
             q="Is Roman Reigns retiring?",
             a="No retirement has been announced. He has worked a reduced, part-time schedule since 2024, "
-              "took time out in late 2025 to film <i>Street Fighter</i>, and is the reigning World "
-              "Heavyweight Champion with a title defense booked for Raw in Mexico City on September 14, 2026.",
+              "took time out in 2025 to film <i>Street Fighter</i>, and is the reigning World Heavyweight "
+              "Champion. He beat Sami Zayn at Crown Jewel on November 7, 2026.",
             q_ld="Is Roman Reigns retiring?",
             a_ld="No. Roman Reigns has not announced a retirement. He has worked a reduced, part-time "
-                 "schedule since 2024 and took time away in late 2025 to film Street Fighter, but he is the "
-                 "reigning World Heavyweight Champion with a title defense booked for Raw in Mexico City on "
-                 "September 14, 2026."),
+                 "schedule since 2024 and took time away in 2025 to film Street Fighter, but he is the "
+                 "reigning World Heavyweight Champion and beat Sami Zayn at Crown Jewel on November 7, "
+                 "2026."),
         dict(
             q="Is Roman Reigns actually related to The Rock and The Usos?",
             a="The family is real, not a storyline. He is the son of Sika of the Wild Samoans, brother of "
@@ -619,6 +645,7 @@ DATA = dict(
         award=["WWE Championship (4 reigns)",
                "Universal Championship (2 reigns, including a record 1,316-day reign)",
                "World Heavyweight Championship (1 reign)",
+               "Crown Jewel Championship (2026)",
                "WWE Intercontinental Championship (1 reign)",
                "WWE United States Championship (1 reign)",
                "WWE Tag Team Championship (1 reign, with Seth Rollins)",
@@ -638,7 +665,8 @@ DATA = dict(
                     "and the WWE Championship for 735 days after unifying the titles at WrestleMania 38. "
                     "A former Georgia Tech defensive tackle, he debuted in WWE developmental in 2010, "
                     "reached the main roster with The Shield in 2012, and leads The Bloodline. He is the "
-                    "reigning World Heavyweight Champion.",
+                    "reigning World Heavyweight Champion, a title he won from CM Punk at WrestleMania 42 on "
+                    "April 19, 2026, and won the 2026 Crown Jewel Championship over Sami Zayn.",
         sameAs=["https://x.com/WWERomanReigns",
                 "https://www.instagram.com/officialreigns/",
                 "https://en.wikipedia.org/wiki/Roman_Reigns",

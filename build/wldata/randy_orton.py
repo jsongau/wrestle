@@ -60,10 +60,22 @@ ROWS = [
          event="WrestleMania 33", opponent="Bray Wyatt",
          stip="Singles — a 49-day reign, his ninth WWE Championship",
          title="WWE Championship"),
+    dict(result="L", date="2024-05-25", promo="WWE",
+         event="King of the Ring final", opponent="Gunther",
+         stip="Tournament final", title=""),
+    dict(result="W", date="2026-02-28", promo="WWE", type="tag",
+         event="Elimination Chamber", opponent="The 2026 men's Elimination Chamber field",
+         stip="Elimination Chamber — earns the WrestleMania 42 title match", title=""),
     dict(result="L", date="2026-04-18", promo="WWE", landmark=True,
-         event="WrestleMania 42 Night 1", opponent="Cody Rhodes", opponent_html=True,
-         stip="Singles — Pat McAfee as guest referee; Orton punts Rhodes after the bell",
+         event="WrestleMania 42 Night 1 — Las Vegas", opponent="Cody Rhodes", opponent_html=True,
+         stip="Singles — Pat McAfee involved; Orton punts Rhodes after the bell",
          title="Undisputed WWE Championship"),
+    dict(result="W", date="2026-09-06", promo="WWE",
+         event="Sunday Night's Main Event — Atlanta", opponent="Cody Rhodes", opponent_html=True,
+         stip="Singles — WrestleMania rematch", title=""),
+    dict(result="L", date="2026-11-07", promo="WWE", landmark=True,
+         event="Crown Jewel — Riyadh", opponent="Cody Rhodes", opponent_html=True,
+         stip="Last Man Standing — Rhodes wins with a punt kick", title=""),
 ]
 
 for _r in ROWS:
@@ -113,10 +125,9 @@ DATA = dict(
     hero_tag="Third generation, St. Louis &middot; <em>MMWA&ndash;SICW &middot; WWE &middot; "
              "2000&ndash;present</em>",
     now_label="NOW",
-    now_bold="Active heel on SmackDown, no championship",
-    now_tail=" &middot; back from a post-WrestleMania absence to cost Cody Rhodes the Undisputed WWE "
-             "Championship at SummerSlam, and booked against him at Sunday Night&rsquo;s Main Event on "
-             "September 6 in Atlanta",
+    now_bold="SmackDown heel, no championship",
+    now_tail=" &middot; lost a Last Man Standing match to Cody Rhodes at Crown Jewel on November 7, 2026, "
+             "was hurt there, and says &ldquo;I&rsquo;ll be back&rdquo;",
     hstats=[
         dict(value="14",  x=True,  label="World Titles"),
         dict(value="24",  x=False, label="Age at First World Title"),
@@ -186,10 +197,12 @@ DATA = dict(
         "He beat Chris Benoit for the World Heavyweight Championship at SummerSlam "
         "on August 15, 2004 and was ejected from the group the next night. What followed was thirteen more "
         "world titles, two Royal Rumble wins in 2009 and 2017, a Money in the Bank cash-in at SummerSlam "
-        "2013, and three more stables. As of August 2026 he is a part-time SmackDown heel who turned on "
-        "Cody Rhodes in March, won the Elimination Chamber, lost the WrestleMania 42 main event and "
-        "punted Rhodes afterward, then returned at SummerSlam on August 1 to hand CM Punk the win over "
-        "him. He has not held a world title since November 16, 2020.",
+        "2013, and three more stables. In 2026 he won the Elimination Chamber, turned on Cody Rhodes on "
+        "the March 13 SmackDown, lost the WrestleMania 42 main event and punted Rhodes afterward, then "
+        "returned at SummerSlam on August 1 to hand CM Punk the win over him. He beat Rhodes at Sunday "
+        "Night&rsquo;s Main Event on September 6 and lost a Last Man Standing match to him at Crown Jewel "
+        "in Riyadh on November 7, where he suffered a legitimate injury. He has not held a world title "
+        "since November 16, 2020.",
     ],
 
     # ---------------------------------------------------------------- 02 record
@@ -275,15 +288,16 @@ DATA = dict(
                      "28 days &middot; the reign that completed the Grand Slam"),
             dict(ic="R", name="Raw Tag Team Championship", count="2",
                  sub="2021&ndash;22 with Matt Riddle as RK-Bro &middot; Aug 21, 2021 (SummerSlam) to "
-                     "Jan 10, 2022, 142 days &middot; Mar 7 to May 20, 2022, 74 days &middot; both reigns "
+                     "January 2022 (January 3 or January 10 depending on the source, so 135 or 142 days) &middot; "
+                     "Mar 7 to May 20, 2022, 74 days &middot; both reigns "
                      "are on WWE.com and Wikipedia and <b>both are missing from WrestleIndex</b>, which is "
                      "why its 17-reign total runs low"),
             dict(ic="T", name="World Tag Team Championship", count="1",
                  sub="Nov 13, 2006&ndash;Jan 29, 2007 &middot; with Edge, as Rated-RKO &middot; 77 days"),
             dict(ic="D", name="SmackDown Tag Team Championship", count="1",
-                 sub="2017 &middot; with the Wyatt Family under the Freebird Rule &middot; exact dates and "
-                     "reign length not verified, and also missing from WrestleIndex &mdash; listed because "
-                     "WWE.com and Wikipedia both credit it"),
+                 sub="Won December 4, 2016 at TLC with Bray Wyatt, Luke Harper also recognised under the "
+                     "Freebird Rule &middot; lost to American Alpha on SmackDown, December 27, 2016 (date "
+                     "per ESPN&rsquo;s report) &middot; 23 days &middot; missing from WrestleIndex"),
         ],
     ),
 
@@ -292,7 +306,7 @@ DATA = dict(
         id="factions",
         h2="Factions",
         lead="Six groups in twenty-three years &mdash; two he was the future of, two he led, one that was "
-             "a comedy act with 216 days of tag titles, and one he joined in order to betray.",
+             "a comedy act with two tag title reigns, and one he joined in order to betray.",
         cards=[
             dict(era="WWE &middot; 2003&ndash;05, reunions 2007 and 2014",
                  name="Evolution",
@@ -332,7 +346,7 @@ DATA = dict(
                  members="Randy Orton, Matt Riddle",
                  desc="Formed April 19, 2021 when Riddle interrupted an Orton backstage interview to "
                       "propose the team. A comedy-inflected odd-couple act that was also genuinely "
-                      "successful: two Raw Tag Team Championship reigns totalling 216 days, and a No. 6 "
+                      "successful: two Raw Tag Team Championship reigns totalling 209 or 216 days, and a No. 6 "
                       "placing in PWI's 2022 Tag Team 100. The team effectively ended with Orton's May "
                       "2022 back injury, which kept him out for well over a year, and was formally "
                       "finished when Riddle was released by WWE in September 2023."),
@@ -371,9 +385,11 @@ DATA = dict(
                       "punt-kick-driven, legacy-obsessed heel. WWE.com uses “The Viper” and “Apex "
                       "Predator” together as his current nicknames."),
             dict(mono="26", era="WWE &middot; March 2026 &ndash; present", name="The current heel run",
-                 desc="TheSmackDownHotel dates the turn to March 2026, when he assaulted Cody Rhodes. The "
-                      "stated motivation is a fifteenth world championship, and since SummerSlam 2026 he "
-                      "has been working in concert with CM Punk against Rhodes. Whether this is a named "
+                 desc="The turn came on the March 13, 2026 SmackDown in Phoenix, when he bloodied Cody "
+                      "Rhodes after a contract signing. The stated motivation is a fifteenth world "
+                      "championship. He cost Rhodes the title at SummerSlam, teamed with him against The "
+                      "Vision in October 2026 and lost, then attacked him again on the October 16 "
+                      "SmackDown. Whether this is a named "
                       "persona era or simply a heel turn inside the Apex Predator character is not "
                       "verified — no source gives it a name, so none is invented here."),
         ],
@@ -417,15 +433,20 @@ DATA = dict(
                       "SummerSlam on August 21; a second reign follows in 2022 before a back injury ends "
                       "the act. (Wikipedia)"),
             dict(year="2026", title="Heel turn, Elimination Chamber win, WrestleMania main event",
-                 desc="Turns on Cody Rhodes in March, wins the men's Elimination Chamber to earn the title "
-                      "shot, and headlines WrestleMania 42 Night 1 on April 18 — losing to Rhodes in a "
-                      "match refereed by Pat McAfee, then punting him after the bell. (Wrestling Inc., "
-                      "ESPN, Fox News)"),
+                 desc="Wins the men's Elimination Chamber on February 28 to earn the title shot, turns on "
+                      "Cody Rhodes on the March 13 SmackDown in Phoenix, and headlines WrestleMania 42 "
+                      "Night 1 in Las Vegas on April 18, losing to Rhodes in a match Pat McAfee was "
+                      "involved in, then punting him after the bell. (Wrestling Inc., Forbes, POST "
+                      "Wrestling)"),
             dict(year="2026", title="SummerSlam return costs Rhodes the title",
                  desc="Returns on August 1 at SummerSlam Night 1 to RKO Rhodes with the referee down, "
-                      "handing CM Punk the Undisputed WWE Championship win, and is booked against Rhodes "
-                      "for Sunday Night's Main Event on September 6 in Atlanta. (Forbes, Bleacher Report, "
-                      "Fightful)"),
+                      "handing CM Punk the Undisputed WWE Championship win. (POST Wrestling)"),
+            dict(year="2026", title="Atlanta win, Crown Jewel loss",
+                 desc="Beats Rhodes at Sunday Night's Main Event in Atlanta on September 6, stops him "
+                      "qualifying for Money in the Bank on October 2, teams with him against The Vision "
+                      "and loses, attacks him on October 16, then loses the Last Man Standing match at "
+                      "Crown Jewel in Riyadh on November 7, when Rhodes punts him. He was legitimately "
+                      "hurt in that match. (Bleacher Report, POST Wrestling, TJR Wrestling)"),
         ],
     ),
 
@@ -463,11 +484,12 @@ DATA = dict(
                       "cleanest use of Orton as a veteran gatekeeper validating a rising main-eventer, a "
                       "role he has occupied repeatedly since."),
             dict(name="Cody Rhodes", slug="cody-rhodes",
-                 desc="The current and most consequential late-career feud. Orton turned heel on Rhodes in "
-                      "March 2026, won the Elimination Chamber, and lost the WrestleMania 42 Night 1 main "
-                      "event on April 18 with Pat McAfee as guest referee, punting Rhodes afterward. He "
-                      "returned on August 1 at SummerSlam to cost Rhodes the Undisputed WWE Championship "
-                      "against CM Punk. It works because it inverts The Legacy: Orton once led Rhodes as a "
+                 desc="The current and most consequential late-career feud. Orton won the Elimination "
+                      "Chamber, turned heel on Rhodes on March 13, 2026, and lost the WrestleMania 42 "
+                      "Night 1 main event on April 18, punting Rhodes afterward. He returned on August 1 "
+                      "at SummerSlam to cost Rhodes the Undisputed WWE Championship against CM Punk, beat "
+                      "him at Sunday Night's Main Event on September 6, and lost the Last Man Standing "
+                      "match at Crown Jewel on November 7. It works because it inverts The Legacy: Orton once led Rhodes as a "
                       "protégé and is now the obstacle to his championship run, with a fifteenth world "
                       "title as the stated aim."),
         ],
@@ -545,18 +567,19 @@ DATA = dict(
                      "Heavyweight Championship introduced in 2023 is a third title he has never held."),
             dict(name="Youngest world champion in WWE history, at 24",
                  sub="Beat Chris Benoit for the World Heavyweight Championship at SummerSlam on August 15, "
-                     "2004. Stated by both WWE.com and Wikipedia, and still standing as of August 2026. "
+                     "2004. Stated by both WWE.com and Wikipedia, and still standing as of November 2026. "
                      "Orton has said publicly that he does not expect it to be broken."),
             dict(name="Final World Heavyweight Champion of the 2002-2013 lineage",
                  sub="December 15, 2013 — he won the title and retired it in the same match."),
             dict(name="Most pay-per-view matches by a male WWE wrestler",
-                 sub="Per Wikipedia, which phrases it as a record held 'since 2021' — that is a dating of "
-                     "when he took the record, not a cutoff. The precise match total is not verified and "
-                     "is not published here."),
-            dict(name="Two Royal Rumble wins, a Money in the Bank and two Elimination Chambers",
+                 sub="Guinness World Records lists him for most WWE pay-per-view appearances by a male "
+                     "wrestler. He passed Kane's record at Survivor Series 2021. The precise match total "
+                     "is not verified and is not published here."),
+            dict(name="Two Royal Rumble wins, a Money in the Bank and an Elimination Chamber",
                  sub="Royal Rumble 2009 and 2017; Money in the Bank 2013, cashed in at SummerSlam on "
-                     "August 18, 2013; Elimination Chamber wins in 2014 and 2026, the second of which "
-                     "earned the WrestleMania 42 title shot. He is the 17th Triple Crown Champion and the "
+                     "August 18, 2013; won the 2026 men's Elimination Chamber on February 28 to earn the "
+                     "WrestleMania 42 title shot. In 2014 he retained the WWE World Heavyweight "
+                     "Championship inside the Chamber, a title defense rather than a Chamber win. He is the 17th Triple Crown Champion and the "
                      "18th Grand Slam Champion."),
             dict(name="210-day Intercontinental Championship reign",
                  sub="December 14, 2003 to July 11, 2004 — the longest reign with that title in seven "
@@ -656,47 +679,48 @@ DATA = dict(
             q="Is Randy Orton really the youngest world champion in WWE history?",
             a="Yes. He was 24 when he beat Chris Benoit for the World Heavyweight Championship at "
               "SummerSlam on August 15, 2004. WWE.com and Wikipedia both state it and the record still "
-              "stands as of August 2026; Orton has said publicly that he does not expect it to be broken. "
+              "stands as of November 2026; Orton has said publicly that he does not expect it to be broken. "
               "Evolution ejected him the following night, and Triple H took the title back at Unforgiven "
               "28 days later.",
             q_ld="Is Randy Orton the youngest world champion in WWE history?",
             a_ld="Yes. Randy Orton was 24 years old when he beat Chris Benoit for the World Heavyweight "
                  "Championship at SummerSlam on August 15, 2004. WWE.com and Wikipedia both state it, and "
-                 "the record still stands as of August 2026. Evolution ejected him the following night and "
+                 "the record still stands as of November 2026. Evolution ejected him the following night and "
                  "Triple H took the title back at Unforgiven 28 days later."),
         dict(
             q="Why did Randy Orton turn on Cody Rhodes?",
-            a="In storyline, the turn happened in March 2026 and is driven by his pursuit of a fifteenth "
+            a="In storyline, the turn happened on the March 13, 2026 SmackDown and is driven by his pursuit of a fifteenth "
               "world championship &mdash; Rhodes was the champion in the way. Orton won the Elimination "
-              "Chamber, then lost the WrestleMania 42 Night 1 main event to Rhodes on April 18, 2026 in a "
-              "match refereed by Pat McAfee, and punted him after the bell. He returned at SummerSlam on "
+              "Chamber, then lost the WrestleMania 42 Night 1 main event to Rhodes on April 18, 2026, and "
+              "punted him after the bell. He returned at SummerSlam on "
               "August 1 to cost Rhodes the Undisputed WWE Championship against CM Punk. The irony the "
               "angle trades on is real: Rhodes was Orton&rsquo;s prot&eacute;g&eacute; in The Legacy from "
               "2008 to 2010.",
             q_ld="Why did Randy Orton turn on Cody Rhodes?",
-            a_ld="In storyline terms, Randy Orton turned on Cody Rhodes in March 2026 in pursuit of a "
+            a_ld="In storyline terms, Randy Orton turned on Cody Rhodes on the March 13, 2026 SmackDown in pursuit of a "
                  "fifteenth world championship, with Rhodes as the champion standing in the way. Orton won "
                  "the Elimination Chamber, then lost the WrestleMania 42 Night 1 main event to Rhodes on "
-                 "April 18, 2026 in a match refereed by Pat McAfee and punted him after the bell. He "
+                 "April 18, 2026 and punted him after the bell. He "
                  "returned at SummerSlam on August 1, 2026 to cost Rhodes the Undisputed WWE Championship "
                  "against CM Punk. Cody Rhodes had been Randy Orton's protege in The Legacy from 2008 to "
                  "2010."),
         dict(
             q="What happened to RK-Bro, and when does Orton wrestle next?",
-            a="RK-Bro ran from April 2021 and won the Raw Tag Team Championship twice, for 142 days and 74 "
-              "days. It stopped when Orton suffered a back injury in May 2022 that kept him out for well "
+            a="RK-Bro ran from April 2021 and won the Raw Tag Team Championship twice, for 135 or 142 days "
+              "(sources differ on the first reign&rsquo;s end) and 74 days. It stopped when Orton suffered a back injury in May 2022 that kept him out for well "
               "over a year, and it formally ended when Matt Riddle was released by WWE in September 2023. "
-              "His next announced match is Cody Rhodes vs. Randy Orton at WWE Sunday Night&rsquo;s Main "
-              "Event on <b>September 6, 2026</b> in Atlanta, Rhodes&rsquo; billed hometown; SmackDown "
-              "general manager Nick Aldis has banned physical contact between them until then.",
+              "No next match is announced. He lost a Last Man Standing match to Cody Rhodes at Crown Jewel "
+              "on <b>November 7, 2026</b> in Riyadh and suffered a legitimate injury there; the nature of "
+              "the injury and any timetable are not confirmed. Afterward he said &ldquo;I&rsquo;ll be back. "
+              "I still have more to do.&rdquo;",
             q_ld="What happened to RK-Bro, and when is Randy Orton's next match?",
             a_ld="RK-Bro, the team of Randy Orton and Matt Riddle, ran from April 2021 and won the Raw Tag "
-                 "Team Championship twice, for 142 days and 74 days. It stopped when Randy Orton suffered "
+                 "Team Championship twice, for 135 or 142 days and 74 days. It stopped when Randy Orton suffered "
                  "a back injury in May 2022 that kept him out for well over a year, and formally ended "
-                 "when Matt Riddle was released by WWE in September 2023. Randy Orton's next announced "
-                 "match is against Cody Rhodes at WWE Sunday Night's Main Event on September 6, 2026 in "
-                 "Atlanta, Georgia. SmackDown general manager Nick Aldis has banned physical contact "
-                 "between them until the event."),
+                 "when Matt Riddle was released by WWE in September 2023. Randy Orton has no announced next "
+                 "match. He lost a Last Man Standing match to Cody Rhodes at Crown Jewel in Riyadh on "
+                 "November 7, 2026, suffered a legitimate injury there, and said afterward that he will be "
+                 "back."),
     ],
 
     # ---------------------------------------------------------------- rail
@@ -704,13 +728,14 @@ DATA = dict(
         dict(label="Born", value="April 1, 1980", sub="Knoxville, Tennessee"),
         dict(label="Billed from", value="St. Louis, Missouri"),
         dict(label="Height", value="6&#8242;5&#8243;", sub="196 cm"),
-        dict(label="Weight", value="275 lb", sub="125 kg (billed) &middot; not cross-checked against Wikipedia"),
+        dict(label="Weight", value="275 lb", sub="125 kg per this page&rsquo;s earlier source &middot; WWE has "
+             "long billed him at 250 lb &middot; not re-confirmed"),
         dict(label="Family", value="Third generation",
              sub="Bob Orton Sr. &middot; &ldquo;Cowboy&rdquo; Bob Orton Jr. &middot; Barry Orton"),
         dict(label="Trained by", value="Bob Orton Jr.", sub="with MMWA&ndash;SICW staff, St. Louis"),
         dict(label="Debut", value="2000", sub="MMWA&ndash;SICW &middot; WWE main roster 2002"),
         dict(label="Finisher", value="RKO", sub="jumping cutter, out of nowhere"),
-        dict(label="Signatures", value="Punt kick to the head &middot; elevated rope-hung DDT"),
+        dict(label="Signatures", value="Punt kick to the head &middot; hanging DDT from the second rope"),
         dict(label="Brand", value="SmackDown", sub="part-time"),
         dict(label="World titles", value="14", sub="10 WWE Championship &middot; 4 World Heavyweight"),
         dict(label="Also known as", value="The Legend Killer &middot; The Viper &middot; The Apex Predator"),
@@ -731,10 +756,10 @@ DATA = dict(
                "WWE United States Championship (1 reign)",
                "Raw Tag Team Championship (2 reigns, with Matt Riddle as RK-Bro)",
                "World Tag Team Championship (1 reign, with Edge as Rated-RKO)",
-               "SmackDown Tag Team Championship (1 reign, with the Wyatt Family)",
+               "SmackDown Tag Team Championship (1 reign, with Bray Wyatt, 2016)",
                "Royal Rumble winner (2009, 2017)",
                "Money in the Bank winner (2013)",
-               "Elimination Chamber winner (2014, 2026)",
+               "Elimination Chamber winner (2026)",
                "17th WWE Triple Crown Champion",
                "18th WWE Grand Slam Champion",
                "Pro Wrestling Illustrated 500 number one (2008)",
@@ -750,7 +775,8 @@ DATA = dict(
                     "August 15, 2004, won the Royal Rumble in 2009 and 2017, unified the WWE and World "
                     "Heavyweight Championships by beating John Cena at TLC on December 15, 2013, and has "
                     "wrestled more pay-per-view matches than any other male WWE wrestler. He debuted in "
-                    "St. Louis in 2000 and reached the WWE main roster in 2002.",
+                    "St. Louis in 2000 and reached the WWE main roster in 2002. In 2026 he feuded with Cody "
+                    "Rhodes and lost a Last Man Standing match to him at Crown Jewel on November 7, 2026.",
         sameAs=["https://x.com/RandyOrton",
                 "https://en.wikipedia.org/wiki/Randy_Orton",
                 "https://www.wwe.com/superstars/randy-orton"],

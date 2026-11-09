@@ -11,8 +11,11 @@ Two things the old page got wrong and this one does not:
     (379 each as WWE recognises them), because the SmackDown Women's Championship was
     renamed the Women's World Championship in June 2023 and Bayley's reign is on the
     same lineage table.
-  * "vacated the title due to injury" in 2026 - WWE did not vacate anything; it created
-    an Interim WWE Women's Championship and left the real one on Ripley.
+  * "vacated the title due to injury" in 2026 - no source says WWE formally vacated it.
+    WWE created an Interim WWE Women's Championship (Chelsea Green, August 2, 2026);
+    WWE's title history ends Ripley's reign that night, Green was recognised as lineal
+    champion on September 11, 2026, and Tiffany Stratton won it on November 7, 2026
+    (updated 2026-11-09 from data/rhea-ripley.md).
 
 No career win-loss total is published: the old page's 71-22 headline is flagged by the
 harvester as inconsistent with its own sparkline (66 marks / 5 losses) and Cagematch was
@@ -31,11 +34,11 @@ ROWS = [
     dict(result="L", date="2019-01-12", promo="WWE",
          event="NXT UK TakeOver: Blackpool",
          opponent="Toni Storm",
-         stip="Singles — ends the 139-day inaugural reign",
+         stip="Singles — ends the inaugural reign",
          title="NXT UK Women's Championship"),
     dict(result="W", date="2019-12-18", promo="WWE", landmark=True,
          event="NXT — Winter Park, Florida",
-         opponent="Not named in any source consulted",
+         opponent="Shayna Baszler",
          stip="Singles — 10th NXT Women's Champion",
          title="NXT Women's Championship"),
     dict(result="L", date="2020-04-05", promo="WWE", landmark=True,
@@ -53,6 +56,16 @@ ROWS = [
          opponent="Charlotte Flair", opponent_html=True,
          stip="Singles — ends a 98-day reign",
          title="Raw Women's Championship"),
+    dict(result="W", date="2021-09-20", promo="WWE", type="tag",
+         event="Raw — Raleigh",
+         opponent="Natalya & Tamina",
+         stip="With Nikki A.S.H. as Super Brutality — first tag title",
+         title="WWE Women's Tag Team Championship"),
+    dict(result="L", date="2021-11-22", promo="WWE", type="tag",
+         event="Raw",
+         opponent="Carmella & Queen Zelina",
+         stip="With Nikki A.S.H. — the 63-day reign ends",
+         title="WWE Women's Tag Team Championship"),
     dict(result="W", date="2023-01-28", promo="WWE", type="tag", landmark=True,
          event="Royal Rumble",
          opponent="The 2023 women's Royal Rumble field",
@@ -71,13 +84,23 @@ ROWS = [
     dict(result="L", date="2024-08-03", promo="WWE", landmark=True,
          event="SummerSlam",
          opponent="Liv Morgan",
-         stip="Singles — the return from injury",
+         stip="Singles — first title match since her July 8 return",
          title="Women's World Championship"),
     dict(result="L", date="2025-04-20", promo="WWE", type="tag", landmark=True,
          event="WrestleMania 41 Night 2",
          opponent="Iyo Sky & Bianca Belair",
          stip="Triple threat — five stars from Dave Meltzer; Sky retains",
          title="Women's World Championship"),
+    dict(result="W", date="2026-01-05", promo="WWE", type="tag",
+         event="Raw — Brooklyn",
+         opponent="Asuka & Kairi Sane",
+         stip="With Iyo Sky as Rhiyo",
+         title="WWE Women's Tag Team Championship"),
+    dict(result="L", date="2026-02-27", promo="WWE", type="tag",
+         event="SmackDown",
+         opponent="Nia Jax & Lash Legend",
+         stip="With Iyo Sky — the 53-day reign ends",
+         title="WWE Women's Tag Team Championship"),
     dict(result="W", date="2026-02-28", promo="WWE", type="tag", landmark=True,
          event="Elimination Chamber",
          opponent="The 2026 women's Elimination Chamber field",
@@ -141,8 +164,9 @@ DATA = dict(
     hero_kick="The Eradicator &middot; The Nightmare &middot; Demi Bennett",
     hero_tag="Adelaide, South Australia &middot; <em>RCW &middot; NXT UK &middot; WWE &middot; 2013&ndash;present</em>",
     now_label="NOW",
-    now_bold="WWE Women's Champion",
-    now_tail=" &middot; injured, no announced return date as of August 23, 2026",
+    now_bold="Inactive with a knee injury, no championship",
+    now_tail=" &middot; right meniscus surgery in August 2026; WWE&rsquo;s title history ends her WWE "
+             "Women&rsquo;s title reign on August 2, 2026; no return announced",
     hstats=[
         dict(value="4",   x=True,  label="World Title Reigns"),
         dict(value="380", x=False, label="Day Reign, Tied"),
@@ -168,8 +192,7 @@ DATA = dict(
         "Women&rsquo;s, the Raw/WWE Women&rsquo;s Championship lineage, the SmackDown/Women&rsquo;s World "
         "Championship lineage and the Women&rsquo;s Tag Team Championship &mdash; and completed the set "
         "at 26, the fifth woman to do it. Her WrestleMania 41 triple threat with Iyo Sky and Bianca Belair "
-        "drew five stars from Dave Meltzer, and she is the first Australian woman to hold a championship "
-        "in WWE.",
+        "drew five stars from Dave Meltzer.",
 
         "The number attached to her most famous run is <b>380 days</b>, and the sentence usually wrapped "
         "around it is wrong. That reign &mdash; WrestleMania 39 on April 1, 2023 through April 15, 2024 "
@@ -197,14 +220,16 @@ DATA = dict(
         "Royal Rumble won from the number-one entry, the first singles win over Charlotte Flair in a "
         "WrestleMania match, and 380 days on top.",
 
-        "She is currently the WWE Women&rsquo;s Champion and currently unable to defend it. She took the "
-        "title from Jade Cargill at WrestleMania 42 on April 19, 2026, moved to SmackDown with it, "
-        "retained against Cargill at Clash in Italy in Turin on May 31, and has not wrestled since. WWE "
-        "did <b>not</b> vacate the championship &mdash; several outlets reported that it did, and they "
-        "are wrong. Instead the company created an <b>Interim WWE Women&rsquo;s Championship</b>, won by "
-        "Chelsea Green in a five-woman ladder match at SummerSlam Night 2 on August 2, 2026, with a "
-        "unification match promised once Ripley is medically cleared. The injury itself is reported two "
-        "irreconcilable ways, both set out in the FAQ below, and no return date has been announced.",
+        "She took the WWE Women&rsquo;s Championship from Jade Cargill at WrestleMania 42 on April 19, "
+        "2026, moved to SmackDown with it, retained against Cargill at Clash in Italy in Turin on May 31, "
+        "and wrestled a house show in Lisbon on June 3. She has not wrestled since: a torn meniscus in "
+        "her right knee led to surgery in August 2026. WWE created an <b>Interim WWE Women&rsquo;s "
+        "Championship</b>, won by Chelsea Green in a five-woman ladder match at SummerSlam Night 2 on "
+        "August 2, 2026, and WWE&rsquo;s title history ends Ripley&rsquo;s reign that night, after 105 "
+        "days. No source says the title was formally vacated. On September 11 WWE recognised Green as "
+        "the lineal champion, and Tiffany Stratton took the title from Green with a Money in the Bank "
+        "cash-in at Crown Jewel on November 7. No return date has been announced; the Wrestling Observer "
+        "reported that WWE hoped to have her back around the 2027 Royal Rumble.",
     ],
 
     # ---------------------------------------------------------------- 02 record
@@ -221,14 +246,13 @@ DATA = dict(
             ("5th",      "Women’s Grand Slam"),
             ("1&times;", "Royal Rumble win"),
         ],
-        lead=("Fourteen documented bouts &mdash; the title changes, the WrestleMania matches and the "
+        lead=("Eighteen documented bouts &mdash; the title changes, the WrestleMania matches and the "
               "nights that turned the character. This is a <b>highlight subset, not a complete career "
               "ledger</b>, and no career win&ndash;loss total is published here: the previous edition of "
               "this page carried a 71&ndash;22 headline that the harvester flags as inconsistent with its "
               "own sparkline (66 marks, five losses), and Cagematch was excluded from research as "
               "JavaScript-gated. One harvested bout was dated only &ldquo;Various&rdquo; and is dropped "
-              "rather than given a guessed date; one row leaves the opponent unnamed because no source "
-              "consulted named her. Filter by match type, tap any column header to sort, and turn "
+              "rather than given a guessed date. Filter by match type, tap any column header to sort, and turn "
               "spoilers on to reveal results."),
         rows=ROWS,
     ),
@@ -273,13 +297,15 @@ DATA = dict(
             dict(ic="W", name="WWE Women's Championship", count="2",
                  sub="2021 &mdash; won as the <i>Raw Women&rsquo;s Championship</i>, def. Asuka at "
                      "WrestleMania 37 in Tampa, 98 days, lost to Charlotte Flair at Money in the Bank "
-                     "&middot; 2026&ndash; &mdash; def. Jade Cargill at WrestleMania 42, 126 days as of "
-                     "August 23, 2026 and ongoing &middot; the belt was established April 3, 2016, "
+                     "&middot; 2026 &mdash; def. Jade Cargill at WrestleMania 42 on April 19; WWE&rsquo;s "
+                     "title history ends the reign on August 2, 2026 at 105 days, when Chelsea Green won "
+                     "the interim title (no source says it was formally vacated) &middot; the belt was established April 3, 2016, "
                      "renamed Raw Women&rsquo;s Championship in September 2016 and reverted to WWE "
                      "Women&rsquo;s Championship on June 9, 2023 &mdash; all three names, one title"),
             dict(ic="V", name="Women's World Championship", count="2",
                  sub="2023&ndash;24 &mdash; def. Charlotte Flair at WrestleMania 39 Night 1, <b>380 days "
                      "(Wikipedia) or 379 (WWE&rsquo;s recognised count)</b>, relinquished April 15, 2024 "
+                     "over a storyline-linked arm injury (Wikipedia calls it vacated) "
                      "&middot; <b>tied</b> with Bayley&rsquo;s second reign for the longest in the "
                      "lineage, not ahead of it &middot; 2025 &mdash; regained January 6, 56 days, ended "
                      "March 3 &middot; the belt was created August 23, 2016 as the SmackDown Women&rsquo;s "
@@ -290,15 +316,17 @@ DATA = dict(
                      "36 Night 2 on April 5, 2020"),
             dict(ic="U", name="NXT UK Women's Championship", count="1",
                  sub="2018&ndash;19 &middot; inaugural champion, def. Toni Storm in the tournament final "
-                     "&middot; 139 days &middot; <b>start date disputed</b>: the match was taped August "
-                     "26, 2018 in Birmingham, but WWE recognises the reign as beginning November 28, "
-                     "2018, the tape-delay air date &middot; lost to Toni Storm at TakeOver: Blackpool, "
+                     "&middot; <b>start date disputed</b>: the match was taped August 26, 2018 in "
+                     "Birmingham, but WWE recognises the reign as beginning November 28, 2018, the "
+                     "tape-delay air date; the commonly printed 139 days only works from the August 26 "
+                     "taping &middot; lost to Toni Storm at TakeOver: Blackpool, "
                      "January 12, 2019 &middot; title retired September 4, 2022"),
             dict(ic="T", name="WWE Women's Tag Team Championship", count="2",
                  sub="2021 &mdash; with Nikki A.S.H. as &ldquo;Super Brutality,&rdquo; won September 20 "
-                     "on Raw in Raleigh, 63 days, lost to Natalya &amp; Tamina &middot; 2026 &mdash; with "
-                     "Iyo Sky as &ldquo;Rhiyo,&rdquo; won January 5 on Raw in New York, 53 days, lost to "
-                     "Asuka &amp; Kairi Sane"),
+                     "on Raw in Raleigh from Natalya &amp; Tamina, 63 days, lost to Carmella &amp; Queen "
+                     "Zelina on Raw on November 22, 2021 &middot; 2026 &mdash; with Iyo Sky as "
+                     "&ldquo;Rhiyo,&rdquo; won from Asuka &amp; Kairi Sane on January 5 on Raw in "
+                     "Brooklyn, 53 days, lost to Nia Jax &amp; Lash Legend on SmackDown on February 27"),
             dict(ic="R", name="Riot City Wrestling Women's Championship", count="2",
                  sub="Australian independents, as Demi Bennett &middot; reign dates and lengths <b>not "
                      "verified</b> by any source consulted &mdash; listed by TheSmackDownHotel with no "
@@ -323,9 +351,9 @@ DATA = dict(
                       "Rumble, the WrestleMania 39 title win, the 380-day reign. Between them the members "
                       "collected a World Heavyweight Championship, three Women's World Championship "
                       "reigns, Intercontinental and NXT North American runs and two women's Royal Rumble "
-                      "wins. Ripley and Priest were removed from the group on the Raw after SummerSlam "
-                      "2024, dated August 3, 2024, once the Dominik Mysterio and Liv Morgan storyline "
-                      "turned the faction against them. She did not walk out; she was thrown out."),
+                      "wins. Dominik Mysterio turned on them at SummerSlam on August 3, 2024, and Finn "
+                      "Bálor's new lineup without Ripley and Priest was introduced on the August 5 Raw, "
+                      "the end point of the Dominik Mysterio and Liv Morgan storyline. She did not walk out; she was thrown out."),
             dict(era="WWE &middot; 2024&ndash;present",
                  name="The Terror Twins",
                  members="Rhea Ripley, Damian Priest",
@@ -338,13 +366,14 @@ DATA = dict(
                  desc="A rivalry converted into a tag team. Sky had ended Ripley's second Women's World "
                       "Championship reign in March 2025 and beaten her again in the WrestleMania 41 "
                       "triple threat; they won the Women's Tag Team Championship together on January 5, "
-                      "2026 in New York and held it 53 days before losing to Asuka and Kairi Sane."),
+                      "2026 in Brooklyn from Asuka and Kairi Sane and held it 53 days before losing to Nia "
+                      "Jax and Lash Legend on SmackDown on February 27."),
             dict(era="WWE &middot; 2021&ndash;22",
                  name="Super Brutality",
                  members="Rhea Ripley, Nikki A.S.H.",
                  desc="Her first tag team and first tag championship: 63 days as Women's Tag Team "
-                      "Champions from September 20, 2021, won on Raw in Raleigh and lost to Natalya and "
-                      "Tamina. TheSmackDownHotel also lists a short-lived 2022 pairing with Liv Morgan "
+                      "Champions from September 20, 2021, won from Natalya and Tamina on Raw in Raleigh "
+                      "and lost to Carmella and Queen Zelina on November 22. TheSmackDownHotel also lists a short-lived 2022 pairing with Liv Morgan "
                       "billed as “Liv for Brutality,” which no other source consulted confirms."),
         ],
     ),
@@ -375,7 +404,8 @@ DATA = dict(
             dict(mono="ER", era="WWE &middot; 2024&ndash;present", name="The Eradicator, On Her Own",
                  desc="Expelled from the faction in August 2024 and rebuilt as a top babyface: the Terror "
                       "Twins with Damian Priest, Rhiyo with Iyo Sky, the 2026 Elimination Chamber, and "
-                      "SmackDown's WWE Women's Champion from April 2026. WWE.com's current profile still "
+                      "SmackDown's WWE Women's Champion from April to August 2026, when a knee injury "
+                      "took her out. WWE.com's current profile still "
                       "leads with the Eradicator framing; Mami and The Nightmare both remain in use."),
         ],
     ),
@@ -396,7 +426,8 @@ DATA = dict(
                       "2017, after the Greek goddess Rhea and Ellen Ripley of Alien."),
             dict(year="2018", title="Inaugural NXT UK Women's Champion",
                  desc="Beats Toni Storm in the tournament final, taped August 26, 2018 in Birmingham and "
-                      "recognised by WWE from the November 28 air date. The reign runs 139 days."),
+                      "recognised by WWE from the November 28 air date. The 139 days often printed are "
+                      "counted from the taping."),
             dict(year="2019", title="NXT Women's Champion",
                  desc="Wins the title on December 18, 2019 in Winter Park, Florida and holds it 109 days. "
                       "Named Breakthrough Wrestler of the Year by both CBS Sports and ESPN."),
@@ -412,9 +443,9 @@ DATA = dict(
                       "Flair at WrestleMania 39 on April 1, and is named PWI's number one in the Women's "
                       "250, PWI Woman of the Year and the Wrestling Observer's Women's Wrestling MVP."),
             dict(year="2024", title="The 380 days end, and so does the faction",
-                 desc="Relinquishes the Women's World Championship on April 15 after 380 days, returns at "
-                      "SummerSlam and loses to Liv Morgan, and is removed from The Judgment Day on "
-                      "August 3."),
+                 desc="Relinquishes the Women's World Championship on April 15 after 380 days, returns on "
+                      "the July 8 Raw, loses to Liv Morgan at SummerSlam on August 3, and is out of The "
+                      "Judgment Day when Finn Bálor's new lineup debuts on the August 5 Raw."),
             dict(year="2025", title="Second world reign and a five-star match",
                  desc="Regains the Women's World Championship on January 6 for 56 days; the WrestleMania "
                       "41 triple threat against Iyo Sky and Bianca Belair earns five stars from Dave "
@@ -423,8 +454,10 @@ DATA = dict(
                  desc="Wins the Women's Tag Team Championship with Iyo Sky on January 5, the Elimination "
                       "Chamber on February 28, and the WWE Women's Championship from Jade Cargill at "
                       "WrestleMania 42 on April 19, moving to SmackDown. Her last match is the Turin "
-                      "rematch on May 31; a knee injury follows and Chelsea Green is crowned interim "
-                      "champion on August 2."),
+                      "rematch on May 31. A torn right meniscus leads to surgery in August; Chelsea Green "
+                      "wins the interim title on August 2, the date WWE's title history ends Ripley's "
+                      "reign. Green is recognised as lineal champion on September 11, and Tiffany "
+                      "Stratton wins the title on November 7."),
         ],
     ),
 
@@ -452,11 +485,10 @@ DATA = dict(
                       "Meltzer's scale. The rivalry then converted into Rhiyo, the tag team that won the "
                       "Women's Tag Team Championship in January 2026."),
             dict(name="Jade Cargill", slug="jade-cargill",
-                 desc="The current program, and the one that moved Ripley to SmackDown as champion. She "
+                 desc="Her last program, and the one that moved Ripley to SmackDown as champion. She "
                       "took the WWE Women's Championship from Cargill at WrestleMania 42 on April 19, "
                       "2026 and retained the rematch at Clash in Italy in Turin on May 31 in front of an "
-                      "announced 12,000. That rematch is her last match to date, and one of the two "
-                      "conflicting injury reports places the knee injury in it."),
+                      "announced 12,000. That rematch is her last televised match to date."),
             dict(name="Bianca Belair", slug="bianca-belair",
                  desc="The third corner of the WrestleMania 41 triple threat and a recurring opponent "
                       "across the 2023 to 2025 title runs. Detail on their earlier singles meetings is "
@@ -473,7 +505,7 @@ DATA = dict(
                  desc="Playable in WWE 2K20, WWE 2K Battlegrounds, WWE 2K22, WWE 2K23, WWE 2K24, WWE 2K25 "
                       "and WWE 2K26 — and the cover star of the WWE 2K24 Deluxe Edition."),
             dict(when="2024", title="Call of Duty: Modern Warfare III", kind="Game",
-                 desc="Unlockable operator. One Wikipedia read described her as a Season 5 operator; that "
+                 desc="Playable operator, earned in-game. One Wikipedia read described her as a Season 5 operator; that "
                       "season detail is not verified and is not asserted here."),
             dict(when="2022&ndash;", title="Demon In Your Dreams", kind="Music",
                  desc="Her entrance theme, by def rebel featuring Motionless in White and co-written by "
@@ -512,9 +544,6 @@ DATA = dict(
                      "women's Grand Slam set and the youngest Grand Slam champion of either gender at 26. "
                      "Both of those claims are single-sourced to Wikipedia and were not corroborated "
                      "elsewhere, so they are reported as attributed rather than as settled fact."),
-            dict(name="First Australian woman to hold a WWE championship",
-                 sub="Note the qualifier. Buddy Murphy's 2018 Cruiserweight Championship predates it, so "
-                     "the version of this claim without the word 'woman' is wrong."),
             dict(name="Five stars from Dave Meltzer, once",
                  sub="Ripley vs. Iyo Sky vs. Bianca Belair, WrestleMania 41 Night 2, April 20, 2025, "
                      "reported by Wrestlezone. Sports Illustrated also named it its 2025 Match of the "
@@ -533,8 +562,9 @@ DATA = dict(
                  sub="WWE announced 51,338 at the Alamodome. Wrestlenomics counted 42,928 tickets "
                      "scanned. Both figures are published; neither has been reconciled."),
             dict(name="WrestleMania 39 drew 134,856 across two nights",
-                 sub="WWE's figures: 67,303 on Night 1, when she beat Charlotte Flair for the title, and "
-                     "67,553 on Night 2. Her last match, Clash in Italy on May 31, 2026, drew an "
+                 sub="WWE's announced figures: 67,303 on Night 1, when she beat Charlotte Flair for the "
+                     "title, and 67,553 on Night 2; TJR Wrestling reported a lower actual attendance. "
+                     "Her last televised match, Clash in Italy on May 31, 2026, drew an "
                      "announced 12,000 at the Inalpi Arena in Turin."),
         ],
         footnote=("No career win-loss total appears anywhere on this page. Cagematch was excluded from "
@@ -585,44 +615,48 @@ DATA = dict(
                  "held the title longer than Rhea Ripley, not that she holds it alone."),
         dict(
             q="Is Rhea Ripley still the WWE Women&rsquo;s Champion?",
-            a="Yes. She has held the title since April 19, 2026 and WWE did <b>not</b> vacate it when she "
-              "was injured &mdash; despite several outlets reporting that she &ldquo;vacated&rdquo; a "
-              "championship. Instead WWE created a separate <b>Interim WWE Women&rsquo;s "
-              "Championship</b>, won by Chelsea Green in a five-woman ladder match at SummerSlam Night 2 "
-              "on August 2, 2026 over Charlotte Flair, Jade Cargill, Tiffany Stratton and Lash Legend, "
-              "with a unification match promised for Ripley&rsquo;s return. Two further details often get "
-              "garbled: the belt is the WWE Women&rsquo;s Championship, not the SmackDown Women&rsquo;s "
-              "Championship, and the interim belt is not a Women&rsquo;s World Championship.",
+            a="No. She won the title on April 19, 2026, then a knee injury took her out. WWE created an "
+              "<b>Interim WWE Women&rsquo;s Championship</b>, won by Chelsea Green in a five-woman ladder "
+              "match at SummerSlam Night 2 on August 2, 2026 over Charlotte Flair, Jade Cargill, Tiffany "
+              "Stratton and Lash Legend, and WWE&rsquo;s title history ends Ripley&rsquo;s reign that "
+              "night, after 105 days. No source says the title was formally vacated. WWE recognised Green "
+              "as the lineal champion on September 11, 2026, and Tiffany Stratton has held the title since "
+              "cashing in Money in the Bank on Green at Crown Jewel on November 7, 2026.",
             q_ld="Is Rhea Ripley still the WWE Women's Champion?",
-            a_ld="Yes. Rhea Ripley has held the WWE Women's Championship since April 19, 2026, and WWE "
-                 "did not vacate the title when she was injured. WWE instead created a separate Interim "
-                 "WWE Women's Championship, won by Chelsea Green in a five-woman ladder match at "
-                 "SummerSlam Night 2 on August 2, 2026, with a unification match promised for Rhea "
-                 "Ripley's return. Reports describing a vacated SmackDown Women's Championship or an "
-                 "interim Women's World Championship are inaccurate on both counts."),
+            a_ld="No. Rhea Ripley won the WWE Women's Championship on April 19, 2026, but after her "
+                 "knee injury WWE created an Interim WWE Women's Championship, won by Chelsea Green at "
+                 "SummerSlam Night 2 on August 2, 2026, and WWE's title history ends Rhea Ripley's reign "
+                 "on that date after 105 days. WWE recognised Chelsea Green as lineal champion on "
+                 "September 11, 2026, and Tiffany Stratton won the title from Green with a Money in the "
+                 "Bank cash-in at Crown Jewel on November 7, 2026."),
         dict(
             q="What is Rhea Ripley&rsquo;s injury, and when is she coming back?",
-            a="No return date has been announced as of August 23, 2026, and the injury itself is reported "
-              "two ways that do not reconcile. On <b>July 11, 2026</b>, F4W/Wrestling Observer quoted "
+            a="A torn meniscus in her right knee, and no return date has been announced as of November 9, "
+              "2026. She confirmed in August 2026 that she had surgery (POST Wrestling), and the "
+              "Wrestling Observer reported that WWE hoped to have her back around the 2027 Royal Rumble. "
+              "On November 5 she appeared on stage at a Motionless in White concert in Orlando, which "
+              "Khel Now said offers no confirmation of medical clearance. How it happened was first "
+              "reported two ways. On <b>July 11, 2026</b>, F4W/Wrestling Observer quoted "
               "Ripley herself describing &ldquo;a slight tear in her meniscus,&rdquo; suffered on "
               "<b>June 3, 2026 at a house show in Lisbon</b>, with no surgery mentioned and a timeline "
               "she called &ldquo;a little bit up in the air.&rdquo; On <b>August 11, 2026</b>, Athlon "
               "Sports reported a <b>severe meniscus tear</b> in the right knee suffered on <b>May 31 at "
               "Clash in Italy</b> against Jade Cargill, followed by failed rehab and <b>surgery</b>, and "
               "cited the Wrestling Observer saying WWE hoped to have her cleared for the Royal Rumble. "
-              "Different date, different severity, different treatment. Both are published; neither is "
-              "presented here as settled, and the Royal Rumble target is a reported hope rather than a "
-              "booking.",
+              "The surgery is now confirmed by Ripley herself; the date and place of the injury are still "
+              "reported both ways, and the Royal Rumble target is a reported hope rather than a booking.",
             q_ld="What is Rhea Ripley's injury and when is she coming back?",
-            a_ld="No return date has been announced for Rhea Ripley as of August 23, 2026, and the injury "
-                 "is reported in two irreconcilable ways. On July 11, 2026, F4W/Wrestling Observer quoted "
+            a_ld="Rhea Ripley has a torn meniscus in her right knee and had surgery in August 2026, "
+                 "which she confirmed herself. No return date has been announced as of November 9, 2026; "
+                 "the Wrestling Observer reported WWE hoped to have her back around the 2027 Royal "
+                 "Rumble. The injury was first reported in two ways. On July 11, 2026, F4W/Wrestling Observer quoted "
                  "Rhea Ripley describing a slight tear in her meniscus suffered on June 3, 2026 at a WWE "
                  "house show in Lisbon, Portugal, with no surgery mentioned and a return timeline she "
                  "said was up in the air. On August 11, 2026, Athlon Sports reported a severe meniscus "
                  "tear in the right knee suffered on May 31, 2026 at Clash in Italy against Jade Cargill, "
                  "followed by rehab and then surgery, and cited the Wrestling Observer Newsletter saying "
-                 "WWE hoped she would be cleared in time for the Royal Rumble. Both accounts are "
-                 "published and they conflict on date, severity and treatment."),
+                 "WWE hoped she would be cleared in time for the Royal Rumble. The surgery is now "
+                 "confirmed; the two accounts still differ on when and where the injury happened."),
         dict(
             q="How many world championships has Rhea Ripley won?",
             a="Four world title reigns across two lineages: two <b>Women&rsquo;s World Championship</b> "
@@ -642,15 +676,16 @@ DATA = dict(
                  "first. Across all WWE titles she has eight reigns with five different championships."),
         dict(
             q="Why did Rhea Ripley leave The Judgment Day?",
-            a="She did not leave &mdash; she was thrown out. On the Raw following SummerSlam 2024, dated "
-              "August 3, 2024, Ripley and Damian Priest were removed from the group by the remaining "
-              "members, the endpoint of the Dominik Mysterio and Liv Morgan storyline that had already "
+            a="She did not leave &mdash; she was thrown out. Dominik Mysterio turned on her at SummerSlam "
+              "on August 3, 2024, and Finn B&aacute;lor introduced a new Judgment Day without Ripley and "
+              "Damian Priest on the August 5 Raw, the endpoint of the Dominik Mysterio and Liv Morgan storyline that had already "
               "cost Ripley the Women&rsquo;s World Championship in April. The two of them formed the "
               "Terror Twins afterwards, and the expulsion is what turned her babyface.",
             q_ld="Why did Rhea Ripley leave The Judgment Day?",
-            a_ld="Rhea Ripley did not leave The Judgment Day; she was removed from it. On the Raw "
-                 "following SummerSlam 2024, dated August 3, 2024, Rhea Ripley and Damian Priest were "
-                 "thrown out of the group by the remaining members, the conclusion of the Dominik "
+            a_ld="Rhea Ripley did not leave The Judgment Day; she was removed from it. After Dominik "
+                 "Mysterio turned on her at SummerSlam on August 3, 2024, Finn Balor introduced a new "
+                 "Judgment Day lineup without Rhea Ripley and Damian Priest on Raw on August 5, 2024, the "
+                 "conclusion of the Dominik "
                  "Mysterio and Liv Morgan storyline that had already led to Rhea Ripley relinquishing "
                  "the Women's World Championship in April 2024. She and Damian Priest then formed the "
                  "Terror Twins."),
@@ -731,14 +766,16 @@ DATA = dict(
         knowsAbout=["Professional wrestling", "The Judgment Day", "WWE", "NXT UK",
                     "Championship wrestling", "Australian professional wrestling"],
         description="Rhea Ripley, born Demi Bennett in Adelaide, South Australia, is an Australian "
-                    "professional wrestler signed to WWE and the reigning WWE Women's Champion. A "
+                    "professional wrestler signed to WWE. A "
                     "four-time world champion across two title lineages, she held the Women's World "
                     "Championship for 380 days between April 1, 2023 and April 15, 2024 — a figure tied "
                     "with Bayley's second reign for the longest in that title's history, and recognised "
                     "by WWE as 379 days for both. She was the inaugural NXT UK Women's Champion, the 5th "
                     "WWE Women's Grand Slam Champion at the age of 26, the 2023 women's Royal Rumble "
                     "winner from the number-one entry position, and a member of The Judgment Day from "
-                    "May 2022 until August 2024.",
+                    "May 2022 until August 2024. She won the WWE Women's Championship at WrestleMania 42 "
+                    "on April 19, 2026; after a knee injury and surgery, WWE's title history ends that "
+                    "reign on August 2, 2026.",
         sameAs=["https://x.com/rhearipley_wwe",
                 "https://www.instagram.com/rhearipley_wwe/",
                 "https://en.wikipedia.org/wiki/Rhea_Ripley",

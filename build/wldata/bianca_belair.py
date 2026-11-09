@@ -23,12 +23,12 @@ dates the research dossier gives.
 """
 
 # ----------------------------------------------------------------- record rows
-# 7 dated bouts. Five are corroborated by the research dossier; the WrestleMania 36
-# row is carried over from the previous page and is flagged in the lead.
+# 13 dated bouts, all from data/bianca-belair.md (updated 2026-11-09). The old
+# "WrestleMania 36 vs. Charlotte Flair" row was wrong; that loss was on NXT, Feb 26, 2020.
 ROWS = [
-    dict(result="L", date="2020-04-05", promo="WWE",
-         event="WrestleMania 36", opponent="Charlotte Flair",
-         stip="Singles — carried over from the previous page's ledger", title=""),
+    dict(result="L", date="2020-02-26", promo="WWE",
+         event="NXT", opponent="Charlotte Flair",
+         stip="Singles", title=""),
     dict(result="W", date="2021-01-31", promo="WWE", type="tag", landmark=True,
          event="Royal Rumble", opponent="The 2021 women's Royal Rumble field",
          stip="Royal Rumble match — entered No. 3, lasted more than 56 minutes, last eliminated Rhea Ripley",
@@ -41,6 +41,9 @@ ROWS = [
          event="SummerSlam", opponent="Becky Lynch", opponent_html=True,
          stip="Singles — 26 seconds; ends a 133-day reign",
          title="SmackDown Women's Championship"),
+    dict(result="W", date="2022-02-19", promo="WWE", type="tag",
+         event="Elimination Chamber — Jeddah", opponent="The 2022 women's Elimination Chamber field",
+         stip="Elimination Chamber — earns the WrestleMania 38 title match", title=""),
     dict(result="W", date="2022-04-02", promo="WWE", landmark=True,
          event="WrestleMania 38", opponent="Becky Lynch", opponent_html=True,
          stip="Singles — the 419/420-day reign begins", title="Raw Women's Championship"),
@@ -52,6 +55,22 @@ ROWS = [
          event="SummerSlam", opponent="IYO SKY",
          stip="Cash-in — she had won the title earlier the same night",
          title="WWE Women's Championship"),
+    dict(result="W", date="2024-05-04", promo="WWE", type="tag",
+         event="Backlash France", opponent="Asuka & Kairi Sane",
+         stip="With Jade Cargill — first tag reign begins", title="WWE Women's Tag Team Championship"),
+    dict(result="L", date="2024-06-15", promo="WWE", type="tag",
+         event="Clash at the Castle", opponent="Alba Fyre & Isla Dawn",
+         stip="With Jade Cargill — 42-day reign ends", title="WWE Women's Tag Team Championship"),
+    dict(result="W", date="2024-08-31", promo="WWE", type="tag",
+         event="Bash in Berlin", opponent="Alba Fyre & Isla Dawn",
+         stip="With Jade Cargill — titles regained", title="WWE Women's Tag Team Championship"),
+    dict(result="L", date="2025-02-24", promo="WWE", type="tag",
+         event="Raw", opponent="Liv Morgan & Raquel Rodriguez",
+         stip="With Naomi — 177-day reign ends", title="WWE Women's Tag Team Championship"),
+    dict(result="L", date="2025-04-19", promo="WWE", type="tag", landmark=True,
+         event="WrestleMania 41 Night 1", opponent="Iyo Sky & Rhea Ripley",
+         stip="Triple threat — Sky pins her to retain; her first WrestleMania loss, and a broken finger",
+         title="Women's World Championship"),
 ]
 
 for _r in ROWS:
@@ -102,10 +121,9 @@ DATA = dict(
     hero_tag="Knoxville, Tennessee &middot; <em>WWE Performance Center &middot; NXT &middot; "
              "WWE &middot; 2016&ndash;present</em>",
     now_label="NOW",
-    now_bold="Inactive, not competing, no championship",
-    now_tail=" &middot; fourteen months out with a finger injury from WrestleMania 41, then a "
-             "WrestleMania 42 return to announce her pregnancy rather than to wrestle &mdash; no "
-             "announced return date",
+    now_bold="Inactive since WrestleMania 41, no championship",
+    now_tail=" &middot; last match April 19, 2025; announced her pregnancy at WrestleMania 42, and her "
+             "son was born in August 2026 &mdash; no announced return",
     hstats=[
         dict(value="419",  x=False, label="Day Record Reign"),
         dict(value="3",    x=True,  label="Women's Titles"),
@@ -176,7 +194,8 @@ DATA = dict(
         "her at 772 days as champion across five reigns and three titles. She has not competed since "
         "WrestleMania 41 in April 2025, where she broke a finger at the joint taking a triple German "
         "suplex; she returned at WrestleMania 42 on April 18, 2026 to announce, on air and in her own "
-        "words, that she is expecting, and is listed inactive with no announced return date.",
+        "words, that she was pregnant. She and Montez Ford announced the birth of their son in August "
+        "2026. She is listed inactive with no announced return date.",
     ],
 
     # ---------------------------------------------------------------- 02 record
@@ -193,12 +212,12 @@ DATA = dict(
             ("1&times;",      "Royal Rumble"),
             ("9th",           "Women's Triple Crown"),
         ],
-        lead=("Seven dated bouts &mdash; the title changes, the Rumble and the WrestleMania main event. "
+        lead=("Thirteen dated bouts &mdash; the title changes, the Rumble, a Chamber win and the "
+              "WrestleMania matches. "
               "This is a highlight subset, not a complete career count. No career win&ndash;loss record is "
               "published here: the previous version of this page headlined 74&ndash;28 over a graphic that "
               "actually plotted 69 bouts and 10 losses, and no source in the research file corroborates "
-              "either figure. Five rows are corroborated by the research dossier; the WrestleMania 36 row "
-              "is carried over from that older ledger and is not. Filter by match type, tap any column "
+              "either figure. Every row is from the research dossier. Filter by match type, tap any column "
               "header to sort, and turn spoilers on to reveal results."),
         rows=ROWS,
     ),
@@ -211,7 +230,7 @@ DATA = dict(
     signature=[
         dict(rating="5.0", event="WrestleMania 37 Night 1", opponent="Sasha Banks",
              stip="SmackDown Women's Championship — 17:15, and the first WrestleMania main event between two Black wrestlers"),
-        dict(rating="5.0", event="WrestleMania 41", opponent="Jade Cargill",
+        dict(rating="5.0", event="WrestleMania 41", opponent="Iyo Sky & Rhea Ripley",
              stip="Women's World Championship triple threat — rating per Wikipedia, issuing outlet unverified"),
         dict(rating="4.5", event="WrestleMania 38", opponent="Becky Lynch",
              stip="Raw Women's Championship — the record reign begins", url="/wrestlers/becky-lynch/"),
@@ -245,9 +264,11 @@ DATA = dict(
                      "&ldquo;Women&rsquo;s World Championship,&rdquo; which is a database artifact &mdash; "
                      "Wikipedia and WWE.com both identify it correctly"),
             dict(ic="T", name="WWE Women's Tag Team Championship", count="2",
-                 sub="2024 &middot; May 4 to June 15, 42 days, with Jade Cargill &middot; 2024&ndash;25 "
-                     "&middot; August 31 to February 24, 177 days, begun with Cargill and finished with "
-                     "Naomi after Cargill was written off television &middot; <b>source conflict:</b> "
+                 sub="2024 &middot; won from Asuka and Kairi Sane at Backlash France on May 4, lost to Alba "
+                     "Fyre and Isla Dawn at Clash at the Castle on June 15, 42 days, with Jade Cargill "
+                     "&middot; 2024&ndash;25 &middot; regained from Fyre and Dawn at Bash in Berlin on "
+                     "August 31, lost to Liv Morgan and Raquel Rodriguez on the February 24 Raw, 177 days, "
+                     "begun with Cargill and finished with Naomi after Cargill was written off television &middot; <b>source conflict:</b> "
                      "WWE.com&rsquo;s profile credits one tag reign, Wikipedia and WrestleIndex both give "
                      "two with dates &mdash; two is the better-supported figure, but the disagreement with "
                      "WWE&rsquo;s own site is real &middot; the deciding events for both changes are not "
@@ -270,8 +291,8 @@ DATA = dict(
                       "Tag Team Championship reigns across 2024 and 2025, and a No. 1 placing for the pair "
                       "in PWI's Tag Team 100 for 2024. Naomi replaced Cargill as co-champion during the "
                       "second reign after Cargill was written off television; the date of that switch is "
-                      "not verified. The partnership later converted into a singles feud that peaked around "
-                      "WrestleMania 41."),
+                      "not verified. After the tag run, Belair refereed Cargill vs. Naomi at Evolution on "
+                      "July 13, 2025."),
             dict(era="WWE &middot; association, not membership",
                  name="The Street Profits",
                  members="Montez Ford, Angelo Dawkins — Belair adjacent by marriage",
@@ -360,13 +381,16 @@ DATA = dict(
             dict(year="2025", title="Injured at WrestleMania 41",
                  desc="Breaks a finger at the joint taking a triple German suplex in a Women's World "
                       "Championship triple threat. The injury proves far worse than the four to six weeks "
-                      "first expected and keeps her out roughly a year. Her last on-screen appearance "
-                      "before WrestleMania 42 was as guest referee at WWE Evolution in July 2025. (SI)"),
+                      "first expected. She loses the tag titles with Naomi on February 24 and wins the "
+                      "Elimination Chamber before WrestleMania. She returns on screen at Saturday "
+                      "Night's Main Event on July 12, where she is named guest referee for Jade Cargill "
+                      "vs. Naomi at Evolution on July 13. (SI, Wrestling Inc, WWE.com)"),
             dict(year="2026", title="Returns at WrestleMania 42 and announces her pregnancy",
                  desc="On April 18 she appears on Night 1 — not to wrestle — and announces on air that she "
                       "is expecting, with host John Cena adjusting the announced attendance from 50,816 to "
-                      "50,817. She has not competed since and has no announced return date. (WWE.com, "
-                      "Forbes, Fox News, Yahoo Sports)"),
+                      "50,817. She and Montez Ford announce the birth of their son in August. She has not "
+                      "competed since April 2025 and has no announced return date. (WWE.com, Forbes, Fox "
+                      "News, Yahoo Sports)"),
         ],
     ),
 
@@ -396,14 +420,14 @@ DATA = dict(
             dict(name="IYO SKY",
                  desc="Peaked at SummerSlam on August 5, 2023, when Belair won the WWE Women's Championship "
                       "and lost it the same night to Sky. It produced the shortest reign of her career, "
-                      "under a single day, immediately after her longest. The cash-in detail is general "
-                      "knowledge of the event rather than separately verified; what WrestleIndex confirms "
-                      "is the same-night win and loss."),
+                      "under a single day, immediately after her longest. Fightful reports that Sky cashed in "
+                      "Money in the Bank to take it. Sky also pinned her to retain the Women's World "
+                      "Championship in the WrestleMania 41 triple threat with Rhea Ripley, the match "
+                      "where Belair broke her finger."),
             dict(name="Jade Cargill",
-                 desc="Peaked around WrestleMania 41 in April 2025. It converted her most successful tag "
-                      "partnership into a singles feud, and it produced the match in which Belair broke her "
-                      "finger — the injury that cost her roughly a year and, as of August 2026, still "
-                      "defines her status."),
+                 desc="Her most successful tag partner: two Women's Tag Team Championship reigns in 2024 "
+                      "and 2025 and the 2024 PWI No. 1 team. After the run, Belair was the special guest "
+                      "referee for Cargill vs. Naomi at Evolution on July 13, 2025."),
             dict(name="Bayley",
                  desc="WWE.com's own profile names Bayley among her defining rivalries, alongside IYO SKY, "
                       "Asuka and Becky Lynch. Listed here because WWE lists it, and flagged because no peak "
@@ -421,7 +445,8 @@ DATA = dict(
                       "following Belair and Montez Ford in the build to WrestleMania 39. Filming began at "
                       "the 2023 Royal Rumble and ran roughly six months. (Wikipedia)"),
             dict(when="2021&ndash;22", title="ESPY Award and Sports Illustrated", kind="Awards",
-                 desc="Won an ESPY in 2021 — the specific category is not verified. Sports Illustrated "
+                 desc="Won the 2021 ESPY for Best WWE Moment, for the WrestleMania 37 main event with Sasha "
+                      "Banks. Sports Illustrated "
                       "ranked her No. 3 among top wrestlers in both 2021 and 2022. (Wikipedia)"),
             dict(when="Ongoing", title="MileSplit, Andscape, Essence, Fox News", kind="Press",
                  desc="MileSplit's retrospective on her hurdling career is the single best source for her "
@@ -487,7 +512,8 @@ DATA = dict(
                  sub="Per Wikipedia. WrestleIndex totals her at 772 days as champion across five reigns and "
                      "three championships."),
             dict(name="First woman to win an Elimination Chamber match twice",
-                 sub="Per Wikipedia. The years are not stated in the research file and are not guessed here."),
+                 sub="2022, in Jeddah on February 19, earning the WrestleMania 38 title match, and 2025 "
+                     "(Wrestling Inc, SI, POST Wrestling)."),
             dict(name="Second all-time in Tennessee prep history in both hurdle events",
                  sub="13.57 in the 100m hurdles and 41.97 in the 300m, set at Austin East High School in "
                      "Knoxville, alongside four state titles. At Tennessee she ran a wind-legal 13.38 and "
@@ -533,15 +559,16 @@ DATA = dict(
               "she broke a finger at the joint taking a triple German suplex &mdash; an injury that healed "
               "far more slowly than the four-to-six weeks originally expected and kept her out roughly a "
               "year. She returned on screen at WrestleMania 42 on April 18, 2026 to announce, herself and "
-              "on air, that she is expecting. She is listed as inactive with no announced return date and "
-              "no next match.",
+              "on air, that she was pregnant, and she and Montez Ford announced the birth of their son "
+              "in August 2026. She is listed as inactive with no announced return date and no next "
+              "match.",
             q_ld="Is Bianca Belair still with WWE, and why hasn't she wrestled?",
             a_ld="Yes. Bianca Belair is still with WWE. She has not competed since WrestleMania 41 in April "
                  "2025, where she broke a finger at the joint taking a triple German suplex, an injury that "
                  "healed far more slowly than the four to six weeks originally expected and kept her out "
                  "roughly a year. Bianca Belair returned on screen at WrestleMania 42 on April 18, 2026 to "
-                 "announce on air that she is expecting, and she is listed as inactive with no announced "
-                 "return date."),
+                 "announce on air that she was pregnant, and she and Montez Ford announced the birth of "
+                 "their son in August 2026. She is listed as inactive with no announced return date."),
         dict(
             q="Is Bianca Belair the longest-reigning women&rsquo;s champion of the modern era?",
             a="No, and the claim fails twice. Asuka held the NXT Women&rsquo;s Championship from April 1, "
@@ -654,11 +681,11 @@ DATA = dict(
                "WWE Women's Tag Team Championship (2 reigns, with Jade Cargill and Naomi)",
                "Royal Rumble winner (2021, from the No. 3 entry position)",
                "9th WWE Women's Triple Crown Champion",
-               "First woman to win an Elimination Chamber match twice",
+               "First woman to win an Elimination Chamber match twice (2022, 2025)",
                "Pro Wrestling Illustrated Women's 150 number one (2021)",
                "Pro Wrestling Illustrated Tag Team 100 number one with Jade Cargill (2024)",
                "Pro Wrestling Illustrated Female Wrestler of the Year (2022)",
-               "ESPY Award (2021)",
+               "ESPY Award, Best WWE Moment (2021)",
                "Four-time Tennessee high school state champion in the hurdles"],
         knowsAbout=["Professional wrestling", "WWE", "Championship wrestling",
                     "Track and field", "Hurdling", "Strength and power wrestling"],
@@ -670,7 +697,8 @@ DATA = dict(
                     "WrestleMania main event contested between two Black wrestlers, and is the ninth "
                     "Women's Triple Crown Champion. A four-time Tennessee state champion hurdler who ran "
                     "at South Carolina, Texas A&M and Tennessee, she signed with the WWE Performance "
-                    "Center in 2016 having never wrestled. She has been inactive since April 2025.",
+                    "Center in 2016 having never wrestled. She has been inactive since WrestleMania 41 "
+                    "in April 2025, and her son was born in August 2026.",
         sameAs=["https://x.com/BiancaBelairWWE",
                 "https://www.instagram.com/biancabelairwwe/",
                 "https://en.wikipedia.org/wiki/Bianca_Belair",

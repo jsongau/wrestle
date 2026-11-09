@@ -108,6 +108,9 @@ ROWS = [
          event="Crown Jewel — Perth", opponent="Cody Rhodes", opponent_html=True,
          stip="Singles — first singles win over Rhodes; the shoulder goes",
          title="WWE Crown Jewel Championship"),
+    dict(result="L", date="2026-04-18", promo="WWE",
+         event="WrestleMania 42 Night 1", opponent="Gunther",
+         stip="Singles — Bron Breakker returns and costs him the match", title=""),
     dict(result="L", date="2026-05-09", promo="WWE",
          event="Backlash", opponent="Bron Breakker",
          stip="Singles — Heyman interference", title=""),
@@ -169,8 +172,8 @@ DATA = dict(
     hero_kick="The Architect &middot; The Kingslayer &middot; The Monday Night Messiah",
     hero_tag="Davenport, Iowa &middot; <em>ROH &middot; WWE &middot; 2004&ndash;present</em>",
     now_label="NOW",
-    now_bold="WWE Crown Jewel Champion",
-    now_tail=" &middot; no weekly-brand title, and no announced next match as of August 23, 2026",
+    now_bold="Untitled — off TV since SummerSlam",
+    now_tail=" &middot; last match a loss to Roman Reigns on August 2, 2026; reports cite a minor injury",
     hstats=[
         dict(value="6",   x=True,  label="World Titles"),
         dict(value="316", x=False, label="Day World Heavyweight Reign"),
@@ -191,7 +194,7 @@ DATA = dict(
         "Championships &mdash; sit alongside the two things nobody else has: the only Money in the Bank "
         "cash-in ever executed inside a WrestleMania main event, on March 29, 2015, and a 316-day inaugural "
         "reign with the 2023 World Heavyweight Championship that is still the record for that belt as of "
-        "August 2026. "
+        "November 2026. "
         '<span class="pull" aria-hidden="true"><span class="pull-fig">6</span>'
         '<span class="pull-cap">world title reigns &mdash; two WWE, two Universal, two World Heavyweight</span></span>'
         "He is also the inaugural NXT Champion, WWE&rsquo;s 29th Triple Crown and 19th Grand "
@@ -234,12 +237,13 @@ DATA = dict(
         '<span class="pull-cap">days as the inaugural World Heavyweight Champion &mdash; still the record for that belt</span></span>'
         "Then, after WrestleMania 41 in April 2025, he "
         "turned heel with Paul Heyman and built <b>The Vision</b> with Bron Breakker and Bronson Reed &mdash; "
-        "the stable that turned on him during his shoulder layoff and holds the World Tag Team Championship "
-        "without him. He returned on March 1, 2026 at Elimination Chamber, hunted his own group through "
-        "Backlash and Night of Champions, and lost cleanly to Roman Reigns in the SummerSlam Night 2 main "
+        "the stable that turned on him during his shoulder layoff and won the World Tag Team Championship "
+        "without him. He returned on March 1, 2026 at Elimination Chamber, lost to Gunther at WrestleMania "
+        "42 when Bron Breakker came back and cost him the match, hunted his own group through Backlash and "
+        "Night of Champions, and lost cleanly to Roman Reigns in the SummerSlam Night 2 main "
         "event on August 2, 2026 &mdash; a match both men and the press treated as the ending of the story "
-        "the 2014 chair shot started. He is 40, holds the annually-defended WWE Crown Jewel Championship, "
-        "and has no announced next match.",
+        "the 2014 chair shot started. He is 40, holds no championship as of November 9, 2026, and has "
+        "not wrestled on television since that match; fall 2026 reports cite a minor injury.",
     ],
 
     # ---------------------------------------------------------------- 02 record
@@ -312,14 +316,14 @@ DATA = dict(
                      "Fiend&rdquo; Bray Wyatt at Crown Jewel"),
             dict(ic="H", name="World Heavyweight Championship", count="2",
                  sub="2023&ndash;24 &mdash; inaugural champion, def. AJ Styles in Jeddah, <b>316 days</b>, "
-                     "still the longest reign in the belt&rsquo;s history in August 2026; ended by Damian "
+                     "still the longest reign in the belt&rsquo;s history as of November 2026; ended by Damian "
                      "Priest&rsquo;s cash-in at WrestleMania XL Night 2 on April 7, 2024. The previous "
                      "version of this page instead logged the reign ending to Cody Rhodes on Night 1, which "
                      "cannot be reconciled with a 316-day reign, so the Night 1 bout carries no title here. "
                      "&middot; 2025 &mdash; 79 days, taken from CM Punk by cash-in at SummerSlam and "
                      "vacated on the October 20 Raw after the shoulder injury"),
             dict(ic="I", name="WWE Intercontinental Championship", count="2",
-                 sub="2018, 71 days from WrestleMania 34 &middot; 2018, 119 days from SummerSlam over Dolph "
+                 sub="2018, 71 days from WrestleMania 34, the night he completed the Grand Slam &middot; 2018, 119 days from SummerSlam over Dolph "
                      "Ziggler, lost to Dean Ambrose at TLC. <b>Count disputed:</b> ESPN and TheSportster "
                      "both say two-time; the Wikipedia article&rsquo;s summary line reads &ldquo;once.&rdquo; "
                      "Two independent sources against one, and the two-reign version is the one with dates "
@@ -340,9 +344,9 @@ DATA = dict(
                      "TheSportster lists August 29, 2012, the broadcast. Only August 29 is arithmetically "
                      "consistent with the 133 days both give."),
             dict(ic="C", name="WWE Crown Jewel Championship", count="1",
-                 sub="Current &middot; won October 11, 2025 in Perth from Cody Rhodes, his first career "
-                     "singles win over him &middot; an annual title defended once a year, so it is not a "
-                     "weekly-television championship"),
+                 sub="2025 &middot; won October 11, 2025 in Perth from Cody Rhodes, his first career "
+                     "singles win over him &middot; an annual one-night title, not a running reign. The "
+                     "2026 match, Roman Reigns vs. Sami Zayn on November 7, 2026, went on without him"),
             dict(ic="R", name="ROH World Championship", count="1",
                  sub="2010, as Tyler Black &middot; 210 days (Wikipedia) &middot; the reign that made him "
                      "the most obvious independent signing of his year"),
@@ -399,9 +403,9 @@ DATA = dict(
                       "Heyman. It won Money in the Bank and the World Heavyweight Championship inside three "
                       "months, took a WarGames match at Survivor Series on November 29, 2025, and added "
                       "Logan Paul and Austin Theory late that year. Then it turned on the man who built it "
-                      "during his shoulder layoff. As of August 2026 The Vision is still active and still "
-                      "holding the World Tag Team Championship — regained July 6, 2026 — with Rollins as "
-                      "its enemy; Heyman has since left the group on Raw and named a replacement."),
+                      "during his shoulder layoff. It regained the World Tag Team Championship on July 6, 2026 "
+                      "with Rollins as its enemy, then lost it to Penta and Je'Von Evans at Crown Jewel on "
+                      "November 7, 2026. Heyman left the group on Raw and named a replacement."),
         ],
     ),
 
@@ -470,7 +474,8 @@ DATA = dict(
                       "first singles win over Rhodes — and hurts his shoulder doing it; the World "
                       "Heavyweight Championship is vacated on the October 20 Raw."),
             dict(year="2026", title="Return, revenge, and the Reigns coda",
-                 desc="Returns March 1 at Elimination Chamber; loses to Bron Breakker at Backlash on May 9, "
+                 desc="Returns March 1 at Elimination Chamber; loses to Gunther at WrestleMania 42 on April 18 "
+                      "after Bron Breakker returns; loses to Breakker at Backlash on May 9, "
                       "beats him in a steel cage at Night of Champions on June 27, and loses to Roman "
                       "Reigns in the SummerSlam Night 2 main event on August 2."),
         ],
@@ -560,8 +565,7 @@ DATA = dict(
         rows=[
             dict(name="The longest World Heavyweight Championship reign: 316 days",
                  sub="May 27, 2023 to April 7, 2024, as the belt's inaugural champion. Still the record as "
-                     "of August 23, 2026 — Roman Reigns' current reign, from April 19, 2026, stands at 126 "
-                     "days. Agreed by Wikipedia, wrestlingprofiles and TheSportster."),
+                     "of November 2026. Agreed by Wikipedia, wrestlingprofiles and TheSportster."),
             dict(name="The only Money in the Bank cash-in in a WrestleMania main event",
                  sub="March 29, 2015 at Levi's Stadium, converting Brock Lesnar vs. Roman Reigns into a "
                      "triple threat and winning the WWE Championship out of it. First and, to date, only."),
@@ -583,14 +587,16 @@ DATA = dict(
             dict(name="2019 Royal Rumble winner",
                  sub="Won in January 2019 and headlined WrestleMania 35 out of it."),
             dict(name="29th Triple Crown and 19th Grand Slam Champion",
-                 sub="And the second wrestler to complete the Grand Slam twice under the revised 2015 "
+                 sub="Grand Slam completed with the Intercontinental Championship win at WrestleMania 34 on "
+                     "April 8, 2018 (Fightful). The second wrestler to complete the Grand Slam twice under "
+                     "the revised 2015 "
                      "format (Wikipedia)."),
             dict(name="Three WrestleMania main events",
                  sub="WrestleMania 31, WrestleMania 40 Night 1 and WrestleMania 41 Night 1 (Wikipedia)."),
             dict(name="PWI 500 number one three times; Wrestler of the Year twice",
                  sub="Number one in 2015, 2019 and 2023; PWI Wrestler of the Year in 2015 and 2023. He "
-                     "placed 8th on the 2025 list, behind Cody Rhodes at number one. The 2026 list had not "
-                     "been published as of August 23, 2026; PWI normally publishes in September."),
+                     "placed 8th on the 2025 list, behind Cody Rhodes at number one. The 2026 list came out "
+                     "in September 2026 with MJF at number one."),
             dict(name="Sports Illustrated Wrestler of the Year, 2022",
                  sub="No Wrestling Observer Newsletter headline award is claimed here: Rollins won none of "
                      "the 2025 categories — Wrestler of the Year went to Místico, Match of the Year to "
@@ -606,8 +612,8 @@ DATA = dict(
                   "sparkline, and no database total was independently readable for this file. Second, no "
                   "attendance or viewership record attached to Rollins specifically — none was citable, so "
                   "none is estimated. Where a number here is arithmetic rather than a citation, it is said "
-                  "so: the 316-day Crown Jewel Championship reign current as of August 23, 2026 is computed "
-                  "from the sourced October 11, 2025 win date, not quoted from a source."),
+                  "so, and the Crown Jewel Championship is treated as a one-night annual trophy, not a reign "
+                  "with a day count."),
     ),
 
     # ---------------------------------------------------------------- 11 reference
@@ -677,18 +683,18 @@ DATA = dict(
                  "Championship remains the longest in that title's history."),
         dict(
             q="Is Seth Rollins a champion right now?",
-            a="Yes, but not on weekly television. He holds the <b>WWE Crown Jewel Championship</b>, won from "
-              "Cody Rhodes on October 11, 2025 &mdash; an annual title defended once a year, so he is not a "
-              "champion in the Raw or SmackDown sense. He lost his World Heavyweight Championship challenge "
-              "to Roman Reigns at SummerSlam Night 2 on August 2, 2026 and has no announced next match as "
-              "of August 23, 2026. That Crown Jewel reign runs to 316 days on August 23, 2026 &mdash; a "
-              "figure computed from the sourced win date, not quoted from a source.",
+            a="No. He holds no championship as of November 9, 2026. He won the annual <b>Crown Jewel "
+              "Championship</b> from Cody Rhodes on October 11, 2025, but the 2026 edition was Roman Reigns "
+              "vs. Sami Zayn on November 7, 2026, and Reigns won it. Rollins lost his World Heavyweight "
+              "Championship challenge to Reigns at SummerSlam Night 2 on August 2, 2026 and has not "
+              "wrestled on television since; fall 2026 reports cite a minor injury.",
             q_ld="Is Seth Rollins a champion right now?",
-            a_ld="Yes, but not a weekly-television champion. Seth Rollins holds the WWE Crown Jewel "
-                 "Championship, which he won from Cody Rhodes on October 11, 2025 in Perth. That title is "
-                 "defended once a year, so Seth Rollins holds no Raw or SmackDown championship. He lost his "
-                 "World Heavyweight Championship challenge against Roman Reigns at SummerSlam Night 2 on "
-                 "August 2, 2026 and has no announced next match as of August 23, 2026."),
+            a_ld="No. Seth Rollins holds no championship as of November 9, 2026. He won the annual "
+                 "Crown Jewel Championship from Cody Rhodes on October 11, 2025 in Perth, but the 2026 "
+                 "Crown Jewel Championship match was Roman Reigns vs. Sami Zayn on November 7, 2026, won by "
+                 "Reigns. Seth Rollins lost his World Heavyweight Championship challenge against Roman "
+                 "Reigns at SummerSlam Night 2 on August 2, 2026 and has not wrestled on television since; "
+                 "fall 2026 reports cite a minor injury."),
         dict(
             q="How long was Seth Rollins&rsquo; first WWE Championship reign?",
             a="The sources do not agree, so here is the spread: <b>219 days</b> as recognised by WWE, "
@@ -712,17 +718,19 @@ DATA = dict(
               "Breakker and Bronson Reed, adding Logan Paul after Survivor Series: WarGames and Austin "
               "Theory in late 2025. It won Money in the Bank, the World Heavyweight Championship and a "
               "WarGames match inside seven months &mdash; then turned on him around his October 2025 "
-              "shoulder injury. It is still active in August 2026 and still holds the World Tag Team "
-              "Championship, regained on July 6, 2026, with Rollins working against it rather than leading "
-              "it. Heyman has since left the group on Raw and named a replacement.",
+              "shoulder injury. It regained the World Tag Team Championship on July 6, 2026, with Rollins "
+              "working against it rather than leading it, and lost that title to Penta and Je&rsquo;Von "
+              "Evans at Crown Jewel on November 7, 2026. Heyman has since left the group on Raw and named a "
+              "replacement.",
             q_ld="What happened to The Vision?",
             a_ld="Seth Rollins founded The Vision with Paul Heyman after WrestleMania 41 in April 2025, "
                  "alongside Bron Breakker and Bronson Reed, later adding Logan Paul and Austin Theory. The "
                  "group won Money in the Bank in June 2025, the World Heavyweight Championship in August "
                  "2025 and a WarGames match at Survivor Series in November 2025, then turned on Seth "
-                 "Rollins around his October 2025 shoulder injury. The Vision remains active in August 2026 "
-                 "and holds the World Tag Team Championship, regained on July 6, 2026, with Seth Rollins "
-                 "now working against the stable he built. Paul Heyman has since left the group."),
+                 "Rollins around his October 2025 shoulder injury. The Vision regained the World Tag Team "
+                 "Championship on July 6, 2026, with Seth Rollins working against the stable he built, and "
+                 "lost it to Penta and Je'Von Evans at Crown Jewel on November 7, 2026. Paul Heyman has "
+                 "since left the group."),
     ],
 
     # ---------------------------------------------------------------- rail
@@ -764,7 +772,7 @@ DATA = dict(
                "WWE United States Championship (2 reigns)",
                "WWE Raw Tag Team Championship (6 reigns per Wikipedia; 5 per ESPN)",
                "NXT Championship (inaugural champion, 2012)",
-               "WWE Crown Jewel Championship (1 reign, current)",
+               "WWE Crown Jewel Championship (2025)",
                "ROH World Championship (1 reign, as Tyler Black)",
                "ROH World Tag Team Championship (2 reigns, with Jimmy Jacobs)",
                "Money in the Bank winner (2014, 2025)",
@@ -786,7 +794,8 @@ DATA = dict(
                     "Champion before signing with WWE. His widely reported July 2025 knee injury was a "
                     "worked storyline revealed at SummerSlam on August 2, 2025; his real injury was a "
                     "shoulder injury on October 11, 2025 that forced him to vacate the World Heavyweight "
-                    "Championship. He is the reigning WWE Crown Jewel Champion.",
+                    "Championship. He was the 2025 Crown Jewel Champion and lost to Roman Reigns in the "
+                    "SummerSlam Night 2 main event on August 2, 2026.",
         sameAs=["https://x.com/WWERollins",
                 "https://www.instagram.com/wwerollins/",
                 "https://en.wikipedia.org/wiki/Seth_Rollins",

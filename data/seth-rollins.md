@@ -38,7 +38,7 @@ The Architect · The Kingslayer · The Monday Night Messiah · The Visionary · 
 - WWE Championship, 2 reigns. [carry-over] [1]
   - March 29, 2015, WrestleMania 31, Money in the Bank cash-in during Brock Lesnar vs. Roman Reigns. Vacated November 2015 after he tore his ACL and MCL at a live event in Dublin. [carry-over] [1] [14]
   - June 19, 2016, Money in the Bank, def. Roman Reigns; lost minutes later to Dean Ambrose's cash-in. [carry-over] [1]
-  - ⚑ First reign length: 219 (WWE), 220 (press) or 221 days (Wikipedia, wrestlingprofiles), per module.
+  - ⚑ First reign length: 219 (WWE), 220 (press) or 221 days (Wikipedia, wrestlingprofiles), per module. [carry-over] [1]
 - Universal Championship, 2 reigns: April 7, 2019 def. Brock Lesnar, WrestleMania 35, lost July 14, 2019 to Lesnar's Extreme Rules cash-in; August 11, 2019 def. Lesnar, SummerSlam, lost October 31, 2019 to "The Fiend" Bray Wyatt, Crown Jewel. [carry-over] [1]
 - World Heavyweight Championship, 2 reigns. [carry-over] [1]
   - May 27, 2023, inaugural champion, def. AJ Styles, Night of Champions, Jeddah; lost April 7, 2024 to Damian Priest's cash-in, WrestleMania XL Night 2. 316 days. [carry-over] [1]
@@ -46,7 +46,7 @@ The Architect · The Kingslayer · The Monday Night Messiah · The Visionary · 
 - WWE Intercontinental Championship, 2 reigns: April 8, 2018, WrestleMania 34 triple threat over The Miz and Finn Balor, completing the Grand Slam; August 19, 2018, SummerSlam, def. Dolph Ziggler, lost to Dean Ambrose at TLC. [18] [carry-over] [1]
 - WWE United States Championship, 2 reigns: 2015 (won from John Cena at SummerSlam while WWE Champion) and 2022 (won from Bobby Lashley on Raw, lost to Austin Theory at Survivor Series WarGames). [carry-over] [1]
 - WWE / Raw Tag Team Championship, 6 reigns (Wikipedia) or "five-time Raw Tag Team Champion" (ESPN), per module. Partners: Roman Reigns, Dean Ambrose, Jason Jordan, Braun Strowman, Buddy Murphy. [carry-over] [1]
-  - ⚑ The two counts likely differ because the 2013 reign with Reigns was under the WWE Tag Team Championship name. Not confirmed.
+  - ⚑ The reason for the 6 vs 5 gap is not confirmed.
 - NXT Championship, inaugural, 2012. ⚑ Taped July 26, aired August 29, 2012 (module). [carry-over] [1]
 - WWE Crown Jewel Championship (2025): def. Cody Rhodes in Perth, October 11, 2025, his first singles win over Rhodes. [5] [19]
 - ROH World Championship (as Tyler Black, 2010) and ROH World Tag Team Championship x2 with Jimmy Jacobs. [carry-over] [1]

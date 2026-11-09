@@ -26,7 +26,7 @@ Compiled November 9, 2026. Every line ends with source ids from the numbered lis
 - Defenses since SummerSlam: def. Seth Rollins at SummerSlam Night 2, August 2, 2026 [5]; def. Penta on Raw in Mexico City, September 14, 2026 [6]; def. LA Knight at Money in the Bank, October 10, 2026 [7] [8].
 - Crown Jewel, November 7, 2026, Riyadh: beat Undisputed WWE Champion Sami Zayn in the champion vs. champion match for the Crown Jewel Championship. Both men kept their brand titles. [9] [10] [21]
 - Alignment: reported as a heel. Wrestling Inc and Sportsnaut reported in August 2026 that WWE lists him internally as a heel, after the August 3 Raw where Jacob Fatu put Royce Keys on a stretcher. [11] [12] [13]
-- 204 days into the reign on November 9, 2026 (computed from April 19). ⚑ Computed, not quoted.
+- 204 days into the reign on November 9, 2026 (computed from April 19). ⚑ Computed, not quoted. [3]
 
 ## Nicknames
 The Big Dog · The Tribal Chief · The Head of the Table · The Original Tribal Chief · Roman Leakee (FCW). [carry-over] [1] [2]

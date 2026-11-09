@@ -73,7 +73,7 @@ ROWS = [
          stip="Entered No. 30, last man eliminated", title=""),
     dict(result="L", date="2026-06-27", promo="WWE", type="tag",
          event="Night of Champions — Riyadh", opponent="Sami Zayn & Cody Rhodes",
-         stip="Triple threat — Zayn retains", title="Undisputed WWE Championship"),
+         stip="Triple threat — Zayn wins the title from champion Rhodes", title="Undisputed WWE Championship"),
     dict(result="W", date="2026-08-01", promo="WWE",
          event="SummerSlam Night 1 — Minneapolis", opponent="Nick Aldis",
          stip="Grudge match — rear-naked choke", title=""),
@@ -125,7 +125,7 @@ DATA = dict(
     hero_tag="Vienna, Austria &middot; <em>wXw &middot; PROGRESS &middot; NXT UK &middot; WWE &middot; 2005&ndash;present</em>",
     now_label="NOW",
     now_bold="SmackDown, no championship",
-    now_tail=" &middot; pointed at the Undisputed WWE Championship after choking out Nick Aldis at SummerSlam",
+    now_tail=" &middot; feuding with Finn B&aacute;lor after the Demon laid him out on the October 30, 2026 SmackDown",
     hstats=[
         dict(value="666", x=False, label="Day IC Reign"),
         dict(value="870", x=False, label="Day NXT UK Reign"),
@@ -160,8 +160,8 @@ DATA = dict(
         "held and 453 as WWE recognises it. The record for the <b>most total days</b> belonged to "
         "<b>Pedro Morales</b>, who put together 619 days across two reigns between December 1980 and "
         "January 1983. Two records, two men, and Gunther passed them at two different moments inside the "
-        "same run: Honky Tonk Man&rsquo;s mark in September 2023 at 455 days, on the Raw where he "
-        "defended against Chad Gable (CBS Sports), and Morales&rsquo;s 619 combined days later in the "
+        "same run: Honky Tonk Man&rsquo;s mark in September 2023 at 455 days (CBS Sports), and "
+        "Morales&rsquo;s 619 combined days later in the "
         "same reign (SEScoops). The reign itself ran June 10, 2022 to April 6, 2024 &mdash; <b>666 "
         "days</b> &mdash; and that is one of the few numbers on this page with no conflict at all behind "
         "it: WWE.com&rsquo;s own profile and Wikipedia state it identically. The other common framing, a "
@@ -192,11 +192,12 @@ DATA = dict(
         "Punk at SummerSlam on August 2, 2025 after 54 days, working the finish with a broken nose that "
         "cost him roughly two months. WWE then handed him three retirements in seven months &mdash; "
         "Goldberg, John Cena and AJ Styles &mdash; and the &ldquo;Career Killer&rdquo; framing its own "
-        "profile now leads with. He turned 39 in August 2026 and is currently without a title, working "
-        "<b>SmackDown</b>: WWE.com&rsquo;s profile summary still lists him on Raw, but the 2026 booking "
-        "&mdash; the Night of Champions triple threat, the feud with SmackDown general manager Nick "
-        "Aldis, the August 21 backstage segment with Kevin Owens and Finn B&aacute;lor &mdash; is "
-        "SmackDown throughout, so this page follows the booking and flags the lag.",
+        "profile now leads with. He turned 39 in August 2026 and is without a title as of November 9, "
+        "2026, working <b>SmackDown</b>: WWE.com&rsquo;s profile summary still lists him on Raw, but the "
+        "2026 booking &mdash; the Night of Champions triple threat, the feud with SmackDown general "
+        "manager Nick Aldis, the October 30 SmackDown where Finn B&aacute;lor&rsquo;s Demon laid him out "
+        "&mdash; is SmackDown throughout, so this page follows the booking and flags the lag. A planned "
+        "match with B&aacute;lor was left off the Crown Jewel card on November 7.",
     ],
 
     # ---------------------------------------------------------------- 02 record
@@ -214,7 +215,7 @@ DATA = dict(
             ("1",      "King of the Ring"),
         ],
         lead=("Seventeen documented bouts &mdash; the two record reigns at both ends, the world title "
-              "changes and the three retirement matches. This is a curated ledger, not a career count, "
+              "changes and the three retirement matches. This is a selected ledger, not a career count, "
               "and no career win&ndash;loss total is published: the previous version of this page carried "
               "a 94&ndash;18 headline that disagreed with its own 82% win rate and with its own "
               "sparkline, and the research file has no verified total to replace it with. Two 2024 rows "
@@ -328,8 +329,8 @@ DATA = dict(
     # ---------------------------------------------------------------- 06 personas
     personas=dict(
         lead="Four ring names in twenty-one years, and only one of them was invented by a wrestling "
-             "company: <b>Big Van Walter</b> (2005&ndash;2014) &rarr; <b>Big Daddy Walter</b> "
-             "(2014&ndash;2018) &rarr; <b>WALTER</b> (2018&ndash;2022) &rarr; <b>Gunther</b> (2022&ndash;"
+             "company: <b>Big Van Walter</b> (2005&ndash;2014), then <b>Big Daddy Walter</b> "
+             "(2014&ndash;2018), then <b>WALTER</b> (2018&ndash;2022), then <b>Gunther</b> (2022&ndash;"
              "present). Walter is his legal first name. WWE did not create WALTER; it retired it.",
         cards=[
             dict(mono="BVW", era="Independents &middot; 2005&ndash;2014", name="Big Van Walter",
@@ -396,8 +397,12 @@ DATA = dict(
             dict(year="2026", title="Retires AJ Styles, chases the WWE title, beats the GM",
                  desc="Ends AJ Styles' career at the Royal Rumble on January 31, enters that Rumble at "
                       "No. 30 and is the last man Roman Reigns eliminates; loses the Undisputed WWE "
-                      "Championship triple threat at Night of Champions on June 27; chokes out Nick "
-                      "Aldis at SummerSlam on August 1."),
+                      "Championship triple threat at Night of Champions on June 27, won by Sami Zayn; "
+                      "loses a SummerSlam title shot when Nick Aldis costs him and Zayn at Saturday "
+                      "Night's Main Event at Madison Square Garden in July, then chokes out Aldis at "
+                      "SummerSlam on August 1. Ranked No. 10 in the 2026 PWI 500. Finn Bálor's Demon "
+                      "lays him out on the October 30 SmackDown, and a planned Crown Jewel match with "
+                      "Bálor is dropped from the card."),
         ],
     ),
 
@@ -418,7 +423,8 @@ DATA = dict(
                       "nearly two years making the belt feel unwinnable so that one man could win it. It "
                       "is the rare modern payoff built on patience instead of a swerve, and it remains "
                       "the most-cited Gunther match outside the Sheamus series. They met again in the "
-                      "Night of Champions triple threat in June 2026, with Zayn retaining."),
+                      "Night of Champions triple threat in June 2026, where Zayn won the Undisputed WWE "
+                      "Championship from Cody Rhodes."),
             dict(name="Pete Dunne and Ilja Dragunov",
                  desc="The two matches that bookend NXT UK. Dunne's 685-day reign ended against him on "
                       "April 5, 2019; Dragunov ended his 870 on August 22, 2021. The Dragunov match is "
@@ -436,7 +442,8 @@ DATA = dict(
                       "champion and started being a gatekeeper."),
             dict(name="Nick Aldis",
                  desc="Months of accusing the SmackDown general manager of favouritism and calling him "
-                      "“a failed wrestler,” until Aldis gave up the job to fight him at "
+                      "“a failed wrestler.” Aldis cost Gunther and Sami Zayn a SummerSlam title shot at "
+                      "Saturday Night's Main Event at Madison Square Garden in July 2026, then gave up the job to fight him at "
                       "SummerSlam Night 1 on August 1, 2026 — and got choked out. It is the first "
                       "Gunther programme in years built on personal contempt rather than a "
                       "championship, and Aldis, a former TNA and NWA World Champion, got a real send-off "
@@ -485,8 +492,7 @@ DATA = dict(
             dict(name="Passed The Honky Tonk Man's longest-single-reign record, September 2023",
                  sub="Honky Tonk Man held the Intercontinental Championship for 454 days from June 1987 "
                      "to August 1988 — logged by Wikipedia as 454 days held and 453 as WWE recognises "
-                     "it. Gunther went past it at 455 days on the Raw where he defended against Chad "
-                     "Gable (CBS Sports). Note what that record is not: it is the longest single reign, "
+                     "it. Gunther went past it in September 2023 at 455 days (CBS Sports). Note what that record is not: it is the longest single reign, "
                      "not the all-time total."),
             dict(name="Passed Pedro Morales' most-total-days record, later in the same reign",
                  sub="Morales accumulated 619 days as Intercontinental Champion across two reigns — 194 "
@@ -533,8 +539,7 @@ DATA = dict(
             dict(name="Awards: ESPN Wrestler of the Year 2023 and 2024",
                  sub="Plus Wrestling Observer Newsletter Europe MVP in 2018, 2019 and 2020, and ninth on "
                      "Sports Illustrated's 2023 top-ten wrestlers list (Wikipedia). PWI 500: fourth in "
-                     "2023 and third in 2025; the 2024 placement could not be verified and the 2026 list "
-                     "had not been published as of August 23, 2026."),
+                     "2023, third in 2025 and tenth in 2026; the 2024 placement could not be verified."),
             dict(name="wXw 16 Carat Gold, 2010 — youngest winner at the time",
                  sub="He was twenty-two. Individual reign dates and lengths for his independent "
                      "championships were not verified in this pass and are not estimated here."),
@@ -597,8 +602,8 @@ DATA = dict(
               "January 13, 2022 and abandoned that trademark on January 19, after it emerged that "
               "G&uuml;nther Stark was the name of a Nazi military commander (Cageside Seats, Sports "
               "Illustrated). He was only ever billed on air as Gunther. The full name history runs Big "
-              "Van Walter (2005&ndash;2014) &rarr; Big Daddy Walter (2014&ndash;2018) &rarr; WALTER "
-              "(2018&ndash;2022) &rarr; Gunther (2022&ndash;present).",
+              "Van Walter (2005&ndash;2014), then Big Daddy Walter (2014&ndash;2018), then WALTER "
+              "(2018&ndash;2022), then Gunther (2022&ndash;present).",
             q_ld="Why did WALTER change his name to Gunther?",
             a_ld="WWE renamed WALTER as Gunther in January 2022 when he arrived on NXT 2.0, for trademark "
                  "reasons. WALTER was not a gimmick name: he was born Walter Hahn in Vienna, Austria, and "
@@ -610,22 +615,23 @@ DATA = dict(
                  "2022, and Gunther from 2022 to the present."),
         dict(
             q="Is Gunther a champion right now, and is he on Raw or SmackDown?",
-            a="He holds no championship as of August 23, 2026. His last title was the World Heavyweight "
+            a="He holds no championship as of November 9, 2026. His last title was the World Heavyweight "
               "Championship, lost to CM Punk at SummerSlam on August 2, 2025. On brand: WWE.com&rsquo;s "
               "profile summary and 2025 press still describe him as a Raw star, but his 2026 booking is "
               "<b>SmackDown</b> throughout &mdash; the Night of Champions triple threat, the feud with "
-              "SmackDown general manager Nick Aldis, the August 21, 2026 SmackDown backstage segment with "
-              "Kevin Owens and Finn B&aacute;lor. This page follows the booking and flags the WWE.com lag. "
-              "He is currently being pointed at the Undisputed WWE Championship, held by CM Punk since "
-              "July 6, 2026.",
+              "SmackDown general manager Nick Aldis, and the October 30, 2026 SmackDown where Finn "
+              "B&aacute;lor&rsquo;s Demon laid him out. This page follows the booking and flags the WWE.com "
+              "lag. A planned match with B&aacute;lor was left off the Crown Jewel card on November 7, 2026, "
+              "and no next match is announced.",
             q_ld="Is Gunther a champion right now, and is he on Raw or SmackDown?",
-            a_ld="Gunther holds no championship as of August 23, 2026. His most recent title was the World "
+            a_ld="Gunther holds no championship as of November 9, 2026. His most recent title was the World "
                  "Heavyweight Championship, which he lost to CM Punk at SummerSlam on August 2, 2025. He "
                  "is on SmackDown: WWE.com's profile summary and older 2025 press still list Gunther as a "
                  "Raw star, but his 2026 booking is entirely on SmackDown, including the Night of "
                  "Champions triple threat, the feud with SmackDown general manager Nick Aldis, and the "
-                 "August 21, 2026 SmackDown. Gunther is currently being positioned toward the Undisputed "
-                 "WWE Championship, held by CM Punk since July 6, 2026."),
+                 "October 30, 2026 SmackDown, where Finn Balor's Demon persona laid him out. A planned "
+                 "Gunther vs. Finn Balor match was left off the Crown Jewel card on November 7, 2026, and "
+                 "no next match is announced."),
         dict(
             q="Which legends has Gunther retired?",
             a="Three, in seven months. <b>Goldberg</b> on July 12, 2025 at Saturday Night&rsquo;s Main "
@@ -685,7 +691,7 @@ DATA = dict(
         dict(label="Trained by", value="Michael Kovac",
              sub="Wikipedia also credits Riki Choshu, Tatsuhito Takaiwa and Tomohiro Ishii"),
         dict(label="Ring names",
-             value="Big Van Walter &rarr; Big Daddy Walter &rarr; WALTER &rarr; Gunther",
+             value="Big Van Walter, Big Daddy Walter, WALTER, Gunther",
              sub="2005&ndash;14 &middot; 2014&ndash;18 &middot; 2018&ndash;22 &middot; 2022&ndash;present "
                  "&mdash; Walter is his legal first name, not a gimmick; WWE retired it rather than "
                  "invented it, and its own &ldquo;Gunther Stark&rdquo; trademark was filed January 13, "

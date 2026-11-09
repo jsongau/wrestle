@@ -9,9 +9,8 @@ company" per PWInsider — a live conflict, printed as one.
 
 Deliberate omissions:
   * No career win-loss total — none verified.
-  * The end of her first 2020 Raw Women's Championship reign is stated without a
-    hard date: the Extreme Rules-era finish was contested on-screen and the
-    published tables differ on the endpoint, so the hedge is printed instead.
+  * (Updated 2026-11-09 from data/asuka.md: the first 2020 Raw reign ended on
+    the July 27, 2020 Raw to Sasha Banks, and status follows her own words.)
   * Backlash 2026 is dated May 9 per Fightful's results URL; a Wrestlezone
     summary gave May 11, which contradicts the calendar and is not adopted.
 """
@@ -20,7 +19,7 @@ Deliberate omissions:
 ROWS = [
     dict(result="W", date="2016-04-01", promo="WWE", landmark=True,
          event="NXT TakeOver: Dallas", opponent="Bayley", opponent_html=True,
-         stip="Singles — the 510-day reign begins", title="NXT Women's Championship"),
+         stip="Singles — the record NXT reign begins", title="NXT Women's Championship"),
     dict(result="W", date="2017-08-19", promo="WWE",
          event="NXT TakeOver: Brooklyn III", opponent="Ember Moon",
          stip="Singles — her final NXT title defense; she relinquished the belt "
@@ -46,6 +45,9 @@ ROWS = [
          stip="The corporate ladder match — the briefcase turned out to contain the Raw "
               "Women's Championship itself",
          title=""),
+    dict(result="L", date="2020-07-27", promo="WWE",
+         event="Raw", opponent="Sasha Banks",
+         stip="Singles — Banks takes the title", title="Raw Women's Championship"),
     dict(result="W", date="2020-08-23", promo="WWE",
          event="SummerSlam", opponent="Sasha Banks", opponent_html=True,
          stip="Singles — regains the Raw Women's Championship, her second reign",
@@ -94,11 +96,11 @@ DATA = dict(
     hook="Record & Titles",
 
     meta_desc=("Asuka, The Empress of Tomorrow, went 914 days undefeated in WWE, won the first "
-               "women's Royal Rumble and holds four world title reigns. Semi-retired as of 2026. "
+               "women's Royal Rumble and holds four world title reigns. Inactive since May 2026, still with WWE. "
                "Full record, titles, factions, records and career."),
     og_desc=("The Empress of Tomorrow: a 914-day undefeated streak, the first women's Royal Rumble, "
-             "a 510-day NXT reign and four world titles — now semi-retired, on her own terms."),
-    tw_desc="The Empress: 914 days unbeaten, the first women's Rumble, 4 world titles — semi-retired 2026.",
+             "a 510-day NXT reign and four world titles. Inactive since May 2026, still with WWE by her own account."),
+    tw_desc="The Empress: 914 days unbeaten, the first women's Rumble, 4 world titles. Inactive since May 2026, still with WWE.",
 
     # ---------------------------------------------------------------- identity bar
     debut_label="EST.",
@@ -126,9 +128,9 @@ DATA = dict(
     hero_tag="Osaka, Japan &middot; <em>Japanese independents &middot; NXT &middot; WWE &middot; "
              "2004&ndash;present</em>",
     now_label="NOW",
-    now_bold="Semi-retired, still aligned with WWE",
-    now_tail=" &middot; her last match was the Backlash loss to Iyo Sky on May 9, 2026, ended with an "
-             "embrace &mdash; Meltzer says semi-retired, PWInsider says she stays with the company",
+    now_bold="Inactive since May 2026, still with WWE",
+    now_tail=" &middot; by her own account: &ldquo;I haven&rsquo;t left the group. I haven&rsquo;t "
+             "quit,&rdquo; she wrote on X in October 2026. Last match: the Backlash loss to Iyo Sky, May 9",
     hstats=[
         dict(value="914", x=False, label="Day Undefeated Streak"),
         dict(value="4",   x=True,  label="World Titles"),
@@ -147,23 +149,27 @@ DATA = dict(
         "doing something it almost never does: it let her win, and kept letting her win, for two and "
         "a half years. "
         '<span class="pull" aria-hidden="true"><span class="pull-fig">914</span>'
-        '<span class="pull-cap">days undefeated from her 2015 debut to WrestleMania 34 &mdash; the longest streak of the modern era</span></span>'
+        '<span class="pull-cap">days undefeated from her 2015 debut to WrestleMania 34, by WWE&rsquo;s count</span></span>'
         "The record underneath the streak: a 510-day NXT Women's Championship reign relinquished "
         "undefeated, the <b>first women's Royal Rumble</b> win in 2018, four main-roster world title "
         "reigns, a Money in the Bank briefcase that turned out to have a world championship inside "
         "it, four Women's Tag Team Championship reigns, and recognition as WWE's second Women's "
-        "Grand Slam and third Women's Triple Crown champion.",
+        "Grand Slam champion and a Women's Triple Crown champion.",
 
-        "The August 2026 line is that &ldquo;Asuka has retired.&rdquo; That is not what the sources "
+        "A common line in 2026 is that &ldquo;Asuka has retired.&rdquo; That is not what the sources "
         "say, and the distinction matters. After she lost to Iyo Sky at Backlash on <b>May 9, "
         "2026</b> &mdash; a match wrestled to &ldquo;We Want Kairi&rdquo; chants three weeks after "
         "WWE released her tag partner &mdash; she broke character and embraced Sky, and the goodbye "
         "readings wrote themselves. But Dave Meltzer's actual report was <b>&ldquo;semi-"
         "retired,&rdquo;</b> with Meltzer himself adding he had not gotten an exact meaning of the "
         "term, and PWInsider's Mike Johnson reported she will <b>remain aligned with WWE</b> and is "
-        "expected to compete again on a reduced scale. She was at Raw in Knoxville after Backlash. "
-        "Retired people do not do that. This page lists her as semi-retired with the conflict "
-        "attached, and notes one small date wrinkle besides: Fightful's results dateline puts "
+        "expected to compete again on a reduced scale. She was at Raw in Knoxville after Backlash, and "
+        "her last WWE appearance was a backstage segment with Sky on the May 11 Raw. Since then she "
+        "has spoken for herself: in a May YouTube video she said she went back to Japan for a "
+        "personal matter, is &ldquo;still officially with WWE,&rdquo; and will come back, and in "
+        "early October she wrote on X, &ldquo;I haven&rsquo;t left the group. I haven&rsquo;t "
+        "quit.&rdquo; This page lists her as inactive since May 2026 and still with WWE by her own "
+        "account, with Meltzer&rsquo;s word kept as his, and notes one small date wrinkle besides: Fightful's results dateline puts "
         "Backlash on May 9, while a Wrestlezone summary says May 11 &mdash; a Monday. The May 9 "
         "Saturday is adopted.",
 
@@ -174,8 +180,8 @@ DATA = dict(
         '<span class="pull-cap">days as NXT Women&rsquo;s Champion, 2016&ndash;17 &mdash; relinquished undefeated, never lost</span></span>'
         "WWE signed her in 2015 at thirty-three, past the age at which the machine usually invests, "
         "and NXT built its division around her: she took the NXT Women's Championship from Bayley at "
-        "TakeOver: Dallas on April 1, 2016 and never lost it, relinquishing the belt in September "
-        "2017 after 510 days with a broken collarbone and an intact zero in the loss column. The "
+        "TakeOver: Dallas on April 1, 2016 and never lost it, relinquishing the belt in 2017 after "
+        "the widely cited 510 days with a broken collarbone and an intact zero in the loss column. The "
         "streak &mdash; 914 days across NXT and the main roster by WWE's count &mdash; ended in the "
         "match that was built to end it, against Charlotte Flair at WrestleMania 34 on April 8, "
         "2018. She cried, bowed, and got the biggest reaction of the night for losing.",
@@ -209,7 +215,7 @@ DATA = dict(
             ("2018",     "First women's Rumble"),
             ("2020",     "Money in the Bank"),
         ],
-        lead=("Fifteen documented bouts &mdash; a highlight subset, not a career count, and no "
+        lead=("Sixteen documented bouts &mdash; a highlight subset, not a career count, and no "
               "career win&ndash;loss total is published because none was verified; her Japanese "
               "independent record as Kana is outside the scope of this ledger entirely. The rows run "
               "from TakeOver: Dallas to the Backlash 2026 match that is, as of compilation, her "
@@ -226,7 +232,7 @@ DATA = dict(
         dict(rating="4.5", event="WrestleMania 34", opponent="Charlotte Flair",
              stip="SmackDown Women's Championship — the streak dies standing"),
         dict(rating="4.5", event="TLC 2018", opponent="Becky Lynch & Charlotte Flair",
-             stip="The first women's TLC match — CBS Sports' 2018 WWE Match of the Year"),
+             stip="The first women's TLC match"),
         dict(rating="4.0", event="Night of Champions 2023", opponent="Bianca Belair",
              stip="Raw Women's Championship — ending the 420-day reign"),
         dict(rating="4.0", event="Backlash 2026", opponent="Iyo Sky",
@@ -240,18 +246,14 @@ DATA = dict(
             ("4&times;", "World title reigns"),
             ("4&times;", "Tag title reigns"),
             ("2nd",      "Women's Grand Slam"),
-            ("3rd",      "Women's Triple Crown"),
+            ("Yes",      "Women's Triple Crown"),
         ],
         lead=("Four world championship reigns across two renamed lineages, four tag reigns with two "
-              "partners, and an NXT reign that never ended in the ring. One endpoint is deliberately "
-              "left soft: the finish of her first 2020 Raw title reign was contested on-screen and "
-              "the published tables disagree, so no hard date is printed for it."),
+              "partners, and an NXT reign that never ended in the ring."),
         rows=[
             dict(ic="R", name="Raw Women's Championship / WWE Women's Championship", count="3",
                  sub="2020, the Money in the Bank briefcase revealed as the title itself on the May "
-                     "11 Raw &mdash; the reign ended against Sasha Banks that July in a finish "
-                     "contested on-screen; tables disagree on the exact date and none is adopted "
-                     "&middot; 2020&ndash;21, regained from Banks at SummerSlam on August 23, "
+                     "11 Raw &mdash; Sasha Banks won it from her on the July 27, 2020 Raw &middot; 2020&ndash;21, regained from Banks at SummerSlam on August 23, "
                      "<b>231 days</b>, ended by Rhea Ripley at WrestleMania 37 &middot; 2023, def. "
                      "Bianca Belair at Night of Champions on May 27, ending a 420-day reign; the "
                      "belt was renamed the WWE Women's Championship in June and she lost the "
@@ -269,9 +271,10 @@ DATA = dict(
                      "five total reigns; the title-history tables support four, and four is "
                      "published"),
             dict(ic="N", name="NXT Women's Championship", count="1",
-                 sub="April 1, 2016 &ndash; September 6, 2017 &middot; won from Bayley at TakeOver: "
-                     "Dallas, relinquished undefeated with a broken collarbone after <b>510 "
-                     "days</b> &mdash; the longest reign in the title's history, and she never "
+                 sub="Won April 1, 2016 from Bayley at TakeOver: Dallas &middot; relinquished undefeated "
+                     "with a broken collarbone; WWE.com&rsquo;s relinquishment article is dated "
+                     "September 6, 2017 &middot; the widely cited <b>510 days</b> runs to August 24, "
+                     "2017, and counting to September 6 gives 523 &mdash; the longest reign in the title's history, and she never "
                      "lost the belt in a match"),
         ],
     ),
@@ -286,8 +289,8 @@ DATA = dict(
             dict(era="WWE &middot; 2019&ndash;2026",
                  name="The Kabuki Warriors",
                  members="Asuka, Kairi Sane; Paige as manager until October 2019",
-                 desc="Formed April 16, 2019 with Paige managing — until Asuka misted her that "
-                      "October, one of the era's great manager write-offs. Three Women's Tag Team "
+                 desc="Formed April 16, 2019 with Paige managing, until the pair attacked her on the "
+                      "October 28, 2019 Raw, one of the era's great manager write-offs. Three Women's Tag Team "
                       "Championship reigns across seven years, spanning both women's separate "
                       "singles peaks and Sane's 2020-23 absence in Japan. It did not end in the "
                       "ring: after a final match on the April 20, 2026 Raw, WWE released Sane on "
@@ -339,7 +342,7 @@ DATA = dict(
                  desc="The heel veteran era: misting friends, three-way title losses, tag gold "
                       "with Kairi Sane inside Damage CTRL, and a final singles run against Iyo "
                       "Sky that ended — for now — with an out-of-character embrace at Backlash "
-                      "2026 and a Meltzer report reading \"semi-retired.\""),
+                      "2026, followed by months away that she says are not an exit."),
         ],
     ),
 
@@ -354,9 +357,9 @@ DATA = dict(
             dict(year="2015", title="Signs with WWE at thirty-three",
                  desc="Debuts in NXT that October as Asuka. The losing stops immediately."),
             dict(year="2016", title="NXT Women's Champion",
-                 desc="Beats Bayley at TakeOver: Dallas on April 1. She will hold the title 510 "
-                      "days and never lose it, relinquishing it in September 2017 with a broken "
-                      "collarbone."),
+                 desc="Beats Bayley at TakeOver: Dallas on April 1. She will hold the title for the "
+                      "widely cited 510 days and never lose it, relinquishing it in 2017 with a "
+                      "broken collarbone."),
             dict(year="2018", title="The first women's Rumble, and the streak's end",
                  desc="Wins the inaugural women's Royal Rumble on January 28; Charlotte Flair "
                       "ends the 914-day undefeated streak at WrestleMania 34 on April 8; wins "
@@ -364,12 +367,12 @@ DATA = dict(
                       "December 16."),
             dict(year="2019", title="Kabuki Warriors",
                  desc="Forms the team with Kairi Sane in April; they win the Women's Tag Team "
-                      "Championship at Hell in a Cell on October 6, and Asuka mists manager "
-                      "Paige out of the act."),
+                      "Championship at Hell in a Cell on October 6, and the pair attack manager "
+                      "Paige on the October 28 Raw."),
             dict(year="2020", title="A world title out of a briefcase",
                  desc="Wins the Money in the Bank corporate ladder match on May 10; Becky Lynch "
                       "reveals the case contained the Raw Women's Championship. Loses it to "
-                      "Sasha Banks in a contested summer finish, regains it at SummerSlam on "
+                      "Sasha Banks on the July 27 Raw, regains it at SummerSlam on "
                       "August 23, and holds it 231 days."),
             dict(year="2021", title="The reign ends at WrestleMania",
                  desc="Rhea Ripley takes the Raw Women's Championship at WrestleMania 37 on "
@@ -383,13 +386,15 @@ DATA = dict(
                  desc="Second Kabuki Warriors reign from January 26 to Backlash France on May 4; "
                       "knee trouble takes her off television for much of the year."),
             dict(year="2025", title="The third reign",
-                 desc="Returns, reunites with Sane, and beats Charlotte Flair and Alexa Bliss on "
+                 desc="Returns in June from a year out injured in the Queen of the Ring tournament, "
+                      "reunites with Sane, and beats Charlotte Flair and Alexa Bliss on "
                       "the November 10 Raw for a third Kabuki Warriors tag championship."),
             dict(year="2026", title="The quiet ending, maybe",
                  desc="Loses the tag titles on the January 5 Netflix anniversary Raw; the "
                       "Warriors' final match comes on April 20 and WWE releases Sane on April "
                       "24; loses to Iyo Sky at Backlash on May 9 and embraces her afterwards. "
-                      "Meltzer reports semi-retirement; PWInsider reports she stays with WWE."),
+                      "Her last appearance is the May 11 Raw. In October she writes on X that she has "
+                      "not quit."),
         ],
     ),
 
@@ -406,8 +411,7 @@ DATA = dict(
                       "streak's frame: it made the number matter."),
             dict(name="Becky Lynch",
                  desc="The counterweight rivalry of 2018-19: Asuka took the SmackDown Women's "
-                      "Championship in the TLC triple threat that CBS Sports named its 2018 WWE "
-                      "Match of the Year, and the becky-lynch dossier on this site calls Asuka "
+                      "Championship in the first women's TLC match in December 2018, and the becky-lynch dossier on this site calls Asuka "
                       "\"the opponent Lynch consistently could not put away cleanly.\" It was "
                       "Lynch who handed her the Raw Women's Championship in 2020 — the "
                       "briefcase reveal — which is its own kind of ending."),
@@ -459,12 +463,13 @@ DATA = dict(
                      "WWE's own framing of the number. The exact match count attached to the "
                      "streak varies by source and no figure is adopted here; the days do not."),
             dict(name="510 days as NXT Women's Champion — never beaten for it",
-                 sub="April 1, 2016 to September 6, 2017. She relinquished the title with a "
-                     "broken collarbone, undefeated — the longest reign in the championship's "
+                 sub="Won April 1, 2016. 510 days runs to August 24, 2017; WWE.com's relinquishment "
+                     "article is dated September 6, 2017, which would make it 523. She relinquished "
+                     "the title with a broken collarbone, undefeated — the longest reign in the championship's "
                      "history."),
             dict(name="Winner of the first women's Royal Rumble match",
-                 sub="January 28, 2018. A first that can never be equalled, only shared by the "
-                     "twenty-nine women she threw out — the last of them Nikki Bella."),
+                 sub="January 28, 2018. She outlasted twenty-nine other women in the 30-woman match; "
+                     "Nikki Bella was the last eliminated."),
             dict(name="Won a world title via the Money in the Bank briefcase without a cash-in",
                  sub="May 10, 2020: the \"corporate ladder\" briefcase contained the Raw Women's "
                      "Championship itself, revealed by the pregnant champion Becky Lynch on the "
@@ -472,10 +477,11 @@ DATA = dict(
                      "briefcase."),
             dict(name="Part of the first women's TLC match, and won it",
                  sub="December 16, 2018, over Becky Lynch and Charlotte Flair, for the SmackDown "
-                     "Women's Championship — CBS Sports' 2018 WWE Match of the Year."),
-            dict(name="Second Women's Grand Slam Champion, third Women's Triple Crown Champion",
-                 sub="Per the Kabuki Warriors article's accounting of WWE's recognition — behind "
-                     "Bayley on the Grand Slam list."),
+                     "Women's Championship."),
+            dict(name="Second Women's Grand Slam Champion, and a Women's Triple Crown Champion",
+                 sub="Second on the Grand Slam list, behind Bayley. Wrestling Inc frames her "
+                     "Triple Crown as the fastest in WWE history; her place in the order is not "
+                     "confirmed here."),
             dict(name="Four Women's Tag Team Championship reigns, three of them with Kairi Sane",
                  sub="2019-20, 2024 and 2025-26 as the Kabuki Warriors, plus 2020-21 with "
                      "Charlotte Flair. A five-reign figure circulates from one summary; the "
@@ -485,8 +491,9 @@ DATA = dict(
         ],
         footnote=("No career win-loss total appears anywhere on this page; between the streak era "
                   "and the Kana years no verified aggregate exists, and nothing is guessed. Her "
-                  "status is printed exactly as sourced: semi-retired per Meltzer, still aligned "
-                  "with WWE per PWInsider, last match May 9, 2026."),
+                  "status is printed as she states it: inactive since May 2026 and still with WWE. "
+                  "Meltzer's \"semi-retired\" is his word, not an announcement. Last match May 9, "
+                  "2026."),
     ),
 
     # ---------------------------------------------------------------- 11 reference
@@ -510,18 +517,20 @@ DATA = dict(
     faq=[
         dict(
             q="Has Asuka retired?",
-            a="Not officially, and the word the reporting actually uses is <b>semi-retired</b>. "
-              "After she lost to Iyo Sky at Backlash on May 9, 2026 and embraced her afterwards, "
+            a="No. She has been inactive since May 2026 and says she is still with WWE. In "
+              "early October 2026 she wrote on X, &ldquo;I haven&rsquo;t left the group. I "
+              "haven&rsquo;t quit.&rdquo; After she lost to Iyo Sky at Backlash on May 9, 2026 and embraced her afterwards, "
               "Dave Meltzer reported she is semi-retired &mdash; while conceding he had not "
               "gotten an exact meaning of the term &mdash; and PWInsider's Mike Johnson reported "
               "she will remain aligned with WWE and is expected to wrestle again on a reduced "
-              "schedule. She was in Knoxville for Raw after Backlash. No retirement has been "
-              "announced by Asuka or WWE, so this page treats the Backlash match as her last to "
-              "date, not her last.",
+              "schedule. Her last WWE appearance was a backstage segment with Sky on the May 11 Raw. "
+              "No retirement has been announced by Asuka or WWE, so this page treats the "
+              "Backlash match as her last to date, not her last.",
             q_ld="Has Asuka retired from WWE?",
-            a_ld="Not officially. As of August 31, 2026, Asuka is described in reporting as "
-                 "semi-retired: Dave Meltzer used that term after her loss to Iyo Sky at Backlash "
-                 "on May 9, 2026, while PWInsider reported she will remain aligned with WWE and "
+            a_ld="No. As of November 9, 2026, Asuka has been inactive since May 2026 and says "
+                 "she is still with WWE; in early October 2026 she wrote on X that she had not "
+                 "left and had not quit. Dave Meltzer described her as semi-retired after her "
+                 "loss to Iyo Sky at Backlash on May 9, 2026, while PWInsider reported she will remain aligned with WWE and "
                  "is expected to compete again on a reduced schedule. Neither Asuka nor WWE has "
                  "announced a retirement. The Backlash 2026 match is her most recent match, not "
                  "a confirmed final one."),
@@ -530,14 +539,14 @@ DATA = dict(
             a="<b>914 days</b>, by WWE's count &mdash; from her NXT debut in October 2015 to "
               "WrestleMania 34 on April 8, 2018, when Charlotte Flair beat her for the SmackDown "
               "Women's Championship. Inside the streak sits the 510-day NXT Women's Championship "
-              "reign she relinquished, undefeated, with a broken collarbone in September 2017. "
+              "reign she relinquished, undefeated, with a broken collarbone in 2017. "
               "The match count attached to the streak varies between retellings, so this page "
               "publishes the days and leaves the match total alone.",
             q_ld="How long was Asuka's undefeated streak in WWE?",
             a_ld="Asuka was undefeated for 914 days by WWE's count, from her NXT debut in October "
                  "2015 until Charlotte Flair defeated her at WrestleMania 34 on April 8, 2018. "
                  "During the streak she held the NXT Women's Championship for 510 days, "
-                 "relinquishing it undefeated in September 2017 due to a broken collarbone. "
+                 "relinquishing it undefeated in 2017 due to a broken collarbone. "
                  "Published match counts for the streak vary by source."),
         dict(
             q="What happened to the Kabuki Warriors?",
@@ -575,18 +584,18 @@ DATA = dict(
     # ---------------------------------------------------------------- rail
     tape=[
         dict(label="Real name", value="Kanako Urai"),
-        dict(label="Born", value="September 26, 1981", sub="Osaka, Japan &middot; age 44"),
+        dict(label="Born", value="September 26, 1981", sub="Osaka, Japan &middot; age 45"),
         dict(label="Billed from", value="Osaka, Japan"),
         dict(label="Height", value="5&#8242;3&#8243;", sub="160 cm"),
         dict(label="Weight", value="137 lb", sub="62 kg (billed)"),
         dict(label="Debut", value="June 2004", sub="Japanese independents, as Kana"),
         dict(label="WWE debut", value="October 2015", sub="NXT, at thirty-three"),
-        dict(label="Ring names", value="Kana &rarr; Asuka",
+        dict(label="Ring names", value="Kana &middot; Asuka",
              sub="2004&ndash;15 &middot; 2015&ndash;present"),
         dict(label="Finishers", value="Asuka Lock &middot; kicks &middot; green mist",
              sub="the mist is technically a foul, which is the point"),
         dict(label="Last match", value="May 9, 2026",
-             sub="L to Iyo Sky at Backlash, Tampa &mdash; semi-retired per Meltzer since"),
+             sub="L to Iyo Sky at Backlash, Tampa &middot; inactive since, still with WWE by her own account"),
         dict(label="Brand", value="Raw", sub="as of her last appearances"),
         dict(label="Also known as",
              value="The Empress of Tomorrow &middot; Kabuki Warrior &middot; Kana"),
@@ -609,7 +618,7 @@ DATA = dict(
                "Women's Money in the Bank winner (2020)",
                "914-day undefeated streak (2015-2018)",
                "Second WWE Women's Grand Slam Champion",
-               "Third WWE Women's Triple Crown Champion"],
+               "WWE Women's Triple Crown Champion"],
         knowsAbout=["Professional wrestling", "WWE", "Joshi puroresu", "NXT",
                     "Women's professional wrestling", "Video games", "Graphic design"],
         description="Asuka, born Kanako Urai in Osaka, Japan, is a Japanese professional wrestler "
@@ -617,9 +626,9 @@ DATA = dict(
                     "from her 2015 debut until WrestleMania 34, held the NXT Women's Championship "
                     "for a record 510 days without losing it, won the first women's Royal Rumble "
                     "in 2018, and has won four main-roster world championships and four Women's "
-                    "Tag Team Championships, three as the Kabuki Warriors with Kairi Sane. As of "
-                    "August 2026 she is reported as semi-retired, with her last match a loss to "
-                    "Iyo Sky at Backlash on May 9, 2026.",
+                    "Tag Team Championships, three as the Kabuki Warriors with Kairi Sane. She has "
+                    "been inactive since her loss to Iyo Sky at Backlash on May 9, 2026, and said "
+                    "in October 2026 that she has not left WWE.",
         sameAs=["https://x.com/WWEAsuka",
                 "https://www.instagram.com/wwe_asuka/",
                 "https://en.wikipedia.org/wiki/Asuka_(wrestler)",

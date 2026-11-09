@@ -3,17 +3,16 @@
 
 Compiled August 31, 2026. Sources are the web pages opened for this build (F4W,
 Khel Now, TWNP-News, Pro Wrestling Dot Net, On3, WWE.com) plus verified career
-history. Her employment status is the sharpest live question in the file and is
-printed as the open question it is: written off television on July 18, 2026,
-contract reports conflicting (Q4 2026 vs. January 2027), an Observer suggestion
-she may have quietly re-signed, and no confirmation from either side.
+history. Updated 2026-11-09 from data/bayley.md: she returned on Raw on September
+7, 2026; her contract length is printed as a conflict (signed / not signed / agreed
+but unsigned), with no confirmation from either side.
 
 Deliberate omissions:
   * No career win-loss total — none verified.
-  * Her 2026 Royal Rumble participation could not be confirmed either way, so the
-    Rumble is absent from the 2026 rows rather than guessed at.
-  * The identity of her WrestleMania 41 backstage attacker was never resolved on
-    television in any source consulted; nothing is asserted about it.
+  * Her 2026 Royal Rumble entry (No. 23, eliminated by Nikki Bella) rests on
+    Wikipedia alone, so it is mentioned with that flag but kept out of the rows.
+  * Becky Lynch was revealed as her WrestleMania 41 attacker on the April 28,
+    2025 Raw.
 """
 
 # ----------------------------------------------------------------- record rows
@@ -33,6 +32,9 @@ ROWS = [
     dict(result="W", date="2017-02-13", promo="WWE", landmark=True,
          event="Raw", opponent="Charlotte Flair",
          stip="Singles — her first main-roster world title", title="WWE Raw Women's Championship"),
+    dict(result="L", date="2017-04-30", promo="WWE",
+         event="Payback", opponent="Alexa Bliss",
+         stip="Singles — the first Raw reign ends after 76 days", title="WWE Raw Women's Championship"),
     dict(result="W", date="2019-02-17", promo="WWE", type="tag", landmark=True,
          event="Elimination Chamber", opponent="Five other teams",
          stip="Tag team Elimination Chamber, with Sasha Banks — the inaugural champions",
@@ -42,6 +44,9 @@ ROWS = [
          stip="Cash-in the same night she won the briefcase — recognised as the first "
               "Women's Grand Slam Champion",
          title="WWE SmackDown Women's Championship"),
+    dict(result="L", date="2020-08-30", promo="WWE", type="tag",
+         event="Payback", opponent="Shayna Baszler & Nia Jax",
+         stip="With Sasha Banks — the second tag reign ends", title="WWE Women's Tag Team Championship"),
     dict(result="L", date="2020-10-25", promo="WWE", landmark=True,
          event="Hell in a Cell", opponent="Sasha Banks", opponent_html=True,
          stip="Hell in a Cell — the 380-day reign ends", title="WWE SmackDown Women's Championship"),
@@ -54,16 +59,24 @@ ROWS = [
     dict(result="L", date="2024-08-03", promo="WWE",
          event="SummerSlam — Cleveland", opponent="Nia Jax",
          stip="Singles — the 118-day reign ends", title="WWE Women's Championship"),
+    dict(result="L", date="2025-07-13", promo="WWE", type="tag",
+         event="Evolution", opponent="Becky Lynch & Lyra Valkyria",
+         stip="Triple threat — Lynch retains", title="Women's Intercontinental Championship"),
     dict(result="L", date="2026-04-18", promo="WWE", type="tag",
          event="WrestleMania 42 Night 1 — Las Vegas", opponent="Three other teams",
-         stip="Fatal four-way with Lyra Valkyria — Brie Bella & a returning Paige win; "
-              "Bayley left the building visibly angry",
+         stip="Fatal four-way with Lyra Valkyria — Brie Bella & a returning Paige win",
          title="WWE Women's Tag Team Championship"),
     dict(result="L", date="2026-07-18", promo="WWE", landmark=True,
-         event="Saturday Night's Main Event — New York", opponent="Lyra Valkyria",
-         stip="Bulldog Choke, then a post-match attack on the steel steps that wrote her off "
-              "television — her last televised match to date",
+         event="Saturday Night's Main Event — Madison Square Garden", opponent="Lyra Valkyria",
+         stip="Referee stoppage from a modified sleeper, then the ring post and a Night Wing onto "
+              "exposed steel steps — the angle that took her off TV for seven weeks",
          title=""),
+    dict(result="L", date="2026-09-21", promo="WWE",
+         event="Raw", opponent="Lyra Valkyria",
+         stip="Singles", title=""),
+    dict(result="W", date="2026-10-26", promo="WWE", landmark=True,
+         event="Raw — Fresno", opponent="Lyra Valkyria",
+         stip="No Disqualification — tap-out to a kendo stick-assisted crossface", title=""),
 ]
 
 # opponent_html rows carry a real <a>, so the escaping path is not used on them
@@ -81,11 +94,10 @@ DATA = dict(
     hook="Record & Titles",
 
     meta_desc=("Bayley, The Role Model, is a four-time world champion, the first Women's Grand Slam "
-               "Champion and the 2024 Royal Rumble winner — currently off WWE television with her "
-               "contract status unresolved. Full record, titles, factions, records and career."),
+               "Champion and the 2024 Royal Rumble winner, back on Raw since September 2026. Full record, titles, factions, records and career."),
     og_desc=("The Role Model: 4 world title reigns, a 380-day SmackDown reign, the 2024 Royal Rumble, "
-             "and the first Women's Grand Slam. Off TV since July 18, 2026 — status unresolved."),
-    tw_desc="The Role Model: 4 world titles, the 2024 Rumble, the first Women's Grand Slam — and an open question.",
+             "and the first Women's Grand Slam. Back on Raw since September 7, 2026."),
+    tw_desc="The Role Model: 4 world titles, the 2024 Rumble, the first Women's Grand Slam, and a 2026 return on Raw.",
 
     # ---------------------------------------------------------------- identity bar
     debut_label="EST.",
@@ -113,16 +125,16 @@ DATA = dict(
     hero_tag="San Jose, California &middot; <em>Independents &middot; NXT &middot; WWE &middot; "
              "2008&ndash;present</em>",
     now_label="NOW",
-    now_bold="Off WWE television, future unresolved",
-    now_tail=" &middot; written off by Lyra Valkyria on July 18, 2026; contract reports conflict, and "
-             "the Observer suggests she may have quietly re-signed",
+    now_bold="Active on Raw, no championship",
+    now_tail=" &middot; back since September 7, 2026; beat Lyra Valkyria in a No DQ match on the "
+             "October 26 Raw. Under contract; the length of the deal is disputed",
     hstats=[
         dict(value="4",   x=True,  label="World Titles"),
         dict(value="380", x=False, label="Day Title Reign"),
         dict(value="2024", x=False, label="Royal Rumble Winner"),
         dict(value="1st", x=False, label="Women's Grand Slam"),
     ],
-    ghost_link="From the hugger to the open question",
+    ghost_link="From the hugger to the comeback",
     vlabel="Est. 2008 &middot; San Jose, California",
     mono="BA",
 
@@ -132,26 +144,28 @@ DATA = dict(
         "<b>Bayley</b> has spent a decade being the connective tissue of WWE's women's division "
         "&mdash; the fourth Horsewoman, the other half of the matches that made the revolution, the "
         "founder of its dominant faction, and the first woman to complete the Grand Slam &mdash; and "
-        "as this page is compiled she is the division's biggest open question. "
+        "in the fall of 2026 she came back from the angle meant to write her off. "
         '<span class="pull" aria-hidden="true"><span class="pull-fig">380</span>'
-        '<span class="pull-cap">days in her second SmackDown Women&rsquo;s Championship reign, 2019&ndash;20 &mdash; the longest of her four world title reigns</span></span>'
-        "The verified record: four main-roster world championship reigns &mdash; one Raw, two "
-        "SmackDown, one WWE Women's &mdash; plus an NXT Women's Championship, the inaugural WWE "
-        "Women's Tag Team Championship with Sasha Banks, the 2024 Royal Rumble from the No. 3 spot, "
-        "and recognition as the <b>first Women's Grand Slam Champion</b>.",
+        '<span class="pull-cap">days in her second SmackDown Women&rsquo;s Championship reign, 2019&ndash;20 &mdash; tied for the longest in that title&rsquo;s lineage</span></span>'
+        "The verified record: four main-roster world championship reigns &mdash; two in the Raw / WWE "
+        "Women's lineage (the title was renamed in 2023) and two SmackDown &mdash; plus an NXT "
+        "Women's Championship, two WWE Women's Tag Team Championship reigns with Sasha Banks "
+        "including the inaugural one, the 2024 Royal Rumble from the No. 3 spot, and recognition as "
+        "the <b>first Women's Grand Slam Champion</b> and first Women's Triple Crown Champion.",
 
-        "The line circulating in August 2026 is that &ldquo;Bayley is done with WWE.&rdquo; Nothing "
-        "verifies it, and the sourced version is messier and more interesting. Lyra Valkyria beat her "
-        "at Saturday Night's Main Event on <b>July 18, 2026</b> with the Bulldog Choke, then reapplied "
-        "it on the steel steps in an angle built to write her off television; on Raw, Valkyria claimed "
-        "she &ldquo;ran Bayley outta here.&rdquo; The contract reporting does not even agree with "
-        "itself: F4W placed the expiry around <b>Q4 2026</b>, while later reports cited by Khel Now "
-        "stretch it to <b>January 2027</b>. Since then Bayley has worked untelevised WWE live events "
-        "in Stockton and Bakersfield, WWE kept referencing her on the August 24 Raw, and Dave Meltzer "
-        "reasoned on Observer Radio that the company would hardly keep doing that if she were "
-        "definitely gone &mdash; while AEW interest was reported by Wrestling Inc. and Mercedes Mone "
-        "teased her on social media. Every one of those facts is real; no conclusion is. This page "
-        "publishes the question, not an answer.",
+        "The line circulating in August 2026 was that &ldquo;Bayley is done with WWE.&rdquo; It did "
+        "not hold. Lyra Valkyria beat her at Saturday Night's Main Event at Madison Square Garden on "
+        "<b>July 18, 2026</b> by referee stoppage from a modified sleeper, then drove her into the "
+        "ring post and hit Night Wing onto exposed steel steps in an angle built to write her off "
+        "television. She worked a WWE live event against Valkyria in late July, then went quiet. On "
+        "<b>September 7, 2026</b> she came back on Raw, pulling the referee during Valkyria's Money in "
+        "the Bank qualifier and costing her the spot. Valkyria beat her on the September 21 Raw; "
+        "Bayley won the No Disqualification rematch in Fresno on October 26, her first televised "
+        "singles win since April. The contract reporting still does not agree with itself: Meltzer "
+        "said on September 8 that she signed a new deal, PWInsider said the same day that no talks had "
+        "happened because her current deal has a lot of time left, and the Observer said on September "
+        "11 that she had agreed to terms but not signed. This page prints her as under contract, with "
+        "the length of the deal disputed.",
 
         "She was born Pamela Rose Martinez on June 15, 1989 in San Jose, debuted on the California "
         "independents in 2008 as Davina Rose, and signed with WWE in December 2012. "
@@ -172,14 +186,14 @@ DATA = dict(
         "January 27, 2024, and the WWE Women's Championship from Iyo Sky at WrestleMania XL Night 2. "
         '<span class="pull" aria-hidden="true"><span class="pull-fig">118</span>'
         '<span class="pull-cap">days as WWE Women&rsquo;s Champion in 2024, ended by Nia Jax at SummerSlam &mdash; her last title reign to date</span></span>'
-        "Since Nia Jax took the title at SummerSlam 2024 the arc has bent downward: pulled from "
-        "WrestleMania 41 after a backstage attack that was never explained on-screen, repackaged as "
-        "Lyra Valkyria's mentor through the &ldquo;Role Model&rdquo; year, on the losing end of the "
-        "WrestleMania 42 tag title four-way won by Brie Bella and a returning Paige &mdash; after "
-        "which she reportedly stormed out of the building &mdash; and finally choked out at Saturday "
-        "Night's Main Event in July 2026 by the protege who decided the mentor was dead weight. "
-        "Whether that was a farewell or a setup is the thing nobody &mdash; possibly including WWE "
-        "&mdash; can currently say.",
+        "Since Nia Jax took the title at SummerSlam 2024 the arc bent downward: pulled from "
+        "WrestleMania 41 after a backstage attack, with Becky Lynch taking her place as Lyra "
+        "Valkyria's partner and then revealed as the attacker on the April 28, 2025 Raw; a summer "
+        "2025 program against Lynch; Valkyria's mentor through the &ldquo;Role Model&rdquo; year; on "
+        "the losing end of the WrestleMania 42 tag title four-way won by Brie Bella and a returning "
+        "Paige; and finally beaten at Saturday Night's Main Event in July 2026 by the protege who "
+        "decided the mentor was dead weight. The September return answered the farewell question. "
+        "The feud with Valkyria is where the story sits now.",
     ],
 
     # ---------------------------------------------------------------- 02 record
@@ -194,13 +208,13 @@ DATA = dict(
             ("2024",     "Royal Rumble winner"),
             ("1st",      "Women's Grand Slam"),
             ("1",        "NXT Women's reign"),
-            ("1",        "Tag title reign"),
+            ("2",        "Tag title reigns"),
         ],
-        lead=("Twelve documented bouts &mdash; a highlight subset, not a career count, and no career "
+        lead=("Seventeen documented bouts &mdash; a highlight subset, not a career count, and no career "
               "win&ndash;loss total is published because none was verified. The rows run from "
-              "Brooklyn 2015 to the July 18, 2026 Saturday Night's Main Event loss that currently "
-              "stands as her last televised match. Her 2026 Royal Rumble participation could not be "
-              "confirmed either way and is omitted rather than guessed. Filter by match type, tap any "
+              "Brooklyn 2015 to the October 26, 2026 No Disqualification win over Lyra Valkyria. Her "
+              "2026 Royal Rumble entry (No. 23, eliminated by Nikki Bella) rests on Wikipedia alone "
+              "and is kept out of the rows. Filter by match type, tap any "
               "column header to sort, and turn spoilers on to reveal results."),
         rows=ROWS,
     ),
@@ -229,27 +243,25 @@ DATA = dict(
             ("1st",      "Women's Grand Slam"),
             ("0",        "Titles since Aug 2024"),
         ],
-        lead=("Four world championship reigns across three lineages, plus the NXT and inaugural tag "
-              "titles. She has held nothing since SummerSlam 2024, which is part of why the 2026 "
-              "contract story reads the way it does."),
+        lead=("Four world championship reigns across two lineages, plus the NXT title and two tag "
+              "reigns. She has held nothing since SummerSlam 2024."),
         rows=[
             dict(ic="S", name="SmackDown Women's Championship", count="2",
                  sub="2019, won by Money in the Bank cash-in on Charlotte Flair the night she won the "
                      "briefcase, May 19 &middot; 2019&ndash;20, regained October 11, 2019 in the "
                      "heel-turn era and held <b>380 days</b> until Sasha Banks beat her inside Hell in "
-                     "a Cell on October 25, 2020 &mdash; the longest reign in the title's history at "
-                     "the time"),
-            dict(ic="W", name="WWE Women's Championship", count="1",
-                 sub="2024 &middot; won from Iyo Sky at WrestleMania XL Night 2 on April 7 &middot; "
-                     "118 days, ended by Nia Jax at SummerSlam on August 3"),
-            dict(ic="R", name="Raw Women's Championship", count="1",
-                 sub="2017 &middot; won from Charlotte Flair on the February 13 Raw &middot; lost to "
-                     "Alexa Bliss at Payback on April 30"),
-            dict(ic="T", name="WWE Women's Tag Team Championship", count="1",
-                 sub="2019 &middot; inaugural champions with Sasha Banks, won in the tag team "
-                     "Elimination Chamber on February 17 &middot; a 2020 second reign as a duo is "
-                     "widely listed for Banks' side of the team and was not independently verified "
-                     "for this page's count, so only the inaugural reign is claimed here"),
+                     "a Cell on October 25, 2020 &mdash; tied with Rhea Ripley for the longest reign in "
+                     "the title's lineage"),
+            dict(ic="R", name="Raw Women's / WWE Women's Championship", count="2",
+                 sub="One lineage, renamed in 2023 &middot; 2017, won from Charlotte Flair on the "
+                     "February 13 Raw, lost to Alexa Bliss at Payback on April 30, 76 days &middot; "
+                     "2024, won from Iyo Sky at WrestleMania XL Night 2 on April 7, 118 days, ended "
+                     "by Nia Jax at SummerSlam on August 3"),
+            dict(ic="T", name="WWE Women's Tag Team Championship", count="2",
+                 sub="Both with Sasha Banks &middot; 2019, inaugural champions, won in the tag team "
+                     "Elimination Chamber on February 17, lost to The IIconics at WrestleMania 35 on "
+                     "April 7, 49 days &middot; 2020, won on SmackDown on June 5, lost to Shayna "
+                     "Baszler and Nia Jax at Payback on August 30"),
             dict(ic="N", name="NXT Women's Championship", count="1",
                  sub="2015&ndash;16 &middot; won from Sasha Banks at TakeOver: Brooklyn on August 22, "
                      "2015, lost to Asuka at TakeOver: Dallas on April 1, 2016 &middot; 223 days"),
@@ -293,8 +305,9 @@ DATA = dict(
                       "teaming that peaked with a WrestleMania 42 tag title four-way and collapsed "
                       "immediately after it: Valkyria turned on her following a loss to champions "
                       "Brie Bella and Paige, accused her of holding her back, and choked her out at "
-                      "Saturday Night's Main Event on July 18, 2026. That angle is, as of today, the "
-                      "last thing Bayley did on WWE television."),
+                      "Saturday Night's Main Event on July 18, 2026. Bayley returned on September 7 to cost "
+                      "Valkyria a Money in the Bank spot and beat her in a No DQ match on the October "
+                      "26 Raw."),
         ],
     ),
 
@@ -314,21 +327,20 @@ DATA = dict(
                       "catchphrase filler, which is what made what came next work."),
             dict(mono="RM", era="WWE &middot; 2019&ndash;21", name="The Golden Role Model",
                  desc="The 2019 heel turn: hair cut on camera, tube men murdered, and the best run "
-                      "of her career — the 380-day SmackDown reign, both belts at once with Banks as "
-                      "tag champion, and a genuine claim to being 2020's wrestler of the year before "
+                      "of her career — the 380-day SmackDown reign, a second tag reign with Banks in "
+                      "2020, and a genuine claim to being 2020's wrestler of the year before "
                       "a torn ACL in July 2021 stopped everything."),
             dict(mono="DC", era="WWE &middot; 2022&ndash;26", name="Role Model, literal edition",
                  desc="Damage CTRL founder, then Damage CTRL exile, then 2024 Rumble winner and WWE "
                       "Women's Champion, then actual role model to Lyra Valkyria — a mentorship that "
-                      "ended with the student choking the teacher out on the steel steps in July "
-                      "2026. Whether the character has a next chapter is currently a contract "
-                      "question, not a creative one."),
+                      "turned into a feud in 2026: the student beat the teacher in July, and the teacher "
+                      "came back in September and won the No DQ rematch in October."),
         ],
     ),
 
     # ---------------------------------------------------------------- 07 career
     career=dict(
-        lead="San Jose to Brooklyn to an unresolved August.",
+        lead="San Jose to Brooklyn to the 2026 comeback.",
         rows=[
             dict(year="2008", title="Debuts as Davina Rose",
                  desc="Starts on the California independents at eighteen; WWE signs her in December "
@@ -349,8 +361,10 @@ DATA = dict(
                       "Charlotte Flair, completing the first Women's Grand Slam; turns heel in "
                       "October and starts the 380-day reign."),
             dict(year="2020", title="The 380 days end",
-                 desc="Sasha Banks beats her inside Hell in a Cell on October 25, ending the longest "
-                      "SmackDown Women's Championship reign to that point."),
+                 desc="Wins the tag titles again with Banks on SmackDown on June 5 and loses them at "
+                      "Payback on August 30. Banks beats her inside Hell in a Cell on October 25, "
+                      "ending a SmackDown Women's Championship reign tied for the longest in that "
+                      "lineage."),
             dict(year="2021", title="The ACL year",
                  desc="Tears an ACL in training in July, days before a planned return program — out "
                       "roughly a year."),
@@ -361,16 +375,19 @@ DATA = dict(
                  desc="Thrown out of Damage CTRL, wins the Royal Rumble on January 27 from No. 3, "
                       "beats Iyo Sky for the WWE Women's Championship at WrestleMania XL Night 2 on "
                       "April 7, and loses it to Nia Jax at SummerSlam on August 3 after 118 days."),
-            dict(year="2025", title="Pulled from WrestleMania, repackaged as mentor",
-                 desc="Removed from WrestleMania 41 after a backstage attack angle that was never "
-                      "explained on-screen; returns mid-year and spends the rest of it mentoring "
-                      "Lyra Valkyria."),
-            dict(year="2026", title="The write-off",
-                 desc="Loses the WrestleMania 42 tag title four-way with Valkyria on April 18 — won "
-                      "by Brie Bella and a returning Paige — and reportedly storms out; Valkyria "
-                      "turns on her, then chokes her out at Saturday Night's Main Event on July 18. "
-                      "Off television since, with contract reports conflicting and house-show "
-                      "appearances in Stockton and Bakersfield in August."),
+            dict(year="2025", title="Pulled from WrestleMania, then after Becky Lynch",
+                 desc="Attacked backstage before WrestleMania 41 and replaced by Becky Lynch as Lyra "
+                      "Valkyria's partner; Lynch is revealed as the attacker on the April 28 Raw. "
+                      "Returns in June and attacks Lynch, loses the Women's Intercontinental "
+                      "Championship triple threat to Lynch at Evolution on July 13, and interferes in "
+                      "Lynch vs. Valkyria at SummerSlam."),
+            dict(year="2026", title="The write-off and the return",
+                 desc="Loses the WrestleMania 42 tag title four-way with Valkyria on April 18, won by "
+                      "Brie Bella and a returning Paige. Valkyria turns on her after a June 22 tag "
+                      "title loss, then beats her at Saturday Night's Main Event on July 18. After a "
+                      "late-July live event she is off TV until September 7, when she costs Valkyria "
+                      "a Money in the Bank spot on Raw. Loses to Valkyria on September 21, beats her "
+                      "in a No DQ match in Fresno on October 26."),
         ],
     ),
 
@@ -380,8 +397,8 @@ DATA = dict(
         cards=[
             dict(name="Sasha Banks", slug="mercedes-mone",
                  desc="The career-defining series: Brooklyn 2015 and the Iron Man match made the "
-                      "women's division a main-event act, the inaugural tag reign made them "
-                      "champions together, and Hell in a Cell 2020 ended the friendship and the "
+                      "women's division a main-event act, two tag reigns made them champions "
+                      "together, and Hell in a Cell 2020 ended the friendship and the "
                       "380-day reign in one night. Now employed by different companies — which is "
                       "exactly why Mercedes Mone teasing her on social media in August 2026 read "
                       "as more than nostalgia."),
@@ -392,10 +409,10 @@ DATA = dict(
                       "last big thing she won."),
             dict(name="Lyra Valkyria",
                  desc="The live one. A year of mentorship, a WrestleMania 42 tag failure, and a turn: "
-                      "Valkyria beat her with the Bulldog Choke at Saturday Night's Main Event on "
-                      "July 18, 2026, reapplied it on the steps, and told Raw she'd run Bayley out "
-                      "of the company — dialogue WWE kept feeding as late as the August 24 Raw. If "
-                      "Bayley returns, this is the feud waiting for her."),
+                      "Valkyria beat her by referee stoppage at Saturday Night's Main Event on July "
+                      "18, 2026, then sent her into the ring post and onto exposed steel steps, and "
+                      "beat her again on the September 21 Raw. Bayley took the No DQ match on the "
+                      "October 26 Raw in Fresno. Two Valkyria wins, one Bayley win so far."),
             dict(name="Charlotte Flair",
                  desc="The measuring stick: Bayley's first main-roster title came from her in "
                       "February 2017, and the Money in the Bank 2019 cash-in that made Bayley the "
@@ -403,9 +420,8 @@ DATA = dict(
                       "series; Bayley won the nights that counted."),
             dict(name="Nia Jax",
                  desc="The 2024 program that ended the last reign — Jax took the WWE Women's "
-                      "Championship at SummerSlam in Cleveland — and, via Jax and Lash Legend's "
-                      "title defense in the WrestleMania 42 four-way, indirectly the start of the "
-                      "2026 unravelling too."),
+                      "Championship at SummerSlam in Cleveland. Jax also beat her and Banks for the tag "
+                      "titles at Payback in 2020, with Shayna Baszler."),
         ],
     ),
 
@@ -431,46 +447,45 @@ DATA = dict(
     # ---------------------------------------------------------------- 10 feats
     slot10=dict(
         id="feats",
-        lead="The records that are actually hers &mdash; and the open question, stated as one.",
+        lead="The records that are actually hers.",
         stats=[
             ("1st", "Women's Grand Slam"),
             ("380", "Day SmackDown reign"),
             ("2024", "Royal Rumble winner"),
         ],
         rows=[
-            dict(name="First Women's Grand Slam Champion",
+            dict(name="First Women's Grand Slam Champion and first Women's Triple Crown Champion",
                  sub="Completed on May 19, 2019, when the Money in the Bank cash-in gave her the "
                      "SmackDown Women's Championship to go with the Raw, NXT and Women's Tag Team "
                      "titles — the first woman to hold all four under WWE's then-definition. Later "
                      "Grand Slam claimants use later definitions; hers came first."),
             dict(name="380 days as SmackDown Women's Champion, 2019-20",
-                 sub="October 11, 2019 to October 25, 2020 — the longest reign in that title's "
-                     "history at the time, and still the number most attached to her name."),
+                 sub="October 11, 2019 to October 25, 2020 — tied with Rhea Ripley for the longest "
+                     "reign in that title's lineage, and still the number most attached to her name."),
             dict(name="2024 Royal Rumble winner from the No. 3 spot",
-                 sub="January 27, 2024, lasting over an hour — the win that converted the Damage "
-                     "CTRL ejection into the WrestleMania XL title victory over Iyo Sky."),
+                 sub="January 27, 2024, lasting over an hour and setting the women's Royal Rumble "
+                     "iron woman record — the win that converted the Damage CTRL ejection into the "
+                     "WrestleMania XL title victory over Iyo Sky."),
             dict(name="First women's main event of an NXT TakeOver — and the first women's Iron Man match in WWE",
                  sub="TakeOver: Respect, October 7, 2015, against Sasha Banks — 30 minutes, and "
                      "Bayley won the deciding fall. The milestone is shared with Banks the way all "
                      "match milestones are."),
             dict(name="Inaugural WWE Women's Tag Team Champion",
                  sub="With Sasha Banks, in the tag team Elimination Chamber on February 17, 2019."),
-            dict(name="Four world championship reigns across three lineages",
-                 sub="Raw (2017), SmackDown twice (2019, 2019-20) and the WWE Women's Championship "
-                     "(2024) — plus the NXT Women's Championship, which WWE does not count as a "
+            dict(name="Four world championship reigns across two lineages",
+                 sub="Raw / WWE Women's twice (2017, and 2024 after the 2023 rename) and SmackDown "
+                     "twice (2019, 2019-20) — plus the NXT Women's Championship, which WWE does not count as a "
                      "world title and neither does this page."),
-            dict(name="The open question, August 2026",
-                 sub="Written off television July 18, 2026. Contract expiry reported as Q4 2026 by "
-                     "F4W and as late as January 2027 in reports cited by Khel Now — a live "
-                     "conflict, printed as one. Working non-televised WWE live events in "
-                     "California in August; referenced on the August 24 Raw; Observer speculation "
-                     "that she may have quietly re-signed; reported AEW interest. Nothing is "
-                     "confirmed in either direction."),
+            dict(name="The contract question, fall 2026",
+                 sub="Back on Raw since September 7, 2026. On September 8 Meltzer said she signed a "
+                     "new deal and PWInsider said no talks had happened because her current deal "
+                     "has a lot of time left; on September 11 the Observer said she had agreed to "
+                     "terms but not signed. Neither WWE nor Bayley has confirmed. Printed as: under "
+                     "contract, length of deal disputed."),
         ],
         footnote=("No career win-loss total, match count or aggregate rating appears anywhere on this "
-                  "page; none was verified. Her 2026 Royal Rumble participation and the identity of "
-                  "her WrestleMania 41 attacker are both unverified and both omitted rather than "
-                  "guessed."),
+                  "page; none was verified. Her 2026 Royal Rumble entry (No. 23, eliminated by Nikki "
+                  "Bella) rests on Wikipedia alone and is kept out of the record rows."),
     ),
 
     # ---------------------------------------------------------------- 11 reference
@@ -496,23 +511,21 @@ DATA = dict(
     faq=[
         dict(
             q="Has Bayley left WWE?",
-            a="Unknown &mdash; and this page will not pretend otherwise. The facts: Lyra Valkyria "
-              "beat her and attacked her at Saturday Night's Main Event on <b>July 18, 2026</b> in an "
-              "angle built to write her off television, and she has not appeared on WWE TV since. Her "
-              "contract expiry has been reported as <b>Q4 2026</b> (F4W) and as late as <b>January "
-              "2027</b> (reports cited by Khel Now) &mdash; a live conflict. Against departure: she "
-              "worked WWE live events in Stockton and Bakersfield in August, WWE kept referencing her "
-              "on the August 24 Raw, and Dave Meltzer suggested on Observer Radio that she may have "
-              "quietly re-signed. For it: reported AEW interest, and Mercedes Mone teasing her on "
-              "social media. Nothing is confirmed either way as of August 31, 2026.",
+            a="No. Lyra Valkyria wrote her off television at Saturday Night's Main Event on July 18, "
+              "2026, but she returned on Raw on <b>September 7, 2026</b>, lost to Valkyria on September "
+              "21 and beat her in a No Disqualification match on the <b>October 26</b> Raw in Fresno. "
+              "Her contract is the open part: Meltzer said on September 8 that she signed a new deal, "
+              "PWInsider said the same day that no talks had happened because her current deal has a "
+              "lot of time left, and the Observer said on September 11 that she had agreed to terms "
+              "but not signed. Neither side has confirmed.",
             q_ld="Has Bayley left WWE?",
-            a_ld="It is unconfirmed as of August 31, 2026. Bayley was written off WWE television on "
-                 "July 18, 2026, when Lyra Valkyria defeated and attacked her at Saturday Night's Main "
-                 "Event. Reports place her contract expiry between late 2026 and January 2027. She "
-                 "has since worked non-televised WWE live events in Stockton and Bakersfield, "
-                 "California, was referenced on the August 24, 2026 episode of Raw, and Dave Meltzer "
-                 "has speculated she may have quietly re-signed, while AEW interest has also been "
-                 "reported. Neither WWE nor Bayley has confirmed anything."),
+            a_ld="No. Bayley was written off WWE television on July 18, 2026, when Lyra Valkyria "
+                 "defeated and attacked her at Saturday Night's Main Event, but she returned on Raw on "
+                 "September 7, 2026, lost to Valkyria on September 21 and beat her in a No "
+                 "Disqualification match on Raw on October 26, 2026. Reports on her contract conflict: "
+                 "Dave Meltzer said she signed a new deal, PWInsider said no talks had happened because "
+                 "her current deal has time left, and the Wrestling Observer later said she agreed to "
+                 "terms but had not signed. Neither WWE nor Bayley has confirmed."),
         dict(
             q="Was Bayley really the first Women's Grand Slam Champion?",
             a="Yes, under the definition WWE used when it recognised her. When she cashed in Money in "
@@ -533,30 +546,29 @@ DATA = dict(
               "into the WrestleMania 42 tag title four-way on April 18, 2026, which Brie Bella and a "
               "returning Paige won; after a subsequent loss to those champions, Valkyria attacked "
               "Bayley, said the mentorship had been holding her back, and &mdash; when Bayley got the "
-              "match arranged through Adam Pearce &mdash; beat her with the Bulldog Choke at Saturday "
-              "Night's Main Event on July 18, 2026, then reapplied it on the steel steps until Bayley "
-              "foamed at the mouth. On Raw she claimed she &ldquo;ran Bayley outta here.&rdquo; That "
-              "is where the story currently sits.",
+              "match arranged through Adam Pearce &mdash; beat her by referee stoppage from a modified "
+              "sleeper at Saturday Night's Main Event on July 18, 2026, then drove her into the ring "
+              "post and hit Night Wing onto exposed steel steps. Bayley came back on September 7 and "
+              "cost Valkyria a Money in the Bank spot. Valkyria won on the September 21 Raw; Bayley "
+              "won the No DQ rematch on October 26.",
             q_ld="What happened between Bayley and Lyra Valkyria?",
             a_ld="Bayley mentored and teamed with Lyra Valkyria for roughly a year, including a "
                  "WWE Women's Tag Team Championship fatal four-way at WrestleMania 42 on April 18, "
                  "2026, which Brie Bella and Paige won. Valkyria then turned on Bayley, accusing her "
-                 "of holding her back, and defeated her with the Bulldog Choke at Saturday Night's "
-                 "Main Event on July 18, 2026, attacking her on the steel steps afterwards. The angle "
-                 "wrote Bayley off WWE television, and Valkyria has since claimed on Raw that she ran "
-                 "Bayley out of the company."),
+                 "of holding her back, and defeated her by referee stoppage at Saturday Night's Main "
+                 "Event on July 18, 2026, attacking her on the steel steps afterwards. The angle took "
+                 "Bayley off television until September 7, 2026. Valkyria beat her again on Raw on "
+                 "September 21, and Bayley won a No Disqualification match on Raw on October 26, 2026."),
         dict(
             q="Why was Bayley pulled from WrestleMania 41?",
-            a="On-screen, she was taken out by a backstage attack before her scheduled match in April "
-              "2025, and her spot went to Lyra Valkyria's side of the story &mdash; the beginning of "
-              "the thread that ran all the way to the 2026 turn. The attacker was never identified on "
-              "television in any source consulted for this page, and no reporting verified a "
-              "definitive behind-the-scenes explanation, so none is offered here.",
+            a="On-screen, she was taken out by a backstage attack before WrestleMania 41 in April "
+              "2025, and Becky Lynch replaced her as Lyra Valkyria's partner. Lynch was revealed as "
+              "the attacker on the April 28, 2025 Raw. Bayley returned in June and went after Lynch, "
+              "which led to the Evolution triple threat on July 13.",
             q_ld="Why was Bayley removed from WrestleMania 41?",
             a_ld="Bayley was removed from WrestleMania 41 in April 2025 via an on-screen backstage "
-                 "attack angle before her scheduled match. The attacker was never identified on WWE "
-                 "television in the sources consulted for this page, and no verified behind-the-"
-                 "scenes explanation has been published, so the question remains open."),
+                 "attack before her scheduled match, and Becky Lynch replaced her as Lyra Valkyria's "
+                 "partner. Becky Lynch was revealed as the attacker on Raw on April 28, 2025."),
     ],
 
     # ---------------------------------------------------------------- rail
@@ -570,10 +582,10 @@ DATA = dict(
         dict(label="WWE signing", value="December 2012", sub="NXT from 2013"),
         dict(label="Finishers", value="Rose Plant &middot; Bayley-to-Belly",
              sub="the suplex named the era; the Rose Plant carried the heel years"),
-        dict(label="Last televised match", value="July 18, 2026",
-             sub="L to Lyra Valkyria, Saturday Night's Main Event &mdash; written off after"),
-        dict(label="Contract", value="Reported Q4 2026 &ndash; January 2027",
-             sub="F4W vs. reports cited by Khel Now &mdash; unresolved, printed as a conflict"),
+        dict(label="Latest result", value="October 26, 2026",
+             sub="W over Lyra Valkyria, No DQ, Raw in Fresno"),
+        dict(label="Contract", value="Under contract with WWE",
+             sub="length of deal disputed: signed (Meltzer), no talks (PWInsider), agreed but unsigned (Observer)"),
         dict(label="Brand", value="Raw", sub="as of her last appearances"),
         dict(label="Also known as",
              value="The Role Model &middot; The Hugger &middot; The Golden Role Model &middot; "
@@ -590,13 +602,13 @@ DATA = dict(
         alternateName=["Pamela Rose Martinez", "Davina Rose", "The Hugger", "The Golden Role Model",
                        "The Role Model"],
         award=["SmackDown Women's Championship (2 reigns, including 380 days in 2019-20)",
-               "WWE Women's Championship (1 reign, 2024)",
-               "Raw Women's Championship (1 reign, 2017)",
-               "WWE Women's Tag Team Championship (inaugural champion, with Sasha Banks, 2019)",
+               "Raw Women's / WWE Women's Championship (2 reigns, 2017 and 2024)",
+               "WWE Women's Tag Team Championship (2 reigns with Sasha Banks, including the inaugural reign in 2019)",
                "NXT Women's Championship (1 reign, 223 days, 2015-16)",
                "Royal Rumble winner (2024)",
                "Money in the Bank winner (2019)",
-               "First WWE Women's Grand Slam Champion (2019)"],
+               "First WWE Women's Grand Slam Champion (2019)",
+               "First WWE Women's Triple Crown Champion"],
         knowsAbout=["Professional wrestling", "WWE", "NXT", "Women's professional wrestling",
                     "Championship wrestling", "Damage CTRL"],
         description="Bayley is an American professional wrestler known as The Role Model. A four-time "
@@ -604,8 +616,9 @@ DATA = dict(
                     "Champion in 2019, held the SmackDown Women's Championship for 380 days, won the "
                     "2024 Royal Rumble and the WWE Women's Championship at WrestleMania XL, and was "
                     "half of the 2015 NXT matches with Sasha Banks that defined the women's "
-                    "revolution. As of August 31, 2026 she is off WWE television following a July "
-                    "2026 angle with Lyra Valkyria, with her contract status publicly unresolved.",
+                    "revolution. She returned to Raw on September 7, 2026 after a July angle with "
+                    "Lyra Valkyria wrote her off television, and beat Valkyria in a No "
+                    "Disqualification match on October 26, 2026.",
         sameAs=["https://x.com/itsBayleyWWE",
                 "https://www.instagram.com/itsmebayley/",
                 "https://en.wikipedia.org/wiki/Bayley_(wrestler)",
