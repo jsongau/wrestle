@@ -18,7 +18,7 @@ to. Same rolling process as docs/WAVE-QUEUE-50.md. [ ] queued, [>] running, [x] 
 [x] darby-allin | AEW TNT titles, Sting partnership, Everest climb
 [x] rhyno | ECW world and TV titles, Gore, WWF Hardcore, US title, politics
 [x] john-morrison | Johnny Nitro, MNM, ECW title, Lucha Underground Johnny Mundo, IC titles
-[>] harley-race | eight-time NWA champion, King Harley, WWF King of the Ring, died 2019
+[x] harley-race | eight-time NWA champion, King Harley, WWF King of the Ring, died 2019
 [x] adam-cole | Undisputed Era, NXT longest champion, ROH three-time, AEW
 [x] naomi | Funkadactyls, SmackDown women's titles, Trinity in TNA, 2025 cash-in
 [x] carmelo-hayes | NXT Champion, NA title, Melo Don't Miss, main roster
