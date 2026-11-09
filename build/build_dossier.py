@@ -605,6 +605,8 @@ PAGE_NOLINK = {
     "randy-orton": {"/wrestlers/ted-dibiase/"},
 }
 
+_PENDING = set(x for x in os.environ.get("WL_PENDING", "").split(",") if x)
+
 def _name_index():
     global _NAME_RE
     if _NAME_RE is not None:
@@ -612,7 +614,9 @@ def _name_index():
     import glob
     for f in glob.glob(os.path.join(ROOT, "wrestlers", "*", "index.html")):
         slug = os.path.basename(os.path.dirname(f))
-        if slug in _LINK_SKIP:
+        # WL_PENDING: pages still being written by a research agent. They are on
+        # disk but not committed, so nothing may link to them yet.
+        if slug in _LINK_SKIP or slug in _PENDING:
             continue
         h = open(f, encoding="utf-8", errors="ignore").read(200000)
         m = re.search(r'"@type":"Person"[^{}]*?"name":"([^"]+)"', h)
@@ -623,6 +627,8 @@ def _name_index():
             if len(nm) >= 4:
                 _NAME_MAP.setdefault(nm, slug)
     for nm, slug in _LINK_ALIASES.items():
+        if slug in _PENDING:
+            continue
         if slug and os.path.isfile(os.path.join(ROOT, "wrestlers", slug, "index.html")):
             _NAME_MAP[nm] = slug
         elif slug is None:

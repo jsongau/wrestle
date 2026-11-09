@@ -3,15 +3,16 @@
 
 Compiled August 31, 2026. Sources are the web pages opened for this build
 (Wikipedia, WWE.com's Evolution 2025 match page, WWE.com profile, Sports
-Illustrated, ClutchPoints) plus verified career history. She is a legend, not
+Illustrated, 411Mania) plus verified career history. Corrected November 9,
+2026 against data/trish-stratus.md (Corrections for the module, items 1 to 16). She is a legend, not
 an active wrestler: the "now" fields describe her actual current standing —
 last match July 13, 2025, a stated desire for one more "finale moment," and a
-2026 European-tour tease that produced nothing — and invent no activity.
+2026 European-tour comment that produced no match, and invent no activity.
 
 Deliberate omissions:
   * No career win-loss total — none verified.
-  * Her height is published as a conflict: WWE.com says 5'5", Wikipedia-derived
-    listings commonly say 5'4". Both are printed; neither is adopted silently.
+  * Height: Wikipedia and WWE.com both bill 5'5" (165 cm). No source opened
+    for this build says 5'4", so that figure is no longer printed.
 """
 
 # ----------------------------------------------------------------- record rows
@@ -66,6 +67,9 @@ ROWS = [
     dict(result="W", date="2023-05-27", promo="WWE",
          event="Night of Champions — Jeddah", opponent="Becky Lynch", opponent_html=True,
          stip="Singles — with an assist from protege Zoey Stark", title=""),
+    dict(result="L", date="2023-07-01", promo="WWE", type="tag",
+         event="Money in the Bank — London", opponent="The Money in the Bank ladder field",
+         stip="Ladder match, won by Iyo Sky", title=""),
     dict(result="L", date="2023-09-02", promo="WWE",
          event="Payback", opponent="Becky Lynch", opponent_html=True,
          stip="Steel cage — her first cage match, at 47", title=""),
@@ -77,7 +81,7 @@ ROWS = [
          stip="Tag, with Tiffany Stratton — a hometown win in the 25th-anniversary year", title=""),
     dict(result="L", date="2025-07-13", promo="WWE", landmark=True,
          event="Evolution", opponent="Tiffany Stratton",
-         stip="Singles — a WWE Women's Championship challenge at 49; her most recent match",
+         stip="Singles. A WWE Women's Championship challenge at 49, her first world title match since 2006 and her most recent match",
          title="WWE Women's Championship"),
 ]
 
@@ -107,7 +111,7 @@ DATA = dict(
     # ---------------------------------------------------------------- identity bar
     debut_label="EST.",
     debut_year="2000",
-    height_imp="5&#8242;4&#8243;",
+    height_imp="5&#8242;5&#8243;",
     weight_lb="125",
     world_titles="7",
     vitals_tagline="100% Stratusfaction",
@@ -119,7 +123,7 @@ DATA = dict(
              tag="Shop", href="https://shop.wwe.com/"),
         dict(ic="SY", title="Stratusphere", sub="Her yoga and fitness brand",
              tag="Visit", href="https://trishstratus.com/"),
-        dict(ic="2K", title="WWE 2K", sub="Playable legend, including WWE 2K26",
+        dict(ic="2K", title="WWE 2K26", sub="Cover athlete, Attitude Era special edition",
              tag="Play", href="https://wwe.2k.com/"),
         dict(ic="WWE", title="Official Profile", sub="WWE.com", tag="Visit", charity=True,
              href="https://www.wwe.com/superstars/trish-stratus"),
@@ -161,14 +165,14 @@ DATA = dict(
         "Evolution on July 13, 2025, at age 49.",
 
         "Two claims travel with her name and both need calibrating. The first is &ldquo;greatest "
-        "women's wrestler of all time,&rdquo; which even WWE.com hedges as &ldquo;perhaps.&rdquo; "
+        "women's wrestler of all time.&rdquo; WWE.com hedges it: she &ldquo;might be the greatest "
+        "Women's Superstar to ever set foot inside a WWE ring.&rdquo; "
         "What the record supports without argument is narrower and still singular: the most reigns "
-        "in the history of the original Women's Championship, and, per Wikipedia's accounting, a "
-        "448-day reign &mdash; January 9, 2005 to April 2, 2006 &mdash; that stands as <b>the "
-        "longest reign of any women's world champion in the 21st century</b>. Note the counting "
-        "rules doing the work there: it excludes Asuka's 510-day NXT reign because WWE does not "
-        "class the NXT title as a world championship, and Becky Lynch's 398 and Bianca Belair's 420 "
-        "fall short of it. The second claim is that her seven reigns are &ldquo;the record for a "
+        "in the history of the original Women's Championship, and a <b>448-day reign</b>, January "
+        "9, 2005 to April 2, 2006. She is one of four women to hold that title for 365 straight "
+        "days or more, with The Fabulous Moolah, Sensational Sherri and Rockin' Robin. The longest "
+        "reign of the current WWE Women's Championship, Bianca Belair's 420 days, falls short of "
+        "it. The second claim is that her seven reigns are &ldquo;the record for a "
         "single woman in WWE.&rdquo; They are the record <i>for that title</i>. Becky Lynch also "
         "has seven world reigns across two modern lineages, and Charlotte Flair has more across "
         "several; the honest sentence is that Trish's seven came in one championship's lineage, in "
@@ -176,7 +180,7 @@ DATA = dict(
 
         "She was born Patricia Anne Stratigeas on December 18, 1975 in Toronto, was training at "
         "Sully's Gym under Ron Hutchison when WWF signed her in November 1999, and debuted on March "
-        "19, 2000 as the valet for T&amp;A. "
+        "19, 2000 on Sunday Night Heat, becoming T&amp;A's valet on Raw the next night. "
         '<span class="pull" aria-hidden="true"><span class="pull-fig pull-fig--sm">2004</span>'
         '<span class="pull-cap">the year of the first women&rsquo;s Raw main event &mdash; Trish vs. Lita, December 6, for the title Lita took that night</span></span>'
         "The early years were storyline chum &mdash; the Mr. McMahon angle, the &ldquo;bark like a "
@@ -199,10 +203,12 @@ DATA = dict(
         "itself: the Royal Rumble at No. 25, an Elimination Chamber tag win in Toronto alongside "
         "Tiffany Stratton, and then the Evolution title match against the same Stratton that "
         "July, which she lost cleanly. Since then: a stated desire for &ldquo;a bit of a finale "
-        "moment&rdquo; (Sports Illustrated, March 2026), delayed in part by her mother's illness "
-        "and passing; WrestleMania 42 week festivities in Las Vegas; and a June 2026 social-media "
-        "tease about &ldquo;dusting off this ring rust&rdquo; ahead of WWE's European tour that, as "
-        "of August 31, 2026, led nowhere. No match is booked. The closure she keeps talking about "
+        "moment&rdquo; (Sports Illustrated, March 5, 2026), with planned appearances lost to her "
+        "mother's illness and passing; the &ldquo;First Crush&rdquo; signing tour from early "
+        "February; WrestleMania 42 week in Las Vegas in April, where she picked Sol Ruca as the "
+        "current wrestler she would come back for; and a 2026 Instagram comment on WWE's European "
+        "tour announcement: &ldquo;No but why do I suddenly feel like dusting off this ring "
+        "rust.&rdquo; As of November 9, 2026 none of it has led to a match. No match is booked. The closure she keeps talking about "
         "is still out there.",
     ],
 
@@ -220,7 +226,7 @@ DATA = dict(
             ("3&times;", "Babe of the Year"),
             ("2025",     "Most recent match"),
         ],
-        lead=("Seventeen documented bouts spanning twenty-four years &mdash; a highlight subset, not "
+        lead=("Nineteen documented bouts spanning twenty-four years &mdash; a highlight subset, not "
               "a career count, and no career win&ndash;loss total is published because none was "
               "verified. The 2000&ndash;06 rows are the spine of the original run; everything after "
               "2011 is a return, which is itself the story: no women's wrestler of her generation "
@@ -253,13 +259,14 @@ DATA = dict(
             ("1",        "Hardcore title"),
             ("2013",     "Hall of Fame"),
         ],
-        lead=("Seven reigns with one championship, which is the cleanest version of a record like "
-              "this that exists: no renamed lineages, no counting disputes — one belt, seven "
-              "times, in five years."),
+        lead=("Seven reigns with one championship, in five years, with no renamed lineages. One "
+              "footnote: Wikipedia notes The Fabulous Moolah is technically tied at seven, but "
+              "WWE recognizes only four of Moolah's reigns, so the record is Trish's."),
         rows=[
             dict(ic="W", name="WWF/WWE Women's Championship", count="7",
                  sub="2001, won in the Survivor Series six-pack challenge on November 18 &mdash; "
-                     "lost to Jazz in February 2002 &middot; 2002, regained May 12 &mdash; lost to "
+                     "lost to Jazz in February 2002 &middot; 2002, regained May 13 on Raw in a tag "
+                     "match with Bubba Ray Dudley &mdash; lost to "
                      "Molly Holly at King of the Ring &middot; 2002, regained at Unforgiven "
                      "September 22 &mdash; lost to Victoria at Survivor Series &middot; 2003, won "
                      "the WrestleMania XIX triple threat over Victoria and Jazz on March 30 "
@@ -291,7 +298,7 @@ DATA = dict(
                       "of the Trish-Lita rivalry, the most important professional relationship "
                       "either woman had."),
             dict(era="WWE &middot; 2018&ndash;2023",
-                 name="Team Bestie",
+                 name="Trish and Lita",
                  members="Trish Stratus, Lita",
                  desc="The late-career alliance, formalised at Evolution 2018 and revived through "
                       "the 2023 run alongside Becky Lynch — including the WrestleMania 39 "
@@ -354,15 +361,13 @@ DATA = dict(
                       "main event Raw."),
             dict(year="2005", title="The 448 days begin",
                  desc="Regains the title from Lita at New Year's Revolution on January 9 and "
-                      "holds it through the entire year — the longest women's world title reign "
-                      "of the 21st century, per Wikipedia's accounting."),
+                      "holds it through the entire year, 448 days in all, until WrestleMania 22."),
             dict(year="2006", title="Retires as champion",
                  desc="Loses the belt to Mickie James at WrestleMania 22, then wins her "
                       "retirement match against Lita at Unforgiven in Toronto on September 17, "
                       "taking the title with the Sharpshooter and vacating it by leaving."),
             dict(year="2013", title="Hall of Fame",
-                 desc="Inducted by Stephanie McMahon — at the time the youngest inductee in the "
-                      "Hall's history."),
+                 desc="Announced January 28, 2013 and inducted by Stephanie McMahon."),
             dict(year="2018", title="The Rumble and Evolution",
                  desc="Enters the first women's Royal Rumble at No. 30 on January 28, then teams "
                       "with Lita to win at Evolution, WWE's first all-women pay-per-view, on "
@@ -371,18 +376,24 @@ DATA = dict(
                  desc="Loses to Charlotte Flair on August 11 in a hometown match billed as her "
                       "last. It wasn't."),
             dict(year="2023", title="The Becky Lynch trilogy at 47",
-                 desc="Wins the WrestleMania 39 six-woman with Becky Lynch and Lita, turns heel, "
-                      "beats Lynch at Night of Champions with Zoey Stark's help, and loses the "
-                      "steel cage blowoff at Payback — her first cage match ever."),
+                 desc="Wins the WrestleMania 39 six-woman with Becky Lynch and Lita on April 1. "
+                      "On the April 10 Raw she substitutes for Lita, is pinned by Liv Morgan "
+                      "for the tag titles, and attacks Lynch; on April 17 she is revealed as "
+                      "Lita's attacker. Beats Lynch at Night of Champions with Zoey Stark's "
+                      "help, loses the Money in the Bank ladder match in London on July 1 (won "
+                      "by Iyo Sky), and loses the steel cage blowoff at Payback, her first cage "
+                      "match ever."),
             dict(year="2025", title="The silver-anniversary run",
                  desc="Royal Rumble at No. 25, an Elimination Chamber tag win with Tiffany "
                       "Stratton in Toronto on March 1, and the Evolution title challenge against "
                       "Stratton on July 13 — her most recent match, at 49."),
             dict(year="2026", title="The tease",
-                 desc="Tells Sports Illustrated in March she wants a \"finale moment,\" delayed "
-                      "by her mother's illness and passing; appears at WrestleMania 42 week; and "
-                      "in June publicly flirts with WWE's European tour — \"why do I suddenly "
-                      "feel like dusting off this ring rust?\" — without wrestling on it."),
+                 desc="Starts the \"First Crush\" signing tour in February. Tells Sports "
+                      "Illustrated in March she wants \"a bit of a finale moment,\" after her "
+                      "mother's illness and passing. Appears at WrestleMania 42 week in Las "
+                      "Vegas and picks Sol Ruca as the wrestler she would come back for. "
+                      "Comments on WWE's European tour post: \"No but why do I suddenly feel "
+                      "like dusting off this ring rust.\" No match follows."),
         ],
     ),
 
@@ -430,21 +441,22 @@ DATA = dict(
         lead="The rare wrestling crossover who built her second act on wellness rather than "
              "Hollywood.",
         rows=[
-            dict(when="2008&ndash;", title="Stratusphere", kind="Business",
+            dict(when="2008&ndash;15", title="Stratusphere", kind="Business",
                  desc="Her yoga and fitness brand, anchored by the Stratusphere Yoga studio she "
-                      "opened in the Toronto area in 2008 — the longest-running business venture "
-                      "of any woman from her wrestling generation."),
-            dict(when="2011&ndash;19", title="Film and television", kind="Screen",
-                 desc="Canadian film and TV work including the action film Bounty Hunters "
-                      "(2011) and a run of hosting and reality appearances in Canada. No "
-                      "current scripted project is verified, so none is listed."),
+                      "opened in the Toronto area in 2008. The studio closed March 31, 2015."),
+            dict(when="2011&ndash;", title="Film and television", kind="Screen",
+                 desc="Films: Bail Enforcers (2011, also released as Bounty Hunters), "
+                      "Gridlocked (2015), Christmas in Rockwell (2022) and Karate Ghost (2026), "
+                      "as Susan Fanshawe. Television: a judge on Canada's Got Talent from 2022 "
+                      "to 2024."),
             dict(when="2013&ndash;", title="WWE legend programming", kind="TV",
                  desc="Hall of Fame 2013, recurring documentary and countdown appearances, and "
                       "a regular presence in WWE's anniversary programming — most recently "
-                      "around her own 25th anniversary in 2025 and the \"everyone's first "
-                      "crush\" signing tour that followed."),
+                      "around her own 25th anniversary in 2025. In early February 2026 she began "
+                      "the \"First Crush\" signing tour."),
             dict(when="2016&ndash;", title="WWE 2K", kind="Game",
-                 desc="A playable legend across the modern WWE 2K series, including WWE 2K26."),
+                 desc="A playable legend in the WWE 2K series, and cover athlete of the WWE 2K26 "
+                      "Attitude Era special edition."),
         ],
     ),
 
@@ -463,11 +475,10 @@ DATA = dict(
                      "original Women's Championship lineage, retired in 2010; modern multi-"
                      "lineage counts (Becky Lynch's seven, Charlotte Flair's more) are a "
                      "different measurement, not a broken record."),
-            dict(name="A 448-day reign — the longest women's world title reign of the 21st century",
-                 sub="January 9, 2005 to April 2, 2006, per Wikipedia's accounting. The claim "
-                     "survives Bianca Belair's 420 and Becky Lynch's 398-399; it excludes "
-                     "Asuka's 510-day NXT reign only because WWE does not class the NXT Women's "
-                     "Championship as a world title."),
+            dict(name="A 448-day reign, one of four 365-day reigns in the original title's history",
+                 sub="January 9, 2005 to April 2, 2006. The others belong to The Fabulous "
+                     "Moolah, Sensational Sherri and Rockin' Robin. The longest reign of the "
+                     "current WWE Women's Championship, Bianca Belair's 420 days, is shorter."),
             dict(name="Retired as champion, in her hometown, in her retirement match",
                  sub="Unforgiven, September 17, 2006, beating Lita with the Sharpshooter in "
                      "Toronto. Almost no one in wrestling history has been given — or earned — "
@@ -479,20 +490,19 @@ DATA = dict(
             dict(name="No. 30 in the first women's Royal Rumble",
                  sub="January 28, 2018 — the anchor-leg spot in the most stacked surprise-entrant "
                      "field the women's division has had, with three eliminations."),
-            dict(name="Hall of Fame, 2013 — then the youngest inductee ever",
+            dict(name="Hall of Fame, Class of 2013",
                  sub="Inducted by Stephanie McMahon at 37, seven years after retiring."),
             dict(name="Babe of the Year three times, Diva of the Decade, and PWI Woman of the Year four times",
                  sub="WWE's own awards 2001-03 plus the 2003 Diva of the Decade designation; Pro "
                      "Wrestling Illustrated's Woman of the Year in 2002, 2003, 2005 and 2006."),
             dict(name="A championship match in her fifth decade",
                  sub="Evolution, July 13, 2025: a clean, competitive WWE Women's Championship "
-                     "challenge against Tiffany Stratton at 49, twenty-five years after her "
+                     "challenge against Tiffany Stratton at 49, her first world title match since 2006 and twenty-five years after her "
                      "debut. Whatever the \"finale moment\" turns out to be, the bar for it is "
                      "already set."),
         ],
         footnote=("No career win-loss total appears anywhere on this page; none was verified. Her "
-                  "height is a live conflict — WWE.com says 5'5\", most independent listings say "
-                  "5'4\" — and both are printed in the tape rather than resolved."),
+                  "height is billed at 5'5\" (165 cm) by both WWE.com and Wikipedia."),
     ),
 
     # ---------------------------------------------------------------- 11 reference
@@ -505,8 +515,8 @@ DATA = dict(
              href="https://www.wwe.com/shows/wweevolution/2025/tiffany-stratton-trish-stratus"),
         dict(k="Sports Illustrated", v="On the 25th anniversary and a \"finale moment\"",
              href="https://www.si.com/fannation/wrestling/wwe/trish-stratus-discusses-a-potential-return-to-wwe-following-25-year-anniversary"),
-        dict(k="ClutchPoints", v="The 2026 European tour tease",
-             href="https://clutchpoints.com/wwe/wwe-news-is-trish-stratus-teasing-return-2026-european-tour"),
+        dict(k="411Mania", v="The 2026 European tour comment",
+             href="https://411mania.com/wrestling/trish-stratus-expresses-interest-ring-return-wwe-european-summer-tour/"),
         dict(k="Research Dossier", v="Full career data (.md)", href="/data/trish-stratus.md"),
     ],
 
@@ -519,16 +529,17 @@ DATA = dict(
               "2025</b>, at 49, which she lost. Since then she has told Sports Illustrated she "
               "wants &ldquo;a bit of a finale moment&rdquo; &mdash; plans she said were "
               "disrupted by her mother's illness and passing &mdash; appeared during "
-              "WrestleMania 42 week in Las Vegas, and in June 2026 publicly teased WWE's "
-              "European tour (&ldquo;why do I suddenly feel like dusting off this ring "
-              "rust?&rdquo;) without wrestling on it. As of August 31, 2026 there is no "
+              "WrestleMania 42 week in Las Vegas, and in 2026 commented on WWE's European tour "
+              "announcement (&ldquo;No but why do I suddenly feel like dusting off this ring "
+              "rust&rdquo;) without wrestling on it. As of November 9, 2026 there is no "
               "announced match.",
             q_ld="Is Trish Stratus still wrestling in 2026?",
-            a_ld="Trish Stratus is not actively wrestling as of August 31, 2026. Her most recent "
+            a_ld="Trish Stratus is not actively wrestling as of November 9, 2026. Her most recent "
                  "match was a WWE Women's Championship challenge against Tiffany Stratton at "
                  "Evolution on July 13, 2025, which she lost at age 49. She has said she wants "
-                 "a finale moment to close her career, and in June 2026 she teased a return "
-                 "around WWE's European tour on social media, but no match has been announced."),
+                 "a finale moment to close her career, and in 2026 she hinted at a return "
+                 "in a comment on WWE's European tour announcement, but no match has been "
+                 "announced."),
         dict(
             q="Does Trish Stratus hold the record for most WWE Women's Championship reigns?",
             a="For the original title, yes: <b>seven reigns</b> with the WWF/WWE Women's "
@@ -546,21 +557,19 @@ DATA = dict(
                  "those are in different, renamed championship lineages, so Trish's record "
                  "stands unbroken for the title it applies to."),
         dict(
-            q="Was Trish Stratus's 448-day reign really the longest of the modern era?",
-            a="Wikipedia states it as <b>the longest reign of any women's world champion in the "
-              "21st century</b>: January 9, 2005 to April 2, 2006, ended by Mickie James at "
-              "WrestleMania 22. The counting rules matter. Bianca Belair's 420 days and Becky "
-              "Lynch's 398&ndash;399 fall short of it; Asuka's 510-day NXT Women's Championship "
-              "reign exceeds it in days but is excluded because WWE does not class the NXT "
-              "title as a world championship. State the claim with that asterisk and it "
-              "holds.",
-            q_ld="Was Trish Stratus's 448-day title reign the longest women's reign of the modern era?",
-            a_ld="Trish Stratus held the WWE Women's Championship for 448 days from January 9, "
-                 "2005 to April 2, 2006, which Wikipedia describes as the longest reign of any "
-                 "women's world champion in the 21st century. Bianca Belair's 420-day and "
-                 "Becky Lynch's 398-day reigns fall short of it, while Asuka's 510-day NXT "
-                 "Women's Championship reign is longer in days but is not counted as a world "
-                 "championship reign by WWE."),
+            q="How long was Trish Stratus's longest title reign?",
+            a="<b>448 days</b>: January 9, 2005 to April 2, 2006, ended by Mickie James at "
+              "WrestleMania 22. She is one of four women to hold the original Women's "
+              "Championship for 365 straight days or more, with The Fabulous Moolah, "
+              "Sensational Sherri and Rockin' Robin. The longest reign of the current WWE "
+              "Women's Championship, Bianca Belair's 420 days (WWE counts 419), falls short "
+              "of it.",
+            q_ld="How long was Trish Stratus's longest title reign?",
+            a_ld="Trish Stratus held the WWE Women's Championship for 448 days, from January 9, "
+                 "2005 to April 2, 2006, when Mickie James won it at WrestleMania 22. She is one "
+                 "of four women to hold the original Women's Championship for 365 days or more "
+                 "in a row. The longest reign of the current WWE Women's Championship, Bianca "
+                 "Belair's 420 days, is shorter."),
         dict(
             q="Did Trish Stratus really retire as champion?",
             a="Yes &mdash; the cleanest exit in the division's history. She beat Lita at "
@@ -584,10 +593,10 @@ DATA = dict(
              sub="Patricia Fisico since her 2006 marriage"),
         dict(label="Born", value="December 18, 1975", sub="Toronto, Ontario, Canada &middot; age 50"),
         dict(label="Billed from", value="Toronto, Ontario, Canada"),
-        dict(label="Height", value="5&#8242;4&#8243;",
-             sub="163 cm &middot; WWE.com lists 5&#8242;5&#8243; &mdash; a standing conflict"),
+        dict(label="Height", value="5&#8242;5&#8243;",
+             sub="165 cm &middot; billed per WWE.com and Wikipedia"),
         dict(label="Weight", value="125 lb", sub="57 kg &middot; as historically billed"),
-        dict(label="Debut", value="March 19, 2000", sub="Sunday Night Heat, as T&A's valet"),
+        dict(label="Debut", value="March 19, 2000", sub="Sunday Night Heat, as a heel &middot; T&A's valet from Raw the next night"),
         dict(label="Signed", value="November 1999",
              sub="trained by Ron Hutchison at Sully's Gym, Toronto"),
         dict(label="Retired", value="September 17, 2006", sub="as champion &mdash; returns since"),
@@ -604,7 +613,7 @@ DATA = dict(
     born_iso="1975-12-18",
     bornplace="Toronto, Ontario, Canada",
     nationality="Canada",
-    height_cm=163,
+    height_cm=165,
     weight_kg=57,
     ld=dict(
         alternateName=["Patricia Anne Stratigeas", "Patricia Fisico", "The Diva of the Decade"],
@@ -614,6 +623,10 @@ DATA = dict(
                "WWE Babe of the Year (2001, 2002, 2003)",
                "WWE Diva of the Decade (2003)",
                "Pro Wrestling Illustrated Woman of the Year (2002, 2003, 2005, 2006)",
+               "Pro Wrestling Illustrated Woman of the Decade (2000-2009)",
+               "Guinness World Record for most WWE Women's Championships",
+               "No. 1 on WWE's 50 Greatest Women Superstars list (2021)",
+               "Lou Thesz Award (2020)",
                "448-day WWE Women's Championship reign (2005-2006)"],
         knowsAbout=["Professional wrestling", "WWE", "Women's professional wrestling",
                     "Fitness", "Yoga", "Championship wrestling"],
