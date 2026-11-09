@@ -6,7 +6,7 @@ sourcing). Mike builds, links and commits each page as it lands. Mary draws art
 in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 
 ## Demand (named most often on existing pages without a page)
-[ ] barry-windham | Four Horsemen, NWA/WCW tag and US titles, WWF Widowmaker/Stalker, Hall of Fame 2012
+[>] barry-windham | Four Horsemen, NWA/WCW tag and US titles, WWF Widowmaker/Stalker, Hall of Fame 2012
 [ ] ronda-rousey | UFC to WWE, Raw women's title, WrestleMania 35 main event, 2022 SmackDown run, exit
 [ ] victoria | WWE women's champion 2002 and 2004, Trish feud, TNA Tara
 [ ] chavo-guerrero | Guerrero family, cruiserweight titles, ECW title 2008, Lucha Underground, AAA
