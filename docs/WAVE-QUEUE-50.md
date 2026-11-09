@@ -28,16 +28,16 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 
 ## ECW
 [x] shane-douglas | The Franchise, threw down the NWA title 1994, ECW world champion, Triple Threat
-[ ] new-jack | ECW hardcore, Gangstas, Danbury, handle the 2000 Mass Transit incident factually only if needed, died 2021
-[ ] balls-mahoney | ECW chair-shot brawler, tag titles with Axl Rotten, died 2016
+[>] new-jack | ECW hardcore, Gangstas, Danbury, handle the 2000 Mass Transit incident factually only if needed, died 2021
+[>] balls-mahoney | ECW chair-shot brawler, tag titles with Axl Rotten, died 2016
 [>] mike-awesome | ECW world champion, jumped to WCW holding the belt 2000, Masato Tanaka feud, died 2007
 [x] al-snow | Head, ECW, WWF Hardcore titles, tag titles with Mankind, Tough Enough trainer, OVW owner
 [x] jerry-lynn | ECW world champion 2001, RVD series, TNA X Division, ROH world title, Hall of Fame (TNA)
 [x] lance-storm | ECW tag titles, WCW US and Canadian titles, WWF IC, Storm Wrestling Academy
-[>] masato-tanaka | FMW, ECW world title 1999, Mike Awesome feud, ZERO1, NJPW Never Openweight title
+[x] masato-tanaka | FMW, ECW world title 1999, Mike Awesome feud, ZERO1, NJPW Never Openweight title
 [x] tajiri | ECW TV title, WWE cruiserweight, the green mist, Japanese Buzzsaw, WWE return 2016
 [>] 2-cold-scorpio | ECW TV title, WCW, WWF Flash Funk, NOAH
-[ ] justin-credible | Impact Players with Lance Storm, ECW tag titles, WWF Aldo Montoya
+[>] justin-credible | Impact Players with Lance Storm, ECW tag titles, WWF Aldo Montoya
 
 ## Tag team division
 [x] billy-gunn | New Age Outlaws, Smoking Gunns, King of the Ring 1999, record tag reigns, AEW Ass Boys
@@ -46,9 +46,9 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [>] scotty-2-hotty | Too Cool, the Worm, tag titles with Rikishi, light heavyweight title
 [x] rikishi | Fatu, Headshrinkers, Too Cool, Stink Face, 2000 Austin hit-and-run reveal, Hall of Fame 2015, father of the Usos
 [>] big-e | New Day, NXT title, WWE title cash-in 2021, neck injury 2022
-[>] xavier-woods | New Day, King of the Ring 2021, UpUpDownDown, PhD
+[x] xavier-woods | New Day, King of the Ring 2021, UpUpDownDown, PhD
 [>] jimmy-uso | The Usos, record SmackDown tag reign, Bloodline, Jey split
-[>] montez-ford | Street Profits, tag titles, NXT tag titles, Bianca Belair's husband
+[x] montez-ford | Street Profits, tag titles, NXT tag titles, Bianca Belair's husband
 [>] angelo-dawkins | Street Profits, Raw and SmackDown tag titles
 [>] shelton-benjamin | Team Angle, World's Greatest Tag Team, IC and US titles, ROH, AEW Hurt Syndicate
 [>] charlie-haas | Team Angle, World's Greatest Tag Team, WWE tag titles, ROH
