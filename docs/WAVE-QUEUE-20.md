@@ -13,7 +13,7 @@ Jay: "Go more". New wrestlers with no page yet. Same Ross brief (docs/ROSS-BRIEF
 [x] paul-heyman | ECW owner, Heyman Guy, Lesnar and Reigns advocate, Hall of Fame 2024
 [x] bobby-heenan | The Brain, Heenan Family, commentary with Monsoon, Hall of Fame 2004, died 2017
 [x] toni-storm | AEW women's champion, Timeless, NXT UK, Stardom
-[>] orange-cassidy | Freshly Squeezed, AEW International title, Best Friends
+[x] orange-cassidy | Freshly Squeezed, AEW International title, Best Friends
 [ ] eddie-kingston | Mad King, ROH world, NJPW Strong, Continental Crown
 [x] jay-white | Switchblade, IWGP heavyweight, Bullet Club leader, AEW
 [>] ricochet | Lucha Underground, NXT NA, IC and US titles, AEW
@@ -21,5 +21,5 @@ Jay: "Go more". New wrestlers with no page yet. Same Ross brief (docs/ROSS-BRIEF
 [>] karrion-kross | NXT champion twice, Final Testament, Scarlett
 [>] ilja-dragunov | NXT UK champion, NXT champion, Unbesiegbar
 [>] roxanne-perez | NXT women's champion, Rok-C ROH, Prodigy
-[ ] zelina-vega | Queen Zelina, Queen's Crown, US women's title, LWO
+[>] zelina-vega | Queen Zelina, Queen's Crown, US women's title, LWO
 [ ] kairi-sane | Mae Young Classic, NXT women's, Damage CTRL, tag titles
