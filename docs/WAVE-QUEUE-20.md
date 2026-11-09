@@ -17,7 +17,7 @@ Jay: "Go more". New wrestlers with no page yet. Same Ross brief (docs/ROSS-BRIEF
 [ ] eddie-kingston | Mad King, ROH world, NJPW Strong, Continental Crown
 [x] jay-white | Switchblade, IWGP heavyweight, Bullet Club leader, AEW
 [x] ricochet | Lucha Underground, NXT NA, IC and US titles, AEW
-[>] andrade | El Idolo, NXT champion, AEW, WWE return 2024
+[x] andrade | El Idolo, NXT champion, AEW, WWE return 2024
 [>] karrion-kross | NXT champion twice, Final Testament, Scarlett
 [>] ilja-dragunov | NXT UK champion, NXT champion, Unbesiegbar
 [>] roxanne-perez | NXT women's champion, Rok-C ROH, Prodigy
