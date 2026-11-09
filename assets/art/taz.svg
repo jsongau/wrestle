@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="taz-t" id="taz-r">
+<title id="taz-t">Three nested suplex arcs thrown in sequence, an orange and black choke knot of two locked loops tightening, a hazard-striped mat edge</title>
+<style>
+#taz-r .taz-sw{animation:taz-sw 12s ease-in-out infinite}
+@keyframes taz-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#taz-r .taz-a0{stroke-dasharray:100 100;animation:taz-a 7.5s cubic-bezier(.55,0,.2,1) infinite;animation-delay:0s}
+#taz-r .taz-h0{transform-box:fill-box;transform-origin:center;animation:taz-h 7.5s ease-out infinite;animation-delay:0s}
+#taz-r .taz-a1{stroke-dasharray:100 100;animation:taz-a 7.5s cubic-bezier(.55,0,.2,1) infinite;animation-delay:0.9s}
+#taz-r .taz-h1{transform-box:fill-box;transform-origin:center;animation:taz-h 7.5s ease-out infinite;animation-delay:0.9s}
+#taz-r .taz-a2{stroke-dasharray:100 100;animation:taz-a 7.5s cubic-bezier(.55,0,.2,1) infinite;animation-delay:1.8s}
+#taz-r .taz-h2{transform-box:fill-box;transform-origin:center;animation:taz-h 7.5s ease-out infinite;animation-delay:1.8s}
+@keyframes taz-a{0%{stroke-dashoffset:100}30%,70%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+@keyframes taz-h{0%,30%{transform:scale(.4);opacity:0}33%{opacity:.95}60%,100%{transform:scale(1.5);opacity:0}}
+#taz-r .taz-kn{transform-origin:150px 118px;animation:taz-kn 6s ease-in-out infinite}
+@keyframes taz-kn{0%,100%{transform:scale(1) rotate(0)}45%,60%{transform:scale(.92) rotate(-4deg)}}
+@media (prefers-reduced-motion:reduce){#taz-r,#taz-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="taz-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="taz-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="taz-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="taz-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="taz-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="taz-gg" cx=".5" cy=".36" r=".5"><stop offset="0" stop-color="#ff5722" stop-opacity=".42"/><stop offset="1" stop-color="#ff5722" stop-opacity="0"/></radialGradient>
+<linearGradient id="taz-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ff5722" stop-opacity=".15"/><stop offset="1" stop-color="#ffa057"/></linearGradient><clipPath id="taz-zc"><rect x="20" y="244" width="260" height="10" rx="2"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#taz-g)"/>
+<rect width="300" height="300" fill="url(#taz-gg)"/>
+<g fill="none" stroke-linecap="round"><path d="M88 236A62 62 0 0 1 212 236" stroke="#fff" stroke-opacity=".08" stroke-width="3"/><path class="taz-a0" pathLength="100" d="M88 236A62 62 0 0 1 212 236" stroke="url(#taz-kg)" stroke-width="4.0"/><path d="M60 236A90 90 0 0 1 240 236" stroke="#fff" stroke-opacity=".08" stroke-width="3"/><path class="taz-a1" pathLength="100" d="M60 236A90 90 0 0 1 240 236" stroke="url(#taz-kg)" stroke-width="3.4"/><path d="M32 236A118 118 0 0 1 268 236" stroke="#fff" stroke-opacity=".08" stroke-width="3"/><path class="taz-a2" pathLength="100" d="M32 236A118 118 0 0 1 268 236" stroke="url(#taz-kg)" stroke-width="2.8"/></g><g class="taz-h0"><path d="M212 229L212 218M215.5 230.5L219.8 226.2M217 234L228 234M215.5 237.5L219.8 241.8M212 239L212 250M208.5 237.5L204.2 241.8M207 234L196 234M208.5 230.5L204.2 226.2" stroke="#ffa057" stroke-width="1.8" stroke-linecap="round"/></g><g class="taz-h1"><path d="M240 229L240 218M243.5 230.5L247.8 226.2M245 234L256 234M243.5 237.5L247.8 241.8M240 239L240 250M236.5 237.5L232.2 241.8M235 234L224 234M236.5 230.5L232.2 226.2" stroke="#ffa057" stroke-width="1.8" stroke-linecap="round"/></g><g class="taz-h2"><path d="M268 229L268 218M271.5 230.5L275.8 226.2M273 234L284 234M271.5 237.5L275.8 241.8M268 239L268 250M264.5 237.5L260.2 241.8M263 234L252 234M264.5 230.5L260.2 226.2" stroke="#ffa057" stroke-width="1.8" stroke-linecap="round"/></g>
+<g class="taz-kn" fill="none"><g transform="translate(150 118) scale(1.35) translate(-150 -132)">
+<ellipse cx="134" cy="132" rx="44" ry="22" transform="rotate(-35 134 132)" stroke="#0a0b0d" stroke-width="14"/>
+<ellipse cx="134" cy="132" rx="44" ry="22" transform="rotate(-35 134 132)" stroke="#ff5722" stroke-width="8"/>
+<ellipse cx="166" cy="132" rx="44" ry="22" transform="rotate(35 166 132)" stroke="#0a0b0d" stroke-width="14"/>
+<ellipse cx="166" cy="132" rx="44" ry="22" transform="rotate(35 166 132)" stroke="#262b33" stroke-width="8"/>
+<ellipse cx="166" cy="132" rx="44" ry="22" transform="rotate(35 166 132)" stroke="#ffa057" stroke-width="1.2"/>
+<path d="M140 108C148 112 154 118 158 126" stroke="#0a0b0d" stroke-width="14"/><path d="M139 107C148 112 154 118 158 126" stroke="#ff5722" stroke-width="8" stroke-linecap="round"/></g></g>
+<circle cx="150" cy="118" r="3.4" fill="#fff"/>
+<rect x="20" y="244" width="260" height="10" rx="2" fill="#0a0b0d"/>
+<path d="M12 254L22 244H30L20 254ZM28 254L38 244H46L36 254ZM44 254L54 244H62L52 254ZM60 254L70 244H78L68 254ZM76 254L86 244H94L84 254ZM92 254L102 244H110L100 254ZM108 254L118 244H126L116 254ZM124 254L134 244H142L132 254ZM140 254L150 244H158L148 254ZM156 254L166 244H174L164 254ZM172 254L182 244H190L180 254ZM188 254L198 244H206L196 254ZM204 254L214 244H222L212 254ZM220 254L230 244H238L228 254ZM236 254L246 244H254L244 254ZM252 254L262 244H270L260 254ZM268 254L278 244H286L276 254ZM284 254L294 244H302L292 254Z" fill="#ff5722" fill-opacity=".85" clip-path="url(#taz-zc)"/>
+<rect width="300" height="280" fill="url(#taz-h)"/>
+<g clip-path="url(#taz-c)"><g transform="skewX(-16)"><rect class="taz-sw" x="-60" y="0" width="70" height="300" fill="url(#taz-s)"/></g></g>
+<rect width="300" height="400" fill="url(#taz-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

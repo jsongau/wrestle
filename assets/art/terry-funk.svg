@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="tfk-t" id="tfk-r">
+<title id="tfk-t">A glowing gold Texas star under a cowboy hat silhouette, a red-hot star branding iron and a chainsaw bar with running teeth over a sunset horizon</title>
+<style>
+#tfk-r .tfk-sw{animation:tfk-sw 12s ease-in-out infinite}
+@keyframes tfk-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#tfk-r .tfk-sg{animation:tfk-sg 8s ease-in-out infinite}
+@keyframes tfk-sg{0%,100%{opacity:0.4}50%{opacity:1}}
+#tfk-r .tfk-ht{transform-origin:150px 74px;animation:tfk-ht 10s ease-in-out infinite}
+@keyframes tfk-ht{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(3deg) translateY(-3px)}}
+#tfk-r .tfk-br{animation:tfk-br 6.4s ease-in-out infinite}
+@keyframes tfk-br{0%,100%{opacity:.55}50%{opacity:1}}
+#tfk-r .tfk-hz{animation:tfk-hz 6.4s linear infinite}
+@keyframes tfk-hz{0%{transform:translateY(6px);opacity:0}40%{opacity:.7}100%{transform:translateY(-14px);opacity:0}}
+#tfk-r .tfk-te{animation:tfk-te 12s linear infinite}
+@keyframes tfk-te{to{stroke-dashoffset:-120}}
+@media (prefers-reduced-motion:reduce){#tfk-r,#tfk-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="tfk-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="tfk-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="tfk-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="tfk-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="tfk-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="tfk-gg" cx=".5" cy=".62" r=".55"><stop offset="0" stop-color="#e6683c" stop-opacity=".45"/><stop offset="1" stop-color="#e6683c" stop-opacity="0"/></radialGradient>
+<radialGradient id="tfk-hg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff4500" stop-opacity=".8"/><stop offset="1" stop-color="#ff4500" stop-opacity="0"/></radialGradient>
+<linearGradient id="tfk-sgr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#tfk-g)"/>
+<rect width="300" height="300" fill="url(#tfk-gg)"/>
+<path d="M14 238H286" stroke="#e6683c" stroke-opacity=".6" stroke-width="1.4"/><path d="M40 246H260M80 254H220" stroke="#e6683c" stroke-opacity=".25"/>
+<circle class="tfk-sg" cx="150" cy="150" r="66" fill="#f2cc4b" fill-opacity=".1"/>
+<path d="M150 92L164.1 130.6L205.2 132.1L172.8 157.4L184.1 196.9L150 174L115.9 196.9L127.2 157.4L94.8 132.1L135.9 130.6Z" fill="url(#tfk-sgr)" stroke="#f7e08a" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M150 116L158.2 138.7L182.3 139.5L163.3 154.3L170 177.5L150 164L130 177.5L136.7 154.3L117.7 139.5L141.8 138.7Z" fill="none" stroke="#7a5c12" stroke-width="1.4" stroke-linejoin="round"/>
+<g class="tfk-ht"><ellipse cx="150" cy="80" rx="74" ry="12" fill="#3d3423" stroke="#8a6430" stroke-width="1.4"/>
+<path d="M112 80C110 52 120 34 134 38C142 40 146 46 150 46C154 46 158 40 166 38C180 34 190 52 188 80Z" fill="#4a3f26" stroke="#8a6430" stroke-width="1.4"/>
+<path d="M112 72C130 78 170 78 188 72" fill="none" stroke="#d4af37" stroke-width="4"/></g>
+<path d="M24 250L86 196" stroke="#6b727d" stroke-width="5" stroke-linecap="round"/><path d="M24 250L38 238" stroke="#3d3423" stroke-width="9" stroke-linecap="round"/>
+<circle class="tfk-br" cx="94" cy="190" r="26" fill="url(#tfk-hg)"/>
+<path class="tfk-br" d="M94 177L96.9 186L106.4 186L98.8 191.5L101.6 200.5L94 195L86.4 200.5L89.2 191.5L81.6 186L91.1 186Z" fill="none" stroke="#ffa057" stroke-width="2.6" stroke-linejoin="round"/>
+<path class="tfk-hz" d="M84 172q4-6 0-12M94 168q4-6 0-12M104 172q4-6 0-12" fill="none" stroke="#ffa057" stroke-width="1.2"/>
+<g transform="rotate(-38 236 222)">
+<rect x="200" y="210" width="84" height="20" rx="10" fill="#9aa2ad" stroke="#e8eaed" stroke-width="1.2"/>
+<rect x="206" y="210" width="78" height="20" rx="10" fill="none" stroke="#e8eaed" stroke-width="3" stroke-dasharray="3 3" class="tfk-te"/>
+<rect x="172" y="204" width="34" height="32" rx="5" fill="#2b3038" stroke="#e6683c" stroke-width="1.4"/>
+<path d="M176 212h26M176 220h26M176 228h26" stroke="#e6683c" stroke-opacity=".6"/></g>
+<rect width="300" height="280" fill="url(#tfk-h)"/>
+<g clip-path="url(#tfk-c)"><g transform="skewX(-16)"><rect class="tfk-sw" x="-60" y="0" width="70" height="300" fill="url(#tfk-s)"/></g></g>
+<rect width="300" height="400" fill="url(#tfk-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

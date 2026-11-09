@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="rvn-t" id="rvn-r">
+<title id="rvn-t">A large black feather with a purple sheen over a dark purple flannel grid, smaller feathers drifting down and a flock of birds in V formation</title>
+<style>
+#rvn-r .rvn-sw{animation:rvn-sw 12s ease-in-out infinite}
+@keyframes rvn-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#rvn-r .rvn-fb{transform-origin:128px 254px;animation:rvn-fb 11s ease-in-out infinite}
+@keyframes rvn-fb{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+#rvn-r .rvn-fd{animation:rvn-fd 10s linear infinite}
+@keyframes rvn-fd{0%{transform:translate(0,-90px);opacity:0}12%{opacity:.9}50%{transform:translate(12px,0)}85%{opacity:.9}100%{transform:translate(-6px,100px);opacity:0}}
+#rvn-r .rvn-fl{animation:rvn-fl 13s ease-in-out infinite}
+@keyframes rvn-fl{0%{transform:translate(-140px,30px)}100%{transform:translate(280px,-24px)}}
+#rvn-r .rvn-sh{animation:rvn-sh 9s ease-in-out infinite}
+@keyframes rvn-sh{0%,100%{opacity:0.35}50%{opacity:0.9}}
+@media (prefers-reduced-motion:reduce){#rvn-r,#rvn-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="rvn-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="rvn-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="rvn-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="rvn-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="rvn-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="rvn-gg" cx=".5" cy=".42" r=".55"><stop offset="0" stop-color="#6b21a8" stop-opacity=".5"/><stop offset="1" stop-color="#6b21a8" stop-opacity="0"/></radialGradient>
+<pattern id="rvn-pl" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#120521"/><rect width="14" height="40" fill="#3d2f52" fill-opacity=".55"/><rect width="40" height="14" fill="#3d2f52" fill-opacity=".55"/><path d="M27 0V40M0 27H40" stroke="#7e478b" stroke-opacity=".4"/><path d="M7 0V40M0 7H40" stroke="#0a0b0e" stroke-width="2" stroke-opacity=".7"/></pattern>
+<linearGradient id="rvn-fg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3d2f52"/><stop offset=".45" stop-color="#211320"/><stop offset="1" stop-color="#07080a"/></linearGradient>
+<clipPath id="rvn-fc"><rect width="300" height="276"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#rvn-g)"/>
+<rect width="300" height="280" fill="url(#rvn-pl)" opacity=".45"/>
+<rect width="300" height="300" fill="url(#rvn-gg)"/>
+<g class="rvn-fl"><path d="M73 33Q77 32 80 36Q83 32 87 33" fill="none" stroke="#c9a6f2" stroke-width="1.6" stroke-linecap="round"/><path d="M61 41Q65 40 68 44Q71 40 75 41" fill="none" stroke="#c9a6f2" stroke-width="1.6" stroke-linecap="round"/><path d="M85 41Q89 40 92 44Q95 40 99 41" fill="none" stroke="#c9a6f2" stroke-width="1.6" stroke-linecap="round"/><path d="M49 49Q53 48 56 52Q59 48 63 49" fill="none" stroke="#c9a6f2" stroke-width="1.6" stroke-linecap="round"/><path d="M97 49Q101 48 104 52Q107 48 111 49" fill="none" stroke="#c9a6f2" stroke-width="1.6" stroke-linecap="round"/><path d="M37 57Q41 56 44 60Q47 56 51 57" fill="none" stroke="#c9a6f2" stroke-width="1.6" stroke-linecap="round"/><path d="M109 57Q113 56 116 60Q119 56 123 57" fill="none" stroke="#c9a6f2" stroke-width="1.6" stroke-linecap="round"/></g>
+<g clip-path="url(#rvn-fc)"><g class="rvn-fd" style="animation-delay:-0s"><g transform="translate(52 96) rotate(-30)"><path d="M0 0C8 -7.5 7.2 -22.5 0 -30C-7.2 -22.5 -8 -7.5 0 0Z" fill="#14161d" stroke="#a855f7" stroke-opacity=".7" stroke-width=".8"/><path d="M0 2V-28" stroke="#c084fc" stroke-opacity=".6" stroke-width=".7"/></g></g><g class="rvn-fd" style="animation-delay:-3.4s"><g transform="translate(236 70) rotate(24)"><path d="M0 0C8 -7.5 7.2 -22.5 0 -30C-7.2 -22.5 -8 -7.5 0 0Z" fill="#14161d" stroke="#a855f7" stroke-opacity=".7" stroke-width=".8"/><path d="M0 2V-28" stroke="#c084fc" stroke-opacity=".6" stroke-width=".7"/></g></g><g class="rvn-fd" style="animation-delay:-6.8s"><g transform="translate(84 170) rotate(12)"><path d="M0 0C8 -7.5 7.2 -22.5 0 -30C-7.2 -22.5 -8 -7.5 0 0Z" fill="#14161d" stroke="#a855f7" stroke-opacity=".7" stroke-width=".8"/><path d="M0 2V-28" stroke="#c084fc" stroke-opacity=".6" stroke-width=".7"/></g></g><g class="rvn-fd" style="animation-delay:-1.7s"><g transform="translate(218 150) rotate(-18)"><path d="M0 0C8 -7.5 7.2 -22.5 0 -30C-7.2 -22.5 -8 -7.5 0 0Z" fill="#14161d" stroke="#a855f7" stroke-opacity=".7" stroke-width=".8"/><path d="M0 2V-28" stroke="#c084fc" stroke-opacity=".6" stroke-width=".7"/></g></g></g>
+<g class="rvn-fb"><g transform="translate(128 254) rotate(12)">
+<path d="M0 0C44 -49 39.6 -147 0 -196C-39.6 -147 -44 -49 0 0Z" fill="url(#rvn-fg)" stroke="#a855f7" stroke-width="1.8"/>
+<path d="M0 -12L13.9 -28M0 -12L-13.9 -28M0 -20L17.5 -36M0 -20L-17.5 -36M0 -28L20.2 -44M0 -28L-20.2 -44M0 -36L22.3 -52M0 -36L-22.3 -52M0 -44L24 -60M0 -44L-24 -60M0 -52L25 -68M0 -52L-25 -68M0 -60L25 -76M0 -60L-25 -76M0 -68L25 -84M0 -68L-25 -84M0 -76L25 -92M0 -76L-25 -92M0 -84L25 -100M0 -84L-25 -100M0 -92L25 -108M0 -92L-25 -108M0 -100L25 -116M0 -100L-25 -116M0 -108L25 -124M0 -108L-25 -124M0 -116L25 -132M0 -116L-25 -132M0 -124L25 -140M0 -124L-25 -140M0 -132L25 -148M0 -132L-25 -148M0 -140L25 -156M0 -140L-25 -156M0 -148L23.7 -164M0 -148L-23.7 -164M0 -156L21.8 -172M0 -156L-21.8 -172M0 -164L19.6 -180M0 -164L-19.6 -180M0 -172L16.7 -188M0 -172L-16.7 -188" stroke="#7e478b" stroke-opacity=".75" stroke-width=".9"/>
+<path class="rvn-sh" d="M6 -20C30 -70 30 -130 4 -180" fill="none" stroke="#c084fc" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M0 14V-186" stroke="#cbb0ef" stroke-width="1.6" stroke-linecap="round"/></g></g>
+<rect width="300" height="280" fill="url(#rvn-h)"/>
+<g clip-path="url(#rvn-c)"><g transform="skewX(-16)"><rect class="rvn-sw" x="-60" y="0" width="70" height="300" fill="url(#rvn-s)"/></g></g>
+<rect width="300" height="400" fill="url(#rvn-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

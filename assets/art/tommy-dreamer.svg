@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="dmr-t" id="dmr-r">
+<title id="dmr-t">A bamboo kendo stick swinging through a sagging barbed wire strand into a red impact burst, over a night city skyline with lit windows</title>
+<style>
+#dmr-r .dmr-sw{animation:dmr-sw 12s ease-in-out infinite}
+@keyframes dmr-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#dmr-r .dmr-ks{transform-origin:64px 228px;animation:dmr-ks 8s cubic-bezier(.6,0,.25,1) infinite}
+@keyframes dmr-ks{0%,8%{transform:rotate(-28deg)}30%,72%{transform:rotate(0)}100%{transform:rotate(-28deg)}}
+#dmr-r .dmr-hit{transform-box:fill-box;transform-origin:center;animation:dmr-hit 8s ease-out infinite}
+@keyframes dmr-hit{0%,28%{transform:scale(.4);opacity:0}31%{opacity:.95}58%,100%{transform:scale(1.5);opacity:0}}
+#dmr-r .dmr-bw{transform-origin:150px 94px;animation:dmr-bw 8s ease-out infinite}
+@keyframes dmr-bw{0%,28%{transform:translateY(0)}32%{transform:translateY(5px)}40%{transform:translateY(-2px)}48%,100%{transform:translateY(0)}}
+#dmr-r .dmr-wn{animation:dmr-wn 9s ease-in-out infinite}
+@keyframes dmr-wn{0%,100%{opacity:0.15}50%{opacity:0.9}}
+@media (prefers-reduced-motion:reduce){#dmr-r,#dmr-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="dmr-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="dmr-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="dmr-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="dmr-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="dmr-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="dmr-gg" cx=".62" cy=".22" r=".5"><stop offset="0" stop-color="#e11d2a" stop-opacity=".32"/><stop offset="1" stop-color="#e11d2a" stop-opacity="0"/></radialGradient>
+<linearGradient id="dmr-cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#262b33"/><stop offset="1" stop-color="#14161b"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#dmr-g)"/>
+<rect width="300" height="300" fill="url(#dmr-gg)"/>
+<path d="M18 256V210H34V256ZM36 256V186H56V256ZM58 256V218H72V256ZM74 256V164H96V256ZM98 256V198H116V256ZM118 256V146H142V256ZM144 256V192H160V256ZM162 256V172H182V256ZM184 256V216H198V256ZM200 256V180H216V256ZM218 256V204H238V256ZM240 256V158H254V256ZM256 256V212H278V256ZM280 256V190H282V256Z" fill="url(#dmr-cg)" stroke="#3a414c" stroke-width=".8"/>
+<rect class="dmr-wn" style="animation-delay:-8.3s" x="22" y="220" width="3" height="4" fill="#f2cc4b"/><rect class="dmr-wn" style="animation-delay:-3.1s" x="40" y="196" width="3" height="4" fill="#f2cc4b"/><rect class="dmr-wn" style="animation-delay:-1.5s" x="40" y="212" width="3" height="4" fill="#f2cc4b"/><rect class="dmr-wn" style="animation-delay:-4.3s" x="62" y="244" width="3" height="4" fill="#f2cc4b"/><rect class="dmr-wn" style="animation-delay:-4.9s" x="78" y="174" width="3" height="4" fill="#f2cc4b"/><rect class="dmr-wn" style="animation-delay:-6.1s" x="102" y="224" width="3" height="4" fill="#f2cc4b"/><rect class="dmr-wn" style="animation-delay:-1.7s" x="148" y="202" width="3" height="4" fill="#f2cc4b"/><rect class="dmr-wn" style="animation-delay:-6s" x="148" y="218" width="3" height="4" fill="#f2cc4b"/><rect class="dmr-wn" style="animation-delay:-3.8s" x="188" y="226" width="3" height="4" fill="#f2cc4b"/><rect class="dmr-wn" style="animation-delay:-5.2s" x="188" y="242" width="3" height="4" fill="#f2cc4b"/><rect class="dmr-wn" style="animation-delay:-2.4s" x="204" y="190" width="3" height="4" fill="#f2cc4b"/><rect class="dmr-wn" style="animation-delay:-5.6s" x="222" y="230" width="3" height="4" fill="#f2cc4b"/><rect class="dmr-wn" style="animation-delay:-5s" x="244" y="168" width="3" height="4" fill="#f2cc4b"/><rect class="dmr-wn" style="animation-delay:-0.2s" x="244" y="184" width="3" height="4" fill="#f2cc4b"/>
+<path d="M14 256H286" stroke="#6b727d" stroke-width="1.4"/>
+<g class="dmr-bw"><path d="M16 84Q150 100 284 84" fill="none" stroke="#9aa2ad" stroke-width="1.4"/><path d="M16 86Q150 102 284 86" fill="none" stroke="#9aa2ad" stroke-opacity=".6" stroke-width="1.1199999999999999"/><path d="M38.8 83.9L46.8 91.9M46.8 83.9L38.8 91.9M65.6 86.1L73.6 94.1M73.6 86.1L65.6 94.1M92.4 87.7L100.4 95.7M100.4 87.7L92.4 95.7M119.2 88.7L127.2 96.7M127.2 88.7L119.2 96.7M146 89L154 97M154 89L146 97M172.8 88.7L180.8 96.7M180.8 88.7L172.8 96.7M199.6 87.7L207.6 95.7M207.6 87.7L199.6 95.7M226.4 86.1L234.4 94.1M234.4 86.1L226.4 94.1M253.2 83.9L261.2 91.9M261.2 83.9L253.2 91.9" stroke="#9aa2ad" stroke-width="1.4" stroke-linecap="round"/></g>
+<g class="dmr-hit"><path d="M246 46L272 46M244.7 51L256.8 58M241 54.7L254 77.2M236 56L236 70M231 54.7L218 77.2M227.3 51L215.2 58M226 46L200 46M227.3 41L215.2 34M231 37.3L218 14.8M236 36L236 22M241 37.3L254 14.8M244.7 41L256.8 34" stroke="#ff3b48" stroke-width="2.2" stroke-linecap="round"/><path d="M241.8 47.6L253.4 50.7M237.6 51.8L240.7 63.4M231.8 50.2L223.3 58.7M230.2 44.4L218.6 41.3M234.4 40.2L231.3 28.6M240.2 41.8L248.7 33.3" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></g>
+<g class="dmr-ks" stroke-linecap="round"><path d="M64 228L240 40" stroke="#5c5849" stroke-width="12"/><path d="M64 228L240 40" stroke="#d8cfb8" stroke-width="8"/>
+<path d="M81.1 201.1l8 8.6M107.5 172.9l8 8.6M133.9 144.7l8 8.6M160.3 116.5l8 8.6M186.7 88.3l8 8.6M213.1 60.1l8 8.6" stroke="#8a6430" stroke-width="2.4"/><path d="M58 234L74 217" stroke="#2b3038" stroke-width="12"/></g>
+<rect width="300" height="280" fill="url(#dmr-h)"/>
+<g clip-path="url(#dmr-c)"><g transform="skewX(-16)"><rect class="dmr-sw" x="-60" y="0" width="70" height="300" fill="url(#dmr-s)"/></g></g>
+<rect width="300" height="400" fill="url(#dmr-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

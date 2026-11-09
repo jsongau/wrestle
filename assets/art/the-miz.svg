@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="miz-t" id="miz-r">
+<title id="miz-t">Two crossing spotlights over gold aviator lenses with a sweeping glint, a gold walk-of-fame star tile and camera-flash sparkles</title>
+<style>
+#miz-r .miz-sw{animation:miz-sw 12s ease-in-out infinite}
+@keyframes miz-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#miz-r .miz-bl{transform-origin:40px 0;animation:miz-bl 10s ease-in-out infinite}
+#miz-r .miz-br{transform-origin:260px 0;animation:miz-br 10s ease-in-out infinite}
+@keyframes miz-bl{0%,100%{transform:rotate(6deg)}50%{transform:rotate(-4deg)}}
+@keyframes miz-br{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(4deg)}}
+#miz-r .miz-gl{animation:miz-gl 7s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes miz-gl{0%,40%{transform:translateX(-90px)}70%,100%{transform:translateX(330px)}}
+#miz-r .miz-pt{transform-box:fill-box;transform-origin:center;animation:miz-pt 7s ease-out infinite}
+@keyframes miz-pt{0%,62%{transform:scale(0) rotate(0);opacity:0}68%{transform:scale(1.2) rotate(45deg);opacity:1}86%,100%{transform:scale(0) rotate(90deg);opacity:0}}
+#miz-r .miz-fl{animation:miz-fl 9s ease-in-out infinite}
+@keyframes miz-fl{0%,100%{opacity:0}50%{opacity:1}}
+#miz-r .miz-st{animation:miz-st 7s ease-in-out infinite}
+@keyframes miz-st{0%,100%{opacity:0.6}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#miz-r,#miz-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="miz-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="miz-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="miz-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="miz-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="miz-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="miz-gg" cx=".5" cy=".34" r=".5"><stop offset="0" stop-color="#d4af37" stop-opacity=".35"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="miz-bm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="miz-ln" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".45" stop-color="#d4af37"/><stop offset=".46" stop-color="#8c6f1c"/><stop offset="1" stop-color="#3c3213"/></linearGradient>
+<linearGradient id="miz-sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset="1" stop-color="#8c6f1c"/></linearGradient>
+<clipPath id="miz-lc"><path d="M72 104C80 98 140 98 146 106C148 128 136 156 110 156C84 156 70 130 72 104Z"/><path d="M72 104C80 98 140 98 146 106C148 128 136 156 110 156C84 156 70 130 72 104Z" transform="matrix(-1 0 0 1 300 0)"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#miz-g)"/>
+<rect width="300" height="300" fill="url(#miz-gg)"/>
+<path class="miz-bl" d="M30 0L50 0L190 250L110 250Z" fill="url(#miz-bm)"/>
+<path class="miz-br" d="M250 0L270 0L190 250L110 250Z" fill="url(#miz-bm)"/>
+<g fill="url(#miz-ln)" stroke="#f7e08a" stroke-width="2.4"><path d="M72 104C80 98 140 98 146 106C148 128 136 156 110 156C84 156 70 130 72 104Z"/><path d="M72 104C80 98 140 98 146 106C148 128 136 156 110 156C84 156 70 130 72 104Z" transform="matrix(-1 0 0 1 300 0)"/></g>
+<g clip-path="url(#miz-lc)"><g transform="skewX(-24)"><rect class="miz-gl" x="0" y="90" width="18" height="80" fill="#fff" fill-opacity=".75"/><rect class="miz-gl" x="26" y="90" width="6" height="80" fill="#fff" fill-opacity=".5"/></g></g>
+<path d="M66 104C110 94 190 94 234 104M144 110Q150 102 156 110M72 106L40 98M228 106L260 98" fill="none" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round"/>
+<path class="miz-pt" d="M214 99L217.9 112L214 125L210.1 112ZM201 112L214 108.1L227 112L214 115.9Z" fill="#fff"/>
+<path class="miz-fl" style="animation-delay:-0s" d="M42 58L43.8 64L42 70L40.2 64ZM36 64L42 62.2L48 64L42 65.8Z" fill="#fff"/><path class="miz-fl" style="animation-delay:-1.3s" d="M258 45L260.1 52L258 59L255.9 52ZM251 52L258 49.9L265 52L258 54.1Z" fill="#fff"/><path class="miz-fl" style="animation-delay:-2.6s" d="M54 201L55.5 206L54 211L52.5 206ZM49 206L54 204.5L59 206L54 207.5Z" fill="#fff"/><path class="miz-fl" style="animation-delay:-3.9s" d="M248 184L249.8 190L248 196L246.2 190ZM242 190L248 188.2L254 190L248 191.8Z" fill="#fff"/><path class="miz-fl" style="animation-delay:-5.2s" d="M150 35L151.5 40L150 45L148.5 40ZM145 40L150 38.5L155 40L150 41.5Z" fill="#fff"/><path class="miz-fl" style="animation-delay:-6.5s" d="M36 136L37.2 140L36 144L34.8 140ZM32 140L36 138.8L40 140L36 141.2Z" fill="#fff"/><path class="miz-fl" style="animation-delay:-7.8s" d="M266 120L267.2 124L266 128L264.8 124ZM262 124L266 122.8L270 124L266 125.2Z" fill="#fff"/>
+<rect x="114" y="188" width="72" height="62" rx="5" fill="#2e2817" stroke="#d4af37" stroke-width="1.4"/>
+<rect x="119" y="193" width="62" height="52" rx="3" fill="none" stroke="#8c7420" stroke-opacity=".7"/>
+<path class="miz-st" d="M150 195L155.9 210.9L172.8 211.6L159.5 222.1L164.1 238.4L150 229L135.9 238.4L140.5 222.1L127.2 211.6L144.1 210.9Z" fill="url(#miz-sg)" stroke="#f7e08a" stroke-linejoin="round"/>
+<rect width="300" height="280" fill="url(#miz-h)"/>
+<g clip-path="url(#miz-c)"><g transform="skewX(-16)"><rect class="miz-sw" x="-60" y="0" width="70" height="300" fill="url(#miz-s)"/></g></g>
+<rect width="300" height="400" fill="url(#miz-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

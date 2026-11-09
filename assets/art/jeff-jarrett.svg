@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="jj-t" id="jj-r">
+<title id="jj-t">An acoustic guitar swung down into a burst of wooden splinters and gold impact rays, a row of strutting chevrons on the mat</title>
+<style>
+#jj-r .jj-sw{animation:jj-sw 12s ease-in-out infinite}
+@keyframes jj-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#jj-r .jj-gt{transform-origin:234px 42px;animation:jj-gt 9s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes jj-gt{0%,10%{transform:rotate(-18deg)}30%,70%{transform:rotate(0)}100%{transform:rotate(-18deg)}}
+#jj-r .jj-hit{transform-box:fill-box;transform-origin:center;animation:jj-hit 9s ease-out infinite}
+@keyframes jj-hit{0%,28%{transform:scale(.4);opacity:0}31%{opacity:.95}58%,100%{transform:scale(1.5);opacity:0}}
+#jj-r .jj-sh{transform-box:fill-box;transform-origin:center;animation:jj-sh 9s ease-out infinite}
+@keyframes jj-sh{0%,28%{transform:scale(.5);opacity:0}31%{opacity:1}62%,100%{transform:scale(1.25);opacity:0}}
+#jj-r .jj-cv{animation:jj-cv 7s ease-in-out infinite}
+@keyframes jj-cv{0%,100%{opacity:.2}12%{opacity:1}30%{opacity:.2}}
+@media (prefers-reduced-motion:reduce){#jj-r,#jj-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="jj-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="jj-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="jj-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="jj-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="jj-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="jj-gg" cx=".4" cy=".5" r=".5"><stop offset="0" stop-color="#e2b13c" stop-opacity=".32"/><stop offset="1" stop-color="#e2b13c" stop-opacity="0"/></radialGradient>
+<linearGradient id="jj-wd" gradientUnits="userSpaceOnUse" x1="-40" y1="-44" x2="40" y2="84"><stop offset="0" stop-color="#e0be93"/><stop offset=".6" stop-color="#a97b48"/><stop offset="1" stop-color="#6b5824"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#jj-g)"/>
+<rect width="300" height="300" fill="url(#jj-gg)"/>
+<g class="jj-sh"><path d="M71.2 178.9L38.3 162.7L68.8 183.1ZM82.1 169.3L67.5 150.4L78.1 171.8ZM96.3 165.9L91.2 127.5L91.5 166.2ZM110.4 169.6L122.5 136.5L106 167.6ZM121.1 179.4L140.6 161.1L118.2 175.6ZM126 193.2L154.8 185.6L125.1 188.4ZM123.8 207.6L146 212.3L125.3 203ZM115.1 219.2L134 235.3L118.6 215.9ZM102 225.5L113.6 257.3L106.6 224.2Z" fill="#d8b078"/></g>
+<g class="jj-hit"><path d="M117.8 199.1L145.5 203M113.3 209.5L124.4 218.2M104.2 216.4L114.7 242.4M92.9 217.8L91 231.6M82.5 213.3L65.2 235.4M75.6 204.2L62.6 209.5M74.2 192.9L46.5 189M78.7 182.5L67.6 173.8M87.8 175.6L77.3 149.6M99.1 174.2L101 160.4M109.5 178.7L126.8 156.6M116.4 187.8L129.4 182.5" stroke="#f2cc4b" stroke-width="2.2" stroke-linecap="round"/></g>
+<g class="jj-gt"><g transform="translate(140 176) rotate(35) scale(.86)">
+<rect x="-8" y="-158" width="16" height="140" rx="2" fill="#3d3423" stroke="#8a6430"/>
+<path d="M-11 -156L-9 -190H9L11 -156Z" fill="#241f14" stroke="#d4af37" stroke-width="1.2"/>
+<g fill="#e2b13c"><circle cx="-12" cy="-180" r="2"/><circle cx="-12" cy="-168" r="2"/><circle cx="12" cy="-180" r="2"/><circle cx="12" cy="-168" r="2"/></g>
+<circle cx="0" cy="-12" r="32" fill="url(#jj-wd)"/><circle cx="0" cy="40" r="44" fill="url(#jj-wd)"/>
+<rect x="-26" y="-8" width="52" height="30" fill="url(#jj-wd)"/>
+<circle cx="0" cy="8" r="13" fill="#16130d" stroke="#d4af37" stroke-width="2"/>
+<rect x="-14" y="50" width="28" height="6" rx="2" fill="#3d3423"/>
+<path d="M-7 -62H7M-7 -76H7M-7 -90H7M-7 -104H7M-7 -118H7M-7 -132H7M-7 -146H7" stroke="#c9ccd2" stroke-opacity=".6"/>
+<path d="M-4.5 54V-168M-1.5 54V-168M1.5 54V-168M4.5 54V-168" stroke="#e8eaed" stroke-width=".7"/></g></g>
+<path class="jj-cv" style="animation-delay:0s" d="M40 250l10 8l-10 8" fill="none" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path class="jj-cv" style="animation-delay:0.4s" d="M70 250l10 8l-10 8" fill="none" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path class="jj-cv" style="animation-delay:0.8s" d="M100 250l10 8l-10 8" fill="none" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path class="jj-cv" style="animation-delay:1.2s" d="M130 250l10 8l-10 8" fill="none" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path class="jj-cv" style="animation-delay:1.6s" d="M160 250l10 8l-10 8" fill="none" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path class="jj-cv" style="animation-delay:2s" d="M190 250l10 8l-10 8" fill="none" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path class="jj-cv" style="animation-delay:2.4s" d="M220 250l10 8l-10 8" fill="none" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path class="jj-cv" style="animation-delay:2.8s" d="M250 250l10 8l-10 8" fill="none" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect width="300" height="280" fill="url(#jj-h)"/>
+<g clip-path="url(#jj-c)"><g transform="skewX(-16)"><rect class="jj-sw" x="-60" y="0" width="70" height="300" fill="url(#jj-s)"/></g></g>
+<rect width="300" height="400" fill="url(#jj-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
