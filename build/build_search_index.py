@@ -123,6 +123,9 @@ def page_name(path, url):
     return None
 
 
+_PENDING = set(x for x in os.environ.get("WL_PENDING", "").split(",") if x)
+
+
 def live_pages():
     for r, dirs, files in os.walk(ROOT):
         rel = os.path.relpath(r, ROOT)
@@ -139,7 +142,13 @@ def live_pages():
             dirs[:] = []
             continue
         if "index.html" in files:
-            yield "/" + rel.replace(os.sep, "/") + "/"
+            url = "/" + rel.replace(os.sep, "/") + "/"
+            # WL_PENDING: wrestler pages a research agent is still writing.
+            # They are on disk but not committed; indexing them would ship
+            # search results that 404.
+            if url.startswith("/wrestlers/") and url.split("/")[2] in _PENDING:
+                continue
+            yield url
 
 
 def main():
