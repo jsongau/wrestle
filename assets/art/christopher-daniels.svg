@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="cd-t" id="cd-r">
+<title id="cd-t">A pair of abstract angel-wing arcs, a looping moonsault arc and two arcs crossing into an X</title>
+<style>
+#cd-r .cd-sw{animation:cd-sw 12s ease-in-out infinite}
+@keyframes cd-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#cd-r .cd-wl{transform-origin:142px 108px;animation:cd-wl 8s ease-in-out infinite}
+@keyframes cd-wl{0%,100%{transform:rotate(0)}50%{transform:rotate(7deg)}}
+#cd-r .cd-k{stroke-dasharray:100 100;animation:cd-k 11s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes cd-k{0%{stroke-dashoffset:100}38%,78%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#cd-r .cd-hit{transform-box:fill-box;transform-origin:center;animation:cd-hit 11s ease-out infinite}
+@keyframes cd-hit{0%,38%{transform:scale(.4);opacity:0}41%{opacity:.9}68%,100%{transform:scale(1.5);opacity:0}}
+#cd-r .cd-x{animation:cd-x 9s ease-in-out infinite}
+@keyframes cd-x{0%,100%{opacity:0.55}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#cd-r,#cd-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="cd-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="cd-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="cd-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="cd-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="cd-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="cd-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#a9d3f6" stop-opacity=".15"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<radialGradient id="cd-hg"><stop offset="0" stop-color="#a9d3f6" stop-opacity=".22"/><stop offset="1" stop-color="#a9d3f6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#cd-g)"/>
+<circle cx="150" cy="108" r="110" fill="url(#cd-hg)"/>
+<g fill="none" stroke-linecap="round">
+<g class="cd-wl"><path d="M142 112Q104.8 67.2 88 130M142 110Q96.4 57.6 76 120M142 108Q88 48 64 110M142 106Q79.6 38.4 52 100M142 104Q71.2 28.8 40 90M142 102Q62.8 19.2 28 80" stroke="#fff" stroke-opacity=".7" stroke-width="1.8"/></g>
+<g transform="matrix(-1 0 0 1 300 0)"><g class="cd-wl"><path d="M142 112Q104.8 67.2 88 130M142 110Q96.4 57.6 76 120M142 108Q88 48 64 110M142 106Q79.6 38.4 52 100M142 104Q71.2 28.8 40 90M142 102Q62.8 19.2 28 80" stroke="#fff" stroke-opacity=".7" stroke-width="1.8"/></g></g>
+<path d="M150 70V96" stroke="#d4af37" stroke-opacity=".5"/>
+<g class="cd-x"><path d="M98 150Q120 208 204 252M202 150Q180 208 96 252" stroke="#0a0b0d" stroke-width="10"/>
+<path d="M98 150Q120 208 204 252" stroke="#e11d2a" stroke-width="5"/><path d="M202 150Q180 208 96 252" stroke="#d4af37" stroke-width="5"/></g>
+<path d="M262 260C270 150 236 52 186 60C142 68 156 128 190 118C226 106 196 34 132 44C86 52 60 150 52 254" stroke="#fff" stroke-opacity=".1"/>
+<path class="cd-k" pathLength="100" d="M262 260C270 150 236 52 186 60C142 68 156 128 190 118C226 106 196 34 132 44C86 52 60 150 52 254" stroke="url(#cd-kg)" stroke-width="2.8"/></g>
+<rect x="256" y="256" width="12" height="14" rx="2" fill="#3a414c" stroke="#d4af37" stroke-opacity=".6"/>
+<circle class="cd-hit" cx="52" cy="254" r="16" fill="none" stroke="#a9d3f6" stroke-width="2"/>
+<rect width="300" height="280" fill="url(#cd-h)"/>
+<g clip-path="url(#cd-c)"><g transform="skewX(-16)"><rect class="cd-sw" x="-60" y="0" width="70" height="300" fill="url(#cd-s)"/></g></g>
+<rect width="300" height="400" fill="url(#cd-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

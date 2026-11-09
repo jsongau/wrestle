@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="jr-t" id="jr-r">
+<title id="jr-t">Abstract serpent S-curve with scale texture, short-arm DDT drop, burlap sack</title>
+<style>
+#jr-r .jr-sw{animation:jr-sw 12s ease-in-out infinite}
+@keyframes jr-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#jr-r .jr-sc{stroke-dasharray:3 5;animation:jr-sc 10s linear infinite}
+@keyframes jr-sc{to{stroke-dashoffset:-96}}
+#jr-r .jr-sn{animation:jr-sn 12s ease-in-out infinite}
+@keyframes jr-sn{0%,100%{transform:translateY(0)}50%{transform:translate(3px,-5px)}}
+#jr-r .jr-sk{transform-box:fill-box;transform-origin:50% 100%;animation:jr-sk 7s ease-in-out infinite}
+@keyframes jr-sk{0%,70%,100%{transform:scale(1)}76%{transform:scale(1.04,.97)}82%{transform:scale(.98,1.03)}88%{transform:scale(1)}}
+#jr-r .jr-k{stroke-dasharray:100 100;animation:jr-k 8s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes jr-k{0%{stroke-dashoffset:100}28%,70%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#jr-r .jr-hit{transform-box:fill-box;transform-origin:center;animation:jr-hit 8s ease-out infinite}
+@keyframes jr-hit{0%,28%{transform:scale(.4);opacity:0}31%{opacity:.9}58%,100%{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){#jr-r,#jr-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="jr-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="jr-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="jr-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="jr-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="jr-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="jr-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#6f9f8f" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><pattern id="jr-b" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(12)"><path d="M0 1.5H6M0 4.5H6" stroke="#8c7420" stroke-opacity=".55" stroke-width="1"/><path d="M1.5 0V6M4.5 0V6" stroke="#c9a35b" stroke-opacity=".28" stroke-width=".8"/></pattern>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#jr-g)"/>
+<g class="jr-sk"><path d="M30 108C24 82 34 58 52 50L60 40L74 40L80 50C98 58 106 84 98 108C94 120 34 120 30 108Z" fill="#0a0b0d"/><path d="M30 108C24 82 34 58 52 50L60 40L74 40L80 50C98 58 106 84 98 108C94 120 34 120 30 108Z" fill="url(#jr-b)" stroke="#8c7420" stroke-opacity=".8" stroke-width="1.4"/>
+<path d="M56 50Q67 56 78 50" fill="none" stroke="#c9a35b" stroke-opacity=".8" stroke-width="2" stroke-linecap="round"/></g>
+<g class="jr-sn" fill="none" stroke-linecap="round">
+<path d="M58 262C20 214 62 180 112 196S206 222 214 150S120 92 150 50S240 30 258 52" stroke="#6f9f8f" stroke-opacity=".22" stroke-width="22"/>
+<path d="M58 262C88 270 104 246 86 232C70 220 52 238 66 252" stroke="#6f9f8f" stroke-opacity=".22" stroke-width="14"/>
+<path class="jr-sc" d="M58 262C20 214 62 180 112 196S206 222 214 150S120 92 150 50S240 30 258 52" stroke="#d4af37" stroke-opacity=".55" stroke-width="12"/>
+<path d="M58 262C20 214 62 180 112 196S206 222 214 150S120 92 150 50S240 30 258 52" stroke="#0a0b0d" stroke-opacity=".7" stroke-width="2"/>
+<path d="M58 262C20 214 62 180 112 196S206 222 214 150S120 92 150 50S240 30 258 52" stroke="#6f9f8f" stroke-opacity=".7" stroke-width="1.2" transform="translate(0 -11)"/>
+<path d="M58 262C20 214 62 180 112 196S206 222 214 150S120 92 150 50S240 30 258 52" stroke="#6f9f8f" stroke-opacity=".45" stroke-width="1" transform="translate(0 11)"/></g>
+<path d="M150 252H286" stroke="#d4af37" stroke-opacity=".4"/>
+<g fill="none" stroke-linecap="round">
+<path d="M196 108Q262 128 232 250" stroke="#fff" stroke-opacity=".1"/>
+<path class="jr-k" pathLength="100" d="M192 112Q256 132 226 250" stroke="url(#jr-kg)" stroke-width="3.6"/></g>
+<path d="M186 108l12 0" stroke="#fff" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+<circle cx="226" cy="250" r="3.4" fill="#fff"/>
+<circle class="jr-hit" cx="226" cy="250" r="16" fill="none" stroke="#f2cc4b" stroke-width="2"/>
+<rect width="300" height="280" fill="url(#jr-h)"/>
+<g clip-path="url(#jr-c)"><g transform="skewX(-16)"><rect class="jr-sw" x="-60" y="0" width="70" height="300" fill="url(#jr-s)"/></g></g>
+<rect width="300" height="400" fill="url(#jr-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

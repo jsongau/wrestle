@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="hs-t" id="hs-r">
+<title id="hs-t">Strength challenge: two locked forearms tilting over a table, a two-sided pressure meter and a floating barbell</title>
+<style>
+#hs-r .hs-sw{animation:hs-sw 12s ease-in-out infinite}
+@keyframes hs-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#hs-r .hs-lk{transform-origin:150px 258px;animation:hs-lk 9s ease-in-out infinite}
+@keyframes hs-lk{0%,100%{transform:rotate(0)}25%{transform:rotate(-6deg)}75%{transform:rotate(6deg)}}
+#hs-r .hs-nd{transform-origin:150px 258px;animation:hs-nd 9s ease-in-out infinite}
+@keyframes hs-nd{0%,100%{transform:rotate(0)}25%{transform:rotate(-30deg)}75%{transform:rotate(30deg)}}
+#hs-r .hs-sp{transform-box:fill-box;transform-origin:center;animation:hs-sp 3s ease-in-out infinite}
+@keyframes hs-sp{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:1;transform:scale(1.2)}}
+#hs-r .hs-gl{transform-box:fill-box;transform-origin:center;animation:hs-gl 3s ease-in-out infinite}
+@keyframes hs-gl{0%,100%{opacity:.5}50%{opacity:1}}
+#hs-r .hs-dr{animation:hs-dr 4s ease-in infinite}
+@keyframes hs-dr{0%{opacity:0;transform:translateY(0)}20%{opacity:.8}100%{opacity:0;transform:translateY(30px)}}
+#hs-r .hs-bb{animation:hs-bb 10s ease-in-out infinite}
+@keyframes hs-bb{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media (prefers-reduced-motion:reduce){#hs-r,#hs-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="hs-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="hs-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".66" stop-color="#0a0b0d" stop-opacity="0"/><stop offset="1" stop-color="#0a0b0d" stop-opacity=".7"/></linearGradient>
+<linearGradient id="hs-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="hs-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="hs-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="hs-ag" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#8c7420"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<linearGradient id="hs-bg" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e11d2a" stop-opacity=".55"/><stop offset="1" stop-color="#ff3b48"/></linearGradient>
+<radialGradient id="hs-pg"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".5"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="hs-tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3038"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#hs-g)"/>
+<g class="hs-bb"><path d="M50 70h200" stroke="#e8eaed" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/><rect x="67.5" y="47" width="9" height="46" rx="2" fill="#f2cc4b" fill-opacity=".16" stroke="#f2cc4b" stroke-width="1.6"/><rect x="80.5" y="53" width="7" height="34" rx="2" fill="#d4af37" fill-opacity=".16" stroke="#d4af37" stroke-width="1.6"/><rect x="223.5" y="47" width="9" height="46" rx="2" fill="#f2cc4b" fill-opacity=".16" stroke="#f2cc4b" stroke-width="1.6"/><rect x="212.5" y="53" width="7" height="34" rx="2" fill="#d4af37" fill-opacity=".16" stroke="#d4af37" stroke-width="1.6"/><path d="M93 64v12M207 64v12" stroke="#e8eaed" stroke-width="3"/></g>
+<g fill="none" stroke-linecap="round">
+<path d="M39.1 217.6A118 118 0 0 1 145.9 140.1" stroke="#d4af37" stroke-width="4"/>
+<path d="M154.1 140.1A118 118 0 0 1 260.9 217.6" stroke="#e11d2a" stroke-width="4"/>
+<path d="M34.4 215.9L26.9 213.2M43.5 196.5L40 194.5M55.8 178.9L49.6 173.8M70.9 163.8L68.4 160.7M88.5 151.5L84.5 144.6M107.9 142.4L106.6 138.7M128.6 136.9L127.3 129M150 135L150 131M171.4 136.9L172.7 129M192.1 142.4L193.4 138.7M211.5 151.5L215.5 144.6M229.1 163.8L231.6 160.7M244.2 178.9L250.4 173.8M256.5 196.5L260 194.5M265.6 215.9L273.1 213.2" stroke="#e8eaed" stroke-opacity=".35" stroke-width="1.2"/>
+</g>
+<g class="hs-nd"><path d="M150 156V126" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="150" cy="126" r="3" fill="#f2cc4b"/></g>
+<g class="hs-lk" fill="none" stroke-linecap="round">
+<path d="M64 290Q88 222 150 204" stroke="url(#hs-ag)" stroke-width="17"/>
+<path d="M236 290Q212 222 150 204" stroke="url(#hs-bg)" stroke-width="17"/>
+<circle class="hs-gl" cx="150" cy="204" r="38" fill="url(#hs-pg)" stroke="none"/>
+<path d="M133 211A18 18 0 1 1 157 221" stroke="#f2cc4b" stroke-width="6"/>
+<path d="M167 197A18 18 0 1 1 143 187" stroke="#ff3b48" stroke-width="6"/>
+<circle cx="150" cy="204" r="3.5" fill="#fff" stroke="none"/>
+<path class="hs-sp" style="animation-delay:-0s" d="M132 174l1.6 4-1.6 4-1.6-4z" fill="#f2cc4b"/><path class="hs-sp" style="animation-delay:-0.5s" d="M172 176l1.6 4-1.6 4-1.6-4z" fill="#ff3b48"/><path class="hs-sp" style="animation-delay:-1s" d="M120 206l1.6 4-1.6 4-1.6-4z" fill="#fff"/><path class="hs-sp" style="animation-delay:-1.5s" d="M180 208l1.6 4-1.6 4-1.6-4z" fill="#f2cc4b"/><path class="hs-sp" style="animation-delay:-2s" d="M150 166l1.6 4-1.6 4-1.6-4z" fill="#fff"/><path class="hs-sp" style="animation-delay:-2.5s" d="M144 222l1.6 4-1.6 4-1.6-4z" fill="#ff3b48"/><path class="hs-dr" style="animation-delay:-0s" d="M132 214q3 5 0 7q-3-2 0-7z" fill="#e8eaed" fill-opacity=".7"/><path class="hs-dr" style="animation-delay:-1.3s" d="M170 212q3 5 0 7q-3-2 0-7z" fill="#e8eaed" fill-opacity=".7"/><path class="hs-dr" style="animation-delay:-2.6s" d="M158 220q3 5 0 7q-3-2 0-7z" fill="#e8eaed" fill-opacity=".7"/>
+</g>
+<path d="M22 262L278 262L292 306H8z" fill="url(#hs-tg)"/>
+<path d="M22 262H278" stroke="#d4af37" stroke-opacity=".8" stroke-width="1.6"/>
+<path d="M30 270H270" stroke="#e8eaed" stroke-opacity=".1"/>
+<rect width="300" height="280" fill="url(#hs-h)"/>
+<g clip-path="url(#hs-c)"><g transform="skewX(-16)"><rect class="hs-sw" x="-60" y="0" width="70" height="300" fill="url(#hs-s)"/></g></g>
+<rect width="300" height="400" fill="url(#hs-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

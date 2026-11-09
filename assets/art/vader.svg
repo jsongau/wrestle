@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="va-t" id="va-r">
+<title id="va-t">Steam vents from an abstract dome, moonsault arc off a heavy base, mastodon circle</title>
+<style>
+#va-r .va-sw{animation:va-sw 12s ease-in-out infinite}
+@keyframes va-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#va-r .va-pf{transform-box:fill-box;transform-origin:center;animation:va-pf 8s ease-out infinite}
+@keyframes va-pf{0%{transform:translate(0,40px) scale(.4);opacity:0}12%{opacity:1}100%{transform:translate(0,-50px) scale(1.8);opacity:0}}
+#va-r .va-m{transform-origin:150px 150px;animation:va-m 14s linear infinite}
+@keyframes va-m{to{transform:rotate(360deg)}}
+#va-r .va-k{stroke-dasharray:100 100;animation:va-k 10s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes va-k{0%{stroke-dashoffset:100}36%,72%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#va-r .va-hit{transform-box:fill-box;transform-origin:center;animation:va-hit 10s ease-out infinite}
+@keyframes va-hit{0%,36%{transform:scale(.4);opacity:0}39%{opacity:.9}66%,100%{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){#va-r,#va-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="va-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="va-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="va-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="va-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="va-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="va-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#e11d2a" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#va-g)"/>
+<circle cx="150" cy="150" r="96" fill="#8f1219" fill-opacity=".14"/>
+<circle class="va-m" cx="150" cy="150" r="96" fill="none" stroke="#e11d2a" stroke-opacity=".6" stroke-width="10" stroke-dasharray="40 8"/>
+<circle cx="150" cy="150" r="108" fill="none" stroke="#d4af37" stroke-opacity=".3"/>
+<circle class="va-pf" style="animation-delay:-0s" cx="84" cy="88" r="6" fill="#e8eaed" fill-opacity=".3"/><circle class="va-pf" style="animation-delay:-2.6s" cx="84" cy="74" r="9" fill="#e8eaed" fill-opacity=".3"/><circle class="va-pf" style="animation-delay:-5.2s" cx="84" cy="60" r="12" fill="#e8eaed" fill-opacity=".3"/><circle class="va-pf" style="animation-delay:-1.3s" cx="216" cy="88" r="6" fill="#e8eaed" fill-opacity=".3"/><circle class="va-pf" style="animation-delay:-3.9s" cx="216" cy="74" r="9" fill="#e8eaed" fill-opacity=".3"/><circle class="va-pf" style="animation-delay:-6.5s" cx="216" cy="60" r="12" fill="#e8eaed" fill-opacity=".3"/>
+<path d="M96 128A54 54 0 0 1 204 128L196 146H104Z" fill="#121418"/><path d="M96 128A54 54 0 0 1 204 128L196 146H104Z" fill="none" stroke="#d4af37" stroke-opacity=".8" stroke-width="2" stroke-linejoin="round"/>
+<path d="M150 80V140" stroke="#e11d2a" stroke-opacity=".7" stroke-width="3"/>
+<path d="M104 146H196" stroke="#f2cc4b" stroke-width="2"/><path d="M102 132H198" stroke="#d4af37" stroke-opacity=".4"/>
+<g fill="#f2cc4b"><circle cx="90" cy="132" r="3"/><circle cx="210" cy="132" r="3"/></g>
+<path d="M28 222H118V258H28Z" fill="#1a1d23" stroke="#3a414c" stroke-width="1.4"/><path d="M28 222H118" stroke="#d4af37" stroke-opacity=".7" stroke-width="2"/>
+<path d="M40 234H106M40 246H106" stroke="#3a414c"/>
+<g fill="none" stroke-linecap="round">
+<path d="M104 220C96 120 230 120 248 258" stroke="#fff" stroke-opacity=".1"/>
+<path class="va-k" pathLength="100" d="M110 220C104 130 222 128 240 256" stroke="url(#va-kg)" stroke-width="3.8"/></g>
+<circle cx="240" cy="256" r="4" fill="#fff"/>
+<circle class="va-hit" cx="240" cy="256" r="20" fill="none" stroke="#e11d2a" stroke-width="2.4"/>
+<rect width="300" height="280" fill="url(#va-h)"/>
+<g clip-path="url(#va-c)"><g transform="skewX(-16)"><rect class="va-sw" x="-60" y="0" width="70" height="300" fill="url(#va-s)"/></g></g>
+<rect width="300" height="400" fill="url(#va-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

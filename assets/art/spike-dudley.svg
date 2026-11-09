@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="spk-t" id="spk-r">
+<title id="spk-t">A small circle launching over a large mass along the Acid Drop arc</title>
+<style>
+#spk-r .spk-sw{animation:spk-sw 12s ease-in-out infinite}
+@keyframes spk-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#spk-r .spk-orb{transform-origin:150px 250px;animation:spk-orb 9s cubic-bezier(.45,0,.3,1) infinite}
+@keyframes spk-orb{0%,8%{transform:rotate(-64deg)}55%,70%{transform:rotate(64deg)}100%{transform:rotate(-64deg)}}
+#spk-r .spk-tr{stroke-dasharray:4 7;animation:spk-tr 6s linear infinite}
+@keyframes spk-tr{to{stroke-dashoffset:-66}}
+#spk-r .spk-big{animation:spk-big 9s ease-in-out infinite}
+@keyframes spk-big{0%,50%,100%{transform:translateY(0)}58%{transform:translateY(5px)}66%{transform:translateY(0)}}
+#spk-r .spk-hit{transform-box:fill-box;transform-origin:center;animation:spk-hit 9s ease-out infinite}
+@keyframes spk-hit{0%,52%{transform:scale(.6);opacity:0}58%{opacity:.9}102%,100%{transform:scale(1.35);opacity:0}}
+@media (prefers-reduced-motion:reduce){#spk-r,#spk-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="spk-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="spk-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".6" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".8" stop-color="#0a0b0d" stop-opacity=".5"/><stop offset="1" stop-color="#0a0b0d" stop-opacity=".7"/></linearGradient>
+<linearGradient id="spk-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="spk-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="spk-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="spk-mg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b0b0b0" stop-opacity=".28"/><stop offset="1" stop-color="#b0b0b0" stop-opacity=".04"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#spk-g)"/>
+<g fill="none" stroke="#fff" stroke-opacity=".12"><path d="M20.1 175A150 150 0 0 1 279.9 175"/><path d="M37 189.9A128 128 0 0 1 263 189.9"/></g>
+<path class="spk-tr" d="M25.1 189.1A139 139 0 0 1 274.9 189.1" fill="none" stroke="#f2cc4b" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+<g class="spk-big"><path d="M96 262V176Q96 112 150 108Q204 112 204 176V262Z" fill="url(#spk-mg)" stroke="#b0b0b0" stroke-opacity=".55" stroke-width="2"/>
+<path d="M112 150Q150 132 188 150" fill="none" stroke="#b0b0b0" stroke-opacity=".3" stroke-width="1.4"/><path d="M150 108V262" stroke="#b0b0b0" stroke-opacity=".12"/></g>
+<g fill="none" stroke="#d4af37" stroke-opacity=".4"><path d="M30 262V238M30 250H52M52 262V244"/><path d="M226 262V100M220 108H232M220 262H232"/></g>
+<g class="spk-orb"><circle cx="150" cy="111" r="18" fill="#e11d2a" fill-opacity=".16"/><circle cx="150" cy="111" r="10" fill="#e11d2a"/><circle cx="147" cy="108" r="3" fill="#fff" fill-opacity=".7"/>
+<path d="M136 111h-22M136 119h-14M136 103h-14" stroke="#fff" stroke-opacity=".45" stroke-linecap="round" stroke-width="1.6"/></g>
+<circle class="spk-hit" cx="268" cy="182" r="14" fill="none" stroke="#f2cc4b" stroke-width="2"/>
+<rect width="300" height="280" fill="url(#spk-h)"/>
+<g clip-path="url(#spk-c)"><g transform="skewX(-16)"><rect class="spk-sw" x="-60" y="0" width="70" height="300" fill="url(#spk-s)"/></g></g>
+<rect width="300" height="400" fill="url(#spk-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

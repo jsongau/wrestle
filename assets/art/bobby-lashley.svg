@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="bl-t" id="bl-r">
+<title id="bl-t">A dominator power arc over a hurt-lock squeeze ring inside an MMA octagon</title>
+<style>
+#bl-r .bl-sw{animation:bl-sw 12s ease-in-out infinite}
+@keyframes bl-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#bl-r .bl-sq{transform-origin:150px 160px;animation:bl-sq 7s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes bl-sq{0%,100%{transform:scale(1)}45%,60%{transform:scale(.86)}}
+#bl-r .bl-cv{transform-origin:150px 160px;animation:bl-cv 7s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes bl-cv{0%,100%{transform:scale(1);opacity:.35}45%,60%{transform:scale(.8);opacity:1}}
+#bl-r .bl-k{stroke-dasharray:100 100;animation:bl-k 10s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes bl-k{0%{stroke-dashoffset:100}32%,76%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#bl-r .bl-hit{transform-box:fill-box;transform-origin:center;animation:bl-hit 10s ease-out infinite}
+@keyframes bl-hit{0%,30%{transform:scale(.4);opacity:0}33%{opacity:.9}60%,100%{transform:scale(1.5);opacity:0}}
+#bl-r .bl-oc{animation:bl-oc 12s ease-in-out infinite}
+@keyframes bl-oc{0%,100%{opacity:0.5}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#bl-r,#bl-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="bl-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="bl-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="bl-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="bl-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="bl-c"><rect width="300" height="280"/></clipPath>
+<pattern id="bl-ch" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0L10 10M10 0L0 10" stroke="#6b727d" stroke-opacity=".35" stroke-width=".7"/></pattern>
+<clipPath id="bl-cp"><path d="M257.2 194.4L194.4 257.2L105.6 257.2L42.8 194.4L42.8 105.6L105.6 42.8L194.4 42.8L257.2 105.6Z"/></clipPath>
+<linearGradient id="bl-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#e11d2a" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#bl-g)"/>
+<g clip-path="url(#bl-cp)"><rect width="300" height="280" fill="url(#bl-ch)"/><circle cx="150" cy="160" r="80" fill="#0a0b0d" fill-opacity=".7"/></g>
+<g class="bl-oc" fill="none"><path d="M257.2 194.4L194.4 257.2L105.6 257.2L42.8 194.4L42.8 105.6L105.6 42.8L194.4 42.8L257.2 105.6Z" stroke="#3a414c" stroke-width="5"/><path d="M257.2 194.4L194.4 257.2L105.6 257.2L42.8 194.4L42.8 105.6L105.6 42.8L194.4 42.8L257.2 105.6Z" stroke="#d4af37" stroke-opacity=".6"/><path d="M248.9 190.9L190.9 248.9L109.1 248.9L51.1 190.9L51.1 109.1L109.1 51.1L190.9 51.1L248.9 109.1Z" stroke="#d4af37" stroke-opacity=".22"/></g>
+<circle cx="257.2" cy="194.4" r="4" fill="#2b3038" stroke="#d4af37"/><circle cx="194.4" cy="257.2" r="4" fill="#2b3038" stroke="#d4af37"/><circle cx="105.6" cy="257.2" r="4" fill="#2b3038" stroke="#d4af37"/><circle cx="42.8" cy="194.4" r="4" fill="#2b3038" stroke="#d4af37"/><circle cx="42.8" cy="105.6" r="4" fill="#2b3038" stroke="#d4af37"/><circle cx="105.6" cy="42.8" r="4" fill="#2b3038" stroke="#d4af37"/><circle cx="194.4" cy="42.8" r="4" fill="#2b3038" stroke="#d4af37"/><circle cx="257.2" cy="105.6" r="4" fill="#2b3038" stroke="#d4af37"/>
+<g class="bl-sq" fill="none"><circle cx="150" cy="160" r="46" stroke="#c8102e" stroke-width="11"/><circle cx="150" cy="160" r="46" stroke="#e11d2a" stroke-width="3"/><circle cx="150" cy="160" r="53" stroke="#f2cc4b" stroke-opacity=".6"/><circle cx="150" cy="160" r="39" stroke="#f2cc4b" stroke-opacity=".45"/></g>
+<g class="bl-cv" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path transform="rotate(0 150 160)" d="M143 92L150 102L157 92"/><path transform="rotate(45 150 160)" d="M143 92L150 102L157 92"/><path transform="rotate(90 150 160)" d="M143 92L150 102L157 92"/><path transform="rotate(135 150 160)" d="M143 92L150 102L157 92"/><path transform="rotate(180 150 160)" d="M143 92L150 102L157 92"/><path transform="rotate(225 150 160)" d="M143 92L150 102L157 92"/><path transform="rotate(270 150 160)" d="M143 92L150 102L157 92"/><path transform="rotate(315 150 160)" d="M143 92L150 102L157 92"/></g>
+<circle cx="150" cy="160" r="6" fill="#f2cc4b"/>
+<g fill="none" stroke-linecap="round">
+<path d="M48 262C56 30 244 30 252 262" stroke="#fff" stroke-opacity=".1"/>
+<path class="bl-k" pathLength="100" d="M48 262C56 30 244 30 252 262" stroke="url(#bl-kg)" stroke-width="4"/></g>
+<circle cx="252" cy="262" r="3.6" fill="#fff"/>
+<circle class="bl-hit" cx="252" cy="262" r="18" fill="none" stroke="#f2cc4b" stroke-width="2"/>
+<path d="M232 268h40" stroke="#fff" stroke-opacity=".35"/>
+<rect width="300" height="280" fill="url(#bl-h)"/>
+<g clip-path="url(#bl-c)"><g transform="skewX(-16)"><rect class="bl-sw" x="-60" y="0" width="70" height="300" fill="url(#bl-s)"/></g></g>
+<rect width="300" height="400" fill="url(#bl-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="ch-t" id="ch-r">
+<title id="ch-t">Layered armor shoulder plates, a handspring arc and a gold title plate</title>
+<style>
+#ch-r .ch-sw{animation:ch-sw 12s ease-in-out infinite}
+@keyframes ch-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#ch-r .ch-k{stroke-dasharray:100 100;animation:ch-k 8s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes ch-k{0%{stroke-dashoffset:100}34%,74%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#ch-r .ch-md{animation:ch-md 8s ease-in-out infinite}
+@keyframes ch-md{0%,100%{opacity:.1}20%{opacity:.8}}
+#ch-r .ch-arm{animation:ch-arm 12s ease-in-out infinite}
+@keyframes ch-arm{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+#ch-r .ch-pl{animation:ch-pl 10s ease-in-out infinite}
+@keyframes ch-pl{0%,100%{opacity:.85}50%{opacity:1}}
+#ch-r .ch-gs{animation:ch-gs 10s ease-in-out infinite}
+@keyframes ch-gs{0%,55%{transform:translateX(-80px)}85%,100%{transform:translateX(90px)}}
+@media (prefers-reduced-motion:reduce){#ch-r,#ch-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="ch-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="ch-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="ch-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="ch-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="ch-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="ch-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#e11d2a" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<linearGradient id="ch-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2cc4b"/><stop offset="1" stop-color="#8c7420"/></linearGradient>
+<linearGradient id="ch-gg" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="ch-pc"><path d="M168 186h64l14 14v32l-14 14h-64l-14-14v-32z"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#ch-g)"/>
+<g class="ch-arm" fill="none" stroke-linecap="round"><path d="M67.8 137.7A30 30 0 0 1 124.2 137.7" stroke="#2b3038" stroke-width="12" stroke-opacity=".9"/><path d="M67.8 137.7A30 30 0 0 1 124.2 137.7" stroke="#d4af37" stroke-opacity=".55" stroke-width="1.2" transform="translate(0 -6.0)"/><path d="M52.8 132.3A46 46 0 0 1 139.2 132.3" stroke="#2b3038" stroke-width="12" stroke-opacity=".75"/><path d="M52.8 132.3A46 46 0 0 1 139.2 132.3" stroke="#d4af37" stroke-opacity=".55" stroke-width="1.2" transform="translate(0 -6.0)"/><path d="M37.7 126.8A62 62 0 0 1 154.3 126.8" stroke="#2b3038" stroke-width="12" stroke-opacity=".6"/><path d="M37.7 126.8A62 62 0 0 1 154.3 126.8" stroke="#d4af37" stroke-opacity=".55" stroke-width="1.2" transform="translate(0 -6.0)"/><path d="M22.7 121.3A78 78 0 0 1 169.3 121.3" stroke="#2b3038" stroke-width="10" stroke-opacity=".45"/><path d="M22.7 121.3A78 78 0 0 1 169.3 121.3" stroke="#d4af37" stroke-opacity=".55" stroke-width="1.2" transform="translate(0 -5.0)"/><g fill="#f2cc4b" stroke="none"><circle cx="76.7" cy="125" r="1.8"/><circle cx="96" cy="118" r="1.8"/><circle cx="115.3" cy="125" r="1.8"/><circle cx="66.4" cy="112.8" r="1.8"/><circle cx="96" cy="102" r="1.8"/><circle cx="125.6" cy="112.8" r="1.8"/><circle cx="56.1" cy="100.5" r="1.8"/><circle cx="96" cy="86" r="1.8"/><circle cx="135.9" cy="100.5" r="1.8"/><circle cx="45.9" cy="88.2" r="1.8"/><circle cx="96" cy="70" r="1.8"/><circle cx="146.1" cy="88.2" r="1.8"/></g>
+<path d="M80 148H112" stroke="#e11d2a" stroke-width="3"/></g>
+<g fill="none" stroke-linecap="round">
+<path d="M152 128A58 58 0 0 1 268 128" stroke="#fff" stroke-opacity=".1"/>
+<path class="ch-k" pathLength="100" d="M152 124A58 58 0 0 1 268 124" stroke="url(#ch-kg)" stroke-width="3.2"/></g>
+<circle class="ch-md" style="animation-delay:-0s" cx="155.5" cy="104.2" r="3" fill="#fff"/><circle class="ch-md" style="animation-delay:-0.9s" cx="185.5" cy="71.4" r="3" fill="#fff"/><circle class="ch-md" style="animation-delay:-1.8s" cx="229.8" cy="69.5" r="3" fill="#fff"/><circle class="ch-md" style="animation-delay:-2.7s" cx="262.6" cy="99.5" r="3" fill="#fff"/>
+<path d="M144 130h16M260 130h16" stroke="#f2cc4b" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"/>
+<path d="M30 216H154M246 216H284M30 224H154M246 224H284" stroke="#d4af37" stroke-opacity=".3"/>
+<g class="ch-pl"><rect x="128" y="200" width="22" height="32" rx="4" fill="url(#ch-pg)" fill-opacity=".7"/><rect x="250" y="200" width="22" height="32" rx="4" fill="url(#ch-pg)" fill-opacity=".7"/>
+<path d="M168 186h64l14 14v32l-14 14h-64l-14-14v-32z" fill="url(#ch-pg)" stroke="#f7e08a" stroke-width="1.4"/>
+<path d="M174 196h52l8 8v24l-8 8h-52l-8-8v-24z" fill="none" stroke="#8c7420" stroke-width="1.4"/>
+<circle cx="200" cy="216" r="11" fill="none" stroke="#8c7420" stroke-width="1.6"/><circle cx="200" cy="216" r="3" fill="#8c7420"/></g>
+<g clip-path="url(#ch-pc)"><g class="ch-gs"><path d="M180 176l18 0-24 80-18 0z" fill="url(#ch-gg)"/></g></g>
+<rect width="300" height="280" fill="url(#ch-h)"/>
+<g clip-path="url(#ch-c)"><g transform="skewX(-16)"><rect class="ch-sw" x="-60" y="0" width="70" height="300" fill="url(#ch-s)"/></g></g>
+<rect width="300" height="400" fill="url(#ch-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

@@ -141,3 +141,24 @@
     el.textContent = new Date().getFullYear();
   });
 })();
+
+/* ---- Kayfabe / Reality toggle (.kr) ----
+   Both tellings are in the HTML; this only chooses which one shows. The choice is
+   kept in memory for this page view (site rule: no browser storage). */
+(function () {
+  var roots = document.querySelectorAll('[data-kr]');
+  if (!roots.length) return;
+  Array.prototype.forEach.call(roots, function (root) {
+    function set(view) {
+      root.setAttribute('data-view', view);
+      Array.prototype.forEach.call(root.querySelectorAll('[data-kr-set]'), function (b) {
+        b.setAttribute('aria-pressed', b.getAttribute('data-kr-set') === view ? 'true' : 'false');
+      });
+    }
+    set('kayfabe');
+    root.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-kr-set]');
+      if (b && root.contains(b)) set(b.getAttribute('data-kr-set'));
+    });
+  });
+})();

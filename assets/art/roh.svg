@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="roh-t" id="roh-r">
+<title id="roh-t">Two hooked strokes interlocked like a handshake, a spotlight cone, a rising arc</title>
+<style>
+#roh-r .roh-sw{animation:roh-sw 13s ease-in-out infinite}
+@keyframes roh-sw{0%{transform:translateX(-160px)}55%,100%{transform:translateX(820px)}}
+#roh-r .roh-cn{transform-origin:320px 0;animation:roh-cn 12s ease-in-out infinite}
+@keyframes roh-cn{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+#roh-r .roh-hl{animation:roh-hl 9s ease-in-out infinite}
+#roh-r .roh-hr{animation:roh-hr 9s ease-in-out infinite}
+@keyframes roh-hl{0%,100%{transform:translateX(-10px)}35%,80%{transform:translateX(0)}}
+@keyframes roh-hr{0%,100%{transform:translateX(10px)}35%,80%{transform:translateX(0)}}
+#roh-r .roh-k{stroke-dasharray:100 100;animation:roh-k 11s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes roh-k{0%{stroke-dashoffset:100}30%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#roh-r .roh-gr{transform-box:fill-box;transform-origin:center;animation:roh-gr 9s ease-out infinite}
+@keyframes roh-gr{0%,34%{transform:scale(.6);opacity:0}40%{opacity:.9}84%,100%{transform:scale(1.35);opacity:0}}
+@media (prefers-reduced-motion:reduce){#roh-r,#roh-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="roh-g" cx=".5" cy=".3" r=".7"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".13"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<radialGradient id="roh-v" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#0a0b0d" stop-opacity="0"/><stop offset="1" stop-color="#0a0b0d" stop-opacity=".7"/></radialGradient>
+<linearGradient id="roh-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="roh-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".05"/></pattern>
+<clipPath id="roh-c"><rect width="640" height="360"/></clipPath>
+<linearGradient id="roh-cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".3"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></linearGradient>
+<linearGradient id="roh-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#e11d2a" stop-opacity=".15"/><stop offset=".7" stop-color="#e11d2a"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+</defs>
+<rect width="640" height="360" fill="#0a0b0d"/>
+<rect width="640" height="360" fill="url(#roh-g)"/>
+<g class="roh-cn"><path d="M306 0h28l150 330H156z" fill="url(#roh-cg)"/><ellipse cx="320" cy="318" rx="166" ry="12" fill="#f2cc4b" fill-opacity=".08"/></g>
+<g fill="none" stroke-linecap="round">
+<path d="M40 316Q300 300 600 60" stroke="#fff" stroke-opacity=".08" stroke-width="8"/>
+<path class="roh-k" pathLength="100" d="M40 316Q300 300 600 60" stroke="url(#roh-kg)" stroke-width="3"/></g>
+<circle cx="600" cy="60" r="4" fill="#fff"/>
+<circle class="roh-gr" cx="320" cy="196" r="58" fill="none" stroke="#f2cc4b" stroke-width="1.6"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g class="roh-hl"><path d="M140 204H338Q362 204 362 182Q362 160 338 160H316" stroke="#0a0b0d" stroke-width="20"/><path d="M140 204H338Q362 204 362 182Q362 160 338 160H316" stroke="#f2cc4b" stroke-width="10"/></g>
+<g class="roh-hr"><path d="M500 188H302Q278 188 278 210Q278 232 302 232H324" stroke="#0a0b0d" stroke-width="20"/><path d="M500 188H302Q278 188 278 210Q278 232 302 232H324" stroke="#e11d2a" stroke-width="10"/></g>
+<g class="roh-hl"><path d="M264 204H292" stroke="#0a0b0d" stroke-width="20" stroke-linecap="butt"/><path d="M260 204H296" stroke="#f2cc4b" stroke-width="10" stroke-linecap="butt"/></g></g>
+<path d="M140 204H100M500 188H540" stroke="#fff" stroke-opacity=".4" stroke-width="2" stroke-linecap="round"/>
+<rect width="640" height="360" fill="url(#roh-h)"/>
+<g clip-path="url(#roh-c)"><g transform="skewX(-16)"><rect class="roh-sw" x="-80" y="0" width="90" height="380" fill="url(#roh-s)"/></g></g>
+<rect width="640" height="360" fill="url(#roh-v)"/>
+<rect x="10.5" y="10.5" width="619" height="339" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h48M570 349.5h48" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

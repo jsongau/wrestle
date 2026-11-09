@@ -13,6 +13,12 @@ Only the page body is touched: the shared header and footer are left alone.
 import importlib.util, os
 
 ROOT = os.environ.get("WL_ROOT", os.getcwd())
+
+# Page -> link targets it must never get. Use when a name on that page refers to
+# someone else (Stevie Ray wrestled as "Kane" in 1993, before Glenn Jacobs's Kane).
+NOLINK = {
+    "tag-teams/harlem-heat": {"/wrestlers/kane/"},
+}
 _bd = None
 
 def _engine():
@@ -30,6 +36,7 @@ def link_page(html, rel_path):
         rel = rel[: -len("index.html")].strip("/")
     parts = rel.split("/")
     bd._SELF = parts[1] if (len(parts) == 2 and parts[0] == "wrestlers") else "/%s/" % rel
+    bd._NOLINK = NOLINK.get(rel, set())
     h0 = html.find('<header class="site-header nav7"')
     start = html.find("</header>", h0) + 9 if h0 >= 0 else html.find("<body")
     end = html.rfind("<footer")

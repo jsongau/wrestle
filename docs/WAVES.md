@@ -62,3 +62,4 @@ Needs a decision from Jay (not queued):
 - lex-luger: claims a 1997 WWF tag title with Davey Boy Smith; they never won one.
 - Signature-card matcher linked Owen's WrestleMania X card to /matches/bret-hart-vs-austin-wm13/ (wrong match); matcher needs a year check.
 - titles/intercontinental-championship: add Razor Ramon (first four-time champion), British Bulldog (SummerSlam 1992), Owen Hart (1997 reigns).
+- 2026-11-09 07:01: session agent ceiling is 20 concurrent. Running: tag batch (9), Wave 3 (8), Wave 4 started (lex-luger, big-show, chyna). QUEUED to launch as slots free: mr-perfect, bam-bam-bigelow, dusty-rhodes, roddy-piper, Mary Wave 4 art (7 SVGs: lex-luger, big-show, chyna, mr-perfect, bam-bam-bigelow (prefix bm-), dusty-rhodes, roddy-piper).

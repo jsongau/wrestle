@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="aa-t" id="aa-r">
+<title id="aa-t">Four interlocked rings, spinebuster arc, square-jaw enforcer block</title>
+<style>
+#aa-r .aa-sw{animation:aa-sw 12s ease-in-out infinite}
+@keyframes aa-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#aa-r .aa-rg{animation:aa-rg 10s ease-in-out infinite}
+@keyframes aa-rg{0%,100%{opacity:.75}50%{opacity:1}}
+#aa-r .aa-bl{animation:aa-bl 9s ease-in-out infinite}
+@keyframes aa-bl{0%,58%,100%{transform:translateY(0)}62%{transform:translateY(3px)}68%{transform:translateY(0)}}
+#aa-r .aa-k{stroke-dasharray:100 100;animation:aa-k 9s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes aa-k{0%{stroke-dashoffset:100}34%,72%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#aa-r .aa-hit{transform-box:fill-box;transform-origin:center;animation:aa-hit 9s ease-out infinite}
+@keyframes aa-hit{0%,34%{transform:scale(.4);opacity:0}37%{opacity:.9}64%,100%{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){#aa-r,#aa-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="aa-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="aa-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="aa-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="aa-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="aa-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="aa-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#c8102e" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#aa-g)"/>
+<g class="aa-rg" fill="none" stroke-width="4"><circle cx="133" cy="54" r="22" stroke="#d4af37"/><circle cx="167" cy="54" r="22" stroke="#f2cc4b"/><circle cx="133" cy="88" r="22" stroke="#f2cc4b"/><circle cx="167" cy="88" r="22" stroke="#d4af37"/><path d="M154.1 60.2A22 22 0 0 1 143.2 73.5" stroke="#0a0b0d" stroke-width="9"/><path d="M154.1 60.2A22 22 0 0 1 143.2 73.5" stroke="#d4af37" stroke-width="4"/><path d="M145.9 47.8A22 22 0 0 1 156.8 34.5" stroke="#0a0b0d" stroke-width="9"/><path d="M145.9 47.8A22 22 0 0 1 156.8 34.5" stroke="#f2cc4b" stroke-width="4"/><path d="M160.8 75.1A22 22 0 0 1 147.5 64.2" stroke="#0a0b0d" stroke-width="9"/><path d="M160.8 75.1A22 22 0 0 1 147.5 64.2" stroke="#f2cc4b" stroke-width="4"/><path d="M173.2 66.9A22 22 0 0 1 186.5 77.8" stroke="#0a0b0d" stroke-width="9"/><path d="M173.2 66.9A22 22 0 0 1 186.5 77.8" stroke="#d4af37" stroke-width="4"/><path d="M145.9 81.8A22 22 0 0 1 156.8 68.5" stroke="#0a0b0d" stroke-width="9"/><path d="M145.9 81.8A22 22 0 0 1 156.8 68.5" stroke="#d4af37" stroke-width="4"/><path d="M154.1 94.2A22 22 0 0 1 143.2 107.5" stroke="#0a0b0d" stroke-width="9"/><path d="M154.1 94.2A22 22 0 0 1 143.2 107.5" stroke="#f2cc4b" stroke-width="4"/><path d="M139.2 66.9A22 22 0 0 1 152.5 77.8" stroke="#0a0b0d" stroke-width="9"/><path d="M139.2 66.9A22 22 0 0 1 152.5 77.8" stroke="#f2cc4b" stroke-width="4"/><path d="M126.8 75.1A22 22 0 0 1 113.5 64.2" stroke="#0a0b0d" stroke-width="9"/><path d="M126.8 75.1A22 22 0 0 1 113.5 64.2" stroke="#d4af37" stroke-width="4"/></g>
+<path d="M40 122H260" stroke="#d4af37" stroke-opacity=".25"/>
+<g class="aa-bl"><path d="M96 136H204L214 176L196 226H104L86 176Z" fill="#1a1d23"/><path d="M96 136H204L214 176L196 226H104L86 176Z" fill="none" stroke="#d4af37" stroke-opacity=".7" stroke-width="2" stroke-linejoin="bevel"/>
+<path d="M96 136L112 150H188L204 136M112 150L104 176L118 212H182L196 176L188 150M86 176H104M196 176H214M118 212L104 226M182 212L196 226" fill="none" stroke="#3a414c" stroke-width="1.4"/>
+<path d="M112 150H188L196 176H104Z" fill="#23272f"/></g>
+<path d="M26 254H274" stroke="#d4af37" stroke-opacity=".4"/>
+<g fill="none" stroke-linecap="round">
+<path d="M246 252C258 150 160 110 60 250" stroke="#fff" stroke-opacity=".1"/>
+<path class="aa-k" pathLength="100" d="M240 252C250 156 160 118 66 252" stroke="url(#aa-kg)" stroke-width="3.6"/></g>
+<circle cx="66" cy="252" r="3.6" fill="#fff"/>
+<circle class="aa-hit" cx="66" cy="252" r="18" fill="none" stroke="#e11d2a" stroke-width="2"/>
+<rect width="300" height="280" fill="url(#aa-h)"/>
+<g clip-path="url(#aa-c)"><g transform="skewX(-16)"><rect class="aa-sw" x="-60" y="0" width="70" height="300" fill="url(#aa-s)"/></g></g>
+<rect width="300" height="400" fill="url(#aa-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

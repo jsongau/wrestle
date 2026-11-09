@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="outs-t" id="outs-r">
+<title id="outs-t">Off-centre composition, ring ropes at one side, a black and white split field, spray-paint drips</title>
+<style>
+#outs-r .outs-sw{animation:outs-sw 12s ease-in-out infinite}
+@keyframes outs-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#outs-r .outs-dr{transform-box:fill-box;transform-origin:50% 0;animation:outs-dr 10s ease-in infinite}
+@keyframes outs-dr{0%{transform:scaleY(.15)}60%,100%{transform:scaleY(1)}}
+#outs-r .outs-rp{animation:outs-rp 8s ease-in-out infinite}
+@keyframes outs-rp{0%,100%{transform:translateX(0)}50%{transform:translateX(-4px)}}
+#outs-r .outs-sp{stroke-dasharray:100 100;animation:outs-sp 10s ease-out infinite}
+@keyframes outs-sp{0%{stroke-dashoffset:100}25%,100%{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){#outs-r,#outs-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="outs-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="outs-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".6" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".8" stop-color="#0a0b0d" stop-opacity=".5"/><stop offset="1" stop-color="#0a0b0d" stop-opacity=".7"/></linearGradient>
+<linearGradient id="outs-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="outs-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="outs-c"><rect width="300" height="280"/></clipPath>
+<clipPath id="outs-w"><path d="M23 11H206L118 280H11V23Q11 11 23 11Z"/></clipPath>
+<linearGradient id="outs-wf" x1="0" y1="0" x2="0" y2="280" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e8e8e8" stop-opacity=".88"/><stop offset=".72" stop-color="#e8e8e8" stop-opacity=".8"/><stop offset="1" stop-color="#e8e8e8" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#outs-g)"/>
+<path d="M23 11H206L118 280H11V23Q11 11 23 11Z" fill="url(#outs-wf)"/>
+<path d="M206 11L124 262" stroke="#d4af37" stroke-opacity=".6" stroke-width="1.4"/>
+<g clip-path="url(#outs-w)" fill="none" stroke="#0a0b0d" stroke-linecap="round">
+<path class="outs-sp" pathLength="100" d="M30 110Q90 92 190 112" stroke-width="16" stroke-opacity=".88"/>
+<path class="outs-dr" style="animation-delay:-0s" d="M44 118V176" stroke-width="3"/><path class="outs-dr" style="animation-delay:-0.8s" d="M62 122V156" stroke-width="2.2"/><path class="outs-dr" style="animation-delay:-1.7s" d="M80 116V196" stroke-width="3.4"/><path class="outs-dr" style="animation-delay:-2.5s" d="M102 124V150" stroke-width="2"/><path class="outs-dr" style="animation-delay:-3.4s" d="M118 120V182" stroke-width="2.6"/><path class="outs-dr" style="animation-delay:-4.2s" d="M140 124V168" stroke-width="2.2"/><path class="outs-dr" style="animation-delay:-5.1s" d="M160 118V210" stroke-width="3.2"/><path class="outs-dr" style="animation-delay:-6s" d="M178 122V152" stroke-width="2"/>
+<path d="M24 196Q70 186 120 200" stroke-width="7" stroke-opacity=".7"/><path d="M40 200V222M70 194V236M96 198V216" stroke-width="2"/></g>
+<g fill="none" stroke-linecap="round"><path d="M200 112Q230 106 248 116" stroke="#fff" stroke-opacity=".7" stroke-width="12"/><path d="M216 120V150M236 118V136" stroke="#fff" stroke-opacity=".6" stroke-width="2"/></g>
+<g class="outs-rp"><rect x="270" y="40" width="10" height="226" rx="3" fill="#2b3038"/>
+<g fill="none" stroke-linecap="round" stroke-width="2.4"><path d="M270 70Q232 160 270 250" stroke="#fff" stroke-opacity=".5"/><path d="M270 96Q246 160 270 226" stroke="#b0b0b0" stroke-opacity=".5"/><path d="M270 122Q258 160 270 200" stroke="#fff" stroke-opacity=".3"/></g>
+<rect x="268" y="56" width="14" height="14" rx="2" fill="#b0b0b0"/><rect x="268" y="244" width="14" height="14" rx="2" fill="#b0b0b0"/></g>
+<rect width="300" height="280" fill="url(#outs-h)"/>
+<g clip-path="url(#outs-c)"><g transform="skewX(-16)"><rect class="outs-sw" x="-60" y="0" width="70" height="300" fill="url(#outs-s)"/></g></g>
+<rect width="300" height="400" fill="url(#outs-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

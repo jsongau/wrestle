@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="demo-t" id="demo-r">
+<title id="demo-t">Spiked shoulder pads, a split striped shield, heavy draped chains</title>
+<style>
+#demo-r .demo-sw{animation:demo-sw 12s ease-in-out infinite}
+@keyframes demo-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#demo-r .demo-ch{transform-origin:150px 206px;animation:demo-ch 9s ease-in-out infinite}
+@keyframes demo-ch{0%,100%{transform:rotate(-1.2deg)}50%{transform:rotate(1.2deg)}}
+#demo-r .demo-gl{stroke-dasharray:6 94;animation:demo-gl 10s ease-in-out infinite}
+@keyframes demo-gl{0%,30%{stroke-dashoffset:100}70%,100%{stroke-dashoffset:0}}
+#demo-r .demo-sp{animation:demo-sp 12s ease-in-out infinite}
+@keyframes demo-sp{0%,100%{opacity:.75}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#demo-r,#demo-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="demo-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="demo-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".6" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".8" stop-color="#0a0b0d" stop-opacity=".5"/><stop offset="1" stop-color="#0a0b0d" stop-opacity=".7"/></linearGradient>
+<linearGradient id="demo-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="demo-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="demo-c"><rect width="300" height="280"/></clipPath>
+<clipPath id="demo-sh"><path d="M150 70L204 96V156Q204 206 150 234Q96 206 96 156V96Z"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#demo-g)"/>
+<g class="demo-sp"><path d="M41 102.9A44 44 0 0 1 93.1 69" fill="none" stroke="#2b3038" stroke-width="20" stroke-linecap="round"/><path d="M41 102.9A44 44 0 0 1 93.1 69" fill="none" stroke="#b0b0b0" stroke-opacity=".6" stroke-width="2" transform="translate(0 -9)"/><path d="M33 96.9L15.5 97.4L31.3 105.1ZM40.2 81.9L23.4 77L36 89.1ZM51.7 69.8L37.2 60L45.4 75.4ZM66.3 61.9L55.5 48.1L58.6 65.3ZM82.6 58.9L76.7 42.4L74.3 59.7ZM99.1 61L98.6 43.5L90.9 59.3Z" fill="#e8e8e8" fill-opacity=".9"/><path d="M206.9 69A44 44 0 0 1 259 102.9" fill="none" stroke="#2b3038" stroke-width="20" stroke-linecap="round"/><path d="M206.9 69A44 44 0 0 1 259 102.9" fill="none" stroke="#b0b0b0" stroke-opacity=".6" stroke-width="2" transform="translate(0 -9)"/><path d="M209.1 59.3L201.4 43.5L200.9 61ZM225.7 59.7L223.3 42.4L217.4 58.9ZM241.4 65.3L244.5 48.1L233.7 61.9ZM254.6 75.4L262.8 60L248.3 69.8ZM264 89.1L276.6 77L259.8 81.9ZM268.7 105.1L284.5 97.4L267 96.9Z" fill="#e8e8e8" fill-opacity=".9"/></g>
+<path d="M150 70L204 96V156Q204 206 150 234Q96 206 96 156V96Z" fill="#0a0b0d"/>
+<g clip-path="url(#demo-sh)"><rect x="150" y="60" width="60" height="180" fill="#e8e8e8" fill-opacity=".82"/>
+<path d="M70 60L106 240M84 60L120 240M98 60L134 240M112 60L148 240M126 60L162 240M140 60L176 240M154 60L190 240M168 60L204 240M182 60L218 240M196 60L232 240M210 60L246 240M224 60L260 240M238 60L274 240" stroke="#0a0b0d" stroke-width="5"/><path d="M70 60L106 240M84 60L120 240M98 60L134 240M112 60L148 240M126 60L162 240M140 60L176 240M154 60L190 240M168 60L204 240M182 60L218 240M196 60L232 240M210 60L246 240M224 60L260 240M238 60L274 240" stroke="#e11d2a" stroke-opacity=".75" stroke-width="2" transform="translate(-7 0)"/>
+<path d="M96 156H204" stroke="#0a0b0d" stroke-width="3"/></g>
+<path d="M150 70L204 96V156Q204 206 150 234Q96 206 96 156V96Z" fill="none" stroke="#b0b0b0" stroke-width="2"/>
+<path class="demo-gl" pathLength="100" d="M150 70L204 96V156Q204 206 150 234Q96 206 96 156V96Z" fill="none" stroke="#fff" stroke-width="2.4"/>
+<path d="M150 70V234" stroke="#b0b0b0" stroke-width="1.4"/>
+<g class="demo-ch" fill="none" stroke="#b0b0b0" stroke-opacity=".9" stroke-width="2.4"><rect x="20.5" y="205.3" width="20" height="10" rx="5" transform="rotate(25.7 30.5 210.3)"/><path d="M39 217.9h17.2" stroke-width="3.4" transform="rotate(22.4 47.6 217.9)"/><rect x="54.7" y="219.3" width="20" height="10" rx="5" transform="rotate(19 64.7 224.3)"/><path d="M73.1 229.6h17.2" stroke-width="3.4" transform="rotate(15.4 81.7 229.6)"/><rect x="88.8" y="228.7" width="20" height="10" rx="5" transform="rotate(11.7 98.8 233.7)"/><path d="M107.3 236.7h17.2" stroke-width="3.4" transform="rotate(7.8 115.9 236.7)"/><rect x="122.9" y="233.4" width="20" height="10" rx="5" transform="rotate(3.9 132.9 238.4)"/><path d="M141.4 239h17.2" stroke-width="3.4" transform="rotate(0 150 239)"/><rect x="157.1" y="233.4" width="20" height="10" rx="5" transform="rotate(-3.9 167.1 238.4)"/><path d="M175.5 236.7h17.2" stroke-width="3.4" transform="rotate(-7.8 184.1 236.7)"/><rect x="191.2" y="228.7" width="20" height="10" rx="5" transform="rotate(-11.7 201.2 233.7)"/><path d="M209.7 229.6h17.2" stroke-width="3.4" transform="rotate(-15.4 218.3 229.6)"/><rect x="225.3" y="219.3" width="20" height="10" rx="5" transform="rotate(-19 235.3 224.3)"/><path d="M243.8 217.9h17.2" stroke-width="3.4" transform="rotate(-22.4 252.4 217.9)"/><rect x="259.5" y="205.3" width="20" height="10" rx="5" transform="rotate(-25.7 269.5 210.3)"/></g>
+<rect width="300" height="280" fill="url(#demo-h)"/>
+<g clip-path="url(#demo-c)"><g transform="skewX(-16)"><rect class="demo-sw" x="-60" y="0" width="70" height="300" fill="url(#demo-s)"/></g></g>
+<rect width="300" height="400" fill="url(#demo-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

@@ -289,7 +289,7 @@ def fm_metrics(a):
     return ('<div class="fm">%s<div class="fm-mid">%s%s</div>'
         '<div class="fm-bars" aria-label="Bouts by promotion">'
         '<div class="fm-bars-h">Bouts by promotion</div>%s</div></div>\n'
-        '<p class="ledger-note"><b>Curated ledger</b> &middot; documented highlights '
+        '<p class="ledger-note"><b>Verified ledger</b> &middot; documented highlights '
         '&middot; some bouts are not listed</p>'
         % (digits, ring, ledger, bars))
 
@@ -524,7 +524,15 @@ _LINK_ALIASES = {"Dolph Ziggler": "nic-nemeth", "Ron Killings": "r-truth",
                  "Gregory Helms": "the-hurricane", "Hollywood Hogan": "hulk-hogan",
                  "Mr. McMahon": "vince-mcmahon", "Bryan": None,
                  "Scott Hall": "razor-ramon", "Davey Boy Smith": "british-bulldog",
-                 "King Booker": "booker-t", "Shane Helms": "the-hurricane"}
+                 "King Booker": "booker-t", "Shane Helms": "the-hurricane",
+                 "Brother Ray": "bully-ray", "Bubba Ray Dudley": "bully-ray",
+                 "D-Von Dudley": "d-von-dudley", "Devon Dudley": "d-von-dudley",
+                 "Brother Devon": "d-von-dudley", "Reverend D-Von": "d-von-dudley",
+                 "Spike Dudley": "spike-dudley", "Brother Runt": "spike-dudley",
+                 "The Giant": "big-show", "Paul Wight": "big-show",
+                 "Andr\u00e9 the Giant": "andre-the-giant", "Andr&#xe9; the Giant": "andre-the-giant",
+                 "Curt Hennig": "mr-perfect", "Sid Vicious": "sycho-sid", "Sid Justice": "sycho-sid",
+                 "Dustin Rhodes": "goldust", "Christian Cage": "christian", "Joan Laurer": "chyna"}
 _NAME_RE = None
 _NAME_MAP = {}
 # Team / title names that differ from the page <title>: name -> site path
@@ -541,6 +549,7 @@ _HUB_ALIASES = {"Steiner Brothers": "/tag-teams/the-steiner-brothers/",
                 "Intercontinental Championship": "/titles/intercontinental-championship/",
                 "United States Championship": "/titles/united-states-championship/",
                 "TNA World Championship": "/titles/tna-world-championship/",
+                "TNA World Heavyweight Championship": "/titles/tna-world-championship/",
                 "IWGP Heavyweight Championship": "/titles/iwgp-heavyweight-championship/",
                 "AEW World Championship": "/titles/aew-world-championship/",
                 "World Heavyweight Championship": "/titles/world-heavyweight-championship/",
@@ -551,7 +560,7 @@ _HUB_ALIASES = {"Steiner Brothers": "/tag-teams/the-steiner-brothers/",
                 "Bullet Club": "/factions/bullet-club/", "D-Generation X": "/factions/d-generation-x/",
                 "DX": "/factions/d-generation-x/", "The Four Horsemen": "/factions/four-horsemen/",
                 "Four Horsemen": "/factions/four-horsemen/", "The Judgment Day": "/factions/judgment-day/",
-                "Judgment Day": "/factions/judgment-day/", "The nWo": "/factions/nwo/", "nWo": "/factions/nwo/",
+                "The nWo": "/factions/nwo/", "nWo": "/factions/nwo/",
                 "New World Order": "/factions/nwo/", "The Bloodline": "/factions/the-bloodline/",
                 "The Shield": "/factions/the-shield/", "The New Nexus": "/factions/the-new-nexus/",
                 "Straight Edge Society": "/factions/straight-edge-society/",
@@ -563,8 +572,28 @@ _HUB_ALIASES = {"Steiner Brothers": "/tag-teams/the-steiner-brothers/",
                 "Royal Rumble 2026": "/events/royal-rumble-2026/",
                 "WrestleMania": "/events/wrestlemania/", "Royal Rumble": "/events/royal-rumble/",
                 "Elimination Chamber": "/events/elimination-chamber/", "Night of Champions": "/events/night-of-champions/",
-                "Backlash": "/events/backlash/"}
+                "Backlash": "/events/backlash/",
+                # tag-team division batch
+                "Team 3D": "/tag-teams/the-dudley-boyz/", "Dudley Boyz": "/tag-teams/the-dudley-boyz/",
+                "The Dudleys": "/tag-teams/the-dudley-boyz/",
+                "New Age Outlaws": "/tag-teams/new-age-outlaws/", "Demolition": "/tag-teams/demolition/",
+                "Harlem Heat": "/tag-teams/harlem-heat/", "The Outsiders": "/tag-teams/the-outsiders/",
+                "Rock 'n' Roll Express": "/tag-teams/the-rock-n-roll-express/",
+                "Rock &#x27;n&#x27; Roll Express": "/tag-teams/the-rock-n-roll-express/",
+                "Rock \u2019n\u2019 Roll Express": "/tag-teams/the-rock-n-roll-express/",
+                "Midnight Express": "/tag-teams/the-midnight-express/",
+                # promotions (first mention per page)
+                "Extreme Championship Wrestling": "/promotions/ecw/", "ECW": "/promotions/ecw/",
+                "National Wrestling Alliance": "/promotions/nwa/", "NWA": "/promotions/nwa/",
+                "Ring of Honor": "/promotions/roh/", "ROH": "/promotions/roh/",
+                "World Championship Wrestling": "/promotions/wcw/", "WCW": "/promotions/wcw/",
+                "TNA": "/promotions/tna/", "Impact Wrestling": "/promotions/tna/",
+                "All Elite Wrestling": "/promotions/aew/", "AEW": "/promotions/aew/",
+                "New Japan Pro-Wrestling": "/promotions/njpw/", "NJPW": "/promotions/njpw/"}
 _SELF = None
+# Per-page opt-outs: targets a page must never link (a name used for someone else).
+# Set by wl_links.link_page() from build/wl_links.py's NOLINK map.
+_NOLINK = set()
 
 def _name_index():
     global _NAME_RE
@@ -606,9 +635,15 @@ def _name_index():
 
 # Phrases that CONTAIN a linkable name but are not that wrestler: event and move
 # names. They are masked before linking and restored after.
-_PROTECT = ["Over the Edge", "Cutting Edge", "Edge of", "Razor's Edge", "Razor&#x27;s Edge",
-            "Sting Like a Butterfly", "Tables, Ladders", "No Way Out", "Kane&#x27;s debut"]
-_PROTECT_RE = re.compile("|".join(re.escape(x) for x in sorted(_PROTECT, key=len, reverse=True)))
+_PROTECT = ["Over the Edge", "Cutting Edge", "Razor's Edge", "Razor&#x27;s Edge",
+            "Sting Like a Butterfly", "Tables, Ladders", "No Way Out", "Kane&#x27;s debut", "Extreme Elimination Chamber", "Giant Killer", "giant killer"]
+# Regex protections: another promotion's "World Heavyweight Championship" (CWA, UWA,
+# AWA, International...) must not link to WWE's current title page.
+_PROTECT_RX = [r"(?<![A-Za-z])(?:(?!WCW |ECW |TNA )[A-Z]{2,5}|International|Universal) World Heavyweight Championship",
+               # "Christian" the faith, not Christian the wrestler
+               r"(?:[Bb]orn-again|[Dd]evout|[Ee]vangelical|[Pp]racticing|[Dd]evoted|[Ff]ellow|\b[Aa]) Christians?\b",
+               r"\bChristian (?:faith|ministry|minister|music|values|church|school|life|beliefs|author|conversion)\b"]
+_PROTECT_RE = re.compile("|".join(_PROTECT_RX + [re.escape(x) for x in sorted(_PROTECT, key=len, reverse=True)]))
 
 def _masked(text, fn):
     keep = []
@@ -682,7 +717,7 @@ def sec_record(n, a):
       '</tbody></table></div>\n'
       '<p class="rec2-count" id="rec2-count" aria-live="polite" aria-atomic="true">'
       '<b id="rec2-shown">%d</b> of %d matches shown</p>'
-      '<p class="ledger-note"><b>Curated ledger</b> &middot; documented highlights &middot; '
+      '<p class="ledger-note"><b>Verified ledger</b> &middot; documented highlights &middot; '
       'some bouts are not listed</p></section>'
       % (cd, full_label, total, "".join(fbtns), tbtns, WL_DONUT, REC_THEAD,
          "".join(match_row(r) for r in rows), cd, total))
@@ -1171,11 +1206,11 @@ _PROSE_SKIP = re.compile(r"<(a|h1|h2|h3|h4|script|style|title|button|summary|th|
 def prose_autolink(chunks):
     rx = _name_index()
     html_all = "\x00".join(chunks)
-    linked = set(re.findall(r'href="(/(?:wrestlers|tag-teams|titles|factions|events)/[a-z0-9-]+/)"', html_all))
+    linked = set(re.findall(r'href="(/(?:wrestlers|tag-teams|titles|factions|events|promotions)/[a-z0-9-]+/)"', html_all))
     out, i, stack = [], 0, []
     def sub(mm):
         nm = _html.unescape(mm.group(1)); slug = _NAME_MAP.get(nm)
-        if not slug or slug == _SELF or _href(slug) in linked:
+        if not slug or slug == _SELF or _href(slug) in linked or _href(slug) in _NOLINK:
             return mm.group(0)
         linked.add(_href(slug))
         return '<a class="opp-link" href="%s">%s</a>' % (_href(slug), mm.group(1))

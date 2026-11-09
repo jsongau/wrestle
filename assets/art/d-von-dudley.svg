@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="dvon-t" id="dvon-r">
+<title id="dvon-t">Flying headbutt arc from the top rope onto a table edge, a single raised upward stroke</title>
+<style>
+#dvon-r .dvon-sw{animation:dvon-sw 12s ease-in-out infinite}
+@keyframes dvon-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#dvon-r .dvon-k{stroke-dasharray:100 100;animation:dvon-k 9s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes dvon-k{0%{stroke-dashoffset:100}32%,76%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#dvon-r .dvon-hit{transform-box:fill-box;transform-origin:center;animation:dvon-hit 9s ease-out infinite}
+@keyframes dvon-hit{0%,31%{transform:scale(.4);opacity:0}34%{opacity:.9}61%,100%{transform:scale(1.5);opacity:0}}
+#dvon-r .dvon-up{stroke-dasharray:100 100;animation:dvon-up 11s ease-in-out infinite}
+@keyframes dvon-up{0%,8%{stroke-dashoffset:100}40%,88%{stroke-dashoffset:0}100%{stroke-dashoffset:100}}
+#dvon-r .dvon-tip{transform-box:fill-box;transform-origin:center;animation:dvon-tip 11s ease-in-out infinite}
+@keyframes dvon-tip{0%,30%,100%{opacity:.25;transform:scale(.8)}44%,84%{opacity:1;transform:scale(1)}}
+#dvon-r .dvon-rp{animation:dvon-rp 7s ease-in-out infinite}
+@keyframes dvon-rp{0%,100%{transform:translateY(0)}50%{transform:translateY(2px)}}
+@media (prefers-reduced-motion:reduce){#dvon-r,#dvon-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="dvon-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="dvon-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".6" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".8" stop-color="#0a0b0d" stop-opacity=".5"/><stop offset="1" stop-color="#0a0b0d" stop-opacity=".7"/></linearGradient>
+<linearGradient id="dvon-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="dvon-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="dvon-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="dvon-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#e11d2a" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><linearGradient id="dvon-ug" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".1"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#dvon-g)"/>
+<rect x="30" y="56" width="10" height="208" rx="3" fill="#2b3038"/><rect x="28" y="50" width="14" height="22" rx="3" fill="#e11d2a" fill-opacity=".9"/>
+<g class="dvon-rp" fill="none" stroke-linecap="round" stroke-width="2"><path d="M40 62Q110 70 180 64" stroke="#fff" stroke-opacity=".45"/><path d="M40 92Q110 100 180 94" stroke="#fff" stroke-opacity=".3"/><path d="M40 122Q110 130 180 124" stroke="#fff" stroke-opacity=".2"/></g>
+<path d="M150 214L292 206L292 220L150 228Z" fill="#a97b48" fill-opacity=".8"/><path d="M150 228L292 220" stroke="#8a6430" stroke-width="2.4"/>
+<path d="M170 228L166 266M276 220L282 264M206 226L212 258" stroke="#8a6430" stroke-width="2.4" stroke-linecap="round"/>
+<g fill="none" stroke-linecap="round">
+<path d="M42 46Q150 -18 214 206" stroke="#fff" stroke-opacity=".1"/>
+<path class="dvon-k" pathLength="100" d="M46 50Q154 -4 210 210" stroke="url(#dvon-kg)" stroke-width="3.6"/></g>
+<circle cx="210" cy="210" r="3.6" fill="#fff"/>
+<circle class="dvon-hit" cx="210" cy="210" r="16" fill="none" stroke="#e11d2a" stroke-width="2"/>
+<path d="M96 262Q100 200 104 150" stroke="#d4af37" stroke-opacity=".18" stroke-width="10" stroke-linecap="round" fill="none"/>
+<path class="dvon-up" pathLength="100" d="M96 262Q100 200 104 150" stroke="url(#dvon-ug)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+<g class="dvon-tip"><circle cx="104" cy="146" r="16" fill="#f2cc4b" fill-opacity=".14"/><path d="M96.4 143.5L86.9 140.4M104 138L104 128M111.6 143.5L121.1 140.4M108.7 152.5L114.6 160.6M99.3 152.5L93.4 160.6" stroke="#f2cc4b" stroke-width="1.6" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#dvon-h)"/>
+<g clip-path="url(#dvon-c)"><g transform="skewX(-16)"><rect class="dvon-sw" x="-60" y="0" width="70" height="300" fill="url(#dvon-s)"/></g></g>
+<rect width="300" height="400" fill="url(#dvon-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

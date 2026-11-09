@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="sv-t" id="sv-r">
+<title id="sv-t">A spinning heel kick arc, a cracking strap whip line and tropical heat lines</title>
+<style>
+#sv-r .sv-sw{animation:sv-sw 12s ease-in-out infinite}
+@keyframes sv-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#sv-r .sv-sp{transform-origin:138px 110px;animation:sv-sp 9s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes sv-sp{0%{transform:rotate(0)}40%,100%{transform:rotate(360deg)}}
+#sv-r .sv-h{animation:sv-h 10s ease-in-out infinite}
+@keyframes sv-h{0%,100%{transform:translateX(0)}50%{transform:translateX(20px)}}
+#sv-r .sv-k{stroke-dasharray:100 100;animation:sv-k 8s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes sv-k{0%{stroke-dashoffset:100}36%,70%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#sv-r .sv-hit{transform-box:fill-box;transform-origin:center;animation:sv-hit 8s ease-out infinite}
+@keyframes sv-hit{0%,34%{transform:scale(.4);opacity:0}37%{opacity:.9}64%,100%{transform:scale(1.5);opacity:0}}
+#sv-r .sv-sn{animation:sv-sn 12s ease-in-out infinite}
+@keyframes sv-sn{0%,100%{opacity:0.6}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#sv-r,#sv-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="sv-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="sv-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="sv-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="sv-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="sv-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="sv-sg"><stop offset="0" stop-color="#ffa057" stop-opacity=".55"/><stop offset=".5" stop-color="#e6683c" stop-opacity=".18"/><stop offset="1" stop-color="#e6683c" stop-opacity="0"/></radialGradient>
+<clipPath id="sv-cp"><rect x="11" y="11" width="278" height="270"/></clipPath>
+<linearGradient id="sv-wg" x1="0" x2="1"><stop offset="0" stop-color="#8a6430"/><stop offset="1" stop-color="#e6c983"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#sv-g)"/>
+<circle class="sv-sn" cx="214" cy="176" r="110" fill="url(#sv-sg)"/>
+<circle cx="214" cy="176" r="34" fill="#ffa057" fill-opacity=".22"/>
+<g clip-path="url(#sv-cp)" fill="none" stroke-width="1.6" stroke-linecap="round"><path class="sv-h" style="animation-delay:-0s" d="M-40 168q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0" stroke="#ffa057" stroke-opacity="0.8"/><path class="sv-h" style="animation-delay:-1.3s" d="M-40 185q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0" stroke="#e6683c" stroke-opacity="0.7"/><path class="sv-h" style="animation-delay:-2.6s" d="M-40 202q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0" stroke="#f09433" stroke-opacity="0.6"/><path class="sv-h" style="animation-delay:-3.9s" d="M-40 219q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0" stroke="#ff5722" stroke-opacity="0.5"/><path class="sv-h" style="animation-delay:-5.2s" d="M-40 236q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0" stroke="#ffa057" stroke-opacity="0.4"/><path class="sv-h" style="animation-delay:-6.5s" d="M-40 253q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0q10 -5 20 0q10 5 20 0" stroke="#e6683c" stroke-opacity="0.3"/></g>
+<g class="sv-sp" fill="none" stroke-linecap="round">
+<path d="M105 167.2A66 66 0 1 1 171 167.2" stroke="#f2cc4b" stroke-width="4"/>
+<path d="M89.5 138A56 56 0 1 1 180.9 146" stroke="#f2cc4b" stroke-opacity=".45" stroke-width="2"/>
+<path d="M63.2 123.2A76 76 0 1 1 203.8 148" stroke="#fff" stroke-opacity=".3"/>
+<circle cx="171" cy="167.2" r="5" fill="#fff" stroke="none"/></g>
+<circle cx="138" cy="110" r="4" fill="#d4af37"/>
+<g fill="none" stroke-linecap="round">
+<path d="M22 236C70 196 96 262 142 226C178 198 196 236 232 204C246 192 254 178 262 168" stroke="#fff" stroke-opacity=".1" stroke-width="4"/>
+<path class="sv-k" pathLength="100" d="M22 236C70 196 96 262 142 226C178 198 196 236 232 204C246 192 254 178 262 168" stroke="url(#sv-wg)" stroke-width="4"/></g>
+<rect x="14" y="230" width="14" height="10" rx="2" transform="rotate(-38 21 235)" fill="#8a6430" stroke="#d4af37"/>
+<g class="sv-hit"><path d="M267 168L277 168M265.5 171.5L269.1 175.1M262 173L262 183M258.5 171.5L254.9 175.1M257 168L247 168M258.5 164.5L254.9 160.9M262 163L262 153M265.5 164.5L269.1 160.9" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#sv-h)"/>
+<g clip-path="url(#sv-c)"><g transform="skewX(-16)"><rect class="sv-sw" x="-60" y="0" width="70" height="300" fill="url(#sv-s)"/></g></g>
+<rect width="300" height="400" fill="url(#sv-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

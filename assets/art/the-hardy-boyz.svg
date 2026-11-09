@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="hbz-t" id="hbz-r">
+<title id="hbz-t">A-frame ladder, twin Swanton arcs from its peak, a Twist of Fate spiral</title>
+<style>
+#hbz-r .hbz-sw{animation:hbz-sw 12s ease-in-out infinite}
+@keyframes hbz-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#hbz-r .hbz-k{stroke-dasharray:100 100;animation:hbz-k 10s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes hbz-k{0%{stroke-dashoffset:100}34%,74%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#hbz-r .hbz-k2{animation-delay:-1.2s}
+#hbz-r .hbz-hit{transform-box:fill-box;transform-origin:center;animation:hbz-hit 10s ease-out infinite}
+@keyframes hbz-hit{0%,34%{transform:scale(.4);opacity:0}37%{opacity:.9}64%,100%{transform:scale(1.5);opacity:0}}
+#hbz-r .hbz-h2{animation-delay:-1.2s}
+#hbz-r .hbz-sp{transform-origin:60px 228px;animation:hbz-sp 12s linear infinite}
+@keyframes hbz-sp{to{transform:rotate(-360deg)}}
+#hbz-r .hbz-pk{animation:hbz-pk 10s ease-in-out infinite}
+@keyframes hbz-pk{0%,100%{opacity:.5}30%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#hbz-r,#hbz-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="hbz-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="hbz-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".6" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".8" stop-color="#0a0b0d" stop-opacity=".5"/><stop offset="1" stop-color="#0a0b0d" stop-opacity=".7"/></linearGradient>
+<linearGradient id="hbz-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="hbz-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="hbz-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="hbz-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#a855f7" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><linearGradient id="hbz-kh" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#a855f7" stop-opacity=".15"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#hbz-g)"/>
+<path class="hbz-sp" d="M63 228L63.5 228.9L63.6 230.1L63.3 231.4L62.6 232.7L61.4 233.8L59.8 234.5L58 234.8L55.9 234.5L53.9 233.6L52.1 232.1L50.8 230L50 227.5L49.9 224.7L50.7 221.8L52.2 219.1L54.6 216.9L57.6 215.3L61.1 214.5L64.8 214.7L68.5 216L71.8 218.2L74.5 221.4L76.3 225.4L77 229.8L76.4 234.4L74.6 238.9L71.6 242.8L67.5 245.9L62.7 247.8L57.3 248.4L51.8 247.5L46.6 245.1L42.1 241.3L38.7 236.3L36.6 230.5L36.2 224.2L37.5 217.8L40.6 211.9L45.1 206.9L51 203.1L57.8 201.1L65.1 200.9L72.3 202.7L78.9 206.3L84.5 211.8L88.4 218.6L90.5 226.4L90.4 234.6L88.1 242.6L83.7 249.9L77.4 255.9L69.7 260L60.9 262L51.8 261.6L42.9 258.8L35 253.6L28.7 246.5L24.3 237.7L22.4 228" fill="none" stroke="#a855f7" stroke-opacity=".55" stroke-width="1.6"/>
+<g fill="none" stroke-linecap="round"><path d="M144 64L76 264M156 64L224 264" stroke="#f2cc4b" stroke-width="3.4" stroke-opacity=".85"/>
+<path d="M124.5 96H137.6M162.4 96H175.5M113 128H131.2M168.8 128H187M101.4 160H124.8M175.2 160H198.6M89.9 192H118.4M181.6 192H210.1M78.4 224H112M188 224H221.6M66.9 256H105.6M194.4 256H233.1" stroke="#d4af37" stroke-width="2.4" stroke-opacity=".7"/><path d="M142 62h16" stroke="#f2cc4b" stroke-width="5"/></g>
+<g class="hbz-pk"><circle cx="150" cy="58" r="18" fill="#a855f7" fill-opacity=".18"/></g>
+<g fill="none" stroke-linecap="round" stroke-width="3.2">
+<path d="M150 54Q262 -20 268 196" stroke="#fff" stroke-opacity=".08"/>
+<path class="hbz-k" pathLength="100" d="M154 52Q256 -10 262 196" stroke="url(#hbz-kg)"/>
+<path class="hbz-k hbz-k2" pathLength="100" d="M146 52Q34 -6 30 150" stroke="url(#hbz-kh)"/></g>
+<circle cx="262" cy="196" r="3.4" fill="#fff"/><circle cx="30" cy="150" r="3" fill="#fff"/>
+<circle class="hbz-hit" cx="262" cy="196" r="16" fill="none" stroke="#a855f7" stroke-width="2"/>
+<circle class="hbz-hit hbz-h2" cx="30" cy="150" r="13" fill="none" stroke="#f2cc4b" stroke-width="2"/>
+<rect width="300" height="280" fill="url(#hbz-h)"/>
+<g clip-path="url(#hbz-c)"><g transform="skewX(-16)"><rect class="hbz-sw" x="-60" y="0" width="70" height="300" fill="url(#hbz-s)"/></g></g>
+<rect width="300" height="400" fill="url(#hbz-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

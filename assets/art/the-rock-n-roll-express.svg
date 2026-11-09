@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="rnr-t" id="rnr-r">
+<title id="rnr-t">Guitar fretboard abstraction, twin dropkick arcs, neon gold</title>
+<style>
+#rnr-r .rnr-sw{animation:rnr-sw 12s ease-in-out infinite}
+@keyframes rnr-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#rnr-r .rnr-st{animation:rnr-st 6s linear infinite}
+@keyframes rnr-st{0%,30%,100%{transform:translate(0,0);stroke-opacity:.5}32%,36%,40%{transform:translate(.8px,.8px);stroke-opacity:1}34%,38%{transform:translate(-.8px,-.8px);stroke-opacity:1}}
+#rnr-r .rnr-k{stroke-dasharray:100 100;animation:rnr-k 9s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes rnr-k{0%{stroke-dashoffset:100}32%,76%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#rnr-r .rnr-k2{animation-delay:-.5s}
+#rnr-r .rnr-hit{transform-box:fill-box;transform-origin:center;animation:rnr-hit 9s ease-out infinite}
+@keyframes rnr-hit{0%,32%{transform:scale(.4);opacity:0}35%{opacity:.9}62%,100%{transform:scale(1.5);opacity:0}}
+#rnr-r .rnr-ne{animation:rnr-ne 6s steps(1,end) infinite}
+@keyframes rnr-ne{0%,61%,66%,100%{opacity:1}62%,64%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){#rnr-r,#rnr-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="rnr-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="rnr-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".6" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".8" stop-color="#0a0b0d" stop-opacity=".5"/><stop offset="1" stop-color="#0a0b0d" stop-opacity=".7"/></linearGradient>
+<linearGradient id="rnr-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="rnr-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="rnr-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="rnr-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#e0409f" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#rnr-g)"/>
+<g fill="none" stroke-linecap="round">
+<path d="M18 120H282M18 132H282" stroke="#e0409f" stroke-opacity=".14"/>
+<g class="rnr-ne"><path d="M30 196Q150 80 270 196" stroke="#f2cc4b" stroke-opacity=".12" stroke-width="12"/><path d="M30 196Q150 80 270 196" stroke="#f2cc4b" stroke-opacity=".5" stroke-width="1.4"/></g></g>
+<path d="M226.6 47L254.4 13L280.7 38.3L245.4 65Z" fill="#2b3038" stroke="#f2cc4b" stroke-width="1.6" stroke-linejoin="round"/>
+<g fill="#f2cc4b"><circle cx="227.7" cy="35.7" r="3.4"/><circle cx="256.7" cy="63.3" r="3.4"/><circle cx="234" cy="29.2" r="3.4"/><circle cx="262.9" cy="56.8" r="3.4"/><circle cx="240.2" cy="22.7" r="3.4"/><circle cx="269.1" cy="50.3" r="3.4"/></g>
+<path d="M29.1 251.6L227.3 47.7L244.7 64.3L50.9 272.4Z" fill="#2b3038" stroke="#d4af37" stroke-opacity=".7" stroke-width="1.4"/>
+<path d="M226.6 47L245.4 65" stroke="#f1ebdd" stroke-width="3"/>
+<path d="M52.4 228.7L72.6 248.1M72.2 208L92.4 227.4M89.5 189.8L109.8 209.2M104.8 173.9L125 193.2M118.2 159.8L138.4 179.2M129.9 147.5L150.2 166.8M140.3 136.7L160.5 156M149.3 127.2L169.6 146.5M157.3 118.9L177.5 138.2M164.3 111.5L184.5 130.9M170.4 105.1L190.7 124.4" stroke="#d4af37" stroke-opacity=".8" stroke-width="1.8"/>
+<g stroke="#fff" stroke-opacity=".5" stroke-width=".9"><path class="rnr-st" style="animation-delay:-0s" d="M32.8 255.1L230.2 50.5"/><path class="rnr-st" style="animation-delay:-0.4s" d="M35.7 257.9L232.5 52.7"/><path class="rnr-st" style="animation-delay:-0.8s" d="M38.6 260.6L234.8 54.9"/><path class="rnr-st" style="animation-delay:-1.2s" d="M41.4 263.4L237.2 57.1"/><path class="rnr-st" style="animation-delay:-1.6s" d="M44.3 266.1L239.5 59.3"/><path class="rnr-st" style="animation-delay:-2s" d="M47.2 268.9L241.8 61.5"/></g>
+<g fill="#f2cc4b"><circle cx="124" cy="174" r="2.6"/><circle cx="159.7" cy="136.6" r="2.6"/><circle cx="187" cy="108" r="2.6"/></g>
+<g fill="none" stroke-linecap="round" stroke-width="3.2">
+<path d="M28 70Q96 18 150 96" stroke="#f2cc4b" stroke-opacity=".12" stroke-width="10"/><path d="M272 70Q204 18 150 96" stroke="#e0409f" stroke-opacity=".12" stroke-width="10"/>
+<path class="rnr-k" pathLength="100" d="M28 70Q96 18 150 96" stroke="url(#rnr-kg)"/>
+<path class="rnr-k rnr-k2" pathLength="100" d="M272 70Q204 18 150 96" stroke="url(#rnr-kg)"/></g>
+<circle cx="150" cy="96" r="3.6" fill="#fff"/>
+<circle class="rnr-hit" cx="150" cy="96" r="16" fill="none" stroke="#e0409f" stroke-width="2"/>
+<rect width="300" height="280" fill="url(#rnr-h)"/>
+<g clip-path="url(#rnr-c)"><g transform="skewX(-16)"><rect class="rnr-sw" x="-60" y="0" width="70" height="300" fill="url(#rnr-s)"/></g></g>
+<rect width="300" height="400" fill="url(#rnr-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

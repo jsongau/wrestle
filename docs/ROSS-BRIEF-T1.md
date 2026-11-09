@@ -1,0 +1,18 @@
+# Ross brief: Tag Team Division batch (2026-11-09)
+
+Read first: .claude/agents/ross.md, CLAUDE.md sections 2 and 6, and the brief named in your task (ROSS-BRIEF.md for wrestler dossiers, ROSS-BRIEF-HUB.md for tag-team and promotion pages). This file adds batch rules on top.
+
+Jay's goal, in his words: "finish out the tag team division" and make the Dudleys, TNA, ECW, NWA "crawlable to those different industries", with "very strong SEO and GEO", meta titles and meta descriptions, and custom animated SVGs.
+
+## Rules for every page in this batch
+1. Working copy /home/claude/wl. No git. Never run build/apply_shell.py or any generator except build_dossier.py for your own slug. Do not edit pages outside your assignment.
+2. SEO: a unique <title> (55-62 chars, primary keyword first, "| Wrestle Lore" last), a meta description (140-158 chars, concrete facts, no fluff), canonical, og:title/og:description/og:url/og:type and twitter:card if the sibling template has them (add them if it does not: keep exactly the same pattern used on /wrestlers/john-cena/).
+3. GEO (AI answer engines): open with a 2-3 sentence answer paragraph that states who/what, when, where and the single most important fact, quotable on its own. Use exact dates and numbers. Put a FAQ of 6-10 real questions people search; FAQ HTML and FAQPage JSON-LD 1:1 in count and order. JSON-LD: Organization (promotions) or SportsTeam / Organization with "member" Person entries (tag teams), plus BreadcrumbList; every block must json.loads.
+4. Crawl: link every wrestler, tag team, title, faction, event and promotion page that EXISTS (ls to check). Each tag-team page links its promotions (/promotions/<x>/) and every title page it held; each promotion hub links every wrestler and tag team page that worked there, its titles, and its events. Never link a page that does not exist; plain text instead. (A sitewide auto-linker runs after you, so plain names are fine in prose; but hub index lists and "Related" blocks must be explicit links.)
+5. Hero art: Mary is drawing assets/art/<slug>.svg for your page. In the hero (<section class="ev-hero"> ... ), add exactly one line after the inner wrapper opens: <img class="hero-art" src="/assets/art/<slug>.svg" alt="" width="300" height="400"> (for promotion hubs use class="hero-art hero-art--wide" with width="640" height="360"). If your page has no ev-hero section, build the hero with the ev-hero pattern copied from tag-teams/ftr/index.html.
+6. Facts: every claim web-verified as of 2026-11-09 with a source URL in data/<slug>.md (data/john-cena.md format, ⚑ for disputes). Status and current champions must be searched, not recalled. data/champions.md is the verified current-champions table.
+7. Copy style: no em dashes as sentence separators, no arrows, no banned words (seamless, empower, unlock, elevate, comprehensive, leverage, curated, journey, delve, testament, tapestry). Plain American English, one idea per sentence.
+8. Depth: these pages were 260-550 words. Target 1,200+ words of real, sourced content: history by era, every championship reign (table with dates), signature matches (with existing /matches/ links where they exist), feuds, members, legacy, FAQ. Reuse section patterns that already exist in the template or in tag-teams/ftr/ (sec-h headings, tables, card grids); do not invent new CSS classes.
+9. Self-check before reporting: JSON-LD parses; every href="/..." resolves; no arrows or "&rarr;" in visible text; title and description lengths in range; no text left over from the sibling.
+
+Report (under 350 words): files, word count, FAQ count, sources, ⚑ flags, anything omitted and why, and CROSSLINKS (existing pages that should link to yours, with the sentence).

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="na-t" id="na-r">
+<title id="na-t">One tight sharpshooter knot over a pink-and-black stripe band and a dungeon brick wall</title>
+<style>
+#na-r .na-sw{animation:na-sw 12s ease-in-out infinite}
+@keyframes na-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#na-r .na-kn{transform-origin:150px 150px;animation:na-kn 10s ease-in-out infinite}
+@keyframes na-kn{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(.93) rotate(-4deg)}}
+#na-r .na-st{animation:na-st 8s linear infinite}
+@keyframes na-st{to{transform:translateX(-20px)}}
+#na-r .na-gl{animation:na-gl 12s ease-in-out infinite}
+@keyframes na-gl{0%,100%{opacity:0.35}50%{opacity:0.9}}
+@media (prefers-reduced-motion:reduce){#na-r,#na-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="na-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="na-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="na-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="na-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="na-c"><rect width="300" height="280"/></clipPath>
+<pattern id="na-bk" width="36" height="18" patternUnits="userSpaceOnUse"><path d="M0 .5H36M0 9.5H36M.5 0V9M18.5 9V18" fill="none" stroke="#3a414c" stroke-opacity=".7"/></pattern>
+<pattern id="na-sp" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="10" height="20" fill="#e0409f"/><rect x="10" width="10" height="20" fill="#0a0b0d"/></pattern>
+<clipPath id="na-in"><rect x="11" y="11" width="278" height="300" rx="11.5"/></clipPath>
+<clipPath id="na-bd"><path d="M0 228L300 150V188L0 266Z"/></clipPath>
+<radialGradient id="na-kg"><stop offset="0" stop-color="#e0409f" stop-opacity=".4"/><stop offset="1" stop-color="#e0409f" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#na-g)"/>
+<g clip-path="url(#na-in)"><rect y="10" width="300" height="270" fill="url(#na-bk)"/>
+<rect y="10" width="300" height="270" fill="#0a0b0d" fill-opacity=".35"/>
+<g clip-path="url(#na-bd)"><rect class="na-st" x="0" y="140" width="340" height="140" fill="url(#na-sp)" transform="skewX(-20)"/></g>
+<path d="M0 228L300 150M0 266L300 188" stroke="#f2cc4b" stroke-opacity=".7" stroke-width="1.4"/></g>
+<circle class="na-gl" cx="150" cy="150" r="96" fill="url(#na-kg)"/>
+<g class="na-kn" fill="none" stroke-linejoin="round">
+<path d="M150 183.6L157.8 183.2L165.6 182.2L173.1 180.4L180.2 178L186.9 175L193.1 171.4L198.7 167.3L203.6 162.8L207.7 158L211 153L213.4 147.8L215 142.6L215.6 137.5L215.4 132.6L214.3 127.9L212.4 123.6L209.6 119.8L206.1 116.5L201.9 113.8L197.2 111.8L191.9 110.6L186.2 110.1L180.2 110.4L174 111.6L167.7 113.6L161.4 116.4L155.2 119.9L149.2 124.2L143.5 129.2L138.2 134.8L133.4 141L129.2 147.6L125.6 154.6L122.7 161.8L120.5 169.2L119 176.6L118.2 183.9L118.2 191.1L119 197.9L120.4 204.4L122.5 210.3L125.2 215.7L128.5 220.4L132.2 224.4L136.3 227.5L140.7 229.8L145.3 231.1L150 231.6L154.7 231.1L159.3 229.8L163.7 227.5L167.8 224.4L171.5 220.4L174.8 215.7L177.5 210.3L179.6 204.4L181 197.9L181.8 191.1L181.8 183.9L181 176.6L179.5 169.2L177.3 161.8L174.4 154.6L170.8 147.6L166.6 141L161.8 134.8L156.5 129.2L150.8 124.2L144.8 119.9L138.6 116.4L132.3 113.6L126 111.6L119.8 110.4L113.8 110.1L108.1 110.6L102.8 111.8L98.1 113.8L93.9 116.5L90.4 119.8L87.6 123.6L85.7 127.9L84.6 132.6L84.4 137.5L85 142.6L86.6 147.8L89 153L92.3 158L96.4 162.8L101.3 167.3L106.9 171.4L113.1 175L119.8 178L126.9 180.4L134.4 182.2L142.2 183.2L150 183.6Z" stroke="#0a0b0d" stroke-width="15"/><path d="M150 183.6L157.8 183.2L165.6 182.2L173.1 180.4L180.2 178L186.9 175L193.1 171.4L198.7 167.3L203.6 162.8L207.7 158L211 153L213.4 147.8L215 142.6L215.6 137.5L215.4 132.6L214.3 127.9L212.4 123.6L209.6 119.8L206.1 116.5L201.9 113.8L197.2 111.8L191.9 110.6L186.2 110.1L180.2 110.4L174 111.6L167.7 113.6L161.4 116.4L155.2 119.9L149.2 124.2L143.5 129.2L138.2 134.8L133.4 141L129.2 147.6L125.6 154.6L122.7 161.8L120.5 169.2L119 176.6L118.2 183.9L118.2 191.1L119 197.9L120.4 204.4L122.5 210.3L125.2 215.7L128.5 220.4L132.2 224.4L136.3 227.5L140.7 229.8L145.3 231.1L150 231.6L154.7 231.1L159.3 229.8L163.7 227.5L167.8 224.4L171.5 220.4L174.8 215.7L177.5 210.3L179.6 204.4L181 197.9L181.8 191.1L181.8 183.9L181 176.6L179.5 169.2L177.3 161.8L174.4 154.6L170.8 147.6L166.6 141L161.8 134.8L156.5 129.2L150.8 124.2L144.8 119.9L138.6 116.4L132.3 113.6L126 111.6L119.8 110.4L113.8 110.1L108.1 110.6L102.8 111.8L98.1 113.8L93.9 116.5L90.4 119.8L87.6 123.6L85.7 127.9L84.6 132.6L84.4 137.5L85 142.6L86.6 147.8L89 153L92.3 158L96.4 162.8L101.3 167.3L106.9 171.4L113.1 175L119.8 178L126.9 180.4L134.4 182.2L142.2 183.2L150 183.6Z" stroke="#d4af37" stroke-width="8"/>
+<path d="M150 183.6L157.8 183.2L165.6 182.2L173.1 180.4L180.2 178L186.9 175L193.1 171.4L198.7 167.3L203.6 162.8M129.2 147.6L125.6 154.6L122.7 161.8L120.5 169.2L119 176.6L118.2 183.9L118.2 191.1L119 197.9L120.4 204.4M170.8 147.6L166.6 141L161.8 134.8L156.5 129.2L150.8 124.2L144.8 119.9L138.6 116.4L132.3 113.6L126 111.6" stroke="#0a0b0d" stroke-width="15"/><path d="M150 183.6L157.8 183.2L165.6 182.2L173.1 180.4L180.2 178L186.9 175L193.1 171.4L198.7 167.3L203.6 162.8M129.2 147.6L125.6 154.6L122.7 161.8L120.5 169.2L119 176.6L118.2 183.9L118.2 191.1L119 197.9L120.4 204.4M170.8 147.6L166.6 141L161.8 134.8L156.5 129.2L150.8 124.2L144.8 119.9L138.6 116.4L132.3 113.6L126 111.6" stroke="#d4af37" stroke-width="8"/>
+<path d="M150 183.6L157.8 183.2L165.6 182.2L173.1 180.4L180.2 178L186.9 175L193.1 171.4L198.7 167.3L203.6 162.8L207.7 158L211 153L213.4 147.8L215 142.6L215.6 137.5L215.4 132.6L214.3 127.9L212.4 123.6L209.6 119.8L206.1 116.5L201.9 113.8L197.2 111.8L191.9 110.6L186.2 110.1L180.2 110.4L174 111.6L167.7 113.6L161.4 116.4L155.2 119.9L149.2 124.2L143.5 129.2L138.2 134.8L133.4 141L129.2 147.6L125.6 154.6L122.7 161.8L120.5 169.2L119 176.6L118.2 183.9L118.2 191.1L119 197.9L120.4 204.4L122.5 210.3L125.2 215.7L128.5 220.4L132.2 224.4L136.3 227.5L140.7 229.8L145.3 231.1L150 231.6L154.7 231.1L159.3 229.8L163.7 227.5L167.8 224.4L171.5 220.4L174.8 215.7L177.5 210.3L179.6 204.4L181 197.9L181.8 191.1L181.8 183.9L181 176.6L179.5 169.2L177.3 161.8L174.4 154.6L170.8 147.6L166.6 141L161.8 134.8L156.5 129.2L150.8 124.2L144.8 119.9L138.6 116.4L132.3 113.6L126 111.6L119.8 110.4L113.8 110.1L108.1 110.6L102.8 111.8L98.1 113.8L93.9 116.5L90.4 119.8L87.6 123.6L85.7 127.9L84.6 132.6L84.4 137.5L85 142.6L86.6 147.8L89 153L92.3 158L96.4 162.8L101.3 167.3L106.9 171.4L113.1 175L119.8 178L126.9 180.4L134.4 182.2L142.2 183.2L150 183.6Z" stroke="#f7e08a" stroke-opacity=".55" stroke-width="1.2"/></g>
+<rect width="300" height="280" fill="url(#na-h)"/>
+<g clip-path="url(#na-c)"><g transform="skewX(-16)"><rect class="na-sw" x="-60" y="0" width="70" height="300" fill="url(#na-s)"/></g></g>
+<rect width="300" height="400" fill="url(#na-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

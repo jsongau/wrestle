@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="mp-t" id="mp-r">
+<title id="mp-t">A perfect circle drawn and redrawn, a towel-flick arc and a bridge arc</title>
+<style>
+#mp-r .mp-sw{animation:mp-sw 12s ease-in-out infinite}
+@keyframes mp-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#mp-r .mp-c{stroke-dasharray:100 100;animation:mp-c 12s cubic-bezier(.45,0,.25,1) infinite}
+@keyframes mp-c{0%{stroke-dashoffset:100}40%,70%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#mp-r .mp-pen{transform-origin:150px 138px;animation:mp-pen 12s cubic-bezier(.45,0,.25,1) infinite}
+@keyframes mp-pen{0%{transform:rotate(0)}40%,70%{transform:rotate(360deg)}100%{transform:rotate(720deg)}}
+#mp-r .mp-tw{stroke-dasharray:100 100;animation:mp-tw 7s cubic-bezier(.7,0,.2,1) infinite}
+@keyframes mp-tw{0%,20%{stroke-dashoffset:100}34%,62%{stroke-dashoffset:0}80%,100%{stroke-dashoffset:-100}}
+#mp-r .mp-hit{transform-box:fill-box;transform-origin:center;animation:mp-hit 7s ease-out infinite}
+@keyframes mp-hit{0%,32%{transform:scale(.4);opacity:0}35%{opacity:.9}62%,100%{transform:scale(1.5);opacity:0}}
+#mp-r .mp-br{transform-origin:150px 262px;animation:mp-br 10s ease-in-out infinite}
+@keyframes mp-br{0%,100%{transform:scaleY(.82)}40%,70%{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){#mp-r,#mp-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="mp-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="mp-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="mp-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="mp-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="mp-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="mp-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><linearGradient id="mp-tg" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".15"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#mp-g)"/>
+<circle cx="150" cy="138" r="74" fill="#d4af37" fill-opacity=".05"/>
+<circle cx="150" cy="138" r="60" fill="none" stroke="#d4af37" stroke-opacity=".18" stroke-width="1"/>
+<circle cx="150" cy="138" r="68" fill="none" stroke="#d4af37" stroke-opacity=".1"/>
+<circle class="mp-c" pathLength="100" cx="150" cy="138" r="60" fill="none" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round" transform="rotate(-90 150 138)"/>
+<g class="mp-pen"><circle cx="150" cy="78" r="4" fill="#fff"/><circle cx="150" cy="78" r="10" fill="#f2cc4b" fill-opacity=".16"/></g>
+<circle cx="150" cy="138" r="3" fill="#d4af37"/>
+<g fill="none" stroke-linecap="round">
+<path d="M26 62C60 30 92 84 128 52S196 22 236 40" stroke="#fff" stroke-opacity=".1"/>
+<path class="mp-tw" pathLength="100" d="M26 62C60 30 92 84 128 52S196 22 236 40" stroke="url(#mp-tg)" stroke-width="2.8"/></g>
+<g class="mp-hit"><path d="M242 40L252 40M240.2 44.2L243.8 47.8M236 46L236 56M231.8 44.2L228.2 47.8M230 40L220 40M231.8 35.8L228.2 32.2M236 34L236 24M240.2 35.8L243.8 32.2" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></g>
+<circle cx="236" cy="40" r="3" fill="#fff"/>
+<path d="M30 262H270" stroke="#d4af37" stroke-opacity=".35"/>
+<g class="mp-br" fill="none" stroke-linecap="round">
+<path d="M58 262C70 196 230 196 242 262" stroke="#d4af37" stroke-opacity=".75" stroke-width="3"/>
+<path d="M76 262C88 214 212 214 224 262" stroke="#e11d2a" stroke-opacity=".55" stroke-width="2"/>
+<circle cx="58" cy="262" r="4" fill="#f2cc4b" stroke="none"/><circle cx="242" cy="262" r="4" fill="#f2cc4b" stroke="none"/></g>
+<rect width="300" height="280" fill="url(#mp-h)"/>
+<g clip-path="url(#mp-c)"><g transform="skewX(-16)"><rect class="mp-sw" x="-60" y="0" width="70" height="300" fill="url(#mp-s)"/></g></g>
+<rect width="300" height="400" fill="url(#mp-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

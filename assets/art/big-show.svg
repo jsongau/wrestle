@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="bs-t" id="bs-r">
+<title id="bs-t">A giant scale circle beside a small one, a chokeslam drop arc and a knockout impact ring</title>
+<style>
+#bs-r .bs-sw{animation:bs-sw 12s ease-in-out infinite}
+@keyframes bs-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#bs-r .bs-k{stroke-dasharray:100 100;animation:bs-k 9s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes bs-k{0%{stroke-dashoffset:100}36%,74%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#bs-r .bs-fl{transform-box:fill-box;transform-origin:center;animation:bs-fl 9s ease-out infinite}
+@keyframes bs-fl{0%,34%{transform:scale(.3);opacity:0}37%{opacity:1}62%,100%{transform:scale(1.6);opacity:0}}
+#bs-r .bs-hit{transform-box:fill-box;transform-origin:center;animation:bs-hit 7s ease-out infinite}
+@keyframes bs-hit{0%,20%{transform:scale(.4);opacity:0}23%{opacity:.9}50%,100%{transform:scale(1.5);opacity:0}}
+#bs-r .bs-pr{transform-box:fill-box;transform-origin:center;animation:bs-pr 7s ease-in-out infinite}
+@keyframes bs-pr{0%,18%,60%,100%{transform:scale(1);opacity:.6}24%{transform:scale(1.12);opacity:1}}
+#bs-r .bs-g{transform-box:fill-box;transform-origin:center;animation:bs-g 12s ease-in-out infinite}
+@keyframes bs-g{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+@media (prefers-reduced-motion:reduce){#bs-r,#bs-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="bs-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="bs-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="bs-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="bs-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="bs-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="bs-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><radialGradient id="bs-gf" cx=".4" cy=".35"><stop offset="0" stop-color="#2b3038"/><stop offset="1" stop-color="#0a0b0d" stop-opacity=".3"/></radialGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#bs-g)"/>
+<g class="bs-g"><circle cx="140" cy="150" r="92" fill="url(#bs-gf)" stroke="#d4af37" stroke-opacity=".55" stroke-width="2"/>
+<circle cx="140" cy="150" r="80" fill="none" stroke="#d4af37" stroke-opacity=".18"/></g>
+<circle cx="262" cy="232" r="11" fill="#d4af37" fill-opacity=".14" stroke="#f2cc4b" stroke-width="1.6"/>
+<path d="M232 252H286" stroke="#fff" stroke-opacity=".18"/>
+<g fill="none" stroke-linecap="round">
+<path d="M106 238V104Q106 70 140 70Q174 70 174 104V244" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>
+<path class="bs-k" pathLength="100" d="M106 238V104Q106 70 140 70Q174 70 174 104V244" stroke="url(#bs-kg)" stroke-width="3.6"/>
+<path d="M174 160v60M168 176v40M180 176v40" stroke="#f2cc4b" stroke-opacity=".22"/></g>
+<path d="M150 248H198" stroke="#f2cc4b" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"/>
+<ellipse class="bs-fl" cx="174" cy="248" rx="30" ry="6" fill="none" stroke="#f2cc4b" stroke-width="2"/>
+<g class="bs-pr"><circle cx="244" cy="74" r="22" fill="none" stroke="#e11d2a" stroke-width="3"/><circle cx="244" cy="74" r="13" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.4"/>
+<path d="M271.7 77.9L283.6 79.6M266.1 91.2L270.8 94.9M254.5 100L259 111.1M240.1 101.7L239.3 107.7M226.8 96.1L219.4 105.5M218 84.5L212.5 86.7M216.3 70.1L204.4 68.4M221.9 56.8L217.2 53.1M233.5 48L229 36.9M247.9 46.3L248.7 40.3M261.2 51.9L268.6 42.5M270 63.5L275.5 61.3" stroke="#e11d2a" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/><circle cx="244" cy="74" r="3.5" fill="#fff"/></g>
+<circle class="bs-hit" cx="244" cy="74" r="30" fill="none" stroke="#f2cc4b" stroke-width="1.6"/>
+<rect width="300" height="280" fill="url(#bs-h)"/>
+<g clip-path="url(#bs-c)"><g transform="skewX(-16)"><rect class="bs-sw" x="-60" y="0" width="70" height="300" fill="url(#bs-s)"/></g></g>
+<rect width="300" height="400" fill="url(#bs-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

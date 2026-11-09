@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="dbz-t" id="dbz-r">
+<title id="dbz-t">Two converging arcs meeting at an impact burst over a table, a barbed wire strand</title>
+<style>
+#dbz-r .dbz-sw{animation:dbz-sw 12s ease-in-out infinite}
+@keyframes dbz-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#dbz-r .dbz-k{stroke-dasharray:100 100;animation:dbz-k 9s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes dbz-k{0%{stroke-dashoffset:100}32%,76%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#dbz-r .dbz-hit{transform-box:fill-box;transform-origin:center;animation:dbz-hit 9s ease-out infinite}
+@keyframes dbz-hit{0%,31%{transform:scale(.4);opacity:0}34%{opacity:.9}61%,100%{transform:scale(1.5);opacity:0}}
+#dbz-r .dbz-bu{transform-box:fill-box;transform-origin:center;animation:dbz-bu 9s ease-out infinite}
+@keyframes dbz-bu{0%,30%{transform:scale(.5);opacity:0}34%{transform:scale(1.1);opacity:1}70%,100%{transform:scale(1);opacity:.3}}
+#dbz-r .dbz-w{animation:dbz-w 8s ease-in-out infinite}
+@keyframes dbz-w{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
+@media (prefers-reduced-motion:reduce){#dbz-r,#dbz-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="dbz-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="dbz-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".6" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".8" stop-color="#0a0b0d" stop-opacity=".5"/><stop offset="1" stop-color="#0a0b0d" stop-opacity=".7"/></linearGradient>
+<linearGradient id="dbz-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="dbz-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="dbz-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="dbz-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#e11d2a" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><linearGradient id="dbz-kh" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#dbz-g)"/>
+<g class="dbz-w" fill="none" stroke="#b0b0b0" stroke-linecap="round"><path d="M14 58Q150 78 286 52" stroke-width="1.6" stroke-opacity=".7"/><path d="M14 58Q150 78 286 52" stroke-width="1" stroke-opacity=".5" transform="translate(0 2.5)"/><path d="M29.9 55.8L39.9 65.8M39.9 55.8L29.9 65.8M50.8 58.1L60.8 68.1M60.8 58.1L50.8 68.1M71.8 59.8L81.8 69.8M81.8 59.8L71.8 69.8M92.7 61L102.7 71M102.7 61L92.7 71M113.6 61.6L123.6 71.6M123.6 61.6L113.6 71.6M134.5 61.7L144.5 71.7M144.5 61.7L134.5 71.7M155.5 61.2L165.5 71.2M165.5 61.2L155.5 71.2M176.4 60.2L186.4 70.2M186.4 60.2L176.4 70.2M197.3 58.6L207.3 68.6M207.3 58.6L197.3 68.6M218.2 56.6L228.2 66.6M228.2 56.6L218.2 66.6M239.2 53.9L249.2 63.9M249.2 53.9L239.2 63.9M260.1 50.7L270.1 60.7M270.1 50.7L260.1 60.7" stroke-width="1.6" stroke-opacity=".85"/></g>
+<g class="dbz-bu"><path d="M166 168L212 168M165.2 172.9L188 180.4M162.9 177.4L200.2 204.4M159.4 180.9L173.5 200.4M154.9 183.2L169.2 227M150 184L150 208M145.1 183.2L130.8 227M140.6 180.9L126.5 200.4M137.1 177.4L99.8 204.4M134.8 172.9L112 180.4M134 168L88 168M134.8 163.1L112 155.6M137.1 158.6L99.8 131.6M140.6 155.1L126.5 135.6M145.1 152.8L130.8 109M150 152L150 128M154.9 152.8L169.2 109M159.4 155.1L173.5 135.6M162.9 158.6L200.2 131.6M165.2 163.1L188 155.6" stroke="#f2cc4b" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"/><circle cx="150" cy="168" r="26" fill="#e11d2a" fill-opacity=".22"/></g>
+<g><rect x="46" y="206" width="208" height="9" rx="1.5" fill="#a97b48" fill-opacity=".85"/><path d="M46 215.5h208" stroke="#8a6430" stroke-width="2"/><path d="M60 216L54 264M240 216L246 264M72 216L76 258M228 216L224 258M57 235H243" stroke="#8a6430" stroke-width="2.4" stroke-linecap="round" fill="none"/></g>
+<g fill="none" stroke-linecap="round">
+<path d="M24 236Q40 96 150 168" stroke="#fff" stroke-opacity=".08"/><path d="M276 236Q260 96 150 168" stroke="#fff" stroke-opacity=".08"/>
+<path class="dbz-k" pathLength="100" d="M30 240Q46 100 150 168" stroke="url(#dbz-kg)" stroke-width="3.4"/>
+<path class="dbz-k" pathLength="100" d="M270 240Q254 100 150 168" stroke="url(#dbz-kh)" stroke-width="3.4"/></g>
+<circle cx="150" cy="168" r="4" fill="#fff"/>
+<circle class="dbz-hit" cx="150" cy="168" r="18" fill="none" stroke="#e11d2a" stroke-width="2"/>
+<rect width="300" height="280" fill="url(#dbz-h)"/>
+<g clip-path="url(#dbz-c)"><g transform="skewX(-16)"><rect class="dbz-sw" x="-60" y="0" width="70" height="300" fill="url(#dbz-s)"/></g></g>
+<rect width="300" height="400" fill="url(#dbz-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

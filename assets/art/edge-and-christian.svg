@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="enc-t" id="enc-r">
+<title id="enc-t">Spear streak, five camera-flash bursts for the five-second pose, ladder and table</title>
+<style>
+#enc-r .enc-sw{animation:enc-sw 12s ease-in-out infinite}
+@keyframes enc-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#enc-r .enc-fl{transform-box:fill-box;transform-origin:center;opacity:.3;animation:enc-fl 10s ease-out infinite}
+@keyframes enc-fl{0%,100%{opacity:.3;transform:scale(.7)}3%{opacity:1;transform:scale(1.15)}12%{opacity:.3;transform:scale(.7)}}
+#enc-r .enc-sp{animation:enc-sp 10s cubic-bezier(.3,0,.1,1) infinite}
+@keyframes enc-sp{0%,50%{transform:translateX(-160px);opacity:0}56%{opacity:1}66%,92%{transform:translateX(0);opacity:1}100%{transform:translateX(20px);opacity:0}}
+@media (prefers-reduced-motion:reduce){#enc-r,#enc-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="enc-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="enc-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".6" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".8" stop-color="#0a0b0d" stop-opacity=".5"/><stop offset="1" stop-color="#0a0b0d" stop-opacity=".7"/></linearGradient>
+<linearGradient id="enc-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="enc-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="enc-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="enc-st" x1="0" x2="1"><stop offset="0" stop-color="#f2cc4b" stop-opacity="0"/><stop offset=".8" stop-color="#f2cc4b" stop-opacity=".85"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#enc-g)"/>
+<g fill="none" stroke-linecap="round"><path d="M32 264L72 34M78 264L116 34" stroke="#d4af37" stroke-width="3" stroke-opacity=".6"/>
+<path d="M37 236h45M42 206h45M48 176h44M53 146h44M59 116h44M64 86h44M70 56h43" stroke="#d4af37" stroke-width="2.2" stroke-opacity=".45"/></g>
+<g class="enc-fl" style="animation-delay:0s"><circle cx="196" cy="58" r="20" fill="#5aa9ff" fill-opacity=".2"/><path d="M212 58L198.1 60.1L196 74L193.9 60.1L180 58L193.9 55.9L196 42L198.1 55.9Z" fill="#fff"/><circle cx="196" cy="58" r="4.5" fill="#fff"/></g><g class="enc-fl" style="animation-delay:1s"><circle cx="250" cy="92" r="20" fill="#5aa9ff" fill-opacity=".2"/><path d="M266 92L252.1 94.1L250 108L247.9 94.1L234 92L247.9 89.9L250 76L252.1 89.9Z" fill="#fff"/><circle cx="250" cy="92" r="4.5" fill="#fff"/></g><g class="enc-fl" style="animation-delay:2s"><circle cx="222" cy="40" r="20" fill="#5aa9ff" fill-opacity=".2"/><path d="M238 40L224.1 42.1L222 56L219.9 42.1L206 40L219.9 37.9L222 24L224.1 37.9Z" fill="#fff"/><circle cx="222" cy="40" r="4.5" fill="#fff"/></g><g class="enc-fl" style="animation-delay:3s"><circle cx="266" cy="46" r="20" fill="#5aa9ff" fill-opacity=".2"/><path d="M282 46L268.1 48.1L266 62L263.9 48.1L250 46L263.9 43.9L266 30L268.1 43.9Z" fill="#fff"/><circle cx="266" cy="46" r="4.5" fill="#fff"/></g><g class="enc-fl" style="animation-delay:4s"><circle cx="178" cy="96" r="20" fill="#5aa9ff" fill-opacity=".2"/><path d="M194 96L180.1 98.1L178 112L175.9 98.1L162 96L175.9 93.9L178 80L180.1 93.9Z" fill="#fff"/><circle cx="178" cy="96" r="4.5" fill="#fff"/></g>
+<g><rect x="120" y="214" width="160" height="9" rx="1.5" fill="#a97b48" fill-opacity=".85"/><path d="M120 223.5h160" stroke="#8a6430" stroke-width="2"/><path d="M134 224L128 264M266 224L272 264M146 224L150 258M254 224L250 258M131 239H269" stroke="#8a6430" stroke-width="2.4" stroke-linecap="round" fill="none"/></g>
+<g class="enc-sp"><path d="M20 168L250 165L268 168L250 171Z" fill="url(#enc-st)"/>
+<path d="M70 156H200M100 180H230M50 188H160" stroke="#fff" stroke-opacity=".3" stroke-linecap="round"/><path d="M282 168l-34-5v10z" fill="#fff"/></g>
+<rect width="300" height="280" fill="url(#enc-h)"/>
+<g clip-path="url(#enc-c)"><g transform="skewX(-16)"><rect class="enc-sw" x="-60" y="0" width="70" height="300" fill="url(#enc-s)"/></g></g>
+<rect width="300" height="400" fill="url(#enc-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

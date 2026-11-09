@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="yo-t" id="yo-r">
+<title id="yo-t">Dohyo ring with straw-rope bales, banzai drop, salt-throw spray</title>
+<style>
+#yo-r .yo-sw{animation:yo-sw 12s ease-in-out infinite}
+@keyframes yo-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#yo-r .yo-sa{animation:yo-sa 9s ease-out infinite}
+@keyframes yo-sa{0%,8%{transform:translate(-14px,10px);opacity:0}16%{opacity:.95}46%,100%{transform:translate(10px,-8px);opacity:0}}
+#yo-r .yo-ro{transform-origin:150px 176px;animation:yo-spin 14s linear infinite}
+@keyframes yo-spin{to{transform:rotate(360deg)}}
+#yo-r .yo-k{stroke-dasharray:100 100;animation:yo-k 9s cubic-bezier(.7,0,.9,.4) infinite}
+@keyframes yo-k{0%{stroke-dashoffset:100}44%,74%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#yo-r .yo-hit{transform-box:fill-box;transform-origin:center;animation:yo-hit 9s ease-out infinite}
+@keyframes yo-hit{0%,44%{transform:scale(.4);opacity:0}47%{opacity:.9}74%,100%{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){#yo-r,#yo-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="yo-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="yo-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="yo-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="yo-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="yo-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="yo-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#c9a35b" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#yo-g)"/>
+<circle cx="150" cy="176" r="96" fill="#c9a35b" fill-opacity=".06"/>
+<circle cx="150" cy="176" r="96" fill="none" stroke="#c9a35b" stroke-opacity=".25"/>
+<circle class="yo-ro" cx="150" cy="176" r="78" fill="none" stroke="#c9a35b" stroke-opacity=".75" stroke-width="12" stroke-dasharray="30 4"/>
+<circle cx="150" cy="176" r="78" fill="none" stroke="#7a5c12" stroke-width="1" stroke-dasharray="2 4"/>
+<circle cx="150" cy="176" r="68" fill="none" stroke="#d4af37" stroke-opacity=".3"/>
+<path d="M136 164V188M164 164V188" stroke="#e8eaed" stroke-opacity=".5" stroke-width="2.4" stroke-linecap="round"/>
+<g class="yo-sa" fill="#e8eaed"><circle cx="59.6" cy="99.6" r="1.4"/><circle cx="56.1" cy="101" r="1.4"/><circle cx="129.6" cy="99.2" r="1.9"/><circle cx="86.7" cy="70.3" r="1.3"/><circle cx="58.8" cy="98.4" r="1.2"/><circle cx="132.4" cy="99.4" r="1.9"/><circle cx="74.1" cy="107.6" r="1.3"/><circle cx="116.5" cy="80.6" r="2"/><circle cx="65.3" cy="112.2" r="1.7"/><circle cx="99" cy="92.1" r="1.1"/><circle cx="62" cy="104.3" r="2.1"/><circle cx="106.2" cy="101.1" r="1.3"/><circle cx="109" cy="103.1" r="2"/><circle cx="102.5" cy="101.1" r="1.4"/><circle cx="91.1" cy="91.8" r="1.1"/><circle cx="108.7" cy="56.4" r="1"/><circle cx="83.5" cy="57.2" r="1.3"/><circle cx="92.7" cy="87.2" r="1.3"/><circle cx="75.7" cy="113.2" r="1.4"/><circle cx="91.8" cy="63" r="1.3"/><circle cx="106.7" cy="63.3" r="1.3"/><circle cx="127.8" cy="68.3" r="1"/><circle cx="63.3" cy="87.7" r="1.9"/><circle cx="75.6" cy="100.7" r="1.3"/><circle cx="80.1" cy="74" r="1"/><circle cx="132.5" cy="79.3" r="2.1"/></g>
+<g fill="none" stroke-linecap="round">
+<path d="M150 28C156 80 148 140 150 176" stroke="#fff" stroke-opacity=".1" stroke-width="8"/>
+<path class="yo-k" pathLength="100" d="M150 30C155 82 148 140 150 176" stroke="url(#yo-kg)" stroke-width="4"/></g>
+<path d="M138 30H162" stroke="#f2cc4b" stroke-opacity=".7" stroke-width="2"/>
+<circle cx="150" cy="176" r="4.4" fill="#fff"/>
+<circle class="yo-hit" cx="150" cy="176" r="26" fill="none" stroke="#f2cc4b" stroke-width="2.4"/>
+<rect width="300" height="280" fill="url(#yo-h)"/>
+<g clip-path="url(#yo-c)"><g transform="skewX(-16)"><rect class="yo-sw" x="-60" y="0" width="70" height="300" fill="url(#yo-s)"/></g></g>
+<rect width="300" height="400" fill="url(#yo-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

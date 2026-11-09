@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="bp-t" id="bp-r">
+<title id="bp-t">Loose-cannon cannonball arc, dislocated fracture grid, football seam with laces</title>
+<style>
+#bp-r .bp-sw{animation:bp-sw 12s ease-in-out infinite}
+@keyframes bp-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#bp-r .bp-fr{animation:bp-fr 11s steps(1,end) infinite}
+@keyframes bp-fr{0%,100%{opacity:.5}31%{opacity:.9}33%{opacity:.3}36%{opacity:.7}71%{opacity:.95}73%{opacity:.5}}
+#bp-r .bp-fb{transform-origin:196px 96px;animation:bp-fb 10s ease-in-out infinite}
+@keyframes bp-fb{0%,100%{transform:rotate(-24deg)}50%{transform:rotate(-16deg)}}
+#bp-r .bp-k{stroke-dasharray:100 100;animation:bp-k 8s cubic-bezier(.3,.6,.6,1) infinite}
+@keyframes bp-k{0%{stroke-dashoffset:100}30%,72%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#bp-r .bp-hit{transform-box:fill-box;transform-origin:center;animation:bp-hit 8s ease-out infinite}
+@keyframes bp-hit{0%,30%{transform:scale(.4);opacity:0}33%{opacity:.9}60%,100%{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){#bp-r,#bp-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="bp-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="bp-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="bp-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="bp-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="bp-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="bp-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ff5722" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#bp-g)"/>
+<g fill="#b0b0b0"><rect x="28" y="30" width="12" height="12" fill-opacity=".05"/><rect x="43" y="30" width="12" height="12" fill-opacity=".05"/><rect x="73" y="30" width="12" height="12" fill-opacity=".09"/><rect x="88" y="30" width="12" height="12" fill-opacity=".14"/><rect x="103" y="30" width="12" height="12" fill-opacity=".05"/><rect x="118" y="30" width="12" height="12" fill-opacity=".05"/><rect x="28" y="45" width="12" height="12" fill-opacity=".14"/><rect x="43" y="45" width="12" height="12" fill-opacity=".14"/><rect x="58" y="45" width="12" height="12" fill-opacity=".05"/><rect x="73" y="45" width="12" height="12" fill-opacity=".14"/><rect x="118" y="45" width="12" height="12" fill-opacity=".14"/><rect x="43" y="60" width="12" height="12" fill-opacity=".14"/><rect x="58" y="60" width="12" height="12" fill-opacity=".14"/><rect x="73" y="60" width="12" height="12" fill-opacity=".14"/><rect x="88" y="60" width="12" height="12" fill-opacity=".05"/><rect x="103" y="60" width="12" height="12" fill-opacity=".14"/><rect x="118" y="60" width="12" height="12" fill-opacity=".14"/><rect x="43" y="75" width="12" height="12" fill-opacity=".14"/><rect x="58" y="75" width="12" height="12" fill-opacity=".09"/><rect x="73" y="75" width="12" height="12" fill-opacity=".09"/><rect x="88" y="75" width="12" height="12" fill-opacity=".05"/><rect x="103" y="75" width="12" height="12" fill-opacity=".14"/><rect x="118" y="75" width="12" height="12" fill-opacity=".05"/><rect x="28" y="90" width="12" height="12" fill-opacity=".14"/><rect x="43" y="90" width="12" height="12" fill-opacity=".09"/><rect x="58" y="90" width="12" height="12" fill-opacity=".09"/><rect x="73" y="90" width="12" height="12" fill-opacity=".05"/><rect x="103" y="90" width="12" height="12" fill-opacity=".09"/><rect x="118" y="90" width="12" height="12" fill-opacity=".09"/><rect x="28" y="105" width="12" height="12" fill-opacity=".14"/><rect x="58" y="105" width="12" height="12" fill-opacity=".09"/><rect x="73" y="105" width="12" height="12" fill-opacity=".09"/><rect x="88" y="105" width="12" height="12" fill-opacity=".14"/><rect x="103" y="105" width="12" height="12" fill-opacity=".05"/><rect x="28" y="120" width="12" height="12" fill-opacity=".05"/><rect x="43" y="120" width="12" height="12" fill-opacity=".09"/><rect x="58" y="120" width="12" height="12" fill-opacity=".14"/><rect x="103" y="120" width="12" height="12" fill-opacity=".14"/><rect x="43" y="135" width="12" height="12" fill-opacity=".05"/><rect x="58" y="135" width="12" height="12" fill-opacity=".09"/><rect x="73" y="135" width="12" height="12" fill-opacity=".09"/><rect x="103" y="135" width="12" height="12" fill-opacity=".14"/><rect x="118" y="135" width="12" height="12" fill-opacity=".05"/></g><g class="bp-fr" fill="#b0b0b0" fill-opacity=".22" stroke="#ff5722" stroke-opacity=".7"><rect x="94" y="50" width="12" height="12" transform="rotate(9 94 51)"/><rect x="32" y="63" width="12" height="12" transform="rotate(-14 34 66)"/><rect x="122" y="108" width="12" height="12" transform="rotate(18 124 111)"/><rect x="77" y="125" width="12" height="12" transform="rotate(9 79 126)"/><rect x="92" y="116" width="12" height="12" transform="rotate(9 94 126)"/></g>
+<g class="bp-fb"><path d="M140 96Q196 56 252 96Q196 136 140 96Z" fill="#7a5c12" fill-opacity=".45" stroke="#ff5722" stroke-opacity=".8" stroke-width="2"/>
+<path d="M166 96H226" stroke="#fff" stroke-opacity=".8" stroke-width="2"/>
+<path d="M178 90V102M187 90V102M196 90V102M205 90V102M214 90V102" stroke="#fff" stroke-opacity=".8" stroke-width="1.8" stroke-linecap="round"/></g>
+<path d="M24 254H276" stroke="#d4af37" stroke-opacity=".4"/>
+<g fill="none" stroke-linecap="round">
+<path d="M28 236C70 96 186 120 252 250" stroke="#fff" stroke-opacity=".1"/>
+<path class="bp-k" pathLength="100" d="M34 236C76 106 184 128 246 250" stroke="url(#bp-kg)" stroke-width="3.6"/></g>
+<circle cx="246" cy="248" r="9" fill="#121418" stroke="#f2cc4b" stroke-width="2"/>
+<circle cx="243" cy="245" r="2.4" fill="#fff" fill-opacity=".6"/>
+<circle class="bp-hit" cx="246" cy="248" r="20" fill="none" stroke="#ff5722" stroke-width="2"/>
+<rect width="300" height="280" fill="url(#bp-h)"/>
+<g clip-path="url(#bp-c)"><g transform="skewX(-16)"><rect class="bp-sw" x="-60" y="0" width="70" height="300" fill="url(#bp-s)"/></g></g>
+<rect width="300" height="400" fill="url(#bp-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="bray-t" id="bray-r">
+<title id="bray-t">Table splintering at a cracked centre, impact burst, hanging chain</title>
+<style>
+#bray-r .bray-sw{animation:bray-sw 12s ease-in-out infinite}
+@keyframes bray-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#bray-r .bray-ch{transform-origin:150px 30px;animation:bray-ch 10s ease-in-out infinite}
+@keyframes bray-ch{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(1.5deg)}}
+#bray-r .bray-L{transform-origin:40px 190px;transform:rotate(5deg);animation:bray-L 9s cubic-bezier(.5,0,.2,1) infinite}
+#bray-r .bray-R{transform-origin:260px 190px;transform:rotate(-5deg);animation:bray-R 9s cubic-bezier(.5,0,.2,1) infinite}
+@keyframes bray-L{0%,26%,100%{transform:rotate(0)}32%,80%{transform:rotate(5deg)}}
+@keyframes bray-R{0%,26%,100%{transform:rotate(0)}32%,80%{transform:rotate(-5deg)}}
+#bray-r .bray-sl{animation:bray-sl 9s ease-out infinite}
+#bray-r .bray-sr{animation:bray-sr 9s ease-out infinite}
+@keyframes bray-sl{0%,28%{transform:translate(18px,4px);opacity:0}32%{opacity:1}70%,100%{transform:translate(-14px,-10px);opacity:0}}
+@keyframes bray-sr{0%,28%{transform:translate(-18px,4px);opacity:0}32%{opacity:1}70%,100%{transform:translate(14px,-10px);opacity:0}}
+#bray-r .bray-bu{transform-box:fill-box;transform-origin:center;animation:bray-bu 9s ease-out infinite}
+@keyframes bray-bu{0%,27%{transform:scale(.7);opacity:.35}31%{transform:scale(1.12);opacity:1}60%,100%{transform:scale(.9);opacity:.45}}
+#bray-r .bray-hit{transform-box:fill-box;transform-origin:center;animation:bray-hit 9s ease-out infinite}
+@keyframes bray-hit{0%,28%{transform:scale(.4);opacity:0}31%{opacity:.9}58%,100%{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){#bray-r,#bray-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="bray-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="bray-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".6" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".8" stop-color="#0a0b0d" stop-opacity=".5"/><stop offset="1" stop-color="#0a0b0d" stop-opacity=".7"/></linearGradient>
+<linearGradient id="bray-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="bray-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="bray-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="bray-bg"><stop offset="0" stop-color="#e11d2a" stop-opacity=".5"/><stop offset="1" stop-color="#e11d2a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#bray-g)"/>
+<g class="bray-ch" fill="none" stroke="#b0b0b0" stroke-opacity=".75" stroke-width="1.6"><rect x="15" y="43.8" width="14" height="7.2" rx="3.6" transform="rotate(22.5 22 47.4)"/><path d="M32 53.6h12" stroke-width="2.4" transform="rotate(19.8 38 53.6)"/><rect x="47" y="55.4" width="14" height="7.2" rx="3.6" transform="rotate(17.1 54 59)"/><path d="M64 63.4h12" stroke-width="2.4" transform="rotate(14.2 70 63.4)"/><rect x="79" y="63.5" width="14" height="7.2" rx="3.6" transform="rotate(11.3 86 67.1)"/><path d="M96 69.8h12" stroke-width="2.4" transform="rotate(8.3 102 69.8)"/><rect x="111" y="68.2" width="14" height="7.2" rx="3.6" transform="rotate(5.3 118 71.8)"/><path d="M128 72.8h12" stroke-width="2.4" transform="rotate(2.2 134 72.8)"/><rect x="143" y="69.4" width="14" height="7.2" rx="3.6" transform="rotate(-0.8 150 73)"/><path d="M160 72.3h12" stroke-width="2.4" transform="rotate(-3.9 166 72.3)"/><rect x="175" y="67.2" width="14" height="7.2" rx="3.6" transform="rotate(-7 182 70.8)"/><path d="M192 68.4h12" stroke-width="2.4" transform="rotate(-10 198 68.4)"/><rect x="207" y="61.6" width="14" height="7.2" rx="3.6" transform="rotate(-12.9 214 65.2)"/><path d="M224 61.1h12" stroke-width="2.4" transform="rotate(-15.8 230 61.1)"/><rect x="239" y="52.5" width="14" height="7.2" rx="3.6" transform="rotate(-18.6 246 56.1)"/><path d="M256 50.3h12" stroke-width="2.4" transform="rotate(-21.3 262 50.3)"/><rect x="271" y="40.1" width="14" height="7.2" rx="3.6" transform="rotate(-23.9 278 43.7)"/></g>
+<g class="bray-bu"><circle cx="150" cy="176" r="70" fill="url(#bray-bg)"/>
+<path d="M171.9 177.5L227.8 181.4M169.7 185.8L196.5 199.2M164.4 192.6L201.2 234.9M157 196.9L166.5 225.3M148.5 197.9L144.6 253.8M140.2 195.7L126.8 222.5M133.4 190.4L91.1 227.2M129.1 183L100.7 192.5M128.1 174.5L72.2 170.6M130.3 166.2L103.5 152.8M135.6 159.4L98.8 117.1M143 155.1L133.5 126.7M151.5 154.1L155.4 98.2M159.8 156.3L173.2 129.5M166.6 161.6L208.9 124.8M170.9 169L199.3 159.5" stroke="#f2cc4b" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+<path d="M179 183.8L208 191.5M173.8 194.3L184.9 202.8M165 202L180 228M153.9 205.7L155.7 219.6M142.2 205L134.5 234M131.7 199.8L123.2 210.9M124 191L98 206M120.3 179.9L106.4 181.7M121 168.2L92 160.5M126.2 157.7L115.1 149.2M135 150L120 124M146.1 146.3L144.3 132.4M157.8 147L165.5 118M168.3 152.2L176.8 141.1M176 161L202 146M179.7 172.1L193.6 170.3" stroke="#e11d2a" stroke-opacity=".8" stroke-width="3" stroke-linecap="round"/></g>
+<g class="bray-L"><path d="M40 186H142L134 178L146 172L138 186L144 195H40Z" fill="#a97b48" fill-opacity=".85"/><path d="M40 196H143" stroke="#8a6430" stroke-width="2"/>
+<path d="M56 197L48 262M72 197L76 254M52 228H128" stroke="#8a6430" stroke-width="2.4" stroke-linecap="round"/></g>
+<g class="bray-R"><path d="M260 186H158L166 179L156 173L163 186L157 195H260Z" fill="#a97b48" fill-opacity=".85"/><path d="M260 196H157" stroke="#8a6430" stroke-width="2"/>
+<path d="M244 197L252 262M228 197L224 254M248 228H172" stroke="#8a6430" stroke-width="2.4" stroke-linecap="round"/></g>
+<g fill="#e2b13c"><g class="bray-sl"><path d="M128 170L94 148L98 144Z"/><path d="M132 182L88 198L90 203Z"/><path d="M124 176L74 168L75 163Z"/><path d="M138 166L120 124L125 123Z"/></g><g class="bray-sr"><path d="M172 170L206 146L209 150Z"/><path d="M168 184L212 202L209 206Z"/><path d="M176 176L226 170L225 175Z"/><path d="M162 166L182 124L187 126Z"/></g></g>
+<circle cx="150" cy="176" r="4" fill="#fff"/>
+<circle class="bray-hit" cx="150" cy="176" r="20" fill="none" stroke="#fff" stroke-width="2"/>
+<rect width="300" height="280" fill="url(#bray-h)"/>
+<g clip-path="url(#bray-c)"><g transform="skewX(-16)"><rect class="bray-sw" x="-60" y="0" width="70" height="300" fill="url(#bray-s)"/></g></g>
+<rect width="300" height="400" fill="url(#bray-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

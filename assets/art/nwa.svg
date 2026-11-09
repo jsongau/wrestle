@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="nwa-t" id="nwa-r">
+<title id="nwa-t">A heavy gold belt plate as concentric ovals, territory dots linked by lines</title>
+<style>
+#nwa-r .nwa-sw{animation:nwa-sw 13s ease-in-out infinite}
+@keyframes nwa-sw{0%{transform:translateX(-160px)}55%,100%{transform:translateX(820px)}}
+#nwa-r .nwa-pu{stroke-dasharray:12 88;animation:nwa-pu 7s linear infinite}
+@keyframes nwa-pu{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+#nwa-r .nwa-ov{transform-box:fill-box;transform-origin:center;animation:nwa-ov 10s ease-in-out infinite}
+@keyframes nwa-ov{0%,100%{opacity:.55}50%{opacity:1}}
+#nwa-r .nwa-st{animation:nwa-st 14s ease-in-out infinite}
+@keyframes nwa-st{0%,100%{opacity:.7}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#nwa-r,#nwa-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="nwa-g" cx=".5" cy=".3" r=".7"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".13"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<radialGradient id="nwa-v" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#0a0b0d" stop-opacity="0"/><stop offset="1" stop-color="#0a0b0d" stop-opacity=".7"/></radialGradient>
+<linearGradient id="nwa-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="nwa-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".05"/></pattern>
+<clipPath id="nwa-c"><rect width="640" height="360"/></clipPath>
+<radialGradient id="nwa-pg" cx=".42" cy=".38"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#8c7420"/></radialGradient>
+</defs>
+<rect width="640" height="360" fill="#0a0b0d"/>
+<rect width="640" height="360" fill="url(#nwa-g)"/>
+<g fill="none" stroke="#c9a35b"><path d="M70 250L176 200M120 120L176 200M176 200L232 96M120 120L150 64M120 120L66 180M70 250L66 180M70 250L118 306M118 306L260 276M176 200L260 276M560 110L498 74M560 110L520 226M520 226L590 280M520 226L470 300M590 280L600 190M560 110L600 190M232 96L150 64" stroke-opacity=".3" stroke-dasharray="3 4"/>
+<g stroke="#f7e08a" stroke-width="2" stroke-linecap="round"><path class="nwa-pu" style="animation-delay:-0s" pathLength="100" d="M70 250L176 200"/><path class="nwa-pu" style="animation-delay:-1.4s" pathLength="100" d="M176 200L232 96"/><path class="nwa-pu" style="animation-delay:-2.8s" pathLength="100" d="M560 110L520 226"/><path class="nwa-pu" style="animation-delay:-4.2s" pathLength="100" d="M520 226L470 300"/><path class="nwa-pu" style="animation-delay:-5.6s" pathLength="100" d="M120 120L150 64"/><path class="nwa-pu" style="animation-delay:-7s" pathLength="100" d="M560 110L600 190"/></g></g>
+<g fill="#c9a35b" fill-opacity=".85"><circle cx="70" cy="250" r="5"/><circle cx="120" cy="120" r="3.4"/><circle cx="176" cy="200" r="3.4"/><circle cx="232" cy="96" r="5"/><circle cx="118" cy="306" r="3.4"/><circle cx="260" cy="276" r="3.4"/><circle cx="560" cy="110" r="5"/><circle cx="520" cy="226" r="3.4"/><circle cx="590" cy="280" r="3.4"/><circle cx="470" cy="300" r="5"/><circle cx="498" cy="74" r="3.4"/><circle cx="150" cy="64" r="3.4"/><circle cx="66" cy="180" r="5"/><circle cx="600" cy="190" r="3.4"/></g>
+<rect x="60" y="164" width="520" height="44" rx="10" fill="#2b3038" stroke="#8c7420" stroke-width="1.4"/>
+<path d="M70 176H570M70 196H570" stroke="#0a0b0d" stroke-opacity=".6" stroke-dasharray="2 6"/>
+<g fill="url(#nwa-pg)" stroke="#f2cc4b" stroke-width="1.4"><ellipse cx="170" cy="186" rx="40" ry="30"/><ellipse cx="470" cy="186" rx="40" ry="30"/></g>
+<g fill="none" stroke="#0a0b0d" stroke-opacity=".35"><ellipse cx="170" cy="186" rx="26" ry="18"/><ellipse cx="470" cy="186" rx="26" ry="18"/></g>
+<ellipse cx="320" cy="186" rx="104" ry="72" fill="url(#nwa-pg)" stroke="#f2cc4b" stroke-width="2"/>
+<g class="nwa-st" fill="#f7e08a"><circle cx="412" cy="186" r="3.2"/><circle cx="406.5" cy="207.2" r="3.2"/><circle cx="390.5" cy="225.9" r="3.2"/><circle cx="366" cy="239.7" r="3.2"/><circle cx="336" cy="247.1" r="3.2"/><circle cx="304" cy="247.1" r="3.2"/><circle cx="274" cy="239.7" r="3.2"/><circle cx="249.5" cy="225.9" r="3.2"/><circle cx="233.5" cy="207.2" r="3.2"/><circle cx="228" cy="186" r="3.2"/><circle cx="233.5" cy="164.8" r="3.2"/><circle cx="249.5" cy="146.1" r="3.2"/><circle cx="274" cy="132.3" r="3.2"/><circle cx="304" cy="124.9" r="3.2"/><circle cx="336" cy="124.9" r="3.2"/><circle cx="366" cy="132.3" r="3.2"/><circle cx="390.5" cy="146.1" r="3.2"/><circle cx="406.5" cy="164.8" r="3.2"/></g>
+<g fill="none" stroke="#0a0b0d"><ellipse cx="320" cy="186" rx="80" ry="52" stroke-opacity=".5" stroke-width="2"/><ellipse cx="320" cy="186" rx="62" ry="40" stroke-opacity=".35"/></g>
+<g class="nwa-ov" fill="none" stroke="#fff"><ellipse cx="320" cy="186" rx="44" ry="28" stroke-opacity=".55" stroke-width="1.4"/><ellipse cx="320" cy="186" rx="24" ry="15" stroke-opacity=".4"/></g>
+<ellipse cx="320" cy="186" rx="10" ry="7" fill="#8c7420"/>
+<path d="M250 146A88 60 0 0 1 340 124" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
+<rect width="640" height="360" fill="url(#nwa-h)"/>
+<g clip-path="url(#nwa-c)"><g transform="skewX(-16)"><rect class="nwa-sw" x="-80" y="0" width="90" height="380" fill="url(#nwa-s)"/></g></g>
+<rect width="640" height="360" fill="url(#nwa-v)"/>
+<rect x="10.5" y="10.5" width="619" height="339" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h48M570 349.5h48" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="kn-t" id="kn-r">
+<title id="kn-t">Black and white split field, seven-foot scale bar, jackknife powerbomb arc</title>
+<style>
+#kn-r .kn-sw{animation:kn-sw 12s ease-in-out infinite}
+@keyframes kn-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#kn-r .kn-sh{animation:kn-sh 12s ease-in-out infinite}
+@keyframes kn-sh{0%,100%{opacity:.85}50%{opacity:1}}
+#kn-r .kn-mk{animation:kn-mk 10s ease-in-out infinite}
+@keyframes kn-mk{0%,100%{transform:translateY(224px)}40%,70%{transform:translateY(0)}}
+#kn-r .kn-k{stroke-dasharray:100 100;animation:kn-k 10s cubic-bezier(.6,0,.85,.35) infinite}
+@keyframes kn-k{0%{stroke-dashoffset:100}40%,74%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#kn-r .kn-hit{transform-box:fill-box;transform-origin:center;animation:kn-hit 10s ease-out infinite}
+@keyframes kn-hit{0%,40%{transform:scale(.4);opacity:0}43%{opacity:.9}70%,100%{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){#kn-r,#kn-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="kn-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="kn-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="kn-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="kn-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="kn-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="kn-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#b0b0b0" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#kn-g)"/>
+<rect class="kn-sh" x="150" width="150" height="280" fill="#fff" fill-opacity=".13"/>
+<path d="M150 0V270" stroke="#fff" stroke-opacity=".6" stroke-width="1.4"/>
+<path d="M46 34V258" stroke="#d4af37" stroke-width="2"/>
+<path d="M46 258H64M46 250H52M46 242H56M46 234H52M46 226H64M46 218H52M46 210H56M46 202H52M46 194H64M46 186H52M46 178H56M46 170H52M46 162H64M46 154H52M46 146H56M46 138H52M46 130H64M46 122H52M46 114H56M46 106H52M46 98H64M46 90H52M46 82H56M46 74H52M46 66H64M46 58H52M46 50H56M46 42H52M46 34H64" stroke="#d4af37" stroke-opacity=".8" stroke-width="1.4"/>
+<path class="kn-mk" d="M68 34l9-5v10z" fill="#f2cc4b"/>
+<path d="M30 34H272" stroke="#f2cc4b" stroke-opacity=".25" stroke-dasharray="3 5"/>
+<path d="M24 254H276" stroke="#d4af37" stroke-opacity=".4"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M96 252C112 120 176 30 214 36C238 40 232 140 226 252" stroke="#fff" stroke-opacity=".1"/>
+<path class="kn-k" pathLength="100" d="M102 252C118 124 178 40 212 44C232 48 226 140 220 252" stroke="url(#kn-kg)" stroke-width="3.8"/></g>
+<circle cx="220" cy="252" r="4" fill="#fff"/>
+<circle class="kn-hit" cx="220" cy="252" r="22" fill="none" stroke="#fff" stroke-width="2.2"/>
+<rect width="300" height="280" fill="url(#kn-h)"/>
+<g clip-path="url(#kn-c)"><g transform="skewX(-16)"><rect class="kn-sw" x="-60" y="0" width="70" height="300" fill="url(#kn-s)"/></g></g>
+<rect width="300" height="400" fill="url(#kn-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

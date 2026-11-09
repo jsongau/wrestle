@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="lod-t" id="lod-r">
+<title id="lod-t">Long chrome shoulder spikes, the Doomsday Device arc rising to a high point</title>
+<style>
+#lod-r .lod-sw{animation:lod-sw 12s ease-in-out infinite}
+@keyframes lod-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#lod-r .lod-k{stroke-dasharray:100 100;animation:lod-k 10s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes lod-k{0%{stroke-dashoffset:100}36%,74%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#lod-r .lod-hit{transform-box:fill-box;transform-origin:center;animation:lod-hit 10s ease-out infinite}
+@keyframes lod-hit{0%,36%{transform:scale(.4);opacity:0}39%{opacity:.9}66%,100%{transform:scale(1.5);opacity:0}}
+#lod-r .lod-hi{transform-box:fill-box;transform-origin:center;animation:lod-hi 10s ease-in-out infinite}
+@keyframes lod-hi{0%,100%{transform:scale(.85);opacity:.6}30%{transform:scale(1.1);opacity:1}}
+#lod-r .lod-gl{stroke-dasharray:5 95;animation:lod-gl 8s ease-in-out infinite}
+@keyframes lod-gl{0%,25%{stroke-dashoffset:100}75%,100%{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){#lod-r,#lod-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="lod-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="lod-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".6" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".8" stop-color="#0a0b0d" stop-opacity=".5"/><stop offset="1" stop-color="#0a0b0d" stop-opacity=".7"/></linearGradient>
+<linearGradient id="lod-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="lod-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="lod-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="lod-cr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#8593a6"/><stop offset=".55" stop-color="#e8e8e8"/><stop offset="1" stop-color="#2b3038"/></linearGradient>
+<linearGradient id="lod-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#8593a6" stop-opacity=".2"/><stop offset=".6" stop-color="#e8e8e8"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#lod-g)"/>
+<g fill="none" stroke="#8593a6" stroke-opacity=".18"><path d="M30 262L150 30L270 262"/><path d="M60 262L150 80L240 262"/></g>
+<path d="M60 262Q150 210 240 262" fill="#2b3038" fill-opacity=".6"/>
+<path d="M38.2 225.2A48 48 0 0 1 102 210.4" fill="none" stroke="url(#lod-cr)" stroke-width="18" stroke-linecap="round"/><path d="M38.2 225.2A48 48 0 0 1 102 210.4" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.2" transform="translate(0 -6)"/><path d="M39.7 210.8L2.2 183.7L33 218.2ZM59.2 199L35.4 159.3L50.1 203.2ZM81.7 195.9L75.6 150L71.7 196.1ZM103.6 202L116.2 157.4L94.3 198.2Z" fill="url(#lod-cr)"/><path d="M37.3 213.5L2.2 183.7L35.4 215.6ZM55.9 200.5L35.4 159.3L53.4 201.7ZM78.1 196L75.6 150L75.3 196ZM100.3 200.6L116.2 157.4L97.7 199.6Z" fill="#e11d2a" fill-opacity=".7"/><path d="M198 210.4A48 48 0 0 1 261.8 225.2" fill="none" stroke="url(#lod-cr)" stroke-width="18" stroke-linecap="round"/><path d="M198 210.4A48 48 0 0 1 261.8 225.2" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.2" transform="translate(0 -6)"/><path d="M205.7 198.2L183.8 157.4L196.4 202ZM228.3 196.1L224.4 150L218.3 195.9ZM249.9 203.2L264.6 159.3L240.8 199ZM267 218.2L297.8 183.7L260.3 210.8Z" fill="url(#lod-cr)"/><path d="M202.3 199.6L183.8 157.4L199.7 200.6ZM224.7 196L224.4 150L221.9 196ZM246.6 201.7L264.6 159.3L244.1 200.5ZM264.6 215.6L297.8 183.7L262.7 213.5Z" fill="#e11d2a" fill-opacity=".7"/>
+<g fill="none" stroke-linecap="round">
+<path d="M150 214Q132 46 238 56" stroke="#fff" stroke-opacity=".08" stroke-width="8"/>
+<path class="lod-k" pathLength="100" d="M150 214Q132 46 238 56" stroke="url(#lod-kg)" stroke-width="3.4"/>
+<path class="lod-gl" pathLength="100" d="M150 214Q132 46 238 56" stroke="#fff" stroke-width="1.2"/></g>
+<g class="lod-hi"><path d="M244 56L260 56M243.2 59L250.1 63M241 61.2L249 75.1M238 62L238 70M235 61.2L227 75.1M232.8 59L225.9 63M232 56L216 56M232.8 53L225.9 49M235 50.8L227 36.9M238 50L238 42M241 50.8L249 36.9M243.2 53L250.1 49" stroke="#e8e8e8" stroke-width="1.6" stroke-linecap="round"/></g>
+<circle cx="238" cy="56" r="4" fill="#fff"/><circle cx="150" cy="214" r="3.4" fill="#e11d2a"/>
+<circle class="lod-hit" cx="238" cy="56" r="16" fill="none" stroke="#e11d2a" stroke-width="2"/>
+<rect width="300" height="280" fill="url(#lod-h)"/>
+<g clip-path="url(#lod-c)"><g transform="skewX(-16)"><rect class="lod-sw" x="-60" y="0" width="70" height="300" fill="url(#lod-s)"/></g></g>
+<rect width="300" height="400" fill="url(#lod-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

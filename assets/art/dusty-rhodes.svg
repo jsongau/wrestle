@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="dr-t" id="dr-r">
+<title id="dr-t">Drifting polka dots, a bionic-elbow arc and a steel-mill skyline</title>
+<style>
+#dr-r .dr-sw{animation:dr-sw 12s ease-in-out infinite}
+@keyframes dr-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#dr-r .dr-dots{animation:dr-dots 14s linear infinite}
+@keyframes dr-dots{to{transform:translate(24px,-48px)}}
+#dr-r .dr-k{stroke-dasharray:100 100;animation:dr-k 8s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes dr-k{0%{stroke-dashoffset:100}36%,74%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#dr-r .dr-hit{transform-box:fill-box;transform-origin:center;animation:dr-hit 8s ease-out infinite}
+@keyframes dr-hit{0%,35%{transform:scale(.4);opacity:0}38%{opacity:.9}65%,100%{transform:scale(1.5);opacity:0}}
+#dr-r .dr-sm{transform-box:fill-box;transform-origin:center;animation:dr-sm 9s ease-out infinite}
+@keyframes dr-sm{0%{transform:translate(0,0) scale(.5);opacity:0}20%{opacity:1}100%{transform:translate(14px,-70px) scale(2);opacity:0}}
+#dr-r .dr-win{animation:dr-win 7s steps(2,jump-none) infinite}
+@keyframes dr-win{0%,100%{opacity:.9}50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){#dr-r,#dr-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="dr-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="dr-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="dr-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="dr-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="dr-c"><rect width="300" height="280"/></clipPath>
+<linearGradient id="dr-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><pattern id="dr-pd" width="24" height="48" patternUnits="userSpaceOnUse"><circle cx="6" cy="12" r="4.5" fill="#f2cc4b" fill-opacity=".14"/><circle cx="18" cy="36" r="4.5" fill="#f2cc4b" fill-opacity=".14"/></pattern>
+<clipPath id="dr-dc"><rect x="11" y="11" width="278" height="200"/></clipPath>
+<linearGradient id="dr-dm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".7" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="dr-mk"><rect x="11" y="11" width="278" height="200" fill="url(#dr-dm)"/></mask>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#dr-g)"/>
+<g clip-path="url(#dr-dc)" mask="url(#dr-mk)"><rect class="dr-dots" x="-24" y="0" width="348" height="300" fill="url(#dr-pd)"/></g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 150L136 62Q150 46 164 62L220 150" stroke="#fff" stroke-opacity=".1"/>
+<path class="dr-k" pathLength="100" d="M70 150L136 62Q150 46 164 62L220 150" stroke="url(#dr-kg)" stroke-width="3.6"/></g>
+<circle cx="150" cy="54" r="5" fill="#f2cc4b" fill-opacity=".3" stroke="#f2cc4b" stroke-width="1.4"/>
+<g class="dr-hit"><path d="M228 150L240 150M226.5 154.7L231.3 158.2M222.5 157.6L226.2 169M217.5 157.6L215.7 163.3M213.5 154.7L203.8 161.8M212 150L206 150M213.5 145.3L203.8 138.2M217.5 142.4L215.7 136.7M222.5 142.4L226.2 131M226.5 145.3L231.3 141.8" stroke="#f2cc4b" stroke-width="1.8" stroke-linecap="round"/></g>
+<circle cx="220" cy="150" r="3.5" fill="#fff"/>
+<circle class="dr-sm" style="animation-delay:-0s" cx="66" cy="146" r="7" fill="#fff" fill-opacity=".14"/><circle class="dr-sm" style="animation-delay:-4.5s" cx="66" cy="146" r="7" fill="#fff" fill-opacity=".14"/><circle class="dr-sm" style="animation-delay:-2s" cx="118" cy="128" r="8" fill="#fff" fill-opacity=".14"/><circle class="dr-sm" style="animation-delay:-6.5s" cx="118" cy="128" r="8" fill="#fff" fill-opacity=".14"/><circle class="dr-sm" style="animation-delay:-3.2s" cx="236" cy="152" r="6" fill="#fff" fill-opacity=".14"/><circle class="dr-sm" style="animation-delay:-7.7s" cx="236" cy="152" r="6" fill="#fff" fill-opacity=".14"/>
+<path d="M14 262V222h22v-12h18v-60h12v60h14v-36h46v-46h10v46h16v24h28l12-14 12 14h24v-34h10v34h14v-16h20v80z" fill="#2b3038" stroke="#d4af37" stroke-opacity=".55" stroke-width="1.2" stroke-linejoin="round"/>
+<g class="dr-win" fill="#f2cc4b"><rect x="98" y="196" width="5" height="7"/><rect x="110" y="196" width="5" height="7"/><rect x="122" y="196" width="5" height="7"/><rect x="190" y="226" width="5" height="7"/><rect x="202" y="226" width="5" height="7"/></g>
+<path d="M14 262H286" stroke="#d4af37" stroke-opacity=".5"/>
+<rect width="300" height="280" fill="url(#dr-h)"/>
+<g clip-path="url(#dr-c)"><g transform="skewX(-16)"><rect class="dr-sw" x="-60" y="0" width="70" height="300" fill="url(#dr-s)"/></g></g>
+<rect width="300" height="400" fill="url(#dr-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

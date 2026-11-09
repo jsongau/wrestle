@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="nao-t" id="nao-r">
+<title id="nao-t">Open scissors as a crossing X, a grid of crossing lines, microphone with sound rings</title>
+<style>
+#nao-r .nao-sw{animation:nao-sw 12s ease-in-out infinite}
+@keyframes nao-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#nao-r .nao-a{transform-origin:150px 132px;animation:nao-a 8s ease-in-out infinite}
+#nao-r .nao-b{transform-origin:150px 132px;animation:nao-b 8s ease-in-out infinite}
+@keyframes nao-a{0%,100%{transform:rotate(0)}45%,55%{transform:rotate(9deg)}}
+@keyframes nao-b{0%,100%{transform:rotate(0)}45%,55%{transform:rotate(-9deg)}}
+#nao-r .nao-sr{transform-box:fill-box;transform-origin:0 50%;animation:nao-sr 6s ease-out infinite}
+#nao-r .nao-s2{animation-delay:-2s}#nao-r .nao-s3{animation-delay:-4s}
+@keyframes nao-sr{0%{transform:scale(.6);opacity:0}20%{opacity:.9}100%{transform:scale(1.2);opacity:0}}
+@media (prefers-reduced-motion:reduce){#nao-r,#nao-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="nao-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="nao-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".6" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".8" stop-color="#0a0b0d" stop-opacity=".5"/><stop offset="1" stop-color="#0a0b0d" stop-opacity=".7"/></linearGradient>
+<linearGradient id="nao-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="nao-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="nao-c"><rect width="300" height="280"/></clipPath>
+
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#nao-g)"/>
+<path d="M-60 20L60 270M60 20L-60 270M-20 20L100 270M100 20L-20 270M20 20L140 270M140 20L20 270M60 20L180 270M180 20L60 270M100 20L220 270M220 20L100 270M140 20L260 270M260 20L140 270M180 20L300 270M300 20L180 270M220 20L340 270M340 20L220 270M260 20L380 270M380 20L260 270" stroke="#00964b" stroke-opacity=".2"/>
+<circle cx="150" cy="132" r="86" fill="#0a0b0d" fill-opacity=".6" stroke="#d4af37" stroke-opacity=".3"/>
+<circle cx="150" cy="132" r="86" fill="#00964b" fill-opacity=".07"/>
+<g class="nao-a"><g transform="rotate(-24 150 132)"><path d="M147 138L150 28L155 138Z" fill="#e8e8e8" fill-opacity=".85"/><path d="M151 32V136" stroke="#fff" stroke-width=".8"/><path d="M150 140V172" stroke="#00964b" stroke-width="5" stroke-linecap="round"/><circle cx="150" cy="188" r="15" fill="none" stroke="#00c765" stroke-width="4"/></g></g><g class="nao-b"><g transform="rotate(24 150 132)"><path d="M147 138L150 28L155 138Z" fill="#e8e8e8" fill-opacity=".85"/><path d="M151 32V136" stroke="#fff" stroke-width=".8"/><path d="M150 140V172" stroke="#00964b" stroke-width="5" stroke-linecap="round"/><circle cx="150" cy="188" r="15" fill="none" stroke="#00c765" stroke-width="4"/></g></g>
+<circle cx="150" cy="132" r="6" fill="#0a0b0d" stroke="#f2cc4b" stroke-width="2.4"/>
+<g transform="translate(232 214) rotate(28)"><rect x="-13" y="-42" width="26" height="42" rx="13" fill="#0a0b0d" stroke="#f2cc4b" stroke-width="2.2"/>
+<path d="M-13 -28h26M-13 -18h26M-13 -8h26" stroke="#d4af37" stroke-opacity=".6"/><path d="M-6 0h12l-3 50h-6z" fill="#2b3038" stroke="#d4af37" stroke-width="1.4"/></g>
+<g transform="rotate(-62 236 168)" fill="none" stroke="#f2cc4b" stroke-linecap="round" stroke-width="1.8"><path class="nao-sr" d="M249.8 156.4A18 18 0 0 1 249.8 179.6"/><path class="nao-sr nao-s2" d="M259 148.7A30 30 0 0 1 259 187.3"/><path class="nao-sr nao-s3" d="M268.2 141A42 42 0 0 1 268.2 195"/></g>
+<rect width="300" height="280" fill="url(#nao-h)"/>
+<g clip-path="url(#nao-c)"><g transform="skewX(-16)"><rect class="nao-sw" x="-60" y="0" width="70" height="300" fill="url(#nao-s)"/></g></g>
+<rect width="300" height="400" fill="url(#nao-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

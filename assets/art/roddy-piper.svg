@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="rp-t" id="rp-r">
+<title id="rp-t">A tartan grid, a trio of bagpipe drone lines, a circle splitting in two and two dark ovals</title>
+<style>
+#rp-r .rp-sw{animation:rp-sw 12s ease-in-out infinite}
+@keyframes rp-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#rp-r .rp-tt{animation:rp-tt 12s ease-in-out infinite}
+@keyframes rp-tt{0%,100%{opacity:.7}50%{opacity:1}}
+#rp-r .rp-hl{animation:rp-hl 10s cubic-bezier(.6,0,.2,1) infinite}
+#rp-r .rp-hr{animation:rp-hr 10s cubic-bezier(.6,0,.2,1) infinite}
+@keyframes rp-hl{0%,20%,85%,100%{transform:translateX(0)}40%,65%{transform:translateX(-12px)}}
+@keyframes rp-hr{0%,20%,85%,100%{transform:translateX(0)}40%,65%{transform:translateX(12px)}}
+#rp-r .rp-pu{animation:rp-pu 6s ease-out infinite}
+@keyframes rp-pu{0%{transform:translate(0,0);opacity:0}20%{opacity:.8}100%{transform:translate(8px,-18px);opacity:0}}
+#rp-r .rp-gn{animation:rp-gn 8s ease-in-out infinite}
+@keyframes rp-gn{0%,60%{transform:translateX(-30px);opacity:0}70%{opacity:.8}85%,100%{transform:translateX(40px);opacity:0}}
+@media (prefers-reduced-motion:reduce){#rp-r,#rp-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="rp-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="rp-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="rp-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="rp-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="rp-c"><rect width="300" height="280"/></clipPath>
+<clipPath id="rp-oc"><ellipse cx="88" cy="224" rx="24" ry="16"/><ellipse cx="146" cy="224" rx="24" ry="16"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<rect width="300" height="400" fill="url(#rp-g)"/>
+<g class="rp-tt"><rect x="20" y="11" width="34" height="270" fill="#c8102e" fill-opacity=".2"/><rect x="54" y="11" width="14" height="270" fill="#0a0b0d" fill-opacity=".5"/><rect x="104" y="11" width="34" height="270" fill="#c8102e" fill-opacity=".2"/><rect x="138" y="11" width="14" height="270" fill="#0a0b0d" fill-opacity=".5"/><rect x="188" y="11" width="34" height="270" fill="#c8102e" fill-opacity=".2"/><rect x="222" y="11" width="14" height="270" fill="#0a0b0d" fill-opacity=".5"/><rect x="272" y="11" width="17" height="270" fill="#c8102e" fill-opacity=".2"/><rect x="11" y="22" width="278" height="34" fill="#c8102e" fill-opacity=".2"/><rect x="11" y="56" width="278" height="14" fill="#0a0b0d" fill-opacity=".5"/><rect x="11" y="106" width="278" height="34" fill="#c8102e" fill-opacity=".2"/><rect x="11" y="140" width="278" height="14" fill="#0a0b0d" fill-opacity=".5"/><rect x="11" y="190" width="278" height="34" fill="#c8102e" fill-opacity=".2"/><rect x="11" y="224" width="278" height="14" fill="#0a0b0d" fill-opacity=".5"/><path d="M37 11V281M121 11V281M205 11V281M289 11V281M11 39H289M11 123H289M11 207H289" stroke="#d4af37" stroke-opacity=".35"/></g>
+<circle cx="116" cy="124" r="62" fill="#0a0b0d" fill-opacity=".55"/>
+<g class="rp-hl"><path d="M114 80A44 44 0 0 0 114 168Z" fill="#c8102e" fill-opacity=".8" stroke="#f2cc4b" stroke-width="1.6"/></g>
+<g class="rp-hr"><path d="M118 80A44 44 0 0 1 118 168Z" fill="#d4af37" fill-opacity=".8" stroke="#f2cc4b" stroke-width="1.6"/></g>
+<path d="M116 66V182" stroke="#fff" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<g fill="none" stroke-linecap="round"><path d="M196 186L230 58" stroke="#d4af37" stroke-width="4.0"/><path d="M225 56l10 3" stroke="#f2cc4b" stroke-width="5"/><path d="M212 192L252 76" stroke="#d4af37" stroke-width="3.4"/><path d="M247 74l10 3" stroke="#f2cc4b" stroke-width="5"/><path d="M228 198L270 96" stroke="#d4af37" stroke-width="2.8"/><path d="M265 94l10 3" stroke="#f2cc4b" stroke-width="5"/></g>
+<ellipse cx="216" cy="200" rx="26" ry="18" fill="#c8102e" fill-opacity=".7" stroke="#f2cc4b" stroke-width="1.4"/>
+<path class="rp-pu" style="animation-delay:-0s" d="M222 36a12 12 0 0 1 16 0" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.4" transform="rotate(14 230 46)"/><path class="rp-pu" style="animation-delay:-0.8s" d="M245 54a12 12 0 0 1 16 0" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.4" transform="rotate(18 253 64)"/><path class="rp-pu" style="animation-delay:-1.6s" d="M264 74a12 12 0 0 1 16 0" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.4" transform="rotate(22 272 84)"/>
+<path d="M112 222q5-5 10 0" fill="none" stroke="#d4af37" stroke-width="2"/>
+<g fill="#0a0b0d" stroke="#d4af37" stroke-width="2"><ellipse cx="88" cy="224" rx="24" ry="16"/><ellipse cx="146" cy="224" rx="24" ry="16"/></g>
+<g clip-path="url(#rp-oc)"><g class="rp-gn"><path d="M74 248l20-48h8l-20 48zM132 248l20-48h8l-20 48z" fill="#fff" fill-opacity=".5"/></g></g>
+<rect width="300" height="280" fill="url(#rp-h)"/>
+<g clip-path="url(#rp-c)"><g transform="skewX(-16)"><rect class="rp-sw" x="-60" y="0" width="70" height="300" fill="url(#rp-s)"/></g></g>
+<rect width="300" height="400" fill="url(#rp-f)"/>
+<rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
