@@ -42,7 +42,7 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 ## Tag team division
 [x] billy-gunn | New Age Outlaws, Smoking Gunns, King of the Ring 1999, record tag reigns, AEW Ass Boys
 [x] road-dogg | New Age Outlaws, Jesse James, Hardcore and IC titles, WWE producer, Hall of Fame 2019 (D-Generation X)
-[>] x-pac | 1-2-3 Kid, Syxx in nWo, DX, X-Pac, tag titles with Kane, Hall of Fame 2019 (DX)
+[x] x-pac | 1-2-3 Kid, Syxx in nWo, DX, X-Pac, tag titles with Kane, Hall of Fame 2019 (DX)
 [>] scotty-2-hotty | Too Cool, the Worm, tag titles with Rikishi, light heavyweight title
 [x] rikishi | Fatu, Headshrinkers, Too Cool, Stink Face, 2000 Austin hit-and-run reveal, Hall of Fame 2015, father of the Usos
 [x] big-e | New Day, NXT title, WWE title cash-in 2021, neck injury 2022
@@ -56,7 +56,7 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [>] bobby-eaton | Midnight Express, Sweet Stan Lane and Dennis Condrey eras, NWA tag titles, died 2021
 
 ## More legends and modern
-[>] mark-henry | World's Strongest Man, Olympics, Hall of Pain 2011 world title, Hall of Fame 2018, AEW
+[x] mark-henry | World's Strongest Man, Olympics, Hall of Pain 2011 world title, Hall of Fame 2018, AEW
 [>] beth-phoenix | Glamazon, women's and Divas titles, Royal Rumble 2010 entry, Hall of Fame 2017, Edge
 [x] bray-wyatt | Wyatt Family, The Fiend, WWE and Universal titles, Firefly Fun House, died August 2023
 [>] ken-shamrock | UFC pioneer, World's Most Dangerous Man, WWF IC title, King of the Ring 1998, NWA-TNA world title
