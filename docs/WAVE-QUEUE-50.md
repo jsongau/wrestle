@@ -14,7 +14,7 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [ ] konosuke-takeshita | DDT, AEW, NJPW G1, AEW International title, Don Callis Family
 [x] molly-holly | Mighty Molly, women's titles, Hardcore title, WrestleMania XX head shave, Hall of Fame 2021
 [x] alberto-del-rio | Mexican aristocrat, WWE and World Heavyweight titles, 2011 Rumble and MITB, AAA, Alberto El Patron
-[>] cesaro | Kings of Wrestling, tag titles, Andre battle royal 2014, Claudio Castagnoli in AEW/BCC, ROH world title
+[x] cesaro | Kings of Wrestling, tag titles, Andre battle royal 2014, Claudio Castagnoli in AEW/BCC, ROH world title
 [x] william-regal | Lord Steven Regal, WCW TV titles, King of the Ring 2008, NXT GM, AEW, WWE return
 [x] kofi-kingston | New Day, KofiMania WrestleMania 35 WWE title, record tag reigns, Rumble feats
 [x] jerry-lawler | The King, Memphis, Andy Kaufman, commentary, 2012 heart attack, 2023 stroke, Hall of Fame 2007
@@ -52,8 +52,8 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [>] angelo-dawkins | Street Profits, Raw and SmackDown tag titles
 [>] shelton-benjamin | Team Angle, World's Greatest Tag Team, IC and US titles, ROH, AEW Hurt Syndicate
 [>] charlie-haas | Team Angle, World's Greatest Tag Team, WWE tag titles, ROH
-[ ] ricky-morton | Rock 'n' Roll Express, NWA tag titles, Midnight Express rivalry, Hall of Fame 2017
-[ ] bobby-eaton | Midnight Express, Sweet Stan Lane and Dennis Condrey eras, NWA tag titles, died 2021
+[>] ricky-morton | Rock 'n' Roll Express, NWA tag titles, Midnight Express rivalry, Hall of Fame 2017
+[>] bobby-eaton | Midnight Express, Sweet Stan Lane and Dennis Condrey eras, NWA tag titles, died 2021
 
 ## More legends and modern
 [>] mark-henry | World's Strongest Man, Olympics, Hall of Pain 2011 world title, Hall of Fame 2018, AEW
