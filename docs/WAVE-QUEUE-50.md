@@ -51,8 +51,8 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [>] montez-ford | Street Profits, tag titles, NXT tag titles, Bianca Belair's husband
 [>] angelo-dawkins | Street Profits, Raw and SmackDown tag titles
 [>] shelton-benjamin | Team Angle, World's Greatest Tag Team, IC and US titles, ROH, AEW Hurt Syndicate
-[ ] charlie-haas | Team Angle, World's Greatest Tag Team, WWE tag titles, ROH
-[ ] ricky-morton | Rock 'n' Roll Express, NWA tag titles, Midnight Express rivalry, Hall of Fame 2017
+[>] charlie-haas | Team Angle, World's Greatest Tag Team, WWE tag titles, ROH
+[>] ricky-morton | Rock 'n' Roll Express, NWA tag titles, Midnight Express rivalry, Hall of Fame 2017
 [ ] bobby-eaton | Midnight Express, Sweet Stan Lane and Dennis Condrey eras, NWA tag titles, died 2021
 
 ## More legends and modern
