@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="kha-t" id="kha-r">
+<title id="kha-t">A bamboo prison cage, tall dark outer poles behind a brighter inner cage whose small door swings open and shut, and a height ruler on the left with a saffron marker climbing past the top of the cage</title>
+<style>
+#kha-r .kha-sw{animation:kha-sw 12s ease-in-out infinite}
+@keyframes kha-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#kha-r .kha-dr{transform-origin:136px 216px;animation:kha-dr 12s ease-in-out infinite}
+@keyframes kha-dr{0%,30%,70%,100%{transform:scaleX(1)}40%,60%{transform:scaleX(.18)}}
+#kha-r .kha-mk{animation:kha-mk 12s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes kha-mk{0%,8%{transform:translateY(180px)}46%,84%{transform:translateY(0)}100%{transform:translateY(180px)}}
+#kha-r .kha-lv{animation:kha-lv 12s ease-out infinite}
+@keyframes kha-lv{0%,44%{opacity:0}50%{opacity:1}84%{opacity:.6}92%,100%{opacity:0}}
+#kha-r .kha-gw{animation:kha-gw 12s ease-in-out infinite}
+@keyframes kha-gw{0%,100%{opacity:0.5}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#kha-r,#kha-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="kha-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="kha-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="kha-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="kha-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="kha-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="kha-gg" cx=".56" cy=".3" r=".62"><stop offset="0" stop-color="#f09433" stop-opacity=".42"/><stop offset="1" stop-color="#f09433" stop-opacity="0"/></radialGradient>
+<radialGradient id="kha-gi" cx=".5" cy=".7" r=".4"><stop offset="0" stop-color="#c3d95a" stop-opacity=".25"/><stop offset="1" stop-color="#c3d95a" stop-opacity="0"/></radialGradient><clipPath id="kha-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#kha-k)"><rect width="300" height="400" fill="url(#kha-g)"/>
+<rect width="300" height="300" fill="url(#kha-gg)"/>
+<rect class="kha-gw" width="300" height="300" fill="url(#kha-gi)"/>
+<path d="M18 236H282" stroke="#f09433" stroke-opacity=".45" stroke-width="1.4"/>
+<g stroke="#4a3f22"><path d="M56 44V236" stroke-width="6"/><path d="M84 44V236" stroke-width="6"/><path d="M112 44V236" stroke-width="6"/><path d="M140 44V236" stroke-width="6"/><path d="M168 44V236" stroke-width="6"/><path d="M196 44V236" stroke-width="6"/><path d="M224 44V236" stroke-width="6"/><path d="M252 44V236" stroke-width="6"/><path d="M280 44V236" stroke-width="6"/></g>
+<path d="M56 44V236M84 44V236M112 44V236M140 44V236M168 44V236M196 44V236M224 44V236M252 44V236M280 44V236" stroke="#6b7a1e" stroke-width="4"/>
+<path d="M53 70H59M53 108H59M53 146H59M53 184H59M53 222H59M81 70H87M81 108H87M81 146H87M81 184H87M81 222H87M109 70H115M109 108H115M109 146H115M109 184H115M109 222H115M137 70H143M137 108H143M137 146H143M137 184H143M137 222H143M165 70H171M165 108H171M165 146H171M165 184H171M165 222H171M193 70H199M193 108H199M193 146H199M193 184H199M193 222H199M221 70H227M221 108H227M221 146H227M221 184H227M221 222H227M249 70H255M249 108H255M249 146H255M249 184H255M249 222H255M277 70H283M277 108H283M277 146H283M277 184H283M277 222H283" stroke="#8a7440" stroke-width="2"/>
+<path d="M46 50H286M46 150H286" stroke="#8a7440" stroke-width="2.6"/>
+<path d="M100 104V236M136 104V236M164 104V236M200 104V236" stroke="#4a3f22" stroke-width="9"/>
+<path d="M100 104V236M136 104V236M164 104V236M200 104V236" stroke="#c3d95a" stroke-width="6"/>
+<path d="M96 128H104M96 158H104M96 188H104M96 218H104M132 128H140M132 158H140M132 188H140M132 218H140M160 128H168M160 158H168M160 188H168M160 218H168M196 128H204M196 158H204M196 188H204M196 218H204" stroke="#6b7a1e" stroke-width="2"/>
+<path d="M92 104H208M92 170H136M164 170H208" stroke="#c9a35b" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M136 196H164" stroke="#c9a35b" stroke-width="2.6"/>
+<g class="kha-dr"><path d="M136 196H164V236H136Z" fill="#14161b" fill-opacity=".7" stroke="#c3d95a" stroke-width="2.4"/>
+<path d="M145 198V234M155 198V234" stroke="#c3d95a" stroke-width="2"/></g>
+<path d="M24 236V24" stroke="#9aa2ad" stroke-width="1.6"/>
+<path d="M24 236H38M24 224H32M24 212H32M24 200H32M24 188H38M24 176H32M24 164H32M24 152H32M24 140H38M24 128H32M24 116H32M24 104H32M24 92H38M24 80H32M24 68H32M24 56H32M24 44H38M24 32H32" stroke="#9aa2ad" stroke-width="1.4"/>
+<path class="kha-lv" d="M24 32H286" stroke="#f09433" stroke-width="1.6" stroke-dasharray="6 5"/>
+<g class="kha-mk"><path d="M40 32L52 24V40Z" fill="#f09433" stroke="#ffa057" stroke-width="1"/><path d="M18 32H40" stroke="#ffa057" stroke-width="3" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#kha-h)"/>
+<g clip-path="url(#kha-c)"><g transform="skewX(-16)"><rect class="kha-sw" x="-60" y="0" width="70" height="300" fill="url(#kha-s)"/></g></g>
+<rect width="300" height="400" fill="url(#kha-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
