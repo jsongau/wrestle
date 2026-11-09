@@ -393,9 +393,9 @@ A curated dataset of 30 landmark professional wrestling matches spanning WWF/WWE
 - **Event & Date:** NXT TakeOver: New Orleans — April 7, 2018 (New Orleans, LA)
 - **Promotion:** WWE NXT
 - **Match type:** Unsanctioned Match
-- **Result:** Tommaso Ciampa won
-- **Critical rating:** Meltzer 4.75★ (some list 5★); Cagematch ~9.1
-- **Why it matters:** The explosive blow-off to the best-told feud in NXT history — former tag partners #DIY torn apart by Ciampa's betrayal, settling it in a no-rules brawl dripping with personal hatred. The story, hooks, and hardware (crutch, exposed floor) all served genuine emotion rather than empty violence. It's the emotional apex of the Gargano/Ciampa rivalry and a masterclass in long-form storytelling.
+- **Result:** Johnny Gargano won by submission (STF with Ciampa's knee brace), 37:00, and was reinstated in NXT. Source: https://en.wikipedia.org/wiki/NXT_TakeOver:_New_Orleans
+- **Critical rating:** Meltzer 5★ (https://en.wikipedia.org/wiki/NXT_TakeOver:_New_Orleans)
+- **Why it matters:** Former #DIY partners in an unsanctioned match with Gargano's NXT future on the line. Gargano won the first match of their 2018 TakeOver trilogy; Ciampa won the next two at TakeOver: Chicago II and TakeOver: Brooklyn 4.
 - **Video:** Yes — WWE Network/Peacock, WWE YouTube. Both men have recounted the saga in interviews (including Chris Van Vliet).
 - **MAT rating:** ★★★★★ — Storytelling and hatred distilled into a near-perfect grudge match.
 
@@ -406,10 +406,10 @@ A curated dataset of 30 landmark professional wrestling matches spanning WWF/WWE
 - **Participants:** Adam Cole vs. Johnny Gargano
 - **Event & Date:** NXT TakeOver: XXV — June 1, 2019 (Bridgeport, CT)
 - **Promotion:** WWE NXT
-- **Match type:** Best Two-out-of-Three Falls — NXT Championship
-- **Result:** Adam Cole won the NXT Championship (2 falls to 1)
-- **Critical rating:** Meltzer 5★; Cagematch ~9.1
-- **Why it matters:** A near-40-minute epic that many consider the greatest NXT match ever, crowning Cole as the standard-bearer of the "Black-and-Gold" era's peak. The three-falls structure (pinfall, submission, and a no-DQ third fall) let both men build layered drama that never lost the crowd. It was the flagship match of the TakeOver brand at its creative summit.
+- **Match type:** Singles match, NXT Championship (Gargano defending)
+- **Result:** Adam Cole won the NXT Championship by pinfall after a second Panama Sunrise and a second Last Shot, 31:45. Source: https://en.wikipedia.org/wiki/NXT_TakeOver:_XXV
+- **Critical rating:** Meltzer 5.25★ (https://en.wikipedia.org/wiki/NXT_TakeOver:_XXV)
+- **Why it matters:** The middle of three Cole vs. Gargano title matches in 2019. Gargano won the vacant title two falls to one at TakeOver: New York, April 5, 2019 (https://en.wikipedia.org/wiki/NXT_TakeOver:_New_York). Cole won it here. Cole then retained two falls to one in the Three Stages of Hell match at TakeOver: Toronto, August 10, 2019, 46:41 (https://en.wikipedia.org/wiki/NXT_TakeOver:_Toronto_(2019)).
 - **Video:** Yes — WWE Network/Peacock, WWE YouTube. Cole has discussed his NXT run in interviews (including Chris Van Vliet).
 - **MAT rating:** ★★★★★ — The definitive match of NXT's golden age.
 

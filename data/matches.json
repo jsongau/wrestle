@@ -263,21 +263,21 @@
   "title": "Johnny Gargano vs Tommaso Ciampa",
   "participants": [
    {
-    "name": "Tommaso Ciampa",
-    "href": null,
+    "name": "Johnny Gargano",
+    "href": "/wrestlers/johnny-gargano/",
     "winner": true
    },
    {
-    "name": "Johnny Gargano",
-    "href": null,
+    "name": "Tommaso Ciampa",
+    "href": "/wrestlers/tommaso-ciampa/",
     "winner": false
    }
   ],
-  "winner": "Tommaso Ciampa",
-  "result": "Ciampa def. Gargano",
+  "winner": "Johnny Gargano",
+  "result": "Gargano def. Ciampa (submission, 37:00; Gargano reinstated)",
   "rating": 5.0,
-  "meltzer": "★★★★¾ (4.75)",
-  "cagematch": "~9.1 / 10",
+  "meltzer": "★★★★★ (5.0)",
+  "cagematch": "",
   "event": "NXT TakeOver: New Orleans",
   "date": "April 7, 2018",
   "year": 2018,
@@ -285,7 +285,7 @@
   "stipulation": "Unsanctioned Match",
   "promotion": "NXT",
   "era": "NXT Black-and-Gold Era",
-  "hook": "Tommaso Ciampa won the Unsanctioned Match, defeating his betrayed former partner Johnny Gargano in the explosive blow-off to the best-told feud in NXT history. There was no title and no rules — only the settling of a personal grudge that ha",
+  "hook": "Johnny Gargano won the Unsanctioned Match, making his former partner Tommaso Ciampa submit. The win put Gargano back in NXT after he had been forced out in February.",
   "video": {
    "id": "PKUMW0beZ0Y",
    "type": "event",
@@ -301,28 +301,28 @@
   "participants": [
    {
     "name": "Adam Cole",
-    "href": null,
+    "href": "/wrestlers/adam-cole/",
     "winner": true
    },
    {
     "name": "Johnny Gargano",
-    "href": null,
+    "href": "/wrestlers/johnny-gargano/",
     "winner": false
    }
   ],
   "winner": "Adam Cole",
-  "result": "Cole def. Gargano 2–1 (won NXT Title)",
+  "result": "Cole def. Gargano (pinfall, 31:45, won NXT Title)",
   "rating": 5.0,
-  "meltzer": "★★★★★ (5.0)",
-  "cagematch": "~9.1 / 10",
+  "meltzer": "★★★★★ (5.25)",
+  "cagematch": "",
   "event": "NXT TakeOver: XXV",
   "date": "June 1, 2019",
   "year": 2019,
   "venue": "Webster Bank Arena, Bridgeport",
-  "stipulation": "Best 2-out-of-3 Falls — NXT Championship",
+  "stipulation": "Singles match, NXT Championship",
   "promotion": "NXT",
   "era": "NXT Black-and-Gold Era",
-  "hook": "Adam Cole won the NXT Championship two falls to one, outlasting Johnny Gargano in a near-40-minute epic that many consider the greatest NXT match ever. It crowned Cole as the standard-bearer of the Black-and-Gold era at its creative peak.",
+  "hook": "Adam Cole won the NXT Championship, pinning Johnny Gargano after a second Panama Sunrise and a second Last Shot. The singles match ran 31:45 and ended Gargano's reign at 57 days.",
   "video": {
    "id": "ub4RPi8XFkw",
    "type": "full",
