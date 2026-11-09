@@ -16,10 +16,10 @@ Jay: "Go more". New wrestlers with no page yet. Same Ross brief (docs/ROSS-BRIEF
 [x] orange-cassidy | Freshly Squeezed, AEW International title, Best Friends
 [ ] eddie-kingston | Mad King, ROH world, NJPW Strong, Continental Crown
 [x] jay-white | Switchblade, IWGP heavyweight, Bullet Club leader, AEW
-[>] ricochet | Lucha Underground, NXT NA, IC and US titles, AEW
+[x] ricochet | Lucha Underground, NXT NA, IC and US titles, AEW
 [>] andrade | El Idolo, NXT champion, AEW, WWE return 2024
 [>] karrion-kross | NXT champion twice, Final Testament, Scarlett
 [>] ilja-dragunov | NXT UK champion, NXT champion, Unbesiegbar
 [>] roxanne-perez | NXT women's champion, Rok-C ROH, Prodigy
 [>] zelina-vega | Queen Zelina, Queen's Crown, US women's title, LWO
-[ ] kairi-sane | Mae Young Classic, NXT women's, Damage CTRL, tag titles
+[>] kairi-sane | Mae Young Classic, NXT women's, Damage CTRL, tag titles
