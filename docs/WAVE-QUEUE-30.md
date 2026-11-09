@@ -11,7 +11,7 @@ to. Same rolling process as docs/WAVE-QUEUE-50.md. [ ] queued, [>] running, [x] 
 [>] rick-steiner | Steiner Brothers, Michigan amateur, WCW/WWF/NJPW tag titles, TV title, Hall of Fame 2022
 [>] hangman-page | AEW world champion, Bullet Club, the Elite, Swerve feud
 [>] paige | NXT women's champion first, Divas title on debut, neck injury retirement, AEW Saraya
-[>] dean-malenko | Man of 1,000 Holds, ECW TV, WCW cruiserweight and US titles, Radicalz
+[x] dean-malenko | Man of 1,000 Holds, ECW TV, WCW cruiserweight and US titles, Radicalz
 [>] test | Corporate Test, tag titles, IC and Hardcore, ECW brand, died 2009
 [~] logan-paul | HOLD: headline-only sourcing, birth date/place missing; re-research when the fetch budget resets. | WWE US Champion, WrestleMania matches, Prime, celebrity-to-wrestler
 [>] alexa-bliss | five-time women's champion, Fiend era, return 2025
