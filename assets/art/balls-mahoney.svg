@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="bmh-t" id="bmh-r">
+<title id="bmh-t">A steel folding chair swinging through a red arc into a ringing hit, and three red sound arcs pulsing in a three beat chant</title>
+<style>
+#bmh-r .bmh-sw{animation:bmh-sw 12s ease-in-out infinite}
+@keyframes bmh-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#bmh-r .bmh-ch{transform-origin:110px 236px;animation:bmh-ch 8s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes bmh-ch{0%,12%{transform:rotate(-32deg)}40%{transform:rotate(0)}43%{transform:rotate(-2deg)}46%,86%{transform:rotate(0)}100%{transform:rotate(-32deg)}}
+#bmh-r .bmh-k{stroke-dasharray:100 100;animation:bmh-k 8s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes bmh-k{0%{stroke-dashoffset:100}40%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#bmh-r .bmh-hit{transform-box:fill-box;transform-origin:center;animation:bmh-hit 8s ease-out infinite}
+@keyframes bmh-hit{0%,40%{transform:scale(.4);opacity:0}43%{opacity:.95}70%,100%{transform:scale(1.5);opacity:0}}
+#bmh-r .bmh-w1{transform-box:fill-box;transform-origin:center;animation:bmh-w1 8s ease-out infinite}
+@keyframes bmh-w1{0%,40%{transform:scale(.2);opacity:0}42%{opacity:.9}66%,100%{transform:scale(1.5);opacity:0}}
+#bmh-r .bmh-w2{transform-box:fill-box;transform-origin:center;animation:bmh-w2 8s ease-out infinite}
+@keyframes bmh-w2{0%,44%{transform:scale(.2);opacity:0}46%{opacity:.9}70%,100%{transform:scale(1.5);opacity:0}}
+#bmh-r .bmh-b0{animation:bmh-b0 8s linear infinite}
+@keyframes bmh-b0{0%,100%{opacity:.25}6%{opacity:1}11%{opacity:.25}20%{opacity:1}25%{opacity:.25}34%{opacity:1}39%{opacity:.25}}
+#bmh-r .bmh-b1{animation:bmh-b1 8s linear infinite}
+@keyframes bmh-b1{0%,100%{opacity:.25}9%{opacity:1}14%{opacity:.25}23%{opacity:1}28%{opacity:.25}37%{opacity:1}42%{opacity:.25}}
+#bmh-r .bmh-b2{animation:bmh-b2 8s linear infinite}
+@keyframes bmh-b2{0%,100%{opacity:.25}12%{opacity:1}17%{opacity:.25}26%{opacity:1}31%{opacity:.25}40%{opacity:1}45%{opacity:.25}}
+
+@media (prefers-reduced-motion:reduce){#bmh-r,#bmh-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="bmh-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="bmh-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="bmh-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="bmh-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="bmh-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="bmh-gg" cx=".62" cy=".3" r=".62"><stop offset="0" stop-color="#c8102e" stop-opacity=".55"/><stop offset="1" stop-color="#c8102e" stop-opacity="0"/></radialGradient>
+<linearGradient id="bmh-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#c8102e" stop-opacity=".15"/><stop offset="1" stop-color="#ff4d55"/></linearGradient><clipPath id="bmh-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#bmh-k)"><rect width="300" height="400" fill="url(#bmh-g)"/>
+<rect width="300" height="300" fill="url(#bmh-gg)"/>
+<path d="M18 236H282" stroke="#e11d2a" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M93.1 57.9A178.9 178.9 0 0 1 190 76" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="bmh-k" pathLength="100" d="M93.1 57.9A178.9 178.9 0 0 1 190 76" fill="none" stroke="url(#bmh-kg)" stroke-width="5" stroke-linecap="round"/>
+<g class="bmh-ch"><path d="M160 70L218 80L208 140L152 130Z" fill="none" stroke="#cdd2da" stroke-width="3.2" stroke-linejoin="round"/><path d="M166 84L206 91L200 124L160 117Z" fill="#0e1014" stroke="#9aa2ad" stroke-width="1.4" stroke-linejoin="round"/><path d="M146 140L212 152L216 166L150 154Z" fill="#1e222a" stroke="#cdd2da" stroke-width="2.6" stroke-linejoin="round"/><path d="M154 156L176 214M208 166L162 210M152 130L148 142M208 140L210 152" stroke="#cdd2da" stroke-width="3" stroke-linecap="round"/></g>
+<ellipse class="bmh-w2" cx="192" cy="74" rx="46" ry="6.9" fill="none" stroke="#e11d2a" stroke-width="1.2"/><ellipse class="bmh-w1" cx="192" cy="74" rx="30" ry="4.5" fill="none" stroke="#ff9aa1" stroke-width="1.6"/>
+<g class="bmh-hit"><path d="M178.8 67.2L156.3 59M181.8 62.4L171.6 52.8M186.5 59.1L176.9 37.1M192 58L192 44M197.5 59.1L207.1 37.1M202.2 62.4L212.4 52.8M205.2 67.2L227.7 59" stroke="#ff9aa1" stroke-width="2.2" stroke-linecap="round"/></g>
+<circle cx="32" cy="168" r="5" fill="#e11d2a"/>
+<path class="bmh-b0" d="M45.9 153.6A20 20 0 0 1 45.9 182.4" fill="none" stroke="#e11d2a" stroke-width="3.4" stroke-linecap="round"/><path class="bmh-b1" d="M58.4 140.7A38 38 0 0 1 58.4 195.3" fill="none" stroke="#e11d2a" stroke-width="2.9" stroke-linecap="round"/><path class="bmh-b2" d="M70.9 127.7A56 56 0 0 1 70.9 208.3" fill="none" stroke="#e11d2a" stroke-width="2.4" stroke-linecap="round"/>
+<rect width="300" height="280" fill="url(#bmh-h)"/>
+<g clip-path="url(#bmh-c)"><g transform="skewX(-16)"><rect class="bmh-sw" x="-60" y="0" width="70" height="300" fill="url(#bmh-s)"/></g></g>
+<rect width="300" height="400" fill="url(#bmh-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="csp-t" id="csp-r">
+<title id="csp-t">A red corner post and a red and gold 450 splash arc corkscrewing one and a quarter turns into a hit, an abstract segmented tail curling in the top corner, and a gold title plate on the floor</title>
+<style>
+#csp-r .csp-sw{animation:csp-sw 12s ease-in-out infinite}
+@keyframes csp-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#csp-r .csp-k{stroke-dasharray:100 100;animation:csp-k 10s cubic-bezier(.45,0,.3,1) infinite}
+@keyframes csp-k{0%{stroke-dashoffset:100}48%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#csp-r .csp-hit{transform-box:fill-box;transform-origin:center;animation:csp-hit 10s ease-out infinite}
+@keyframes csp-hit{0%,48%{transform:scale(.4);opacity:0}51%{opacity:.95}78%,100%{transform:scale(1.5);opacity:0}}
+#csp-r .csp-w1{transform-box:fill-box;transform-origin:center;animation:csp-w1 10s ease-out infinite}
+@keyframes csp-w1{0%,48%{transform:scale(.2);opacity:0}50%{opacity:.9}74%,100%{transform:scale(1.5);opacity:0}}
+#csp-r .csp-tl{transform-origin:252px 104px;animation:csp-tl 10s ease-in-out infinite}
+@keyframes csp-tl{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+#csp-r .csp-gl{animation:csp-gl 10s ease-in-out infinite}
+@keyframes csp-gl{0%,45%{transform:translateX(-60px)}80%,100%{transform:translateX(170px)}}
+#csp-r .csp-co{transform-origin:146px 98px;animation:csp-co 10s linear infinite}
+@keyframes csp-co{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#csp-r,#csp-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="csp-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="csp-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="csp-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="csp-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="csp-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="csp-gg" cx=".5" cy=".36" r=".62"><stop offset="0" stop-color="#c8102e" stop-opacity=".55"/><stop offset="1" stop-color="#c8102e" stop-opacity="0"/></radialGradient>
+<linearGradient id="csp-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="csp-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#c8102e" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="csp-pc"><path d="M98 186H182L196 206L182 226H98L84 206Z"/></clipPath><clipPath id="csp-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#csp-k)"><rect width="300" height="400" fill="url(#csp-g)"/>
+<rect width="300" height="300" fill="url(#csp-gg)"/>
+<path d="M18 236H282" stroke="#f2cc4b" stroke-opacity=".45" stroke-width="1.4"/>
+<g class="csp-tl"><path d="M252 104Q270 64 246 38Q226 32 228 54" fill="none" stroke="#7a0f16" stroke-width="3.4"/><circle cx="252" cy="104" r="6.6" fill="#c8102e" stroke="#ff9aa1" stroke-width="1.1"/><circle cx="262" cy="88" r="6.1" fill="#c8102e" stroke="#ff9aa1" stroke-width="1.1"/><circle cx="266" cy="70" r="5.6" fill="#c8102e" stroke="#ff9aa1" stroke-width="1.1"/><circle cx="262" cy="52" r="5.1" fill="#c8102e" stroke="#ff9aa1" stroke-width="1.1"/><circle cx="252" cy="40" r="4.6" fill="#c8102e" stroke="#ff9aa1" stroke-width="1.1"/><circle cx="240" cy="36" r="4.1" fill="#c8102e" stroke="#ff9aa1" stroke-width="1.1"/><circle cx="230" cy="42" r="3.6" fill="#c8102e" stroke="#ff9aa1" stroke-width="1.1"/><circle cx="228" cy="54" r="3.1" fill="#c8102e" stroke="#ff9aa1" stroke-width="1.1"/>
+<path d="M228 54L219 66L234 61Z" fill="#f2cc4b" stroke="#f7e08a" stroke-width="1" stroke-linejoin="round"/></g>
+<path d="M52 96V234" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="46" y="94" width="12" height="16" rx="3" fill="#c8102e"/>
+<path d="M58 112H96M58 150H90M58 188H86" stroke="#ff9aa1" stroke-opacity=".4" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M66 206H200" stroke="#1e222a" stroke-width="16" stroke-linecap="round"/>
+<path d="M66 206H200" stroke="#7a5c12" stroke-width="1" stroke-dasharray="2 4"/>
+<rect x="62" y="197" width="16" height="18" rx="3" fill="url(#csp-pg)"/><rect x="190" y="197" width="16" height="18" rx="3" fill="url(#csp-pg)"/>
+<path d="M98 186H182L196 206L182 226H98L84 206Z" fill="url(#csp-pg)" stroke="#f7e08a" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M110 194H170L178 206L170 218H110L102 206Z" fill="#c8102e" stroke="#7a5c12" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M140 197L142.4 202.8L148.6 203.2L143.8 207.2L145.3 213.3L140 210L134.7 213.3L136.2 207.2L131.4 203.2L137.6 202.8Z" fill="#f2cc4b"/>
+<g clip-path="url(#csp-pc)"><g transform="skewX(-24)"><rect class="csp-gl" x="150" y="180" width="14" height="50" fill="#fff" fill-opacity=".45"/></g></g>
+<g class="csp-co"><path d="M146 91L146.8 90.8L147.6 90.7L148.5 90.6L149.4 90.7L150.3 90.9L151.2 91.2L152.1 91.6L153 92.1L153.8 92.8L154.5 93.5L155.2 94.4L155.8 95.4L156.3 96.4L156.7 97.5L156.9 98.7L157.1 99.9L157 101.2L156.9 102.5L156.5 103.8L156.1 105L155.4 106.3L154.7 107.4L153.7 108.5L152.7 109.5L151.5 110.4L150.2 111.2L148.8 111.9L147.3 112.3L145.7 112.6L144.1 112.8L142.4 112.7L140.7 112.5L139.1 112.1L137.4 111.5L135.8 110.7L134.3 109.7L132.9 108.5L131.6 107.1L130.5 105.6L129.5 104L128.7 102.2L128.1 100.4L127.7 98.4L127.5 96.4L127.5 94.3L127.7 92.2L128.2 90.2L129 88.2L129.9 86.2L131.1 84.4L132.5 82.6L134.1 81L135.9 79.6L137.9 78.4L140 77.3L142.2 76.6L144.6 76L147 75.7L149.4 75.7L151.9 75.9L154.4 76.5L156.8 77.3L159.1 78.4L161.4 79.7L163.4 81.3L165.4 83.1L167.1 85.2L168.6 87.5L169.9 89.9L170.9 92.5L171.6 95.2L172 98" fill="none" stroke="#f2cc4b" stroke-opacity=".9" stroke-width="3" stroke-linecap="round"/><circle cx="146" cy="72" r="3" fill="#f7e08a"/></g>
+<path d="M58 104C80 0 200 0 236 232" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="csp-k" pathLength="100" d="M58 104C80 0 200 0 236 232" fill="none" stroke="url(#csp-kg)" stroke-width="4.4" stroke-linecap="round"/>
+<ellipse class="csp-w1" cx="238" cy="234" rx="34" ry="5.1" fill="none" stroke="#f2cc4b" stroke-width="1.6"/>
+<g class="csp-hit"><path d="M226.7 227.9L207.9 221.1M229.3 223.8L222 216.9M233.2 221L225.3 202.6M238 220L238 210M242.8 221L250.7 202.6M246.7 223.8L254 216.9M249.3 227.9L268.1 221.1" stroke="#f2cc4b" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#csp-h)"/>
+<g clip-path="url(#csp-c)"><g transform="skewX(-16)"><rect class="csp-sw" x="-60" y="0" width="70" height="300" fill="url(#csp-s)"/></g></g>
+<rect width="300" height="400" fill="url(#csp-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
