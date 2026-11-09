@@ -30,7 +30,7 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [x] shane-douglas | The Franchise, threw down the NWA title 1994, ECW world champion, Triple Threat
 [>] new-jack | ECW hardcore, Gangstas, Danbury, handle the 2000 Mass Transit incident factually only if needed, died 2021
 [>] balls-mahoney | ECW chair-shot brawler, tag titles with Axl Rotten, died 2016
-[>] mike-awesome | ECW world champion, jumped to WCW holding the belt 2000, Masato Tanaka feud, died 2007
+[x] mike-awesome | ECW world champion, jumped to WCW holding the belt 2000, Masato Tanaka feud, died 2007
 [x] al-snow | Head, ECW, WWF Hardcore titles, tag titles with Mankind, Tough Enough trainer, OVW owner
 [x] jerry-lynn | ECW world champion 2001, RVD series, TNA X Division, ROH world title, Hall of Fame (TNA)
 [x] lance-storm | ECW tag titles, WCW US and Canadian titles, WWF IC, Storm Wrestling Academy
@@ -59,6 +59,6 @@ in batches of ~10. Status: [ ] queued, [>] running, [x] built and committed.
 [x] mark-henry | World's Strongest Man, Olympics, Hall of Pain 2011 world title, Hall of Fame 2018, AEW
 [x] beth-phoenix | Glamazon, women's and Divas titles, Royal Rumble 2010 entry, Hall of Fame 2017, Edge
 [x] bray-wyatt | Wyatt Family, The Fiend, WWE and Universal titles, Firefly Fun House, died August 2023
-[>] ken-shamrock | UFC pioneer, World's Most Dangerous Man, WWF IC title, King of the Ring 1998, NWA-TNA world title
+[x] ken-shamrock | UFC pioneer, World's Most Dangerous Man, WWF IC title, King of the Ring 1998, NWA-TNA world title
 [x] mvp | US title 2007-08 record reign, VIP Lounge, Hurt Business, AEW Hurt Syndicate manager
 [x] tully-blanchard | Four Horsemen, Brain Busters with Arn Anderson, WWF tag titles 1988, Hall of Fame 2012
