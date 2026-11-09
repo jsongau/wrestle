@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="ulw-t" id="ulw-r">
+<title id="ulw-t">A winged gold title plate and an oval gold title plate joined on one strap, colored sprint streaks racing in from the left, and a running splash arc landing flat into a hit</title>
+<style>
+#ulw-r .ulw-sw{animation:ulw-sw 12s ease-in-out infinite}
+@keyframes ulw-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#ulw-r .ulw-s{stroke-dasharray:40 61;animation:ulw-s 6s linear infinite}
+@keyframes ulw-s{from{stroke-dashoffset:303}to{stroke-dashoffset:0}}
+#ulw-r .ulw-k{stroke-dasharray:100 100;animation:ulw-k 8s cubic-bezier(.45,0,.5,1) infinite}
+@keyframes ulw-k{0%{stroke-dashoffset:100}50%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#ulw-r .ulw-hit{transform-box:fill-box;transform-origin:center;animation:ulw-hit 8s ease-out infinite}
+@keyframes ulw-hit{0%,50%{transform:scale(.4);opacity:0}53%{opacity:.95}80%,100%{transform:scale(1.5);opacity:0}}
+#ulw-r .ulw-w1{transform-box:fill-box;transform-origin:center;animation:ulw-w1 8s ease-out infinite}
+@keyframes ulw-w1{0%,50%{transform:scale(.2);opacity:0}52%{opacity:.9}76%,100%{transform:scale(1.5);opacity:0}}
+#ulw-r .ulw-bd{transform-origin:226px 226px;animation:ulw-bd 8s ease-in-out infinite}
+@keyframes ulw-bd{0%,48%{transform:scaleX(0);opacity:0}52%{transform:scaleX(1);opacity:1}80%{opacity:1}92%,100%{opacity:0}}
+#ulw-r .ulw-gl{animation:ulw-gl 8s ease-in-out infinite}
+@keyframes ulw-gl{0%,45%{transform:translateX(-80px)}80%,100%{transform:translateX(160px)}}
+#ulw-r .ulw-lk{transform-origin:150px 68px;animation:ulw-lk 8s ease-in-out infinite}
+@keyframes ulw-lk{0%,100%{transform:scale(1)}52%{transform:scale(1.06)}58%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){#ulw-r,#ulw-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="ulw-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="ulw-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="ulw-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="ulw-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="ulw-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="ulw-gg" cx=".4" cy=".5" r=".62"><stop offset="0" stop-color="#5aa9ff" stop-opacity=".4"/><stop offset="1" stop-color="#5aa9ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="ulw-gp" cx=".75" cy=".2" r=".4"><stop offset="0" stop-color="#e0409f" stop-opacity=".32"/><stop offset="1" stop-color="#e0409f" stop-opacity="0"/></radialGradient>
+<linearGradient id="ulw-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="ulw-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#e0409f" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="ulw-pc"><circle cx="112" cy="70" r="26"/><ellipse cx="212" cy="70" rx="26" ry="18"/></clipPath><clipPath id="ulw-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#ulw-k)"><rect width="300" height="400" fill="url(#ulw-g)"/>
+<rect width="300" height="300" fill="url(#ulw-gg)"/><rect width="300" height="300" fill="url(#ulw-gp)"/>
+<path d="M18 236H282" stroke="#5aa9ff" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M24 60H276V80H24Z" fill="#14161b" stroke="#3a3220" stroke-width="1.4"/>
+<path d="M28 70H50M246 70H272" stroke="#7a5c12" stroke-width="1" stroke-dasharray="2 4"/>
+<path d="M84 70L58 48L66 70L52 76L72 82L66 94L94 80Z" fill="url(#ulw-pg)" stroke="#f7e08a" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M84 70L58 48L66 70L52 76L72 82L66 94L94 80Z" transform="translate(224 0) scale(-1 1)" fill="url(#ulw-pg)" stroke="#f7e08a" stroke-width="1.2" stroke-linejoin="round"/>
+<circle cx="112" cy="70" r="26" fill="url(#ulw-pg)" stroke="#f7e08a" stroke-width="1.8"/>
+<circle cx="112" cy="70" r="17" fill="#14161b" stroke="#7a5c12" stroke-width="1.4"/>
+<path d="M112 59.6L114.6 66.4L121.9 66.8L116.2 71.4L118.1 78.4L112 74.4L105.9 78.4L107.8 71.4L102.1 66.8L109.4 66.4Z" fill="#f2cc4b"/>
+<ellipse cx="212" cy="70" rx="26" ry="18" fill="url(#ulw-pg)" stroke="#f7e08a" stroke-width="1.6"/>
+<ellipse cx="212" cy="70" rx="17" ry="10" fill="#14161b" stroke="#7a5c12" stroke-width="1.2"/>
+<path d="M202 70H222" stroke="#5aa9ff" stroke-width="2.6" stroke-linecap="round"/>
+<g class="ulw-lk"><path d="M142 70H182" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round"/><circle cx="162" cy="70" r="5" fill="#d4af37" stroke="#f7e08a" stroke-width="1.2"/></g>
+<g clip-path="url(#ulw-pc)"><g transform="skewX(-24)"><rect class="ulw-gl" x="150" y="38" width="12" height="64" fill="#fff" fill-opacity=".38"/></g></g>
+<path class="ulw-s" style="animation-delay:-0s" pathLength="100" d="M20 150H108" stroke="#5aa9ff" stroke-width="2.4" stroke-linecap="round"/><path class="ulw-s" style="animation-delay:-0.5s" pathLength="100" d="M34 165H116" stroke="#e0409f" stroke-width="2.4" stroke-linecap="round"/><path class="ulw-s" style="animation-delay:-1s" pathLength="100" d="M20 180H96" stroke="#f2cc4b" stroke-width="2.4" stroke-linecap="round"/><path class="ulw-s" style="animation-delay:-1.5s" pathLength="100" d="M34 195H104" stroke="#5aa9ff" stroke-width="2.4" stroke-linecap="round"/><path class="ulw-s" style="animation-delay:-2s" pathLength="100" d="M20 210H84" stroke="#e0409f" stroke-width="2.4" stroke-linecap="round"/><path class="ulw-s" style="animation-delay:-2.5s" pathLength="100" d="M34 225H92" stroke="#5aa9ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M40 206C72 100 172 92 226 224" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="ulw-k" pathLength="100" d="M40 206C72 100 172 92 226 224" fill="none" stroke="url(#ulw-kg)" stroke-width="5" stroke-linecap="round"/>
+<rect class="ulw-bd" x="200" y="220" width="52" height="8" rx="4" fill="#f2cc4b" fill-opacity=".85"/>
+<ellipse class="ulw-w1" cx="226" cy="234" rx="40" ry="6" fill="none" stroke="#5aa9ff" stroke-width="1.6"/>
+<g class="ulw-hit"><path d="M214.7 219.9L192.2 211.7M217.3 215.8L207.1 206.2M221.2 213L211.7 190.9M226 212L226 198M230.8 213L240.3 190.9M234.7 215.8L244.9 206.2M237.3 219.9L259.8 211.7" stroke="#ffc3e4" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#ulw-h)"/>
+<g clip-path="url(#ulw-c)"><g transform="skewX(-16)"><rect class="ulw-sw" x="-60" y="0" width="70" height="300" fill="url(#ulw-s)"/></g></g>
+<rect width="300" height="400" fill="url(#ulw-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

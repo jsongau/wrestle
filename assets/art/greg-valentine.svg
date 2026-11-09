@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="gvl-t" id="gvl-r">
+<title id="gvl-t">Two gold title plates on a black strap, a figure-four lock built from silver leg bars with a dark shin guard and a red ring squeezing where they cross, and a gold elbow drop arc diving off the post into a hit</title>
+<style>
+#gvl-r .gvl-sw{animation:gvl-sw 12s ease-in-out infinite}
+@keyframes gvl-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#gvl-r .gvl-k{stroke-dasharray:100 100;animation:gvl-k 10s cubic-bezier(.4,0,.85,.6) infinite}
+@keyframes gvl-k{0%{stroke-dashoffset:100}50%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#gvl-r .gvl-hit{transform-box:fill-box;transform-origin:center;animation:gvl-hit 10s ease-out infinite}
+@keyframes gvl-hit{0%,50%{transform:scale(.4);opacity:0}53%{opacity:.95}80%,100%{transform:scale(1.5);opacity:0}}
+#gvl-r .gvl-w1{transform-box:fill-box;transform-origin:center;animation:gvl-w1 10s ease-out infinite}
+@keyframes gvl-w1{0%,50%{transform:scale(.2);opacity:0}52%{opacity:.9}76%,100%{transform:scale(1.5);opacity:0}}
+#gvl-r .gvl-lk{transform-origin:110px 212px;animation:gvl-lk 10s ease-in-out infinite}
+@keyframes gvl-lk{0%,20%,100%{transform:scale(1)}30%,44%{transform:scale(.82)}36%{transform:scale(.9)}}
+#gvl-r .gvl-bl{transform-origin:36px 212px;animation:gvl-bl 10s ease-in-out infinite}
+@keyframes gvl-bl{0%,20%,100%{transform:rotate(0)}30%,44%{transform:rotate(-4deg)}}
+#gvl-r .gvl-tq{stroke-dasharray:26 74;animation:gvl-tq 10s linear infinite}
+@keyframes gvl-tq{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+#gvl-r .gvl-gl{animation:gvl-gl 10s ease-in-out infinite}
+@keyframes gvl-gl{0%,45%{transform:translateX(-60px)}80%,100%{transform:translateX(140px)}}
+@media (prefers-reduced-motion:reduce){#gvl-r,#gvl-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="gvl-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="gvl-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="gvl-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="gvl-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="gvl-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="gvl-gg" cx=".5" cy=".34" r=".62"><stop offset="0" stop-color="#d4af37" stop-opacity=".42"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<radialGradient id="gvl-gr" cx=".3" cy=".62" r=".36"><stop offset="0" stop-color="#c8102e" stop-opacity=".4"/><stop offset="1" stop-color="#c8102e" stop-opacity="0"/></radialGradient>
+<linearGradient id="gvl-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="gvl-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a5c12" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="gvl-pc"><path d="M78 54H116L126 68L116 82H78L68 68Z"/><ellipse cx="196" cy="68" rx="28" ry="18"/></clipPath><clipPath id="gvl-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#gvl-k)"><rect width="300" height="400" fill="url(#gvl-g)"/>
+<rect width="300" height="300" fill="url(#gvl-gg)"/><rect width="300" height="300" fill="url(#gvl-gr)"/>
+<path d="M18 236H282" stroke="#d4af37" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M30 58H270V78H30Z" fill="#14161b" stroke="#3a3220" stroke-width="1.4"/>
+<path d="M34 68H62M232 68H266" stroke="#7a5c12" stroke-width="1" stroke-dasharray="2 4"/>
+<path d="M78 54H116L126 68L116 82H78L68 68Z" fill="url(#gvl-pg)" stroke="#f7e08a" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M84 60H110L117 68L110 76H84L77 68Z" fill="#14161b" stroke="#7a5c12" stroke-width="1.2"/>
+<path d="M97 60.6L99 65.2L104 65.7L100.2 69.1L101.3 74L97 71.4L92.7 74L93.8 69.1L90 65.7L95 65.2Z" fill="#e11d2a"/>
+<ellipse cx="196" cy="68" rx="28" ry="18" fill="url(#gvl-pg)" stroke="#f7e08a" stroke-width="1.6"/>
+<ellipse cx="196" cy="68" rx="19" ry="11" fill="#14161b" stroke="#7a5c12" stroke-width="1.2"/>
+<path d="M186 68H206" stroke="#d4af37" stroke-width="2.4" stroke-linecap="round"/>
+<g clip-path="url(#gvl-pc)"><g transform="skewX(-24)"><rect class="gvl-gl" x="150" y="36" width="12" height="64" fill="#fff" fill-opacity=".38"/></g></g>
+<path d="M262 104V236" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="256" y="102" width="12" height="16" rx="3" fill="#e11d2a"/>
+<path d="M34 214H150" stroke="#9aa2ad" stroke-width="10" stroke-linecap="round"/>
+<g class="gvl-bl"><path d="M36 210L76 160L120 222" fill="none" stroke="#cdd2da" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M90 177L110 202" stroke="#2b3038" stroke-width="13" stroke-linecap="round"/><path d="M90 177L110 202" stroke="#d4af37" stroke-width="2" stroke-dasharray="3 3"/></g>
+<path class="gvl-tq" pathLength="100" d="M88 194A28 28 0 0 1 138 198" fill="none" stroke="#ff9aa1" stroke-width="2" stroke-linecap="round"/>
+<g class="gvl-lk"><circle cx="110" cy="212" r="14" fill="none" stroke="#e11d2a" stroke-width="4"/></g>
+<path d="M256 102C246 74 204 74 180 228" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="gvl-k" pathLength="100" d="M256 102C246 74 204 74 180 228" fill="none" stroke="url(#gvl-kg)" stroke-width="4.8" stroke-linecap="round"/>
+<circle cx="180" cy="224" r="6" fill="#cdd2da" stroke="#39414c" stroke-width="2"/>
+<ellipse class="gvl-w1" cx="180" cy="234" rx="34" ry="5.1" fill="none" stroke="#f2cc4b" stroke-width="1.6"/>
+<g class="gvl-hit"><path d="M168.7 223.9L148.1 216.4M171.3 219.8L162.5 211.5M175.2 217L166.5 196.8M180 216L180 204M184.8 217L193.5 196.8M188.7 219.8L197.5 211.5M191.3 223.9L211.9 216.4" stroke="#f7e08a" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#gvl-h)"/>
+<g clip-path="url(#gvl-c)"><g transform="skewX(-16)"><rect class="gvl-sw" x="-60" y="0" width="70" height="300" fill="url(#gvl-s)"/></g></g>
+<rect width="300" height="400" fill="url(#gvl-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

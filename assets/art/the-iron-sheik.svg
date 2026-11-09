@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="irs-t" id="irs-r">
+<title id="irs-t">Two gold Persian clubs swinging in mirror from their handles, a pair of curled-toe boots between them, and a silver spine of vertebrae bending into a deep arch under a red pull arc</title>
+<style>
+#irs-r .irs-sw{animation:irs-sw 12s ease-in-out infinite}
+@keyframes irs-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#irs-r .irs-c1{transform-origin:0px 0px;animation:irs-c1 8s ease-in-out infinite}
+@keyframes irs-c1{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(10deg)}}
+#irs-r .irs-c2{transform-origin:0px 0px;animation:irs-c2 8s ease-in-out infinite}
+@keyframes irs-c2{0%,100%{transform:rotate(14deg)}50%{transform:rotate(-10deg)}}
+#irs-r .irs-ar{transform-origin:150px 228px;animation:irs-ar 8s ease-in-out infinite}
+@keyframes irs-ar{0%,12%,100%{transform:scaleY(.55)}40%,74%{transform:scaleY(1)}}
+#irs-r .irs-pl{stroke-dasharray:100 100;animation:irs-pl 8s ease-in-out infinite}
+@keyframes irs-pl{0%,14%{stroke-dashoffset:100}40%,74%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#irs-r .irs-ah{animation:irs-ah 8s ease-in-out infinite}
+@keyframes irs-ah{0%,36%{opacity:0}40%,74%{opacity:1}86%,100%{opacity:0}}
+#irs-r .irs-cu{animation:irs-cu 8s ease-in-out infinite}
+@keyframes irs-cu{0%,100%{opacity:0.55}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#irs-r,#irs-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="irs-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="irs-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="irs-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="irs-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="irs-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="irs-gg" cx=".5" cy=".32" r=".62"><stop offset="0" stop-color="#d4af37" stop-opacity=".4"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<radialGradient id="irs-gr" cx=".5" cy=".62" r=".4"><stop offset="0" stop-color="#00964b" stop-opacity=".28"/><stop offset="1" stop-color="#00964b" stop-opacity="0"/></radialGradient>
+<linearGradient id="irs-cg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient><clipPath id="irs-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#irs-k)"><rect width="300" height="400" fill="url(#irs-g)"/>
+<rect width="300" height="300" fill="url(#irs-gg)"/><rect width="300" height="300" fill="url(#irs-gr)"/>
+<path d="M18 236H282" stroke="#d4af37" stroke-opacity=".45" stroke-width="1.4"/>
+<g transform="translate(52 154)"><g class="irs-c1"><path d="M-3 0V-22C-15 -36 -15 -74 0 -94C15 -74 15 -36 3 -22V0Z" fill="url(#irs-cg)" stroke="#f7e08a" stroke-width="1.4" stroke-linejoin="round"/><path d="M-11 -40H11M-12 -66H12" stroke="#00964b" stroke-width="3"/><path d="M-12 -53H12" stroke="#e11d2a" stroke-width="2.4"/><circle r="5" fill="#d4af37" stroke="#7a5c12" stroke-width="1.4"/></g></g>
+<g transform="translate(248 154)"><g class="irs-c2"><path d="M-3 0V-22C-15 -36 -15 -74 0 -94C15 -74 15 -36 3 -22V0Z" fill="url(#irs-cg)" stroke="#f7e08a" stroke-width="1.4" stroke-linejoin="round"/><path d="M-11 -40H11M-12 -66H12" stroke="#00964b" stroke-width="3"/><path d="M-12 -53H12" stroke="#e11d2a" stroke-width="2.4"/><circle r="5" fill="#d4af37" stroke="#7a5c12" stroke-width="1.4"/></g></g>
+<g transform="translate(136 106) scale(-1 1)"><path d="M0 0V-38H14V-14C24 -12 33 -9 39 -5V0Z" fill="#1e222a" stroke="#d4af37" stroke-width="1.6" stroke-linejoin="round"/><path d="M0 -30H14" stroke="#e11d2a" stroke-width="2"/><path class="irs-cu" d="M37 -2C47 -2 52 -13 46 -18C42 -21 38 -17 41 -14" fill="none" stroke="#f2cc4b" stroke-width="2.6" stroke-linecap="round"/></g><g transform="translate(164 106) scale(1 1)"><path d="M0 0V-38H14V-14C24 -12 33 -9 39 -5V0Z" fill="#1e222a" stroke="#d4af37" stroke-width="1.6" stroke-linejoin="round"/><path d="M0 -30H14" stroke="#e11d2a" stroke-width="2"/><path class="irs-cu" d="M37 -2C47 -2 52 -13 46 -18C42 -21 38 -17 41 -14" fill="none" stroke="#f2cc4b" stroke-width="2.6" stroke-linecap="round"/></g>
+<g class="irs-ar"><path d="M56 228Q150 92 244 228" fill="none" stroke="#55616e" stroke-width="3"/><rect x="65.4" y="204" width="8" height="12" rx="3" transform="rotate(-51.1 69.4 210)" fill="#cdd2da" stroke="#39414c" stroke-width="1"/><rect x="78.9" y="188.7" width="8" height="12" rx="3" transform="rotate(-45.9 82.9 194.7)" fill="#cdd2da" stroke="#39414c" stroke-width="1"/><rect x="92.3" y="176.2" width="8" height="12" rx="3" transform="rotate(-39.6 96.3 182.2)" fill="#cdd2da" stroke="#39414c" stroke-width="1"/><rect x="105.7" y="166.5" width="8" height="12" rx="3" transform="rotate(-31.8 109.7 172.5)" fill="#cdd2da" stroke="#39414c" stroke-width="1"/><rect x="119.1" y="159.6" width="8" height="12" rx="3" transform="rotate(-22.5 123.1 165.6)" fill="#cdd2da" stroke="#39414c" stroke-width="1"/><rect x="132.6" y="155.4" width="8" height="12" rx="3" transform="rotate(-11.7 136.6 161.4)" fill="#cdd2da" stroke="#39414c" stroke-width="1"/><rect x="146" y="154" width="8" height="12" rx="3" transform="rotate(0 150 160)" fill="#cdd2da" stroke="#39414c" stroke-width="1"/><rect x="159.4" y="155.4" width="8" height="12" rx="3" transform="rotate(11.7 163.4 161.4)" fill="#cdd2da" stroke="#39414c" stroke-width="1"/><rect x="172.9" y="159.6" width="8" height="12" rx="3" transform="rotate(22.5 176.9 165.6)" fill="#cdd2da" stroke="#39414c" stroke-width="1"/><rect x="186.3" y="166.5" width="8" height="12" rx="3" transform="rotate(31.8 190.3 172.5)" fill="#cdd2da" stroke="#39414c" stroke-width="1"/><rect x="199.7" y="176.2" width="8" height="12" rx="3" transform="rotate(39.6 203.7 182.2)" fill="#cdd2da" stroke="#39414c" stroke-width="1"/><rect x="213.1" y="188.7" width="8" height="12" rx="3" transform="rotate(45.9 217.1 194.7)" fill="#cdd2da" stroke="#39414c" stroke-width="1"/><rect x="226.6" y="204" width="8" height="12" rx="3" transform="rotate(51.1 230.6 210)" fill="#cdd2da" stroke="#39414c" stroke-width="1"/></g>
+<path class="irs-pl" pathLength="100" d="M152 158C170 154 184 146 192 134" fill="none" stroke="#e11d2a" stroke-width="3.4" stroke-linecap="round"/>
+<path class="irs-ah" d="M186 134L198 126L196 140Z" fill="#e11d2a"/>
+<rect width="300" height="280" fill="url(#irs-h)"/>
+<g clip-path="url(#irs-c)"><g transform="skewX(-16)"><rect class="irs-sw" x="-60" y="0" width="70" height="300" fill="url(#irs-s)"/></g></g>
+<rect width="300" height="400" fill="url(#irs-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
