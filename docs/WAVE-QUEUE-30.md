@@ -5,9 +5,9 @@
 Ranked by plain-text mentions on existing pages with no wrestler page to link
 to. Same rolling process as docs/WAVE-QUEUE-50.md. [ ] queued, [>] running, [x] committed.
 
-[>] johnny-gargano | NXT TakeOver era, Johnny Wrestling, NXT and NA titles, DIY with Ciampa, 2024 return
+[x] johnny-gargano | NXT TakeOver era, Johnny Wrestling, NXT and NA titles, DIY with Ciampa, 2024 return
 [>] tommaso-ciampa | DIY, NXT Champion, the Gargano feud, Psycho Killer, main roster tag titles
-[>] scott-steiner | Big Poppa Pump, Steiner Brothers, WCW world title, 2002-03 Triple H feud, TNA, Bron Breakker's uncle
+[x] scott-steiner | Big Poppa Pump, Steiner Brothers, WCW world title, 2002-03 Triple H feud, TNA, Bron Breakker's uncle
 [>] rick-steiner | Steiner Brothers, Michigan amateur, WCW/WWF/NJPW tag titles, TV title, Hall of Fame 2022
 [x] hangman-page | AEW world champion, Bullet Club, the Elite, Swerve feud
 [x] paige | NXT women's champion first, Divas title on debut, neck injury retirement, AEW Saraya
@@ -17,7 +17,7 @@ to. Same rolling process as docs/WAVE-QUEUE-50.md. [ ] queued, [>] running, [x] 
 [>] alexa-bliss | five-time women's champion, Fiend era, return 2025
 [x] darby-allin | AEW TNT titles, Sting partnership, Everest climb
 [x] rhyno | ECW world and TV titles, Gore, WWF Hardcore, US title, politics
-[>] john-morrison | Johnny Nitro, MNM, ECW title, Lucha Underground Johnny Mundo, IC titles
+[x] john-morrison | Johnny Nitro, MNM, ECW title, Lucha Underground Johnny Mundo, IC titles
 [>] harley-race | eight-time NWA champion, King Harley, WWF King of the Ring, died 2019
 [>] adam-cole | Undisputed Era, NXT longest champion, ROH three-time, AEW
 [x] naomi | Funkadactyls, SmackDown women's titles, Trinity in TNA, 2025 cash-in

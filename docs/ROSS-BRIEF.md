@@ -37,3 +37,4 @@ Report back (concise, under 400 words): sections emitted, record row count, FAQ 
 - ECW pages to link where relevant: /promotions/ecw/, /titles/ecw-world-championship/, /tag-teams/dudley-boyz/, /wrestlers/bully-ray/, /wrestlers/d-von/, /wrestlers/spike-dudley/, /promotions/tna/, /promotions/nwa/. ls first.
 - Chris Benoit: never link him (standing site rule). Mention a Benoit bout only if it is a career-defining fact, in plain text, no feature card.
 - If the subject wrestled under other names (Tazz, Scotty Flamingo, Chris Parks), list them in personas; the site's link aliases are added by Mike afterwards. Put the alias names in your report.
+- Do NOT use the user's own browser (any claude-in-chrome or built-in browser tool) for research. If the web budget is exhausted, wait for the hourly reset or flag the gap with ⚑.
