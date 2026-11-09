@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="chs-t" id="chs-r">
+<title id="chs-t">An empty amateur wrestling headgear frame with red ear cups and blue straps, a red and a blue star side by side, a mat circle and a suplex arc landing</title>
+<style>
+#chs-r .chs-sw{animation:chs-sw 12s ease-in-out infinite}
+@keyframes chs-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#chs-r .chs-k{stroke-dasharray:100 100;animation:chs-k 9s cubic-bezier(.55,0,.2,1) infinite}
+@keyframes chs-k{0%{stroke-dashoffset:100}44%,78%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#chs-r .chs-hit{transform-box:fill-box;transform-origin:center;animation:chs-hit 9s ease-out infinite}
+@keyframes chs-hit{0%,44%{transform:scale(.4);opacity:0}47%{opacity:.95}74%,100%{transform:scale(1.5);opacity:0}}
+#chs-r .chs-w1{transform-box:fill-box;transform-origin:center;animation:chs-w1 9s ease-out infinite}
+@keyframes chs-w1{0%,44%{transform:scale(.2);opacity:0}46%{opacity:.9}70%,100%{transform:scale(1.5);opacity:0}}
+#chs-r .chs-s1,#chs-r .chs-s2{transform-box:fill-box;transform-origin:center;animation:chs-s 6s ease-in-out infinite}
+#chs-r .chs-s2{animation-delay:-3s}
+@keyframes chs-s{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.8);opacity:.6}}
+#chs-r .chs-gr{animation:chs-gr 9s ease-in-out infinite}
+@keyframes chs-gr{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){#chs-r,#chs-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="chs-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="chs-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="chs-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="chs-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="chs-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="chs-gg" cx=".3" cy=".36" r=".5"><stop offset="0" stop-color="#c8102e" stop-opacity=".45"/><stop offset="1" stop-color="#c8102e" stop-opacity="0"/></radialGradient>
+<radialGradient id="chs-gb" cx=".72" cy=".4" r=".5"><stop offset="0" stop-color="#1e73be" stop-opacity=".5"/><stop offset="1" stop-color="#1e73be" stop-opacity="0"/></radialGradient>
+<linearGradient id="chs-eg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4d55"/><stop offset=".55" stop-color="#c8102e"/><stop offset="1" stop-color="#7a0f16"/></linearGradient>
+<linearGradient id="chs-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2e5fa3" stop-opacity=".15"/><stop offset="1" stop-color="#ff4d55"/></linearGradient><clipPath id="chs-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#chs-k)"><rect width="300" height="400" fill="url(#chs-g)"/>
+<rect width="300" height="300" fill="url(#chs-gg)"/><rect width="300" height="300" fill="url(#chs-gb)"/>
+<ellipse cx="150" cy="232" rx="118" ry="16" fill="none" stroke="#c8102e" stroke-opacity=".6" stroke-width="3"/>
+<ellipse cx="150" cy="232" rx="40" ry="5" fill="none" stroke="#e8eaed" stroke-opacity=".35" stroke-width="1.4"/>
+<path d="M58 234C52 96 248 96 242 234" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="chs-k" pathLength="100" d="M58 234C52 96 248 96 242 234" fill="none" stroke="url(#chs-kg)" stroke-width="4.4" stroke-linecap="round"/>
+<g class="chs-gr"><ellipse cx="150" cy="134" rx="40" ry="56" fill="none" stroke="#e8eaed" stroke-opacity=".22" stroke-dasharray="3 5"/><path d="M112 128C112 70 188 70 188 128" fill="none" stroke="#2e5fa3" stroke-width="7" stroke-linecap="round"/><path d="M150 76V60" stroke="#2e5fa3" stroke-width="6" stroke-linecap="round"/><rect x="138" y="52" width="24" height="10" rx="5" fill="#1e73be" stroke="#8fc4f0"/><path d="M118 172C126 196 174 196 182 172" fill="none" stroke="#2e5fa3" stroke-width="5" stroke-linecap="round"/><rect x="136" y="186" width="28" height="14" rx="7" fill="#1e73be" stroke="#8fc4f0" stroke-width="1.4"/><path d="M108 116C126 116 132 132 128 152C124 172 112 178 100 176C88 166 88 128 108 116Z" fill="url(#chs-eg)" stroke="#ff9aa1" stroke-width="2"/><path d="M192 116C174 116 168 132 172 152C176 172 188 178 200 176C212 166 212 128 192 116Z" fill="url(#chs-eg)" stroke="#ff9aa1" stroke-width="2"/><path d="M110 126C120 132 122 156 112 168M190 126C180 132 178 156 188 168" fill="none" stroke="#7a0f16" stroke-width="2.4" stroke-linecap="round"/></g>
+<path class="chs-s1" d="M72 35L76.1 46.3L88.2 46.7L78.7 54.2L82 65.8L72 59L62 65.8L65.3 54.2L55.8 46.7L67.9 46.3Z" fill="#e11d2a" stroke="#ff9aa1" stroke-width="1.2"/>
+<path class="chs-s2" d="M228 35L232.1 46.3L244.2 46.7L234.7 54.2L238 65.8L228 59L218 65.8L221.3 54.2L211.8 46.7L223.9 46.3Z" fill="#1e73be" stroke="#8fc4f0" stroke-width="1.2"/>
+<ellipse class="chs-w1" cx="242" cy="234" rx="38" ry="5.7" fill="none" stroke="#5aa9ff" stroke-width="1.6"/>
+<g class="chs-hit"><path d="M230.7 227.9L210.1 220.4M233.3 223.8L224.5 215.5M237.2 221L228.5 200.8M242 220L242 208M246.8 221L255.5 200.8M250.7 223.8L259.5 215.5M253.3 227.9L273.9 220.4" stroke="#8fc4f0" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#chs-h)"/>
+<g clip-path="url(#chs-c)"><g transform="skewX(-16)"><rect class="chs-sw" x="-60" y="0" width="70" height="300" fill="url(#chs-s)"/></g></g>
+<rect width="300" height="400" fill="url(#chs-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="mfd-t" id="mfd-r">
+<title id="mfd-t">An abstract red cup tilted in the top right corner over a money-green glow, gold coins, three gold Marine chevrons and a high, thin frog splash arc dropping to the floor</title>
+<style>
+#mfd-r .mfd-sw{animation:mfd-sw 12s ease-in-out infinite}
+@keyframes mfd-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#mfd-r .mfd-k{stroke-dasharray:100 100;animation:mfd-k 8s cubic-bezier(.6,0,.8,.5) infinite}
+@keyframes mfd-k{0%{stroke-dashoffset:100}44%,78%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#mfd-r .mfd-hit{transform-box:fill-box;transform-origin:center;animation:mfd-hit 8s ease-out infinite}
+@keyframes mfd-hit{0%,44%{transform:scale(.4);opacity:0}47%{opacity:.95}74%,100%{transform:scale(1.5);opacity:0}}
+#mfd-r .mfd-w1{transform-box:fill-box;transform-origin:center;animation:mfd-w1 8s ease-out infinite}
+@keyframes mfd-w1{0%,44%{transform:scale(.2);opacity:0}46%{opacity:.9}70%,100%{transform:scale(1.5);opacity:0}}
+#mfd-r .mfd-cp{transform-origin:226px 148px;animation:mfd-cp 8s ease-in-out infinite}
+@keyframes mfd-cp{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+#mfd-r .mfd-cn{animation:mfd-cn 6s ease-in-out infinite}
+@keyframes mfd-cn{0%,100%{opacity:0.4}50%{opacity:1}}
+#mfd-r .mfd-ch{animation:mfd-ch 8s ease-in-out infinite}
+@keyframes mfd-ch{0%,100%{opacity:.55}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#mfd-r,#mfd-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="mfd-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="mfd-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="mfd-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="mfd-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="mfd-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="mfd-gg" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#00964b" stop-opacity=".6"/><stop offset="1" stop-color="#00964b" stop-opacity="0"/></radialGradient>
+<linearGradient id="mfd-cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4d55"/><stop offset=".55" stop-color="#c8102e"/><stop offset="1" stop-color="#7a0f16"/></linearGradient>
+<linearGradient id="mfd-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#00c765" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><clipPath id="mfd-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#mfd-k)"><rect width="300" height="400" fill="url(#mfd-g)"/>
+<rect width="300" height="300" fill="url(#mfd-gg)"/>
+<path d="M18 236H282" stroke="#58d98f" stroke-opacity=".45" stroke-width="1.4"/>
+<g class="mfd-ch"><path d="M42 170L66 158L90 170M42 181L66 169L90 181M42 192L66 180L90 192" fill="none" stroke="#d4af37" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g class="mfd-cp"><g transform="translate(226 96) rotate(14)"><path d="M-24 -38H24L17 32Q16 38 10 38H-10Q-16 38 -17 32Z" fill="url(#mfd-cg)" stroke="#ff9aa1" stroke-width="1.4" stroke-linejoin="round"/><path d="M-21 -14H21M-19 4H19" stroke="#7a0f16" stroke-width="1.6"/><ellipse cx="0" cy="-38" rx="24" ry="5" fill="#e8eaed" stroke="#ff9aa1" stroke-width="1.2"/><path d="M-12 -26L-8 24" stroke="#fff" stroke-opacity=".35" stroke-width="4" stroke-linecap="round"/></g></g>
+<path d="M36 128C64 20 196 12 168 234" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="mfd-k" pathLength="100" d="M36 128C64 20 196 12 168 234" fill="none" stroke="url(#mfd-kg)" stroke-width="4.4" stroke-linecap="round"/>
+<ellipse class="mfd-w1" cx="168" cy="232" rx="40" ry="6" fill="none" stroke="#58d98f" stroke-width="1.6"/>
+<g class="mfd-hit"><path d="M154.8 229.2L130.4 220.3M157.8 224.4L147.6 214.8M162.5 221.1L152.2 197.3M168 220L168 206M173.5 221.1L183.8 197.3M178.2 224.4L188.4 214.8M181.2 229.2L205.6 220.3" stroke="#f2cc4b" stroke-width="2.2" stroke-linecap="round"/></g>
+<g class="mfd-cn"><circle cx="240" cy="176" r="8" fill="#d4af37" stroke="#f7e08a" stroke-width="1.2"/><circle cx="240" cy="176" r="4.4" fill="none" stroke="#7a5c12" stroke-width="1.2"/><circle cx="266" cy="150" r="6" fill="#d4af37" stroke="#f7e08a" stroke-width="1.2"/><circle cx="266" cy="150" r="3.3" fill="none" stroke="#7a5c12" stroke-width="1.2"/><circle cx="214" cy="206" r="5" fill="#d4af37" stroke="#f7e08a" stroke-width="1.2"/><circle cx="214" cy="206" r="2.8" fill="none" stroke="#7a5c12" stroke-width="1.2"/></g>
+<rect width="300" height="280" fill="url(#mfd-h)"/>
+<g clip-path="url(#mfd-c)"><g transform="skewX(-16)"><rect class="mfd-sw" x="-60" y="0" width="70" height="300" fill="url(#mfd-s)"/></g></g>
+<rect width="300" height="400" fill="url(#mfd-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="tlb-t" id="tlb-r">
+<title id="tlb-t">Four gold-lined black pillars lighting one after another, and a gold slingshot suplex arc springing off the ropes, rising high and falling back over to the left</title>
+<style>
+#tlb-r .tlb-sw{animation:tlb-sw 12s ease-in-out infinite}
+@keyframes tlb-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#tlb-r .tlb-pl{animation:tlb-pl 10s ease-in-out infinite}
+@keyframes tlb-pl{0%,100%{opacity:.45}8%,40%{opacity:1}}
+#tlb-r .tlb-k{stroke-dasharray:100 100;animation:tlb-k 10s cubic-bezier(.4,0,.7,.6) infinite}
+@keyframes tlb-k{0%{stroke-dashoffset:100}50%,82%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#tlb-r .tlb-hit{transform-box:fill-box;transform-origin:center;animation:tlb-hit 10s ease-out infinite}
+@keyframes tlb-hit{0%,50%{transform:scale(.4);opacity:0}53%{opacity:.95}80%,100%{transform:scale(1.5);opacity:0}}
+#tlb-r .tlb-w1{transform-box:fill-box;transform-origin:center;animation:tlb-w1 10s ease-out infinite}
+@keyframes tlb-w1{0%,50%{transform:scale(.2);opacity:0}52%{opacity:.9}76%,100%{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){#tlb-r,#tlb-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="tlb-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="tlb-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="tlb-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="tlb-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="tlb-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="tlb-gg" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#d4af37" stop-opacity=".45"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="tlb-pg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2b2a22"/><stop offset="1" stop-color="#0e1014"/></linearGradient>
+<linearGradient id="tlb-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><clipPath id="tlb-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#tlb-k)"><rect width="300" height="400" fill="url(#tlb-g)"/>
+<rect width="300" height="300" fill="url(#tlb-gg)"/>
+<path d="M18 236H282" stroke="#d4af37" stroke-opacity=".45" stroke-width="1.4"/>
+<g class="tlb-pl" style="animation-delay:0s"><rect x="72" y="74" width="24" height="158" fill="url(#tlb-pg)" stroke="#d4af37" stroke-width="1.4"/><path d="M67 74H101M67 232H101" stroke="#f2cc4b" stroke-width="4"/><path d="M79 84V222M89 84V222" stroke="#7a5c12" stroke-width="1.2"/></g><g class="tlb-pl" style="animation-delay:0.7s"><rect x="116" y="74" width="24" height="158" fill="url(#tlb-pg)" stroke="#d4af37" stroke-width="1.4"/><path d="M111 74H145M111 232H145" stroke="#f2cc4b" stroke-width="4"/><path d="M123 84V222M133 84V222" stroke="#7a5c12" stroke-width="1.2"/></g><g class="tlb-pl" style="animation-delay:1.4s"><rect x="160" y="74" width="24" height="158" fill="url(#tlb-pg)" stroke="#d4af37" stroke-width="1.4"/><path d="M155 74H189M155 232H189" stroke="#f2cc4b" stroke-width="4"/><path d="M167 84V222M177 84V222" stroke="#7a5c12" stroke-width="1.2"/></g><g class="tlb-pl" style="animation-delay:2.1s"><rect x="204" y="74" width="24" height="158" fill="url(#tlb-pg)" stroke="#d4af37" stroke-width="1.4"/><path d="M199 74H233M199 232H233" stroke="#f2cc4b" stroke-width="4"/><path d="M211 84V222M221 84V222" stroke="#7a5c12" stroke-width="1.2"/></g>
+<path d="M254 150H286M254 188H286" stroke="#b9c2cb" stroke-opacity=".5" stroke-width="2.2"/>
+<path d="M262 196C236 196 226 160 230 110C236 30 70 28 52 234" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="tlb-k" pathLength="100" d="M262 196C236 196 226 160 230 110C236 30 70 28 52 234" fill="none" stroke="url(#tlb-kg)" stroke-width="4.6" stroke-linecap="round"/>
+<ellipse class="tlb-w1" cx="52" cy="234" rx="38" ry="5.7" fill="none" stroke="#f2cc4b" stroke-width="1.6"/>
+<g class="tlb-hit"><path d="M40.7 227.9L20.1 220.4M43.3 223.8L34.5 215.5M47.2 221L38.5 200.8M52 220L52 208M56.8 221L65.5 200.8M60.7 223.8L69.5 215.5M63.3 227.9L83.9 220.4" stroke="#f2cc4b" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#tlb-h)"/>
+<g clip-path="url(#tlb-c)"><g transform="skewX(-16)"><rect class="tlb-sw" x="-60" y="0" width="70" height="300" fill="url(#tlb-s)"/></g></g>
+<rect width="300" height="400" fill="url(#tlb-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="tjr-t" id="tjr-r">
+<title id="tjr-t">Soft green mist clouds puffing out from the top left, and a red buzzsaw kick spiral winding outward to a sharp hit</title>
+<style>
+#tjr-r .tjr-sw{animation:tjr-sw 12s ease-in-out infinite}
+@keyframes tjr-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#tjr-r .tjr-m0,#tjr-r .tjr-m1{transform-box:fill-box;transform-origin:center;animation:tjr-m 7s ease-in-out infinite}
+#tjr-r .tjr-m1{animation-delay:-3.5s}
+@keyframes tjr-m{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.18);opacity:.55}}
+#tjr-r .tjr-k{stroke-dasharray:100 100;animation:tjr-k 7s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes tjr-k{0%{stroke-dashoffset:100}40%,76%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#tjr-r .tjr-hit{transform-box:fill-box;transform-origin:center;animation:tjr-hit 7s ease-out infinite}
+@keyframes tjr-hit{0%,40%{transform:scale(.4);opacity:0}43%{opacity:.95}70%,100%{transform:scale(1.5);opacity:0}}
+#tjr-r .tjr-rg{transform-origin:176px 148px;animation:tjr-rg 14s linear infinite}
+@keyframes tjr-rg{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#tjr-r,#tjr-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="tjr-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="tjr-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="tjr-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="tjr-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="tjr-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="tjr-gg" cx=".3" cy=".24" r=".5"><stop offset="0" stop-color="#00964b" stop-opacity=".5"/><stop offset="1" stop-color="#00964b" stop-opacity="0"/></radialGradient>
+<radialGradient id="tjr-gr" cx=".6" cy=".4" r=".5"><stop offset="0" stop-color="#c8102e" stop-opacity=".5"/><stop offset="1" stop-color="#c8102e" stop-opacity="0"/></radialGradient>
+<radialGradient id="tjr-mg"><stop offset="0" stop-color="#7fe0b0" stop-opacity=".9"/><stop offset=".6" stop-color="#2fbf71" stop-opacity=".55"/><stop offset="1" stop-color="#00964b" stop-opacity="0"/></radialGradient>
+<linearGradient id="tjr-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#c8102e" stop-opacity=".15"/><stop offset="1" stop-color="#ff4d55"/></linearGradient><clipPath id="tjr-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#tjr-k)"><rect width="300" height="400" fill="url(#tjr-g)"/>
+<rect width="300" height="300" fill="url(#tjr-gg)"/><rect width="300" height="300" fill="url(#tjr-gr)"/>
+<path d="M18 236H282" stroke="#2fbf71" stroke-opacity=".45" stroke-width="1.4"/>
+<g class="tjr-rg"><circle cx="176" cy="148" r="84" fill="none" stroke="#ff4d55" stroke-opacity=".3" stroke-dasharray="2 9"/></g>
+<circle class="tjr-m0" cx="70" cy="70" r="26" fill="url(#tjr-mg)"/><circle class="tjr-m1" cx="104" cy="56" r="20" fill="url(#tjr-mg)"/><circle class="tjr-m0" cx="48" cy="104" r="18" fill="url(#tjr-mg)"/><circle class="tjr-m1" cx="96" cy="96" r="22" fill="url(#tjr-mg)"/><circle class="tjr-m0" cx="130" cy="82" r="14" fill="url(#tjr-mg)"/>
+<path d="M170 148L169.3 146.8L168.9 145.4L168.8 143.8L169 142L169.7 140.3L170.7 138.6L172.2 137L174.1 135.8L176.3 134.8L178.7 134.3L181.4 134.2L184.2 134.7L186.9 135.7L189.5 137.4L191.9 139.5L193.9 142.2L195.4 145.3L196.4 148.8L196.7 152.5L196.3 156.4L195.2 160.3L193.3 164L190.7 167.5L187.4 170.5L183.5 172.9L179.2 174.6L174.4 175.6L169.4 175.6L164.3 174.8L159.3 172.9L154.7 170.2L150.4 166.6L146.8 162.1L144 157L142.2 151.3L141.3 145.3L141.6 139L142.9 132.8L145.5 126.7L149.1 121.1L153.8 116.2L159.4 112L165.8 108.9L172.8 106.9L180.1 106.2L187.6 106.8L195 108.8L202.1 112.1L208.6 116.7L214.2 122.4L218.9 129.2L222.3 136.9L224.3 145.2L224.9 153.8L223.8 162.5L221.3 171.1L217.1 179.1L211.6 186.5L204.7 192.8L196.7 197.9L187.7 201.5L178.2 203.6L168.3 203.9L158.3 202.4L148.7 199.2L139.6 194.2L131.4 187.6L124.5 179.6L119 170.3L115.2 160.1L113.2 149.2L113.2 138.1L115.2 126.9L119.1 116.1L125 106.1L132.6 97.2L141.8 89.7L152.3 83.8L163.8 79.9L176 78" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="tjr-k" pathLength="100" d="M170 148L169.3 146.8L168.9 145.4L168.8 143.8L169 142L169.7 140.3L170.7 138.6L172.2 137L174.1 135.8L176.3 134.8L178.7 134.3L181.4 134.2L184.2 134.7L186.9 135.7L189.5 137.4L191.9 139.5L193.9 142.2L195.4 145.3L196.4 148.8L196.7 152.5L196.3 156.4L195.2 160.3L193.3 164L190.7 167.5L187.4 170.5L183.5 172.9L179.2 174.6L174.4 175.6L169.4 175.6L164.3 174.8L159.3 172.9L154.7 170.2L150.4 166.6L146.8 162.1L144 157L142.2 151.3L141.3 145.3L141.6 139L142.9 132.8L145.5 126.7L149.1 121.1L153.8 116.2L159.4 112L165.8 108.9L172.8 106.9L180.1 106.2L187.6 106.8L195 108.8L202.1 112.1L208.6 116.7L214.2 122.4L218.9 129.2L222.3 136.9L224.3 145.2L224.9 153.8L223.8 162.5L221.3 171.1L217.1 179.1L211.6 186.5L204.7 192.8L196.7 197.9L187.7 201.5L178.2 203.6L168.3 203.9L158.3 202.4L148.7 199.2L139.6 194.2L131.4 187.6L124.5 179.6L119 170.3L115.2 160.1L113.2 149.2L113.2 138.1L115.2 126.9L119.1 116.1L125 106.1L132.6 97.2L141.8 89.7L152.3 83.8L163.8 79.9L176 78" fill="none" stroke="url(#tjr-kg)" stroke-width="4.4" stroke-linecap="round"/>
+<circle cx="176" cy="148" r="5" fill="#ff4d55"/>
+<g class="tjr-hit"><path d="M164.7 71.9L145.9 65.1M167.3 67.8L158.5 59.5M171.2 65L163.3 46.6M176 64L176 52M180.8 65L188.7 46.6M184.7 67.8L193.5 59.5M187.3 71.9L206.1 65.1" stroke="#7fe0b0" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#tjr-h)"/>
+<g clip-path="url(#tjr-c)"><g transform="skewX(-16)"><rect class="tjr-sw" x="-60" y="0" width="70" height="300" fill="url(#tjr-s)"/></g></g>
+<rect width="300" height="400" fill="url(#tjr-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
