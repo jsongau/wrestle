@@ -9,14 +9,14 @@ to. Same rolling process as docs/WAVE-QUEUE-50.md. [ ] queued, [>] running, [x] 
 [>] tommaso-ciampa | DIY, NXT Champion, the Gargano feud, Psycho Killer, main roster tag titles
 [>] scott-steiner | Big Poppa Pump, Steiner Brothers, WCW world title, 2002-03 Triple H feud, TNA, Bron Breakker's uncle
 [>] rick-steiner | Steiner Brothers, Michigan amateur, WCW/WWF/NJPW tag titles, TV title, Hall of Fame 2022
-[>] hangman-page | AEW world champion, Bullet Club, the Elite, Swerve feud
-[>] paige | NXT women's champion first, Divas title on debut, neck injury retirement, AEW Saraya
+[x] hangman-page | AEW world champion, Bullet Club, the Elite, Swerve feud
+[x] paige | NXT women's champion first, Divas title on debut, neck injury retirement, AEW Saraya
 [x] dean-malenko | Man of 1,000 Holds, ECW TV, WCW cruiserweight and US titles, Radicalz
-[>] test | Corporate Test, tag titles, IC and Hardcore, ECW brand, died 2009
+[x] test | Corporate Test, tag titles, IC and Hardcore, ECW brand, died 2009
 [~] logan-paul | HOLD: headline-only sourcing, birth date/place missing; re-research when the fetch budget resets. | WWE US Champion, WrestleMania matches, Prime, celebrity-to-wrestler
 [>] alexa-bliss | five-time women's champion, Fiend era, return 2025
 [x] darby-allin | AEW TNT titles, Sting partnership, Everest climb
-[>] rhyno | ECW world and TV titles, Gore, WWF Hardcore, US title, politics
+[x] rhyno | ECW world and TV titles, Gore, WWF Hardcore, US title, politics
 [>] john-morrison | Johnny Nitro, MNM, ECW title, Lucha Underground Johnny Mundo, IC titles
 [>] harley-race | eight-time NWA champion, King Harley, WWF King of the Ring, died 2019
 [>] adam-cole | Undisputed Era, NXT longest champion, ROH three-time, AEW

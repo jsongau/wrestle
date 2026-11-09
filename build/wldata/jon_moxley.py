@@ -424,7 +424,7 @@ DATA = dict(
                       "career — at WrestleDream on October 12, 2024."),
             dict(name="Hangman Adam Page",
                  desc="Two Texas Deathmatches, both landmarks: Revolution 2023, five stars, "
-                      "Moxley's win; All In: Texas 2025, five and a half, Page's — the match "
+                      "won by Page; All In: Texas 2025, five and a half, also Page's — the match "
                       "that ended the 273-day fortress reign and remains the highest-rated AEW "
                       "match of its year."),
             dict(name="CM Punk",
