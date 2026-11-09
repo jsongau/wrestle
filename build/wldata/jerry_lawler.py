@@ -38,7 +38,7 @@ ROWS = [
     dict(result="W", date="1988-05-09", promo="AWA", landmark=True,
          event="AWA house show, Memphis", opponent="Curt Hennig",
          stip="Ends Hennig's 373-day reign", title="AWA World Heavyweight"),
-    dict(result="W", date="1988-12-15", promo="AWA", landmark=True,
+    dict(result="W", date="1988-12-13", promo="AWA", landmark=True,
          event="SuperClash III", opponent="Kerry Von Erich",
          stip="Unifies the AWA and WCCW world titles", title="AWA World / WCCW World"),
     # ---- WWF
@@ -266,9 +266,9 @@ DATA = dict(
         rows=[
             dict(ic="AWA", name="AWA World Heavyweight Championship", count="1",
                  sub="May 9, 1988, Memphis house show, from Curt Hennig &middot; unified with the "
-                     "WCCW title on December 15, 1988"),
+                     "WCCW title on December 13, 1988"),
             dict(ic="UN", name="USWA Unified World Heavyweight Championship", count="28",
-                 sub="Created December 15, 1988 at SuperClash III over Kerry Von Erich &middot; traded "
+                 sub="Created December 13, 1988 at SuperClash III over Kerry Von Erich &middot; traded "
                      "with Sid July 16, 1994 (forfeit), February 6, 1995, August 30 and September 2, 1996 "
                      "&middot; last lost August 8, 1997, to Dutch Mantel"),
             dict(ic="SH", name="AWA Southern Heavyweight Championship", count="52",
@@ -499,9 +499,9 @@ DATA = dict(
                  sub="58 across the title's versions, 52 in its main NWA and AWA line, per the lineage. "
                      "His biography lists 57. Many early dates are approximate."),
             dict(name="28 USWA Unified World Heavyweight Championship reigns",
-                 sub="From December 15, 1988 to August 8, 1997."),
+                 sub="From December 13, 1988 to August 8, 1997."),
             dict(name="Unified two world titles",
-                 sub="Beat Kerry Von Erich at SuperClash III on December 15, 1988, joining the AWA and WCCW titles."),
+                 sub="Beat Kerry Von Erich at SuperClash III on December 13, 1988, joining the AWA and WCCW titles."),
             dict(name="WWE title shots at 61",
                  sub="Raw on November 29, 2010 and Elimination Chamber on February 20, 2011, both against The Miz."),
             dict(name="Wrestled in six decades",
@@ -537,12 +537,12 @@ DATA = dict(
             q="Did Jerry Lawler ever win a world title?",
             a="Yes. He beat Curt Hennig for the AWA World Heavyweight Championship on May 9, 1988 in "
               "Memphis, and unified it with the WCCW title by beating Kerry Von Erich at SuperClash III "
-              "on December 15, 1988. That became the USWA Unified World title, which he held 28 times. He "
+              "on December 13, 1988. That became the USWA Unified World title, which he held 28 times. He "
               "never held the WWF or WWE Championship.",
             q_ld="Did Jerry Lawler ever win a world championship?",
             a_ld="Yes. Jerry Lawler won the AWA World Heavyweight Championship from Curt Hennig on May 9, "
                  "1988, and unified it with the WCCW World title by beating Kerry Von Erich at SuperClash "
-                 "III on December 15, 1988. He held the resulting USWA Unified World Heavyweight "
+                 "III on December 13, 1988. He held the resulting USWA Unified World Heavyweight "
                  "Championship 28 times. He never won the WWE Championship."),
         dict(
             q="How many times did Jerry Lawler win the Southern Heavyweight title?",

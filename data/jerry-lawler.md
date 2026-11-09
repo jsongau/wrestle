@@ -48,7 +48,7 @@ Short keys used below:
 
 ## Championships and accolades
 - AWA World Heavyweight Championship ×1: May 9, 1988, beat Curt Hennig at a Memphis house show (ended Hennig's 373-day reign). [W] · data/mr-perfect.md ([S3] https://en.wikipedia.org/wiki/AWA_World_Heavyweight_Championship)
-- USWA Unified World Heavyweight Championship ×28: created when he beat Kerry Von Erich at SuperClash III, December 15, 1988, unifying the AWA and WCCW world titles; last lost August 8, 1997 to Dutch Mantel in an "All Body Hair" match. [W]
+- USWA Unified World Heavyweight Championship ×28: created when he beat Kerry Von Erich at SuperClash III, December 13, 1988, unifying the AWA and WCCW world titles; last lost August 8, 1997 to Dutch Mantel in an "All Body Hair" match. [W]
   - Reigns traded with Sid: lost by forfeit July 16, 1994 in Memphis; regained February 6, 1995; lost August 30, 1996; regained September 2, 1996. [USWA]
 - WCWA World Heavyweight Championship ×3 (no reign dates given). [W]
 - CWA World Heavyweight Championship ×1: November 12, 1979, from Superstar Billy Graham. [W]
