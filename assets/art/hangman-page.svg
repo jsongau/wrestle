@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="hgp-t" id="hgp-r">
+<title id="hgp-t">A brown cowboy hat, a lasso loop spinning in the top corner with its rope trailing down, and a brown and gold lariat arc launching over the top rope into a hit</title>
+<style>
+#hgp-r .hgp-sw{animation:hgp-sw 12s ease-in-out infinite}
+@keyframes hgp-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#hgp-r .hgp-k{stroke-dasharray:100 100;animation:hgp-k 9s cubic-bezier(.45,0,.4,1) infinite}
+@keyframes hgp-k{0%{stroke-dashoffset:100}46%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#hgp-r .hgp-hit{transform-box:fill-box;transform-origin:center;animation:hgp-hit 9s ease-out infinite}
+@keyframes hgp-hit{0%,46%{transform:scale(.4);opacity:0}49%{opacity:.95}76%,100%{transform:scale(1.5);opacity:0}}
+#hgp-r .hgp-w1{transform-box:fill-box;transform-origin:center;animation:hgp-w1 9s ease-out infinite}
+@keyframes hgp-w1{0%,46%{transform:scale(.2);opacity:0}48%{opacity:.9}72%,100%{transform:scale(1.5);opacity:0}}
+#hgp-r .hgp-ls{transform-origin:214px 56px;animation:hgp-ls 6s ease-in-out infinite}
+@keyframes hgp-ls{0%,50%,100%{transform:scaleX(1) rotate(-6deg)}25%,75%{transform:scaleX(.72) rotate(6deg)}}
+#hgp-r .hgp-ht{transform-origin:52px 80px;animation:hgp-ht 9s ease-in-out infinite}
+@keyframes hgp-ht{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(3deg)}}
+@media (prefers-reduced-motion:reduce){#hgp-r,#hgp-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="hgp-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="hgp-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="hgp-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="hgp-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="hgp-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="hgp-gg" cx=".55" cy=".34" r=".6"><stop offset="0" stop-color="#a97b48" stop-opacity=".5"/><stop offset="1" stop-color="#a97b48" stop-opacity="0"/></radialGradient>
+<linearGradient id="hgp-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#8a6430" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><clipPath id="hgp-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#hgp-k)"><rect width="300" height="400" fill="url(#hgp-g)"/>
+<rect width="300" height="300" fill="url(#hgp-gg)"/>
+<path d="M18 236H282" stroke="#d8b078" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M18 128H98M18 156H98M18 184H98" stroke="#d8b078" stroke-opacity=".7" stroke-width="2.4"/>
+<path d="M98 110V234" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="92" y="108" width="12" height="16" rx="3" fill="#a3591c"/>
+<path d="M250 62C266 86 248 108 266 132S258 176 274 196" fill="none" stroke="#a97b48" stroke-width="2.6" stroke-linecap="round"/>
+<g class="hgp-ls"><ellipse cx="214" cy="56" rx="38" ry="11" fill="none" stroke="#d8b078" stroke-width="3"/>
+<ellipse cx="214" cy="56" rx="38" ry="11" fill="none" stroke="#8a6430" stroke-width="1" stroke-dasharray="3 3"/><circle cx="250" cy="60" r="3.4" fill="#d4af37"/></g>
+<g class="hgp-ht"><path d="M14 80Q52 98 92 80Q86 90 52 92Q20 90 14 80Z" fill="#8a6430" stroke="#d8b078" stroke-width="1.4"/>
+<path d="M30 82Q28 52 40 44Q52 54 64 44Q76 52 74 82Q52 88 30 82Z" fill="#a97b48" stroke="#d8b078" stroke-width="1.4"/>
+<path d="M30 76Q52 82 74 76" fill="none" stroke="#d4af37" stroke-width="3"/></g>
+<path d="M98 106C120 6 222 18 242 176" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="hgp-k" pathLength="100" d="M98 106C120 6 222 18 242 176" fill="none" stroke="url(#hgp-kg)" stroke-width="4.6" stroke-linecap="round"/>
+<ellipse class="hgp-w1" cx="242" cy="180" rx="32" ry="4.8" fill="none" stroke="#f2cc4b" stroke-width="1.6"/>
+<g class="hgp-hit"><path d="M230.7 171.9L210.1 164.4M233.3 167.8L224.5 159.5M237.2 165L228.5 144.8M242 164L242 152M246.8 165L255.5 144.8M250.7 167.8L259.5 159.5M253.3 171.9L273.9 164.4" stroke="#f2cc4b" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#hgp-h)"/>
+<g clip-path="url(#hgp-c)"><g transform="skewX(-16)"><rect class="hgp-sw" x="-60" y="0" width="70" height="300" fill="url(#hgp-s)"/></g></g>
+<rect width="300" height="400" fill="url(#hgp-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

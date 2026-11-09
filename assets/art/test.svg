@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="tst-t" id="tst-r">
+<title id="tst-t">A silver leg and boot swinging up along its arc into a Big Boot, and a tall silver pumphandle lift arc rising and falling into a slam</title>
+<style>
+#tst-r .tst-sw{animation:tst-sw 12s ease-in-out infinite}
+@keyframes tst-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#tst-r .tst-lg{transform-origin:64px 150px;animation:tst-lg 10s ease-in-out infinite}
+@keyframes tst-lg{0%,12%,92%,100%{transform:rotate(70deg)}30%,62%{transform:rotate(0)}}
+#tst-r .tst-k{stroke-dasharray:100 100;animation:tst-k 10s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes tst-k{0%{stroke-dashoffset:100}30%,62%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#tst-r .tst-hit{transform-box:fill-box;transform-origin:center;animation:tst-hit 10s ease-out infinite}
+@keyframes tst-hit{0%,30%{transform:scale(.4);opacity:0}33%{opacity:.95}60%,100%{transform:scale(1.5);opacity:0}}
+#tst-r .tst-m{stroke-dasharray:100 100;animation:tst-m 10s cubic-bezier(.4,0,.85,.6) infinite}
+@keyframes tst-m{0%{stroke-dashoffset:100}72%,92%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#tst-r .tst-h2{transform-box:fill-box;transform-origin:center;animation:tst-h2 10s ease-out infinite}
+@keyframes tst-h2{0%,72%{transform:scale(.4);opacity:0}75%{opacity:.95}102%,100%{transform:scale(1.5);opacity:0}}
+#tst-r .tst-w2{transform-box:fill-box;transform-origin:center;animation:tst-w2 10s ease-out infinite}
+@keyframes tst-w2{0%,72%{transform:scale(.2);opacity:0}74%{opacity:.9}98%,100%{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){#tst-r,#tst-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="tst-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="tst-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="tst-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="tst-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="tst-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="tst-gg" cx=".45" cy=".34" r=".62"><stop offset="0" stop-color="#9aa2ad" stop-opacity=".34"/><stop offset="1" stop-color="#9aa2ad" stop-opacity="0"/></radialGradient>
+<linearGradient id="tst-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#39414c" stop-opacity=".15"/><stop offset="1" stop-color="#e8eaed"/></linearGradient><clipPath id="tst-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#tst-k)"><rect width="300" height="400" fill="url(#tst-g)"/>
+<rect width="300" height="300" fill="url(#tst-gg)"/>
+<path d="M18 236H282" stroke="#9aa2ad" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M64 150V236" stroke="#39414c" stroke-width="3" stroke-dasharray="3 5"/>
+<path d="M90 221.4A76 76 0 0 0 140 150" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="tst-k" pathLength="100" d="M90 221.4A76 76 0 0 0 140 150" fill="none" stroke="url(#tst-kg)" stroke-width="4" stroke-linecap="round"/>
+<g class="tst-lg"><path d="M64 150H132" stroke="#9aa2ad" stroke-width="7" stroke-linecap="round"/>
+<path d="M124 144H140Q146 144 146 138V112Q146 106 140 106H138Q132 106 132 112V136H124Z" fill="#cdd2da" stroke="#e8eaed" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M149 108V142" stroke="#39414c" stroke-width="3.4" stroke-linecap="round"/></g>
+<circle cx="64" cy="150" r="6" fill="#39414c" stroke="#cdd2da" stroke-width="1.6"/>
+<path d="M196 228C186 118 206 44 234 44C262 44 266 150 258 226" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="tst-m" pathLength="100" d="M196 228C186 118 206 44 234 44C262 44 266 150 258 226" fill="none" stroke="url(#tst-kg)" stroke-width="4.4" stroke-linecap="round"/>
+<ellipse class="tst-w2" cx="258" cy="232" rx="34" ry="5.1" fill="none" stroke="#cdd2da" stroke-width="1.6"/>
+<g class="tst-hit"><path d="M140.7 129.9L123.8 123.7M143.3 125.8L136 118.9M147.2 123L140.1 106.5M152 122L152 112M156.8 123L163.9 106.5M160.7 125.8L168 118.9M163.3 129.9L180.2 123.7" stroke="#e8eaed" stroke-width="2.2" stroke-linecap="round"/></g>
+<g class="tst-h2"><path d="M246.7 221.9L226.1 214.4M249.3 217.8L240.5 209.5M253.2 215L244.5 194.8M258 214L258 202M262.8 215L271.5 194.8M266.7 217.8L275.5 209.5M269.3 221.9L289.9 214.4" stroke="#cdd2da" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#tst-h)"/>
+<g clip-path="url(#tst-c)"><g transform="skewX(-16)"><rect class="tst-sw" x="-60" y="0" width="70" height="300" fill="url(#tst-s)"/></g></g>
+<rect width="300" height="400" fill="url(#tst-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

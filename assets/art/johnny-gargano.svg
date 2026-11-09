@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="jgo-t" id="jgo-r">
+<title id="jgo-t">A gold heart beating twice, a gold heartbeat line running across with one last spike, and a gold superkick arc snapping up into a hit</title>
+<style>
+#jgo-r .jgo-sw{animation:jgo-sw 12s ease-in-out infinite}
+@keyframes jgo-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#jgo-r .jgo-h{transform-origin:150px 62px;animation:jgo-h 8s ease-in-out infinite}
+@keyframes jgo-h{0%,100%{transform:scale(1)}8%{transform:scale(1.08)}14%{transform:scale(1)}20%{transform:scale(1.05)}28%{transform:scale(1)}}
+#jgo-r .jgo-e{stroke-dasharray:26 74;animation:jgo-e 8s linear infinite}
+@keyframes jgo-e{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+#jgo-r .jgo-k{stroke-dasharray:100 100;animation:jgo-k 8s cubic-bezier(.6,0,.2,1) infinite}
+@keyframes jgo-k{0%{stroke-dashoffset:100}42%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#jgo-r .jgo-hit{transform-box:fill-box;transform-origin:center;animation:jgo-hit 8s ease-out infinite}
+@keyframes jgo-hit{0%,42%{transform:scale(.4);opacity:0}45%{opacity:.95}72%,100%{transform:scale(1.5);opacity:0}}
+#jgo-r .jgo-w1{transform-box:fill-box;transform-origin:center;animation:jgo-w1 8s ease-out infinite}
+@keyframes jgo-w1{0%,42%{transform:scale(.2);opacity:0}44%{opacity:.9}68%,100%{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){#jgo-r,#jgo-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="jgo-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="jgo-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="jgo-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="jgo-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="jgo-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="jgo-gg" cx=".5" cy=".24" r=".6"><stop offset="0" stop-color="#d4af37" stop-opacity=".42"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="jgo-hl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="jgo-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a5c12" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><clipPath id="jgo-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#jgo-k)"><rect width="300" height="400" fill="url(#jgo-g)"/>
+<rect width="300" height="300" fill="url(#jgo-gg)"/>
+<path d="M18 236H282" stroke="#d4af37" stroke-opacity=".45" stroke-width="1.4"/>
+<g class="jgo-h"><path d="M150 100C98 68 114 26 150 50C186 26 202 68 150 100Z" fill="#0a0b0d" stroke="url(#jgo-hl)" stroke-width="5" stroke-linejoin="round"/>
+<path d="M150 89.2C113.6 66.8 124.8 37.4 150 54.2C175.2 37.4 186.4 66.8 150 89.2Z" fill="none" stroke="#7a5c12" stroke-width="1.4"/></g>
+<path d="M18 132H92L100 120L108 144L118 86L130 168L140 132H282" fill="none" stroke="#7a5c12" stroke-width="1.6" stroke-linejoin="round"/>
+<path class="jgo-e" pathLength="100" d="M18 132H92L100 120L108 144L118 86L130 168L140 132H282" fill="none" stroke="#f2cc4b" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46 230C70 160 160 140 222 178" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="jgo-k" pathLength="100" d="M46 230C70 160 160 140 222 178" fill="none" stroke="url(#jgo-kg)" stroke-width="4.6" stroke-linecap="round"/>
+<ellipse class="jgo-w1" cx="222" cy="180" rx="30" ry="4.5" fill="none" stroke="#f2cc4b" stroke-width="1.6"/>
+<g class="jgo-hit"><path d="M210.7 171.9L191.9 165.1M213.3 167.8L206 160.9M217.2 165L209.3 146.6M222 164L222 154M226.8 165L234.7 146.6M230.7 167.8L238 160.9M233.3 171.9L252.1 165.1" stroke="#f7e08a" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#jgo-h)"/>
+<g clip-path="url(#jgo-c)"><g transform="skewX(-16)"><rect class="jgo-sw" x="-60" y="0" width="70" height="300" fill="url(#jgo-s)"/></g></g>
+<rect width="300" height="400" fill="url(#jgo-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

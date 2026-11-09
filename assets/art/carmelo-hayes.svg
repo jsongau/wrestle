@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="cmh-t" id="cmh-r">
+<title id="cmh-t">A gold basketball arcing from the floor into a hoop, the net snapping on a clean swish under a gold hit, and a three point line on the floor</title>
+<style>
+#cmh-r .cmh-sw{animation:cmh-sw 12s ease-in-out infinite}
+@keyframes cmh-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#cmh-r .cmh-k{stroke-dasharray:100 100;animation:cmh-k 8s cubic-bezier(.3,0,.7,1) infinite}
+@keyframes cmh-k{0%{stroke-dashoffset:100}42%,78%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#cmh-r .cmh-hit{transform-box:fill-box;transform-origin:center;animation:cmh-hit 8s ease-out infinite}
+@keyframes cmh-hit{0%,44%{transform:scale(.4);opacity:0}47%{opacity:.95}74%,100%{transform:scale(1.5);opacity:0}}
+#cmh-r .cmh-w1{transform-box:fill-box;transform-origin:center;animation:cmh-w1 8s ease-out infinite}
+@keyframes cmh-w1{0%,44%{transform:scale(.2);opacity:0}46%{opacity:.9}70%,100%{transform:scale(1.5);opacity:0}}
+#cmh-r .cmh-b{offset-path:path('M58 214C90 40 180 28 210 92');offset-rotate:0deg;animation:cmh-b 8s cubic-bezier(.3,0,.7,1) infinite}
+@keyframes cmh-b{0%{offset-distance:0%;opacity:1}42%{offset-distance:100%;opacity:1}48%,100%{offset-distance:100%;opacity:0}}
+#cmh-r .cmh-n{transform-origin:210px 97px;animation:cmh-n 8s ease-in-out infinite}
+@keyframes cmh-n{0%,42%,60%,100%{transform:scaleY(1)}48%{transform:scaleY(1.25)}54%{transform:scaleY(.94)}}
+@media (prefers-reduced-motion:reduce){#cmh-r,#cmh-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="cmh-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="cmh-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="cmh-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="cmh-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="cmh-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="cmh-gg" cx=".62" cy=".3" r=".6"><stop offset="0" stop-color="#d4af37" stop-opacity=".42"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="cmh-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a5c12" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><clipPath id="cmh-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#cmh-k)"><rect width="300" height="400" fill="url(#cmh-g)"/>
+<rect width="300" height="300" fill="url(#cmh-gg)"/>
+<path d="M18 236H282" stroke="#d4af37" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M26 236A124 30 0 0 1 274 236" fill="none" stroke="#7a5c12" stroke-width="1.6" stroke-dasharray="5 5"/>
+<rect x="228" y="48" width="50" height="40" rx="2" fill="#0e1014" stroke="#cdd2da" stroke-width="2.4"/>
+<rect x="240" y="64" width="22" height="16" fill="none" stroke="#d4af37" stroke-width="1.8"/>
+<path class="cmh-n" d="M192 97L198 126M198 97L202 126M204 97L206 126M210 97L210 126M216 97L214 126M222 97L218 126M228 97L222 126M193 104L227 104M196 114L224 114M198 124L222 124" stroke="#cdd2da" stroke-opacity=".75" stroke-width="1.2"/>
+<ellipse cx="210" cy="97" rx="18" ry="4.5" fill="none" stroke="#f2cc4b" stroke-width="3"/>
+<path d="M58 214C90 40 180 28 210 92" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="cmh-k" pathLength="100" d="M58 214C90 40 180 28 210 92" fill="none" stroke="url(#cmh-kg)" stroke-width="4" stroke-linecap="round"/>
+<g class="cmh-b"><circle r="10" fill="#d4af37" stroke="#7a5c12" stroke-width="1.4"/><path d="M-10 0H10M0-10V10M-7-7Q-2 0-7 7M7-7Q2 0 7 7" fill="none" stroke="#0a0b0d" stroke-width="1.3"/></g>
+<ellipse class="cmh-w1" cx="210" cy="96" rx="26" ry="3.9" fill="none" stroke="#f2cc4b" stroke-width="1.6"/>
+<g class="cmh-hit"><path d="M196.8 83.2L176.2 75.7M199.8 78.4L191.1 70.2M204.5 75.1L195.7 54.9M210 74L210 62M215.5 75.1L224.3 54.9M220.2 78.4L228.9 70.2M223.2 83.2L243.8 75.7" stroke="#f7e08a" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#cmh-h)"/>
+<g clip-path="url(#cmh-c)"><g transform="skewX(-16)"><rect class="cmh-sw" x="-60" y="0" width="70" height="300" fill="url(#cmh-s)"/></g></g>
+<rect width="300" height="400" fill="url(#cmh-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

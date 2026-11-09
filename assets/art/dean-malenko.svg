@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="dmk-t" id="dmk-r">
+<title id="dmk-t">A field of tiny gray hold loops with a gold sweep reading across it, and a gold four-leaf cloverleaf knot pulling tight at the centre</title>
+<style>
+#dmk-r .dmk-sw{animation:dmk-sw 12s ease-in-out infinite}
+@keyframes dmk-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#dmk-r .dmk-sc{animation:dmk-sc 10s ease-in-out infinite}
+@keyframes dmk-sc{0%{transform:translateX(-200px)}60%,100%{transform:translateX(200px)}}
+#dmk-r .dmk-kn{transform-origin:150px 128px;animation:dmk-kn 10s ease-in-out infinite}
+@keyframes dmk-kn{0%,30%,100%{transform:scale(1) rotate(0)}44%,66%{transform:scale(.86) rotate(10deg)}72%{transform:scale(.9) rotate(8deg)}}
+#dmk-r .dmk-gw{animation:dmk-gw 10s ease-in-out infinite}
+@keyframes dmk-gw{0%,100%{opacity:0.4}50%{opacity:0.9}}
+@media (prefers-reduced-motion:reduce){#dmk-r,#dmk-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="dmk-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="dmk-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="dmk-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="dmk-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="dmk-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="dmk-gg" cx=".5" cy=".32" r=".6"><stop offset="0" stop-color="#d4af37" stop-opacity=".36"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<radialGradient id="dmk-gk" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".45"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="dmk-kl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<pattern id="dmk-p" width="12" height="12" patternUnits="userSpaceOnUse" x="18" y="22"><path d="M9 7A3 3 0 1 1 6.6 3.1L9.6 1" fill="none" stroke="#55616e" stroke-width="1"/></pattern>
+<pattern id="dmk-q" width="12" height="12" patternUnits="userSpaceOnUse" x="18" y="22"><path d="M9 7A3 3 0 1 1 6.6 3.1L9.6 1" fill="none" stroke="#d4af37" stroke-width="1.2"/></pattern>
+<clipPath id="dmk-cl"><rect class="dmk-sc" x="122" y="22" width="56" height="214"/></clipPath>
+<path id="dmk-kp" d="M196.7 174.7L193.1 177.2L188.8 178.6L183.9 178.7L178.6 177.5L173.2 175L167.9 171.1L162.9 166L158.5 159.9L154.9 152.8L152.2 144.9L150.6 136.6L150 128L150.6 119.4L152.2 111.1L154.9 103.2L158.5 96.1L162.9 90L167.9 84.9L173.2 81L178.6 78.5L183.9 77.3L188.8 77.4L193.1 78.8L196.7 81.3L199.2 84.9L200.6 89.2L200.7 94.1L199.5 99.4L197 104.8L193.1 110.1L188 115.1L181.9 119.5L174.8 123.1L166.9 125.8L158.6 127.4L150 128L141.4 127.4L133.1 125.8L125.2 123.1L118.1 119.5L112 115.1L106.9 110.1L103 104.8L100.5 99.4L99.3 94.1L99.4 89.2L100.8 84.9L103.3 81.3L106.9 78.8L111.2 77.4L116.1 77.3L121.4 78.5L126.8 81L132.1 84.9L137.1 90L141.5 96.1L145.1 103.2L147.8 111.1L149.4 119.4L150 128L149.4 136.6L147.8 144.9L145.1 152.8L141.5 159.9L137.1 166L132.1 171.1L126.8 175L121.4 177.5L116.1 178.7L111.2 178.6L106.9 177.2L103.3 174.7L100.8 171.1L99.4 166.8L99.3 161.9L100.5 156.6L103 151.2L106.9 145.9L112 140.9L118.1 136.5L125.2 132.9L133.1 130.2L141.4 128.6L150 128L158.6 128.6L166.9 130.2L174.8 132.9L181.9 136.5L188 140.9L193.1 145.9L197 151.2L199.5 156.6L200.7 161.9L200.6 166.8L199.2 171.1Z" fill="none" stroke-linejoin="round"/><clipPath id="dmk-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#dmk-k)"><rect width="300" height="400" fill="url(#dmk-g)"/>
+<rect width="300" height="300" fill="url(#dmk-gg)"/>
+<rect x="18" y="22" width="264" height="214" fill="url(#dmk-p)"/>
+<rect x="18" y="22" width="264" height="214" fill="url(#dmk-q)" clip-path="url(#dmk-cl)"/>
+<path d="M18 236H282" stroke="#d4af37" stroke-opacity=".45" stroke-width="1.4"/>
+<circle cx="150" cy="128" r="84" fill="#0a0b0d" fill-opacity=".82" stroke="#7a5c12" stroke-width="1.4"/>
+<circle class="dmk-gw" cx="150" cy="128" r="70" fill="url(#dmk-gk)"/>
+<g class="dmk-kn"><use href="#dmk-kp" stroke="#0a0b0d" stroke-width="11"/><use href="#dmk-kp" stroke="url(#dmk-kl)" stroke-width="5.4"/>
+<use href="#dmk-kp" stroke="#f7e08a" stroke-opacity=".4" stroke-width="1.2" transform="translate(-1 -1)"/><circle cx="150" cy="128" r="5" fill="#f2cc4b"/></g>
+<rect width="300" height="280" fill="url(#dmk-h)"/>
+<g clip-path="url(#dmk-c)"><g transform="skewX(-16)"><rect class="dmk-sw" x="-60" y="0" width="70" height="300" fill="url(#dmk-s)"/></g></g>
+<rect width="300" height="400" fill="url(#dmk-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="nmi-t" id="nmi-r">
+<title id="nmi-t">Neon green and purple glow-stick light trails, a purple corner post, and a split-legged moonsault arc flipping back off the top into a green hit</title>
+<style>
+#nmi-r .nmi-sw{animation:nmi-sw 12s ease-in-out infinite}
+@keyframes nmi-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#nmi-r .nmi-k{stroke-dasharray:100 100;animation:nmi-k 9s cubic-bezier(.45,0,.35,1) infinite}
+@keyframes nmi-k{0%{stroke-dashoffset:100}46%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#nmi-r .nmi-hit{transform-box:fill-box;transform-origin:center;animation:nmi-hit 9s ease-out infinite}
+@keyframes nmi-hit{0%,46%{transform:scale(.4);opacity:0}49%{opacity:.95}76%,100%{transform:scale(1.5);opacity:0}}
+#nmi-r .nmi-w1{transform-box:fill-box;transform-origin:center;animation:nmi-w1 9s ease-out infinite}
+@keyframes nmi-w1{0%,46%{transform:scale(.2);opacity:0}48%{opacity:.9}72%,100%{transform:scale(1.5);opacity:0}}
+#nmi-r .nmi-t{stroke-dasharray:20 80;animation:nmi-t 7s linear infinite}
+@keyframes nmi-t{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+#nmi-r .nmi-v{transform-origin:130px 46px;animation:nmi-v 9s ease-in-out infinite}
+@keyframes nmi-v{0%,20%{transform:rotate(0)}46%,100%{transform:rotate(-360deg)}}
+#nmi-r .nmi-gs{animation:nmi-gs 9s ease-in-out infinite}
+@keyframes nmi-gs{0%,100%{opacity:0.45}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#nmi-r,#nmi-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="nmi-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="nmi-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="nmi-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="nmi-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="nmi-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="nmi-gg" cx=".5" cy=".34" r=".6"><stop offset="0" stop-color="#a855f7" stop-opacity=".5"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+<radialGradient id="nmi-gn" cx=".8" cy=".5" r=".3"><stop offset="0" stop-color="#00c765" stop-opacity=".4"/><stop offset="1" stop-color="#00c765" stop-opacity="0"/></radialGradient>
+<linearGradient id="nmi-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#6b21a8" stop-opacity=".15"/><stop offset="1" stop-color="#58d98f"/></linearGradient><clipPath id="nmi-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#nmi-k)"><rect width="300" height="400" fill="url(#nmi-g)"/>
+<rect width="300" height="300" fill="url(#nmi-gg)"/>
+<rect class="nmi-gs" width="300" height="300" fill="url(#nmi-gn)"/>
+<path d="M18 236H282" stroke="#58d98f" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M22 206C80 150 120 232 180 182S256 146 282 118" fill="none" stroke="#00c765" stroke-opacity=".2" stroke-width="2"/><path class="nmi-t" style="animation-delay:-0.0s" pathLength="100" d="M22 206C80 150 120 232 180 182S256 146 282 118" fill="none" stroke="#00c765" stroke-width="3.4" stroke-linecap="round"/><path d="M20 150C70 116 112 184 170 140S240 88 282 66" fill="none" stroke="#c084fc" stroke-opacity=".2" stroke-width="2"/><path class="nmi-t" style="animation-delay:-2.3s" pathLength="100" d="M20 150C70 116 112 184 170 140S240 88 282 66" fill="none" stroke="#c084fc" stroke-width="3.4" stroke-linecap="round"/><path d="M24 232C100 206 162 244 282 198" fill="none" stroke="#7fe0b0" stroke-opacity=".2" stroke-width="2"/><path class="nmi-t" style="animation-delay:-4.6s" pathLength="100" d="M24 232C100 206 162 244 282 198" fill="none" stroke="#7fe0b0" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M56 96V234" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="50" y="94" width="12" height="16" rx="3" fill="#a855f7"/>
+<g transform="rotate(24 258 120)"><rect x="254" y="94" width="8" height="52" rx="4" fill="#00c765" stroke="#7fe0b0" stroke-width="1.2"/></g>
+<g transform="rotate(-30 252 126)"><rect x="248" y="100" width="8" height="52" rx="4" fill="#a855f7" stroke="#e2c6ff" stroke-width="1.2"/></g>
+<path d="M62 92C72 6 172 -2 206 226" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="nmi-k" pathLength="100" d="M62 92C72 6 172 -2 206 226" fill="none" stroke="url(#nmi-kg)" stroke-width="4.4" stroke-linecap="round"/>
+<path class="nmi-v" d="M114 34L130 50L146 34" fill="none" stroke="#e2c6ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse class="nmi-w1" cx="206" cy="232" rx="38" ry="5.7" fill="none" stroke="#58d98f" stroke-width="1.6"/>
+<g class="nmi-hit"><path d="M194.7 223.9L174.1 216.4M197.3 219.8L188.5 211.5M201.2 217L192.5 196.8M206 216L206 204M210.8 217L219.5 196.8M214.7 219.8L223.5 211.5M217.3 223.9L237.9 216.4" stroke="#7fe0b0" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#nmi-h)"/>
+<g clip-path="url(#nmi-c)"><g transform="skewX(-16)"><rect class="nmi-sw" x="-60" y="0" width="70" height="300" fill="url(#nmi-s)"/></g></g>
+<rect width="300" height="400" fill="url(#nmi-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

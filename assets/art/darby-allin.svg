@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="dza-t" id="dza-r">
+<title id="dza-t">A steel scaffold tower, a white Coffin Drop arc falling flat off its top into a hit, a faint coffin outline at the landing, a skateboard deck rolling on the floor, and a disc split black and white along a jagged line</title>
+<style>
+#dza-r .dza-sw{animation:dza-sw 12s ease-in-out infinite}
+@keyframes dza-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#dza-r .dza-k{stroke-dasharray:100 100;animation:dza-k 10s cubic-bezier(.4,0,.85,.6) infinite}
+@keyframes dza-k{0%{stroke-dashoffset:100}48%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#dza-r .dza-hit{transform-box:fill-box;transform-origin:center;animation:dza-hit 10s ease-out infinite}
+@keyframes dza-hit{0%,48%{transform:scale(.4);opacity:0}51%{opacity:.95}78%,100%{transform:scale(1.5);opacity:0}}
+#dza-r .dza-w1{transform-box:fill-box;transform-origin:center;animation:dza-w1 10s ease-out infinite}
+@keyframes dza-w1{0%,48%{transform:scale(.2);opacity:0}50%{opacity:.9}74%,100%{transform:scale(1.5);opacity:0}}
+#dza-r .dza-sk{animation:dza-sk 10s ease-in-out infinite}
+@keyframes dza-sk{0%,100%{transform:translateX(-16px)}50%{transform:translateX(16px)}}
+#dza-r .dza-dk{transform-origin:234px 62px;animation:dza-dk 10s ease-in-out infinite}
+@keyframes dza-dk{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+#dza-r .dza-cf{animation:dza-cf 10s ease-in-out infinite}
+@keyframes dza-cf{0%,100%{opacity:0.3}50%{opacity:0.8}}
+@media (prefers-reduced-motion:reduce){#dza-r,#dza-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="dza-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="dza-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="dza-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="dza-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="dza-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="dza-gg" cx=".6" cy=".34" r=".6"><stop offset="0" stop-color="#9aa2ad" stop-opacity=".32"/><stop offset="1" stop-color="#9aa2ad" stop-opacity="0"/></radialGradient>
+<linearGradient id="dza-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#9aa2ad" stop-opacity=".15"/><stop offset="1" stop-color="#ffffff"/></linearGradient><clipPath id="dza-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#dza-k)"><rect width="300" height="400" fill="url(#dza-g)"/>
+<rect width="300" height="300" fill="url(#dza-gg)"/>
+<path d="M18 236H282" stroke="#cdd2da" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M34 40V236M66 40V236M34 40L66 68M66 40L34 68M34 68L66 96M66 68L34 96M34 96L66 124M66 96L34 124M34 124L66 152M66 124L34 152M34 152L66 180M66 152L34 180M34 180L66 208M66 180L34 208M34 208L66 236M66 208L34 236" stroke="#39414c" stroke-width="2.4"/>
+<path d="M24 40H78" stroke="#cdd2da" stroke-width="4" stroke-linecap="round"/>
+<path class="dza-cf" d="M204 146H232L244 168L228 232H208L192 168Z" fill="none" stroke="#9aa2ad" stroke-width="1.6" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<g class="dza-sk"><path d="M90 212Q95 222 106 222H160Q171 222 176 212" fill="#1e222a" stroke="#e8eaed" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M112 224V227M154 224V227" stroke="#9aa2ad" stroke-width="3"/><circle cx="112" cy="230" r="4.2" fill="#e8eaed"/><circle cx="154" cy="230" r="4.2" fill="#e8eaed"/></g>
+<g class="dza-dk"><circle cx="234" cy="62" r="26" fill="#0a0b0d"/>
+<path d="M234 36L228 48L238 58L228 70L236 80L234 88A26 26 0 0 1 234 36Z" fill="#e8eaed"/>
+<circle cx="234" cy="62" r="26" fill="none" stroke="#cdd2da" stroke-width="2"/></g>
+<path d="M72 38C140 0 214 40 218 224" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="dza-k" pathLength="100" d="M72 38C140 0 214 40 218 224" fill="none" stroke="url(#dza-kg)" stroke-width="4.6" stroke-linecap="round"/>
+<ellipse class="dza-w1" cx="218" cy="232" rx="36" ry="5.4" fill="none" stroke="#e8eaed" stroke-width="1.6"/>
+<g class="dza-hit"><path d="M206.7 221.9L186.1 214.4M209.3 217.8L200.5 209.5M213.2 215L204.5 194.8M218 214L218 202M222.8 215L231.5 194.8M226.7 217.8L235.5 209.5M229.3 221.9L249.9 214.4" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#dza-h)"/>
+<g clip-path="url(#dza-c)"><g transform="skewX(-16)"><rect class="dza-sw" x="-60" y="0" width="70" height="300" fill="url(#dza-s)"/></g></g>
+<rect width="300" height="400" fill="url(#dza-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
