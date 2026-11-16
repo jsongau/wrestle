@@ -23,3 +23,11 @@
 2. Jay's keep/cut call on sensitive lines: Tommy Dreamer, Montez Ford, 2 Cold Scorpio, Jimmy Snuka, JBL, Jack Swagger, Jim Neidhart, Andrade.
 3. Fix pass: FTR page lacks the Briscoes trilogy; NXT title page PAC reign 286 vs 287; Rey Mysterio LWO revival year (2023); Lyra Valkyria 165-day figure; Rick Rude "first pinfall loss" claim; Barry Windham 1985 tag date; Jerry Lawler vs Superstar Billy Graham CWA date (Nov 8 vs 12, 1979).
 4. Logan Paul final sourcing pass.
+
+## Round two (afternoon)
+- docs/WAVE-QUEUE-20C.md: 20 of 20 committed, all with key art (Mary waves 22a, 22b, 23).
+- FTR team page: links Dax Harwood and Cash Wheeler; new Briscoes trilogy section. data/ftr.md corrected (first NXT title over The Vaudevillains).
+- Trap: sed edits by line number in build/build_dossier.py silently missed after lines shifted. Edit by content anchor, then grep to confirm.
+- Trap: committing `git add -u wrestlers` while an art agent is mid-run inlines draft SVGs; rebuild after the art lands.
+- To recheck after Raw 2026-11-16: Raquel Rodriguez vs Iyo Sky (Women's IC title).
+- Fix list additions: Penta page still previews a match he has since won; Midnight Express page says Stan Lane wrestled in 2011 (his last match was Dec 6, 2008).

@@ -1,5 +1,6 @@
 ## 2026-11-16
 
+- **Round two (20 more):** tag-team members whose team pages already existed (FTR, Rock 'n' Roll Express, Midnight Express, Harlem Heat, Demolition, Lucha Brothers), legends (Ivan Koloff, Hacksaw Jim Duggan, Jimmy Hart, Don Muraco, Brutus Beefcake, Cowboy Bob Orton, The Godfather) and current names (Raquel Rodriguez, Kris Statlander, Jamie Hayter, Ethan Page, Je'Von Evans). FTR page now links both men and carries the Briscoes trilogy; Young Bucks page links both brothers; key art for every committed dossier; linker guards for Bob Orton Sr, Victoria Gonzalez, Kole and Kane; Randy Savage Macho King crown wording fixed.
 - **Three more waves (54 new dossiers):** the rest of the 30-queue (Alexa Bliss, Harley Race and more), a 20-queue of legends and current names (Ultimate Warrior, Bruno Sammartino, Paul Heyman, Toni Storm, Ricochet, Andrade and more), and a tag-team queue for the division Jay loves (Road Warriors, Young Bucks, Briscoes, Freebirds, Ron Simmons, Kyle O'Reilly, Magnum T.A. and Nikita Koloff and more). Every committed dossier now has its own animated key art; Scott and Rick Steiner links now go to their own pages, not the team page; Davey Boy Smith Jr. no longer links to his father; new link aliases (PAC, WALTER, Faarooq, Prince Puma, Kevin Steen and others). Logan Paul stays held for one more sourcing pass.
 
 ## 2026-11-09
