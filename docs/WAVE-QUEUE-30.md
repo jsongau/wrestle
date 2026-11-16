@@ -13,7 +13,7 @@ to. Same rolling process as docs/WAVE-QUEUE-50.md. [ ] queued, [>] running, [x] 
 [x] paige | NXT women's champion first, Divas title on debut, neck injury retirement, AEW Saraya
 [x] dean-malenko | Man of 1,000 Holds, ECW TV, WCW cruiserweight and US titles, Radicalz
 [x] test | Corporate Test, tag titles, IC and Hardcore, ECW brand, died 2009
-[~] logan-paul | HOLD: headline-only sourcing, birth date/place missing; re-research when the fetch budget resets. | WWE US Champion, WrestleMania matches, Prime, celebrity-to-wrestler
+[~] logan-paul | HOLD (2026-11-16 pass): core facts now sourced; 5 headline-only record rows and the Prime mat claim remain. Needs WWE.com profile + en.wikipedia direct. | WWE US Champion, WrestleMania matches, Prime, celebrity-to-wrestler
 [x] alexa-bliss | five-time women's champion, Fiend era, return 2025
 [x] darby-allin | AEW TNT titles, Sting partnership, Everest climb
 [x] rhyno | ECW world and TV titles, Gore, WWF Hardcore, US title, politics
