@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="hrc-t" id="hrc-r">
+<title id="hrc-t">A faint gold arch framing a gold crown, a row of eight gold nodes lighting slowly in turn with the last one an open ring, and a slow diving arc off the post</title>
+<style>
+#hrc-r .hrc-sw{animation:hrc-sw 12s ease-in-out infinite}
+@keyframes hrc-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#hrc-r .hrc-n{animation:hrc-n 14s ease-in-out infinite}
+@keyframes hrc-n{0%,100%{opacity:0.4}6.2%{opacity:1}22.5%{opacity:0.4}}
+#hrc-r .hrc-cr{transform-origin:150px 60px;animation:hrc-cr 14s ease-in-out infinite}
+@keyframes hrc-cr{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.5px)}}
+#hrc-r .hrc-k{stroke-dasharray:100 100;animation:hrc-k 14s cubic-bezier(.4,0,.6,1) infinite}
+@keyframes hrc-k{0%{stroke-dashoffset:100}56%,84%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#hrc-r .hrc-w1{transform-box:fill-box;transform-origin:center;animation:hrc-w1 14s ease-out infinite}
+@keyframes hrc-w1{0%,56%{transform:scale(.2);opacity:0}58%{opacity:.9}82%,100%{transform:scale(1.5);opacity:0}}
+#hrc-r .hrc-gl{animation:hrc-gl 14s ease-in-out infinite}
+@keyframes hrc-gl{0%,45%{transform:translateX(-50px)}80%,100%{transform:translateX(140px)}}
+@media (prefers-reduced-motion:reduce){#hrc-r,#hrc-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="hrc-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="hrc-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="hrc-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="hrc-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="hrc-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="hrc-gg" cx=".5" cy=".3" r=".56"><stop offset="0" stop-color="#d4af37" stop-opacity=".34"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<radialGradient id="hrc-gs" cx=".5" cy=".7" r=".5"><stop offset="0" stop-color="#9aa2ad" stop-opacity=".14"/><stop offset="1" stop-color="#9aa2ad" stop-opacity="0"/></radialGradient>
+<linearGradient id="hrc-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="hrc-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a5c12" stop-opacity=".15"/><stop offset="1" stop-color="#f7e08a"/></linearGradient>
+<clipPath id="hrc-cc"><path d="M114 80L114 52.6L132 66.3L150 42L168 66.3L186 52.6L186 80Z"/></clipPath><clipPath id="hrc-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#hrc-k)"><rect width="300" height="400" fill="url(#hrc-g)"/>
+<rect width="300" height="300" fill="url(#hrc-gg)"/><rect width="300" height="300" fill="url(#hrc-gs)"/>
+<path d="M18 236H282" stroke="#8c7420" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M72 236V120A78 78 0 0 1 228 120V236" fill="none" stroke="#d4af37" stroke-opacity=".28" stroke-width="10"/>
+<path d="M72 236V120A78 78 0 0 1 228 120V236" fill="none" stroke="#f7e08a" stroke-opacity=".25" stroke-width="1"/>
+<g class="hrc-cr"><path d="M114 80L114 52.6L132 66.3L150 42L168 66.3L186 52.6L186 80Z" fill="url(#hrc-pg)" stroke="#f7e08a" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="112" y="76" width="76" height="8" rx="2" fill="#7a5c12" stroke="#d4af37"/>
+<circle cx="114" cy="52.6" r="3.4" fill="#f2cc4b"/><circle cx="150" cy="42" r="3.4" fill="#f2cc4b"/><circle cx="186" cy="52.6" r="3.4" fill="#f2cc4b"/>
+<g clip-path="url(#hrc-cc)"><g transform="skewX(-24)"><rect class="hrc-gl" x="80" y="30" width="12" height="56" fill="#fff" fill-opacity=".38"/></g></g></g>
+<path d="M87 100H213" stroke="#8c7420" stroke-width="1.2"/><circle class="hrc-n" style="animation-delay:-14s" cx="87" cy="100" r="4.6" fill="#d4af37" stroke="#f7e08a" stroke-width="1"/><circle class="hrc-n" style="animation-delay:-12.2s" cx="105" cy="100" r="4.6" fill="#d4af37" stroke="#f7e08a" stroke-width="1"/><circle class="hrc-n" style="animation-delay:-10.5s" cx="123" cy="100" r="4.6" fill="#d4af37" stroke="#f7e08a" stroke-width="1"/><circle class="hrc-n" style="animation-delay:-8.8s" cx="141" cy="100" r="4.6" fill="#d4af37" stroke="#f7e08a" stroke-width="1"/><circle class="hrc-n" style="animation-delay:-7s" cx="159" cy="100" r="4.6" fill="#d4af37" stroke="#f7e08a" stroke-width="1"/><circle class="hrc-n" style="animation-delay:-5.2s" cx="177" cy="100" r="4.6" fill="#d4af37" stroke="#f7e08a" stroke-width="1"/><circle class="hrc-n" style="animation-delay:-3.5s" cx="195" cy="100" r="4.6" fill="#d4af37" stroke="#f7e08a" stroke-width="1"/><circle class="hrc-n" style="animation-delay:-1.8s" cx="213" cy="100" r="4.6" fill="#0a0b0d" stroke="#d4af37" stroke-width="1.6"/>
+<path d="M46 126V236" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="40" y="124" width="12" height="16" rx="3" fill="#8c7420"/>
+<path d="M52 126C100 104 174 128 186 228" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="hrc-k" pathLength="100" d="M52 126C100 104 174 128 186 228" fill="none" stroke="url(#hrc-kg)" stroke-width="3.8" stroke-linecap="round"/>
+<ellipse class="hrc-w1" cx="186" cy="234" rx="30" ry="4.5" fill="none" stroke="#f2cc4b" stroke-width="1.2"/>
+<rect width="300" height="280" fill="url(#hrc-h)"/>
+<g clip-path="url(#hrc-c)"><g transform="skewX(-16)"><rect class="hrc-sw" x="-60" y="0" width="70" height="300" fill="url(#hrc-s)"/></g></g>
+<rect width="300" height="400" fill="url(#hrc-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
