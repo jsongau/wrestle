@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="nkj-t" id="nkj-r">
+<title id="nkj-t">Seven gold nodes lighting right to left above a gold crescent kick that sweeps up off the mat and snaps level into a strike, and two bent legs sliding in knee first to meet in the middle</title>
+<style>
+#nkj-r .nkj-sw{animation:nkj-sw 12s ease-in-out infinite}
+@keyframes nkj-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#nkj-r .nkj-k{stroke-dasharray:100 100;animation:nkj-k 11s cubic-bezier(.7,0,.2,1) infinite}
+@keyframes nkj-k{0%{stroke-dashoffset:100}40%,74%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#nkj-r .nkj-hit{transform-box:fill-box;transform-origin:center;animation:nkj-hit 11s ease-out infinite}
+@keyframes nkj-hit{0%,40%{transform:scale(.4);opacity:0}43%{opacity:.95}70%,100%{transform:scale(1.5);opacity:0}}
+#nkj-r .nkj-h2{transform-box:fill-box;transform-origin:center;animation:nkj-h2 11s ease-out infinite}
+@keyframes nkj-h2{0%,62%{transform:scale(.4);opacity:0}65%{opacity:.95}92%,100%{transform:scale(1.5);opacity:0}}
+#nkj-r .nkj-n{animation:nkj-n 11s ease-in-out infinite}
+@keyframes nkj-n{0%,100%{opacity:0.4}7.1%{opacity:1}24.3%{opacity:0.4}}
+#nkj-r .nkj-kl{transform-origin:0px 0px;animation:nkj-kl 11s cubic-bezier(.6,0,.2,1) infinite}
+@keyframes nkj-kl{0%,46%{transform:translateX(-26px);opacity:0}54%{opacity:1}62%,86%{transform:translateX(0);opacity:1}100%{transform:translateX(0);opacity:0}}
+#nkj-r .nkj-kr{transform-origin:0px 0px;animation:nkj-kr 11s cubic-bezier(.6,0,.2,1) infinite}
+@keyframes nkj-kr{0%,46%{transform:translateX(26px);opacity:0}54%{opacity:1}62%,86%{transform:translateX(0);opacity:1}100%{transform:translateX(0);opacity:0}}
+#nkj-r .nkj-tr{animation:nkj-tr 11s ease-in-out infinite}
+@keyframes nkj-tr{0%,100%{opacity:0}50%{opacity:0.9}}
+#nkj-r .nkj-tr{animation-delay:-6.6s}
+@media (prefers-reduced-motion:reduce){#nkj-r,#nkj-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="nkj-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="nkj-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="nkj-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="nkj-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="nkj-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="nkj-gg" cx=".76" cy=".58" r=".5"><stop offset="0" stop-color="#e11d2a" stop-opacity=".3"/><stop offset="1" stop-color="#e11d2a" stop-opacity="0"/></radialGradient>
+<radialGradient id="nkj-go" cx=".22" cy=".32" r=".42"><stop offset="0" stop-color="#d4af37" stop-opacity=".3"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="nkj-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a5c12" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<linearGradient id="nkj-lg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#565d68"/><stop offset="1" stop-color="#cdd2da"/></linearGradient><clipPath id="nkj-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#nkj-k)"><rect width="300" height="400" fill="url(#nkj-g)"/>
+<rect width="300" height="300" fill="url(#nkj-gg)"/><rect width="300" height="300" fill="url(#nkj-go)"/>
+<path d="M18 236H282" stroke="#8c7420" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M58 60L88.7 53L119.3 47.9L150 46L180.7 47.9L211.3 53L242 60" fill="none" stroke="#8c7420" stroke-width="1.2"/><circle class="nkj-n" style="animation-delay:-1.6s" cx="58" cy="60" r="5" fill="#d4af37" stroke="#f7e08a"/><circle class="nkj-n" style="animation-delay:-3.1s" cx="88.7" cy="53" r="5" fill="#d4af37" stroke="#f7e08a"/><circle class="nkj-n" style="animation-delay:-4.7s" cx="119.3" cy="47.9" r="5" fill="#d4af37" stroke="#f7e08a"/><circle class="nkj-n" style="animation-delay:-6.3s" cx="150" cy="46" r="5" fill="#d4af37" stroke="#f7e08a"/><circle class="nkj-n" style="animation-delay:-7.9s" cx="180.7" cy="47.9" r="5" fill="#d4af37" stroke="#f7e08a"/><circle class="nkj-n" style="animation-delay:-9.4s" cx="211.3" cy="53" r="5" fill="#d4af37" stroke="#f7e08a"/><circle class="nkj-n" style="animation-delay:-11s" cx="242" cy="60" r="5" fill="#d4af37" stroke="#f7e08a"/>
+<g class="nkj-tr"><path d="M242 232C234 174 166 129 70 126" fill="none" stroke="#e11d2a" stroke-opacity="0.2" stroke-width="1.2"/><path d="M236 230C228 182 164 138 80 130" fill="none" stroke="#e11d2a" stroke-opacity="0.1" stroke-width="1.2"/><path d="M230 228C222 190 162 147 90 134" fill="none" stroke="#e11d2a" stroke-opacity="0.1" stroke-width="1.2"/></g>
+<path d="M248 234C240 166 168 120 60 122" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="nkj-k" pathLength="100" d="M248 234C240 166 168 120 60 122" fill="none" stroke="url(#nkj-kg)" stroke-width="4.6" stroke-linecap="round"/>
+<g class="nkj-hit"><path d="M66 122L82 122M64.1 127.9L69.8 132M59.1 131.5L64 146.7M52.9 131.5L50.7 138.2M47.9 127.9L35 137.3M46 122L39 122M47.9 116.1L35 106.7M52.9 112.5L50.7 105.8M59.1 112.5L64 97.3M64.1 116.1L69.8 112" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/></g>
+<g class="nkj-kl"><path d="M94 180L142 192L126 228" fill="none" stroke="#cdd2da" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="142" cy="192" r="4.5" fill="#d4af37"/></g>
+<g class="nkj-kr"><path d="M206 180L158 192L174 228" fill="none" stroke="#cdd2da" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="158" cy="192" r="4.5" fill="#d4af37"/></g>
+<g class="nkj-h2"><path d="M150 178L150 164M159.9 182.1L164.1 177.9M164 192L178 192M159.9 201.9L164.1 206.1M150 206L150 220M140.1 201.9L135.9 206.1M136 192L122 192M140.1 182.1L135.9 177.9" stroke="#f2cc4b" stroke-width="1.8" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#nkj-h)"/>
+<g clip-path="url(#nkj-c)"><g transform="skewX(-16)"><rect class="nkj-sw" x="-60" y="0" width="70" height="300" fill="url(#nkj-s)"/></g></g>
+<rect width="300" height="400" fill="url(#nkj-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="abk-t" id="abk-r">
+<title id="abk-t">A pale crescent moon in a dark purple night, and a kick drawn as a near-full spin that winds almost a whole turn and leaves it into a strike</title>
+<style>
+#abk-r .abk-sw{animation:abk-sw 12s ease-in-out infinite}
+@keyframes abk-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#abk-r .abk-k{stroke-dasharray:100 100;animation:abk-k 10s cubic-bezier(.6,0,.25,1) infinite}
+@keyframes abk-k{0%{stroke-dashoffset:100}40%,72%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#abk-r .abk-hit{transform-box:fill-box;transform-origin:center;animation:abk-hit 10s ease-out infinite}
+@keyframes abk-hit{0%,40%{transform:scale(.4);opacity:0}43%{opacity:.95}70%,100%{transform:scale(1.5);opacity:0}}
+#abk-r .abk-mn{animation:abk-mn 10s ease-in-out infinite}
+@keyframes abk-mn{0%,100%{opacity:0.7}50%{opacity:1}}
+#abk-r .abk-rg{transform-origin:136px 150px;animation:abk-rg 10s cubic-bezier(.6,0,.25,1) infinite}
+@keyframes abk-rg{0%,30%{transform:rotate(0);opacity:0}40%{opacity:.6}70%{transform:rotate(200deg);opacity:0}100%{transform:rotate(200deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){#abk-r,#abk-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="abk-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="abk-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="abk-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="abk-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="abk-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="abk-gg" cx=".46" cy=".42" r=".6"><stop offset="0" stop-color="#6b21a8" stop-opacity=".5"/><stop offset="1" stop-color="#6b21a8" stop-opacity="0"/></radialGradient>
+<radialGradient id="abk-go" cx=".72" cy=".4" r=".36"><stop offset="0" stop-color="#e11d2a" stop-opacity=".2"/><stop offset="1" stop-color="#e11d2a" stop-opacity="0"/></radialGradient>
+<radialGradient id="abk-gm" cx=".74" cy=".17" r=".18"><stop offset="0" stop-color="#e8eaed" stop-opacity=".22"/><stop offset="1" stop-color="#e8eaed" stop-opacity="0"/></radialGradient>
+<linearGradient id="abk-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#6b21a8" stop-opacity=".15"/><stop offset="1" stop-color="#f4f5f7"/></linearGradient>
+<linearGradient id="abk-mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f5f7"/><stop offset="1" stop-color="#9aa2ad"/></linearGradient><clipPath id="abk-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#abk-k)"><rect width="300" height="400" fill="url(#abk-g)"/>
+<rect width="300" height="300" fill="url(#abk-gg)"/><rect width="300" height="300" fill="url(#abk-go)"/>
+<g class="abk-mn"><rect width="300" height="300" fill="url(#abk-gm)"/><path d="M232 34A30 30 0 1 0 248 92A24 24 0 1 1 232 34Z" fill="url(#abk-mg)"/></g>
+<circle cx="40" cy="46" r=".9" fill="#e8eaed" fill-opacity=".45"/><circle cx="84" cy="30" r=".9" fill="#e8eaed" fill-opacity=".45"/><circle cx="126" cy="58" r=".9" fill="#e8eaed" fill-opacity=".45"/><circle cx="176" cy="36" r=".9" fill="#e8eaed" fill-opacity=".45"/><circle cx="270" cy="128" r=".9" fill="#e8eaed" fill-opacity=".45"/><circle cx="60" cy="112" r=".9" fill="#e8eaed" fill-opacity=".45"/><circle cx="208" cy="108" r=".9" fill="#e8eaed" fill-opacity=".45"/>
+<path d="M18 236H282" stroke="#6b21a8" stroke-opacity=".45" stroke-width="1.4"/>
+<g class="abk-rg"><circle cx="136" cy="150" r="68" fill="none" stroke="#c084fc" stroke-width="1" stroke-dasharray="40 300"/></g>
+<circle cx="136" cy="150" r="3" fill="#c084fc" fill-opacity=".6"/>
+<path d="M111.5 202.6A58 58 0 1 1 190.5 169.8Q220.5 163.8 252 156" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="abk-k" pathLength="100" d="M111.5 202.6A58 58 0 1 1 190.5 169.8Q220.5 163.8 252 156" fill="none" stroke="url(#abk-kg)" stroke-width="4.4" stroke-linecap="round"/>
+<g class="abk-hit"><path d="M266 156L282 156M264.1 161.9L269.8 166M259.1 165.5L264 180.7M252.9 165.5L250.7 172.2M247.9 161.9L235 171.3M246 156L239 156M247.9 150.1L235 140.7M252.9 146.5L250.7 139.8M259.1 146.5L264 131.3M264.1 150.1L269.8 146" stroke="#ff3b48" stroke-width="2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#abk-h)"/>
+<g clip-path="url(#abk-c)"><g transform="skewX(-16)"><rect class="abk-sw" x="-60" y="0" width="70" height="300" fill="url(#abk-s)"/></g></g>
+<rect width="300" height="400" fill="url(#abk-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
