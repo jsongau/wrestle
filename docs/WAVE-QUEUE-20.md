@@ -14,7 +14,7 @@ Jay: "Go more". New wrestlers with no page yet. Same Ross brief (docs/ROSS-BRIEF
 [x] bobby-heenan | The Brain, Heenan Family, commentary with Monsoon, Hall of Fame 2004, died 2017
 [x] toni-storm | AEW women's champion, Timeless, NXT UK, Stardom
 [x] orange-cassidy | Freshly Squeezed, AEW International title, Best Friends
-[ ] eddie-kingston | Mad King, ROH world, NJPW Strong, Continental Crown
+[x] eddie-kingston | Mad King, ROH world, NJPW Strong, Continental Crown
 [x] jay-white | Switchblade, IWGP heavyweight, Bullet Club leader, AEW
 [x] ricochet | Lucha Underground, NXT NA, IC and US titles, AEW
 [x] andrade | El Idolo, NXT champion, AEW, WWE return 2024
