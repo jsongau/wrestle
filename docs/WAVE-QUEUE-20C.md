@@ -8,13 +8,13 @@ Same Ross brief (docs/ROSS-BRIEF.md), same assembly.
 [>] cash-wheeler | FTR, The Revival, tag titles everywhere (link /tag-teams/ftr/)
 [x] robert-gibson | Rock 'n' Roll Express, NWA tag titles, Hall of Fame 2017 (link /tag-teams/the-rock-n-roll-express/)
 [x] stan-lane | Midnight Express with Bobby Eaton, Fabulous Ones (link /tag-teams/the-midnight-express/)
-[>] stevie-ray | Harlem Heat, ten WCW tag titles, Hall of Fame 2019 (link /tag-teams/harlem-heat/)
-[>] ax | Demolition, longest WWF tag reign (link /tag-teams/demolition/)
-[>] smash | Demolition, Repo Man (link /tag-teams/demolition/)
-[ ] ivan-koloff | ended Sammartino's reign 1971, Koloff family, NWA tag titles, died 2017
-[ ] jim-duggan | Hacksaw, first Royal Rumble winner 1988, Hall of Fame 2011
+[x] stevie-ray | Harlem Heat, ten WCW tag titles, Hall of Fame 2019 (link /tag-teams/harlem-heat/)
+[x] ax | Demolition, longest WWF tag reign (link /tag-teams/demolition/)
+[x] smash | Demolition, Repo Man (link /tag-teams/demolition/)
+[>] ivan-koloff | ended Sammartino's reign 1971, Koloff family, NWA tag titles, died 2017
+[>] jim-duggan | Hacksaw, first Royal Rumble winner 1988, Hall of Fame 2011
 [ ] brutus-beefcake | Dream Team tag titles, The Barber, Hogan friend
-[ ] jimmy-hart | Mouth of the South, Hart Foundation manager, Hall of Fame 2005
+[>] jimmy-hart | Mouth of the South, Hart Foundation manager, Hall of Fame 2005
 [ ] don-muraco | IC champion, first King of the Ring 1985, ECW champion, Hall of Fame 2004
 [ ] bob-orton | Cowboy, WrestleMania I, Randy Orton's father, Hall of Fame 2005
 [ ] the-godfather | Kama, Nation, IC champion, Hall of Fame 2016
