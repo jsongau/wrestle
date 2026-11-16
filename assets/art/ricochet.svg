@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="rco-t" id="rco-r">
+<title id="rco-t">A looping line spinning one and three-quarter turns off the post before landing flat into a hit, with a light bouncing wall to wall across the top</title>
+<style>
+#rco-r .rco-sw{animation:rco-sw 12s ease-in-out infinite}
+@keyframes rco-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#rco-r .rco-k{stroke-dasharray:100 100;animation:rco-k 9s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes rco-k{0%{stroke-dashoffset:100}50%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#rco-r .rco-hit{transform-box:fill-box;transform-origin:center;animation:rco-hit 9s ease-out infinite}
+@keyframes rco-hit{0%,50%{transform:scale(.4);opacity:0}53%{opacity:.95}80%,100%{transform:scale(1.5);opacity:0}}
+#rco-r .rco-w1{transform-box:fill-box;transform-origin:center;animation:rco-w1 9s ease-out infinite}
+@keyframes rco-w1{0%,50%{transform:scale(.2);opacity:0}52%{opacity:.9}76%,100%{transform:scale(1.5);opacity:0}}
+#rco-r .rco-zz{stroke-dasharray:10 90;animation:rco-zz 6s linear infinite}
+@keyframes rco-zz{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+#rco-r .rco-bd{transform-origin:188px 230px;animation:rco-bd 9s ease-in-out infinite}
+@keyframes rco-bd{0%,48%{transform:scaleX(0);opacity:0}52%{transform:scaleX(1);opacity:1}80%{opacity:1}92%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){#rco-r,#rco-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="rco-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="rco-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="rco-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="rco-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="rco-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="rco-gg" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#5aa9ff" stop-opacity=".36"/><stop offset="1" stop-color="#5aa9ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="rco-go" cx=".2" cy=".2" r=".34"><stop offset="0" stop-color="#d4af37" stop-opacity=".26"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="rco-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1e73be" stop-opacity=".15"/><stop offset="1" stop-color="#a9d3f6"/></linearGradient><clipPath id="rco-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#rco-k)"><rect width="300" height="400" fill="url(#rco-g)"/>
+<rect width="300" height="300" fill="url(#rco-gg)"/><rect width="300" height="300" fill="url(#rco-go)"/>
+<path d="M18 236H282" stroke="#5aa9ff" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M22 40L74 62L126 30L178 60L230 28L278 50" fill="none" stroke="#2b3038" stroke-width="1.4" stroke-linejoin="round"/>
+<path class="rco-zz" pathLength="100" d="M22 40L74 62L126 30L178 60L230 28L278 50" fill="none" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="74" cy="62" r="2" fill="#8c7420"/><circle cx="126" cy="30" r="2" fill="#8c7420"/><circle cx="178" cy="60" r="2" fill="#8c7420"/><circle cx="230" cy="28" r="2" fill="#8c7420"/>
+<path d="M48 104V236" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="42" y="102" width="12" height="16" rx="3" fill="#1e73be"/>
+<path d="M54 104L54.8 101.7L55.8 99.4L57 97.1L58.4 94.9L59.9 92.7L61.6 90.6L63.5 88.6L65.6 86.6L67.7 84.8L70.1 83.1L72.5 81.6L75.1 80.2L77.8 78.9L80.6 77.8L83.4 76.8L86.4 76.1L89.4 75.5L92.4 75.1L95.5 74.8L98.6 74.8L101.7 75L104.7 75.3L107.8 75.8L110.8 76.5L113.7 77.4L116.6 78.4L119.3 79.7L122 81.1L124.6 82.6L127.1 84.3L129.4 86.1L131.6 88L133.6 90.1L135.5 92.2L137.2 94.4L138.8 96.8L140.1 99.1L141.3 101.5L142.3 104L143.1 106.5L143.8 108.9L144.2 111.4L144.5 113.8L144.6 116.2L144.5 118.6L144.2 120.9L143.8 123.1L143.2 125.2L142.5 127.2L141.6 129.1L140.6 130.8L139.5 132.4L138.3 133.9L137 135.3L135.6 136.4L134.1 137.4L132.5 138.3L131 138.9L129.3 139.4L127.7 139.7L126.1 139.8L124.5 139.7L122.9 139.5L121.4 139.1L119.9 138.5L118.5 137.7L117.1 136.8L115.9 135.8L114.8 134.6L113.8 133.2L112.9 131.7L112.2 130.2L111.6 128.5L111.2 126.7L110.9 124.8L110.8 122.9L110.9 120.9L111.2 118.9L111.6 116.9L112.3 114.8L113.1 112.8L114.1 110.8L115.3 108.8L116.7 106.8L118.2 104.9L119.9 103.1L121.8 101.4L123.8 99.8L126 98.3L128.4 96.9L130.8 95.7L133.4 94.6L136.1 93.6L138.9 92.9L141.7 92.2L144.7 91.8L147.7 91.6L150.7 91.5L153.8 91.6L156.9 91.9L159.9 92.4L163 93.1L166 93.9L169 95L172 96.2L174.8 97.6L177.6 99.2L180.3 100.9L182.9 102.8L185.4 104.8L187.7 107L189.9 109.3L191.9 111.7L193.8 114.2L195.5 116.8L197 119.4L198.4 122.1L199.6 124.9L200.6 127.7L201.4 130.5L202.1 133.3L202.5 136.1L202.8 138.9L202.9 141.6L202.8 144.3L202.5 146.9L202.1 149.5L201.5 151.9L200.8 154.2L199.9 156.4L198.9 158.5L197.8 160.4L196.6 162.2L195.2 163.8L193.8 165.3L192.4 166.6L190.8 167.7L189.2 168.7L187.6 169.4L186 170L183.7 170.6L181.6 171.5L179.9 172.7L178.5 174.2L177.4 176L176.5 178L175.8 180.3L175.4 182.7L175.2 185.3L175.2 188.1L175.4 190.9L175.8 193.9L176.3 196.9L176.9 199.9L177.7 202.9L178.6 205.9L179.6 208.9L180.7 211.8L181.8 214.5L183 217.2L184.2 219.7L185.5 222L186.7 224.1L188 226" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="rco-k" pathLength="100" d="M54 104L54.8 101.7L55.8 99.4L57 97.1L58.4 94.9L59.9 92.7L61.6 90.6L63.5 88.6L65.6 86.6L67.7 84.8L70.1 83.1L72.5 81.6L75.1 80.2L77.8 78.9L80.6 77.8L83.4 76.8L86.4 76.1L89.4 75.5L92.4 75.1L95.5 74.8L98.6 74.8L101.7 75L104.7 75.3L107.8 75.8L110.8 76.5L113.7 77.4L116.6 78.4L119.3 79.7L122 81.1L124.6 82.6L127.1 84.3L129.4 86.1L131.6 88L133.6 90.1L135.5 92.2L137.2 94.4L138.8 96.8L140.1 99.1L141.3 101.5L142.3 104L143.1 106.5L143.8 108.9L144.2 111.4L144.5 113.8L144.6 116.2L144.5 118.6L144.2 120.9L143.8 123.1L143.2 125.2L142.5 127.2L141.6 129.1L140.6 130.8L139.5 132.4L138.3 133.9L137 135.3L135.6 136.4L134.1 137.4L132.5 138.3L131 138.9L129.3 139.4L127.7 139.7L126.1 139.8L124.5 139.7L122.9 139.5L121.4 139.1L119.9 138.5L118.5 137.7L117.1 136.8L115.9 135.8L114.8 134.6L113.8 133.2L112.9 131.7L112.2 130.2L111.6 128.5L111.2 126.7L110.9 124.8L110.8 122.9L110.9 120.9L111.2 118.9L111.6 116.9L112.3 114.8L113.1 112.8L114.1 110.8L115.3 108.8L116.7 106.8L118.2 104.9L119.9 103.1L121.8 101.4L123.8 99.8L126 98.3L128.4 96.9L130.8 95.7L133.4 94.6L136.1 93.6L138.9 92.9L141.7 92.2L144.7 91.8L147.7 91.6L150.7 91.5L153.8 91.6L156.9 91.9L159.9 92.4L163 93.1L166 93.9L169 95L172 96.2L174.8 97.6L177.6 99.2L180.3 100.9L182.9 102.8L185.4 104.8L187.7 107L189.9 109.3L191.9 111.7L193.8 114.2L195.5 116.8L197 119.4L198.4 122.1L199.6 124.9L200.6 127.7L201.4 130.5L202.1 133.3L202.5 136.1L202.8 138.9L202.9 141.6L202.8 144.3L202.5 146.9L202.1 149.5L201.5 151.9L200.8 154.2L199.9 156.4L198.9 158.5L197.8 160.4L196.6 162.2L195.2 163.8L193.8 165.3L192.4 166.6L190.8 167.7L189.2 168.7L187.6 169.4L186 170L183.7 170.6L181.6 171.5L179.9 172.7L178.5 174.2L177.4 176L176.5 178L175.8 180.3L175.4 182.7L175.2 185.3L175.2 188.1L175.4 190.9L175.8 193.9L176.3 196.9L176.9 199.9L177.7 202.9L178.6 205.9L179.6 208.9L180.7 211.8L181.8 214.5L183 217.2L184.2 219.7L185.5 222L186.7 224.1L188 226" fill="none" stroke="url(#rco-kg)" stroke-width="4.2" stroke-linecap="round"/>
+<rect class="rco-bd" x="162" y="226" width="52" height="7" rx="3.5" fill="#a9d3f6" fill-opacity=".8"/>
+<ellipse class="rco-w1" cx="188" cy="234" rx="38" ry="5.7" fill="none" stroke="#5aa9ff" stroke-width="1.6"/>
+<g class="rco-hit"><path d="M176.7 221.9L156.1 214.4M179.3 217.8L170.5 209.5M183.2 215L174.5 194.8M188 214L188 202M192.8 215L201.5 194.8M196.7 217.8L205.5 209.5M199.3 221.9L219.9 214.4" stroke="#a9d3f6" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#rco-h)"/>
+<g clip-path="url(#rco-c)"><g transform="skewX(-16)"><rect class="rco-sw" x="-60" y="0" width="70" height="300" fill="url(#rco-s)"/></g></g>
+<rect width="300" height="400" fill="url(#rco-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

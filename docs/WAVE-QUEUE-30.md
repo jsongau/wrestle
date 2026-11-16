@@ -14,7 +14,7 @@ to. Same rolling process as docs/WAVE-QUEUE-50.md. [ ] queued, [>] running, [x] 
 [x] dean-malenko | Man of 1,000 Holds, ECW TV, WCW cruiserweight and US titles, Radicalz
 [x] test | Corporate Test, tag titles, IC and Hardcore, ECW brand, died 2009
 [~] logan-paul | HOLD: headline-only sourcing, birth date/place missing; re-research when the fetch budget resets. | WWE US Champion, WrestleMania matches, Prime, celebrity-to-wrestler
-[>] alexa-bliss | five-time women's champion, Fiend era, return 2025
+[x] alexa-bliss | five-time women's champion, Fiend era, return 2025
 [x] darby-allin | AEW TNT titles, Sting partnership, Everest climb
 [x] rhyno | ECW world and TV titles, Gore, WWF Hardcore, US title, politics
 [x] john-morrison | Johnny Nitro, MNM, ECW title, Lucha Underground Johnny Mundo, IC titles

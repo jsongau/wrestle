@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="orc-t" id="orc-r">
+<title id="orc-t">An orange slice turning very slowly, two empty stitched pockets, and one slow arc drifting across to barely tap a silver bar</title>
+<style>
+#orc-r .orc-sw{animation:orc-sw 12s ease-in-out infinite}
+@keyframes orc-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#orc-r .orc-sl{transform-origin:150px 96px;animation:orc-sl 14s linear infinite}
+@keyframes orc-sl{from{transform:rotate(0)}to{transform:rotate(36deg)}}
+#orc-r .orc-k{stroke-dasharray:100 100;animation:orc-k 14s cubic-bezier(.3,0,.7,1) infinite}
+@keyframes orc-k{0%{stroke-dashoffset:100}60%,84%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#orc-r .orc-w1{transform-box:fill-box;transform-origin:center;animation:orc-w1 14s ease-out infinite}
+@keyframes orc-w1{0%,60%{transform:scale(.2);opacity:0}62%{opacity:.9}86%,100%{transform:scale(1.5);opacity:0}}
+#orc-r .orc-sb{transform-origin:204px 236px;animation:orc-sb 14s ease-in-out infinite}
+@keyframes orc-sb{0%,59%,100%{transform:rotate(0)}63%{transform:rotate(1.5deg)}70%{transform:rotate(0)}}
+#orc-r .orc-jc{animation:orc-jc 14s ease-in-out infinite}
+@keyframes orc-jc{0%,100%{opacity:0.5}50%{opacity:0.95}}
+@media (prefers-reduced-motion:reduce){#orc-r,#orc-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="orc-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="orc-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="orc-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="orc-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="orc-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="orc-gg" cx=".5" cy=".26" r=".46"><stop offset="0" stop-color="#f09433" stop-opacity=".34"/><stop offset="1" stop-color="#f09433" stop-opacity="0"/></radialGradient>
+<radialGradient id="orc-gb" cx=".5" cy=".64" r=".5"><stop offset="0" stop-color="#2e5fa3" stop-opacity=".2"/><stop offset="1" stop-color="#2e5fa3" stop-opacity="0"/></radialGradient>
+<radialGradient id="orc-sg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe89a"/><stop offset=".6" stop-color="#ffa057"/><stop offset="1" stop-color="#f09433"/></radialGradient>
+<linearGradient id="orc-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#a3591c" stop-opacity=".15"/><stop offset="1" stop-color="#ffa057"/></linearGradient><clipPath id="orc-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#orc-k)"><rect width="300" height="400" fill="url(#orc-g)"/>
+<rect width="300" height="300" fill="url(#orc-gg)"/><rect width="300" height="300" fill="url(#orc-gb)"/>
+<path d="M18 236H282" stroke="#a3591c" stroke-opacity=".45" stroke-width="1.4"/>
+<circle cx="150" cy="96" r="44" fill="#f09433" stroke="#a3591c" stroke-width="2"/>
+<circle cx="150" cy="96" r="39" fill="#f4e2a5"/>
+<g class="orc-sl"><path class="orc-jc" d="M155.7 97.9L185.9 98.5A36 36 0 0 1 180.5 115.1ZM153.5 100.9L177.6 119.1A36 36 0 0 1 163.5 129.4ZM150 102L158.7 130.9A36 36 0 0 1 141.3 130.9ZM146.5 100.9L136.5 129.4A36 36 0 0 1 122.4 119.1ZM144.3 97.9L119.5 115.1A36 36 0 0 1 114.1 98.5ZM144.3 94.1L114.1 93.5A36 36 0 0 1 119.5 76.9ZM146.5 91.1L122.4 72.9A36 36 0 0 1 136.5 62.6ZM150 90L141.3 61.1A36 36 0 0 1 158.7 61.1ZM153.5 91.1L163.5 62.6A36 36 0 0 1 177.6 72.9ZM155.7 94.1L180.5 76.9A36 36 0 0 1 185.9 93.5Z" fill="url(#orc-sg)" stroke="#ffe89a" stroke-width=".6" stroke-linejoin="round"/>
+<circle cx="150" cy="96" r="3" fill="#f4e2a5"/></g>
+<path d="M34 128C50 142 78 142 94 128L92 174L64 188L36 174Z" fill="#14161b" stroke="#2e5fa3" stroke-width="1.6" stroke-linejoin="round"/><path d="M40 136C54 147 74 147 88 136M41 145L42 171L64 182L86 171L87 145" fill="none" stroke="#ffa057" stroke-opacity=".7" stroke-width="1" stroke-dasharray="2.4 2.4"/><path d="M206 128C222 142 250 142 266 128L264 174L236 188L208 174Z" fill="#14161b" stroke="#2e5fa3" stroke-width="1.6" stroke-linejoin="round"/><path d="M212 136C226 147 246 147 260 136M213 145L214 171L236 182L258 171L259 145" fill="none" stroke="#ffa057" stroke-opacity=".7" stroke-width="1" stroke-dasharray="2.4 2.4"/>
+<g class="orc-sb"><path d="M204 186V234" stroke="#9aa2ad" stroke-width="7" stroke-linecap="round"/><path d="M204 190V230" stroke="#cdd2da" stroke-width="2" stroke-linecap="round"/></g>
+<path d="M58 222C80 190 140 186 196 206" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="orc-k" pathLength="100" d="M58 222C80 190 140 186 196 206" fill="none" stroke="url(#orc-kg)" stroke-width="3.6" stroke-linecap="round"/>
+<ellipse class="orc-w1" cx="204" cy="206" rx="14" ry="2.1" fill="none" stroke="#ffa057" stroke-width="1.2"/>
+<rect width="300" height="280" fill="url(#orc-h)"/>
+<g clip-path="url(#orc-c)"><g transform="skewX(-16)"><rect class="orc-sw" x="-60" y="0" width="70" height="300" fill="url(#orc-s)"/></g></g>
+<rect width="300" height="400" fill="url(#orc-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

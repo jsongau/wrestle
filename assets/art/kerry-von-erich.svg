@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="kve-t" id="kve-r">
+<title id="kve-t">A silver discus with a light running round its rim, a gold release arc rising off it into a slowly turning funnel of silver rings that touches down soft, and one gold lone star holding its light</title>
+<style>
+#kve-r .kve-sw{animation:kve-sw 12s ease-in-out infinite}
+@keyframes kve-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#kve-r .kve-tr{stroke-dasharray:24 76;animation:kve-tr 8s linear infinite}
+@keyframes kve-tr{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+#kve-r .kve-rm{stroke-dasharray:30 70;animation:kve-rm 4s linear infinite}
+@keyframes kve-rm{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+#kve-r .kve-k{stroke-dasharray:100 100;animation:kve-k 14s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes kve-k{0%{stroke-dashoffset:100}40%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#kve-r .kve-w1{transform-box:fill-box;transform-origin:center;animation:kve-w1 14s ease-out infinite}
+@keyframes kve-w1{0%,10%{transform:scale(.2);opacity:0}12%{opacity:.9}36%,100%{transform:scale(1.5);opacity:0}}
+#kve-r .kve-st{animation:kve-st 10s ease-in-out infinite}
+@keyframes kve-st{0%,100%{opacity:0.55}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#kve-r,#kve-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="kve-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="kve-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="kve-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="kve-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="kve-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="kve-gg" cx=".6" cy=".42" r=".6"><stop offset="0" stop-color="#2e5fa3" stop-opacity=".34"/><stop offset="1" stop-color="#2e5fa3" stop-opacity="0"/></radialGradient>
+<radialGradient id="kve-gs" cx=".2" cy=".15" r=".3"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".26"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="kve-ds" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f5f7"/><stop offset=".5" stop-color="#b9c2cb"/><stop offset="1" stop-color="#565d68"/></linearGradient>
+<linearGradient id="kve-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#8c7420" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><clipPath id="kve-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#kve-k)"><rect width="300" height="400" fill="url(#kve-g)"/>
+<rect width="300" height="300" fill="url(#kve-gg)"/><rect width="300" height="300" fill="url(#kve-gs)"/>
+<path d="M18 236H282" stroke="#6b727d" stroke-opacity=".45" stroke-width="1.4"/>
+<g fill="none" stroke="#3a414c" stroke-width="1.4"><ellipse cx="180" cy="64" rx="83" ry="16.9"/><ellipse cx="186.4" cy="84" rx="71.9" ry="14.9"/><ellipse cx="189.9" cy="104" rx="61.3" ry="13"/><ellipse cx="188.6" cy="124" rx="51" ry="11.2"/><ellipse cx="183.3" cy="144" rx="41.3" ry="9.4"/><ellipse cx="176.5" cy="164" rx="32.2" ry="7.8"/><ellipse cx="171.3" cy="184" rx="23.7" ry="6.3"/><ellipse cx="170.2" cy="204" rx="16" ry="4.9"/><ellipse cx="173.7" cy="224" rx="9.5" ry="3.7"/></g>
+<g fill="none" stroke="#cdd2da" stroke-width="1.8" stroke-linecap="round"><ellipse class="kve-tr" style="animation-delay:-0s" pathLength="100" cx="180" cy="64" rx="83" ry="16.9"/><ellipse class="kve-tr" style="animation-delay:-0.9s" pathLength="100" cx="186.4" cy="84" rx="71.9" ry="14.9"/><ellipse class="kve-tr" style="animation-delay:-1.8s" pathLength="100" cx="189.9" cy="104" rx="61.3" ry="13"/><ellipse class="kve-tr" style="animation-delay:-2.7s" pathLength="100" cx="188.6" cy="124" rx="51" ry="11.2"/><ellipse class="kve-tr" style="animation-delay:-3.6s" pathLength="100" cx="183.3" cy="144" rx="41.3" ry="9.4"/><ellipse class="kve-tr" style="animation-delay:-4.5s" pathLength="100" cx="176.5" cy="164" rx="32.2" ry="7.8"/><ellipse class="kve-tr" style="animation-delay:-5.4s" pathLength="100" cx="171.3" cy="184" rx="23.7" ry="6.3"/><ellipse class="kve-tr" style="animation-delay:-6.3s" pathLength="100" cx="170.2" cy="204" rx="16" ry="4.9"/><ellipse class="kve-tr" style="animation-delay:-7.2s" pathLength="100" cx="173.7" cy="224" rx="9.5" ry="3.7"/></g>
+<ellipse class="kve-w1" cx="184" cy="232" rx="26" ry="3.9" fill="none" stroke="#9aa2ad" stroke-width="1.2"/>
+<path class="kve-st" d="M58 47L60.6 54.4L68.5 54.6L62.2 59.4L64.5 66.9L58 62.4L51.5 66.9L53.8 59.4L47.5 54.6L55.4 54.4Z" fill="#f2cc4b"/>
+<path d="M94 144C108 106 130 82 168 70" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="kve-k" pathLength="100" d="M94 144C108 106 130 82 168 70" fill="none" stroke="url(#kve-kg)" stroke-width="3.4" stroke-linecap="round"/>
+<g transform="rotate(-14 70 152)"><ellipse cx="70" cy="152" rx="26" ry="10" fill="url(#kve-ds)" stroke="#e8eaed" stroke-width="1.2"/>
+<ellipse cx="70" cy="152" rx="15" ry="5.4" fill="none" stroke="#6b727d" stroke-width="1"/>
+<ellipse cx="70" cy="152" rx="6" ry="2.4" fill="#d4af37"/>
+<ellipse class="kve-rm" pathLength="100" cx="70" cy="152" rx="26" ry="10" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#kve-h)"/>
+<g clip-path="url(#kve-c)"><g transform="skewX(-16)"><rect class="kve-sw" x="-60" y="0" width="70" height="300" fill="url(#kve-s)"/></g></g>
+<rect width="300" height="400" fill="url(#kve-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="msz-t" id="msz-r">
+<title id="msz-t">Three gold title plates on one strap, a kneebar lock built from silver leg bars with a red ring squeezing at the knee, and a red piledriver arc that lifts, turns over and drives straight down into a hit</title>
+<style>
+#msz-r .msz-sw{animation:msz-sw 12s ease-in-out infinite}
+@keyframes msz-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#msz-r .msz-lk{transform-origin:100px 204px;animation:msz-lk 10s ease-in-out infinite}
+@keyframes msz-lk{0%,14%,100%{transform:scale(1)}24%,40%{transform:scale(.8)}30%{transform:scale(.9)}}
+#msz-r .msz-sh{transform-origin:100px 204px;animation:msz-sh 10s ease-in-out infinite}
+@keyframes msz-sh{0%,14%,100%{transform:rotate(0)}24%,40%{transform:rotate(7deg)}}
+#msz-r .msz-k{stroke-dasharray:100 100;animation:msz-k 10s cubic-bezier(.4,0,.9,.6) infinite}
+@keyframes msz-k{0%{stroke-dashoffset:100}52%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#msz-r .msz-hit{transform-box:fill-box;transform-origin:center;animation:msz-hit 10s ease-out infinite}
+@keyframes msz-hit{0%,52%{transform:scale(.4);opacity:0}55%{opacity:.95}82%,100%{transform:scale(1.5);opacity:0}}
+#msz-r .msz-w1{transform-box:fill-box;transform-origin:center;animation:msz-w1 10s ease-out infinite}
+@keyframes msz-w1{0%,52%{transform:scale(.2);opacity:0}54%{opacity:.9}78%,100%{transform:scale(1.5);opacity:0}}
+#msz-r .msz-gl{animation:msz-gl 10s ease-in-out infinite}
+@keyframes msz-gl{0%,45%{transform:translateX(-80px)}80%,100%{transform:translateX(160px)}}
+@media (prefers-reduced-motion:reduce){#msz-r,#msz-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="msz-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="msz-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="msz-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="msz-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="msz-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="msz-gg" cx=".5" cy=".46" r=".6"><stop offset="0" stop-color="#e11d2a" stop-opacity=".4"/><stop offset="1" stop-color="#e11d2a" stop-opacity="0"/></radialGradient>
+<radialGradient id="msz-go" cx=".5" cy=".15" r=".4"><stop offset="0" stop-color="#d4af37" stop-opacity=".3"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="msz-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="msz-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a0f16" stop-opacity=".15"/><stop offset="1" stop-color="#ff4d55"/></linearGradient>
+<clipPath id="msz-pc"><circle cx="76" cy="62" r="19"/><path d="M136 52H164L172 62L164 72H136L128 62Z"/><ellipse cx="224" cy="62" rx="26" ry="16"/></clipPath><clipPath id="msz-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#msz-k)"><rect width="300" height="400" fill="url(#msz-g)"/>
+<rect width="300" height="300" fill="url(#msz-gg)"/><rect width="300" height="300" fill="url(#msz-go)"/>
+<path d="M18 236H282" stroke="#e11d2a" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M26 54H274V70H26Z" fill="#14161b" stroke="#3a3220" stroke-width="1.4"/>
+<circle cx="76" cy="62" r="19" fill="url(#msz-pg)" stroke="#f7e08a" stroke-width="1.6"/><circle cx="76" cy="62" r="11" fill="#14161b" stroke="#7a5c12" stroke-width="1.2"/><circle cx="76" cy="62" r="4" fill="#e11d2a"/>
+<path d="M136 52H164L172 62L164 72H136L128 62Z" fill="url(#msz-pg)" stroke="#f7e08a" stroke-width="1.6" stroke-linejoin="round"/><path d="M140 57H160L164 62L160 67H140L136 62Z" fill="#14161b" stroke="#7a5c12"/>
+<ellipse cx="224" cy="62" rx="26" ry="16" fill="url(#msz-pg)" stroke="#f7e08a" stroke-width="1.6"/><ellipse cx="224" cy="62" rx="16" ry="9" fill="#14161b" stroke="#7a5c12" stroke-width="1.2"/><path d="M224 56L225.5 59.9L229.7 60.1L226.5 62.8L227.5 66.9L224 64.6L220.5 66.9L221.5 62.8L218.3 60.1L222.5 59.9Z" fill="#f2cc4b"/>
+<g clip-path="url(#msz-pc)"><g transform="skewX(-24)"><rect class="msz-gl" x="150" y="30" width="12" height="64" fill="#fff" fill-opacity=".38"/></g></g>
+<path d="M30 194L100 204" stroke="#9aa2ad" stroke-width="10" stroke-linecap="round"/>
+<g class="msz-sh"><path d="M100 204L156 196" stroke="#cdd2da" stroke-width="10" stroke-linecap="round"/>
+<path d="M138 184C150 176 166 184 162 198C160 206 150 210 142 208" fill="none" stroke="#2b3038" stroke-width="7" stroke-linecap="round"/></g>
+<g class="msz-lk"><circle cx="100" cy="204" r="14" fill="none" stroke="#e11d2a" stroke-width="4"/></g>
+<path d="M196 116C214 92 248 100 242 128C240 138 236 146 236 158V228" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="msz-k" pathLength="100" d="M196 116C214 92 248 100 242 128C240 138 236 146 236 158V228" fill="none" stroke="url(#msz-kg)" stroke-width="4.8" stroke-linecap="round"/>
+<circle cx="236" cy="224" r="6" fill="#cdd2da" stroke="#39414c" stroke-width="2"/>
+<ellipse class="msz-w1" cx="236" cy="234" rx="34" ry="5.1" fill="none" stroke="#ff4d55" stroke-width="1.6"/>
+<g class="msz-hit"><path d="M224.7 223.9L204.1 216.4M227.3 219.8L218.5 211.5M231.2 217L222.5 196.8M236 216L236 204M240.8 217L249.5 196.8M244.7 219.8L253.5 211.5M247.3 223.9L267.9 216.4" stroke="#ff9aa1" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#msz-h)"/>
+<g clip-path="url(#msz-c)"><g transform="skewX(-16)"><rect class="msz-sw" x="-60" y="0" width="70" height="300" fill="url(#msz-s)"/></g></g>
+<rect width="300" height="400" fill="url(#msz-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

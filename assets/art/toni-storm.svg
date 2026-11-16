@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="tns-t" id="tns-r">
+<title id="tns-t">Two searchlights sweeping a black-and-white sky, a strip of film scrolling across, four gold stars lighting in turn, and a silver snap piledriver arc dropping into a hit</title>
+<style>
+#tns-r .tns-sw{animation:tns-sw 12s ease-in-out infinite}
+@keyframes tns-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#tns-r .tns-b1{transform-origin:70px 238px;animation:tns-b1 12s ease-in-out infinite}
+@keyframes tns-b1{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(10deg)}}
+#tns-r .tns-b2{transform-origin:230px 238px;animation:tns-b1 12s ease-in-out -6s infinite}
+#tns-r .tns-fh{animation:tns-fh 1.6s linear infinite}
+@keyframes tns-fh{to{stroke-dashoffset:-16}}
+#tns-r .tns-ff{animation:tns-ff 1.6s linear infinite}
+@keyframes tns-ff{to{stroke-dashoffset:-22}}
+#tns-r .tns-sr{transform-box:fill-box;transform-origin:center;animation:tns-sr 3s ease-in-out infinite}
+@keyframes tns-sr{0%,100%{opacity:.55;transform:scale(.9)}25%{opacity:1;transform:scale(1.08)}50%{opacity:.55;transform:scale(.9)}}
+#tns-r .tns-k{stroke-dasharray:100 100;animation:tns-k 12s cubic-bezier(.4,0,.9,.6) infinite}
+@keyframes tns-k{0%{stroke-dashoffset:100}52%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#tns-r .tns-hit{transform-box:fill-box;transform-origin:center;animation:tns-hit 12s ease-out infinite}
+@keyframes tns-hit{0%,52%{transform:scale(.4);opacity:0}55%{opacity:.95}82%,100%{transform:scale(1.5);opacity:0}}
+#tns-r .tns-w1{transform-box:fill-box;transform-origin:center;animation:tns-w1 12s ease-out infinite}
+@keyframes tns-w1{0%,52%{transform:scale(.2);opacity:0}54%{opacity:.9}78%,100%{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){#tns-r,#tns-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="tns-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="tns-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="tns-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="tns-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="tns-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="tns-gg" cx=".5" cy=".4" r=".62"><stop offset="0" stop-color="#9aa2ad" stop-opacity=".3"/><stop offset="1" stop-color="#9aa2ad" stop-opacity="0"/></radialGradient>
+<linearGradient id="tns-lc" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="tns-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="tns-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#6b727d" stop-opacity=".15"/><stop offset="1" stop-color="#f4f5f7"/></linearGradient><clipPath id="tns-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#tns-k)"><rect width="300" height="400" fill="url(#tns-g)"/>
+<rect width="300" height="300" fill="url(#tns-gg)"/>
+<path class="tns-b1" d="M65 238L75 238L114 20L26 20Z" fill="url(#tns-lc)"/><path class="tns-b2" d="M225 238L235 238L274 20L186 20Z" fill="url(#tns-lc)"/>
+<path d="M18 236H282" stroke="#9aa2ad" stroke-opacity=".45" stroke-width="1.4"/>
+<path class="tns-sr" style="animation-delay:-0s" d="M90 42L92.9 50L101.4 50.3L94.8 55.5L97.1 63.7L90 59L82.9 63.7L85.2 55.5L78.6 50.3L87.1 50Z" fill="url(#tns-pg)" stroke="#f7e08a" stroke-width=".8"/><path class="tns-sr" style="animation-delay:-0.8s" d="M130 32L132.9 40L141.4 40.3L134.8 45.5L137.1 53.7L130 49L122.9 53.7L125.2 45.5L118.6 40.3L127.1 40Z" fill="url(#tns-pg)" stroke="#f7e08a" stroke-width=".8"/><path class="tns-sr" style="animation-delay:-1.5s" d="M170 32L172.9 40L181.4 40.3L174.8 45.5L177.1 53.7L170 49L162.9 53.7L165.2 45.5L158.6 40.3L167.1 40Z" fill="url(#tns-pg)" stroke="#f7e08a" stroke-width=".8"/><path class="tns-sr" style="animation-delay:-2.2s" d="M210 42L212.9 50L221.4 50.3L214.8 55.5L217.1 63.7L210 59L202.9 63.7L205.2 55.5L198.6 50.3L207.1 50Z" fill="url(#tns-pg)" stroke="#f7e08a" stroke-width=".8"/>
+<path d="M16 132C90 128 190 96 284 92" fill="none" stroke="#1e222a" stroke-width="28"/>
+<path class="tns-ff" d="M16 132C90 128 190 96 284 92" fill="none" stroke="#3a414c" stroke-width="14" stroke-dasharray="18 4"/>
+<path class="tns-fh" d="M16 132C90 128 190 96 284 92" transform="translate(0 -10)" fill="none" stroke="#c9ccd2" stroke-width="3.4" stroke-dasharray="4 4"/>
+<path class="tns-fh" d="M16 132C90 128 190 96 284 92" transform="translate(0 10)" fill="none" stroke="#c9ccd2" stroke-width="3.4" stroke-dasharray="4 4"/>
+<path d="M60 236H80M220 236H240" stroke="#9aa2ad" stroke-width="4" stroke-linecap="round"/>
+<path d="M184 172C210 142 248 150 244 176C242 188 238 204 238 228" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="tns-k" pathLength="100" d="M184 172C210 142 248 150 244 176C242 188 238 204 238 228" fill="none" stroke="url(#tns-kg)" stroke-width="4.6" stroke-linecap="round"/>
+<circle cx="238" cy="224" r="6" fill="#cdd2da" stroke="#39414c" stroke-width="2"/>
+<ellipse class="tns-w1" cx="238" cy="234" rx="30" ry="4.5" fill="none" stroke="#e8eaed" stroke-width="1.6"/>
+<g class="tns-hit"><path d="M226.7 223.9L207.9 217.1M229.3 219.8L222 212.9M233.2 217L225.3 198.6M238 216L238 206M242.8 217L250.7 198.6M246.7 219.8L254 212.9M249.3 223.9L268.1 217.1" stroke="#e8eaed" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#tns-h)"/>
+<g clip-path="url(#tns-c)"><g transform="skewX(-16)"><rect class="tns-sw" x="-60" y="0" width="70" height="300" fill="url(#tns-s)"/></g></g>
+<rect width="300" height="400" fill="url(#tns-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

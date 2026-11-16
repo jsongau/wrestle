@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="aei-t" id="aei-r">
+<title id="aei-t">A white panel with fine black pinstripes, a gold chip turning slowly in reserve, and a head-first drop arc with a dark shadow trailing it into the mat</title>
+<style>
+#aei-r .aei-sw{animation:aei-sw 12s ease-in-out infinite}
+@keyframes aei-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#aei-r .aei-ch{transform-origin:0px 0px;animation:aei-ch 10s ease-in-out infinite}
+@keyframes aei-ch{0%,100%{transform:scaleX(1)}25%{transform:scaleX(.12)}50%{transform:scaleX(1)}}
+#aei-r .aei-k{stroke-dasharray:100 100;animation:aei-k 10s cubic-bezier(.5,0,.6,1) infinite}
+@keyframes aei-k{0%{stroke-dashoffset:100}52%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#aei-r .aei-sd{stroke-dasharray:100 100;animation:aei-sd 10s cubic-bezier(.5,0,.6,1) infinite}
+@keyframes aei-sd{0%,8%{stroke-dashoffset:100}58%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#aei-r .aei-hit{transform-box:fill-box;transform-origin:center;animation:aei-hit 10s ease-out infinite}
+@keyframes aei-hit{0%,52%{transform:scale(.4);opacity:0}55%{opacity:.95}82%,100%{transform:scale(1.5);opacity:0}}
+#aei-r .aei-w1{transform-box:fill-box;transform-origin:center;animation:aei-w1 10s ease-out infinite}
+@keyframes aei-w1{0%,52%{transform:scale(.2);opacity:0}54%{opacity:.9}78%,100%{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){#aei-r,#aei-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="aei-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="aei-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="aei-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="aei-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="aei-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="aei-gg" cx=".74" cy=".24" r=".4"><stop offset="0" stop-color="#d4af37" stop-opacity=".34"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<radialGradient id="aei-gw" cx=".2" cy=".4" r=".4"><stop offset="0" stop-color="#e8eaed" stop-opacity=".14"/><stop offset="1" stop-color="#e8eaed" stop-opacity="0"/></radialGradient>
+<linearGradient id="aei-pw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eaed"/><stop offset=".55" stop-color="#c3c7cf"/><stop offset="1" stop-color="#565d68"/></linearGradient>
+<linearGradient id="aei-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="aei-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#8a8f98" stop-opacity=".15"/><stop offset="1" stop-color="#f4f5f7"/></linearGradient><clipPath id="aei-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#aei-k)"><rect width="300" height="400" fill="url(#aei-g)"/>
+<rect width="300" height="300" fill="url(#aei-gg)"/><rect width="300" height="300" fill="url(#aei-gw)"/>
+<path d="M18 236H282" stroke="#9aa2ad" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M22 24H62V236H22Z" fill="url(#aei-pw)" fill-opacity=".42"/>
+<path d="M30 24V236M38 24V236M46 24V236M54 24V236" stroke="#0a0b0d" stroke-opacity=".85" stroke-width="1"/>
+<path d="M62 24V236" stroke="#d4af37" stroke-opacity=".6" stroke-width="1.2"/>
+<g transform="translate(224 78)"><g class="aei-ch"><circle r="33" fill="url(#aei-pg)" stroke="#f7e08a" stroke-width="1.4"/><rect x="-4" y="-33" width="8" height="9" rx="1.6" transform="rotate(0)" fill="#f4f5f7"/><rect x="-4" y="-33" width="8" height="9" rx="1.6" transform="rotate(45)" fill="#f4f5f7"/><rect x="-4" y="-33" width="8" height="9" rx="1.6" transform="rotate(90)" fill="#f4f5f7"/><rect x="-4" y="-33" width="8" height="9" rx="1.6" transform="rotate(135)" fill="#f4f5f7"/><rect x="-4" y="-33" width="8" height="9" rx="1.6" transform="rotate(180)" fill="#f4f5f7"/><rect x="-4" y="-33" width="8" height="9" rx="1.6" transform="rotate(225)" fill="#f4f5f7"/><rect x="-4" y="-33" width="8" height="9" rx="1.6" transform="rotate(270)" fill="#f4f5f7"/><rect x="-4" y="-33" width="8" height="9" rx="1.6" transform="rotate(315)" fill="#f4f5f7"/>
+<circle r="22" fill="#14161b" stroke="#7a5c12" stroke-width="1.4"/><circle r="15" fill="none" stroke="#d4af37" stroke-width="1.2" stroke-dasharray="3 3"/>
+<path d="M0 -9.6L2.4 -3.2L9.1 -3L3.8 1.2L5.6 7.8L0 4L-5.6 7.8L-3.8 1.2L-9.1 -3L-2.4 -3.2Z" fill="#f2cc4b"/></g></g>
+<path d="M84 210C96 120 150 92 176 112C192 126 184 176 178 228" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/>
+<path class="aei-sd" pathLength="100" d="M84 210C96 120 150 92 176 112C192 126 184 176 178 228" transform="translate(9 4)" fill="none" stroke="#3a414c" stroke-width="6" stroke-linecap="round"/>
+<path class="aei-k" pathLength="100" d="M84 210C96 120 150 92 176 112C192 126 184 176 178 228" fill="none" stroke="url(#aei-kg)" stroke-width="4.4" stroke-linecap="round"/>
+<ellipse class="aei-w1" cx="178" cy="234" rx="34" ry="5.1" fill="none" stroke="#e8eaed" stroke-width="1.6"/>
+<g class="aei-hit"><path d="M166.7 223.9L147.9 217.1M169.3 219.8L162 212.9M173.2 217L165.3 198.6M178 216L178 206M182.8 217L190.7 198.6M186.7 219.8L194 212.9M189.3 223.9L208.1 217.1" stroke="#f4f5f7" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#aei-h)"/>
+<g clip-path="url(#aei-c)"><g transform="skewX(-16)"><rect class="aei-sw" x="-60" y="0" width="70" height="300" fill="url(#aei-s)"/></g></g>
+<rect width="300" height="400" fill="url(#aei-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

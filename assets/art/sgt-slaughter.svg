@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="sgs-t" id="sgs-r">
+<title id="sgs-t">Three gold sergeant chevrons lighting up in turn over dim camouflage, and a red coil wrapping a silver bar and cinching tight in three turns</title>
+<style>
+#sgs-r .sgs-sw{animation:sgs-sw 12s ease-in-out infinite}
+@keyframes sgs-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#sgs-r .sgs-cv{animation:sgs-cv 6s ease-in-out infinite}
+@keyframes sgs-cv{0%,100%{opacity:0.55}50%{opacity:1}}
+#sgs-r .sgs-cl{transform-origin:150px 176px;animation:sgs-cl 10s ease-in-out infinite}
+@keyframes sgs-cl{0%,16%,100%{transform:scaleY(1)}28%,62%{transform:scaleY(.6)}34%{transform:scaleY(.68)}}
+#sgs-r .sgs-br{transform-origin:150px 176px;animation:sgs-br 10s ease-in-out infinite}
+@keyframes sgs-br{0%,16%,100%{transform:scaleX(1)}28%,62%{transform:scaleX(.96)}}
+#sgs-r .sgs-w1{transform-box:fill-box;transform-origin:center;animation:sgs-w1 10s ease-out infinite}
+@keyframes sgs-w1{0%,26%{transform:scale(.2);opacity:0}28%{opacity:.9}52%,100%{transform:scale(1.5);opacity:0}}
+#sgs-r .sgs-gl{animation:sgs-gl 10s ease-in-out infinite}
+@keyframes sgs-gl{0%,45%{transform:translateX(-90px)}80%,100%{transform:translateX(160px)}}
+@media (prefers-reduced-motion:reduce){#sgs-r,#sgs-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="sgs-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="sgs-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="sgs-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="sgs-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="sgs-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="sgs-gg" cx=".5" cy=".2" r=".5"><stop offset="0" stop-color="#d4af37" stop-opacity=".36"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<radialGradient id="sgs-gr" cx=".5" cy=".46" r=".4"><stop offset="0" stop-color="#e11d2a" stop-opacity=".3"/><stop offset="1" stop-color="#e11d2a" stop-opacity="0"/></radialGradient>
+<linearGradient id="sgs-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<clipPath id="sgs-pc"><path d="M104 64L150 36L196 64V77L150 49L104 77ZM104 86L150 58L196 86V99L150 71L104 99ZM104 108L150 80L196 108V121L150 93L104 121Z"/></clipPath><clipPath id="sgs-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#sgs-k)"><rect width="300" height="400" fill="url(#sgs-g)"/>
+<rect width="300" height="300" fill="url(#sgs-gg)"/>
+<path d="M82.9 121.1Q88.9 130 81.6 140.2Q74.2 150.5 62.4 150.6Q50.7 150.7 38.6 145.5Q26.5 140.3 25.5 130.6Q24.5 120.8 38.7 113.7Q52.9 106.7 64.9 109.4Q76.9 112.1 82.9 121.1Z" fill="#6b7a1e" fill-opacity="0.2"/><path d="M250 109.8Q252.6 118 252.1 127Q251.5 136 238.2 137.6Q224.9 139.3 216.1 133.9Q207.3 128.4 204.7 118.2Q202.1 108 214.2 105.3Q226.3 102.5 236.9 102.1Q247.4 101.6 250 109.8Z" fill="#2e6b41" fill-opacity="0.24"/><path d="M147.8 203.7Q156.7 214 149.2 225.6Q141.7 237.1 127.6 237Q113.5 236.9 98 231.4Q82.6 225.9 89.2 215.2Q95.8 204.5 102.9 196.3Q110.1 188.1 124.5 190.7Q139 193.3 147.8 203.7Z" fill="#1c6b45" fill-opacity="0.2"/><path d="M243.9 200.8Q252.5 212 245 222.6Q237.5 233.3 222.1 233.8Q206.8 234.3 197.9 227.6Q189 220.9 183.1 212.5Q177.2 204.1 191.9 194.4Q206.6 184.6 221 187.1Q235.3 189.6 243.9 200.8Z" fill="#6b7a1e" fill-opacity="0.18"/><path d="M58 207.1Q62.2 214 56.6 220.6Q51.1 227.2 43.3 228.2Q35.6 229.1 27.8 225.4Q20.1 221.8 20.4 214Q20.7 206.3 28.3 203.1Q35.9 200 44.9 200Q53.8 200.1 58 207.1Z" fill="#2e6b41" fill-opacity="0.2"/><path d="M178.5 135.1Q184.1 140 178.7 146.8Q173.3 153.5 164.8 153.3Q156.3 153.1 150.4 149.4Q144.4 145.7 144 139.7Q143.6 133.7 149.5 131.4Q155.3 129.2 164.1 129.7Q172.8 130.2 178.5 135.1Z" fill="#1c6b45" fill-opacity="0.16"/>
+<rect width="300" height="300" fill="url(#sgs-gr)"/>
+<path d="M18 236H282" stroke="#6b7a1e" stroke-opacity=".45" stroke-width="1.4"/>
+<path class="sgs-cv" style="animation-delay:-0s" d="M104 64L150 36L196 64V77L150 49L104 77Z" fill="url(#sgs-pg)" stroke="#7a5c12" stroke-width="1.4" stroke-linejoin="round"/><path class="sgs-cv" style="animation-delay:-2s" d="M104 86L150 58L196 86V99L150 71L104 99Z" fill="url(#sgs-pg)" stroke="#7a5c12" stroke-width="1.4" stroke-linejoin="round"/><path class="sgs-cv" style="animation-delay:-4s" d="M104 108L150 80L196 108V121L150 93L104 121Z" fill="url(#sgs-pg)" stroke="#7a5c12" stroke-width="1.4" stroke-linejoin="round"/>
+<g clip-path="url(#sgs-pc)"><g transform="skewX(-24)"><rect class="sgs-gl" x="150" y="20" width="12" height="120" fill="#fff" fill-opacity=".38"/></g></g>
+<ellipse class="sgs-w1" cx="150" cy="176" rx="40" ry="6" fill="none" stroke="#f2cc4b" stroke-width="1.6"/>
+<g class="sgs-cl"><path d="M107.3 176L109.1 169.3L110.9 163L112.7 157.6L114.4 153.5L116.2 150.9L118 150L119.8 150.9L121.6 153.5L123.3 157.6L125.1 163L126.9 169.3L128.7 176M150 176L151.8 169.3L153.6 163L155.3 157.6L157.1 153.5L158.9 150.9L160.7 150L162.4 150.9L164.2 153.5L166 157.6L167.8 163L169.6 169.3L171.3 176M192.7 176L194.4 169.3L196.2 163L198 157.6L199.8 153.5L201.6 150.9L203.3 150L205.1 150.9L206.9 153.5L208.7 157.6L210.4 163L212.2 169.3L214 176" fill="none" stroke="#8a1f2e" stroke-width="4.4" stroke-linecap="round"/></g>
+<g class="sgs-br"><path d="M58 176H242" stroke="#565d68" stroke-width="14" stroke-linecap="round"/><path d="M60 172H240" stroke="#b9c2cb" stroke-width="4" stroke-linecap="round"/></g>
+<g class="sgs-cl"><path d="M86 176L87.8 182.7L89.6 189L91.3 194.4L93.1 198.5L94.9 201.1L96.7 202L98.4 201.1L100.2 198.5L102 194.4L103.8 189L105.6 182.7L107.3 176M128.7 176L130.4 182.7L132.2 189L134 194.4L135.8 198.5L137.6 201.1L139.3 202L141.1 201.1L142.9 198.5L144.7 194.4L146.4 189L148.2 182.7L150 176M171.3 176L173.1 182.7L174.9 189L176.7 194.4L178.4 198.5L180.2 201.1L182 202L183.8 201.1L185.6 198.5L187.3 194.4L189.1 189L190.9 182.7L192.7 176" fill="none" stroke="#0a0b0d" stroke-width="9" stroke-linecap="round"/><path d="M86 176L87.8 182.7L89.6 189L91.3 194.4L93.1 198.5L94.9 201.1L96.7 202L98.4 201.1L100.2 198.5L102 194.4L103.8 189L105.6 182.7L107.3 176M128.7 176L130.4 182.7L132.2 189L134 194.4L135.8 198.5L137.6 201.1L139.3 202L141.1 201.1L142.9 198.5L144.7 194.4L146.4 189L148.2 182.7L150 176M171.3 176L173.1 182.7L174.9 189L176.7 194.4L178.4 198.5L180.2 201.1L182 202L183.8 201.1L185.6 198.5L187.3 194.4L189.1 189L190.9 182.7L192.7 176" fill="none" stroke="#e11d2a" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M214 176l10 -6l2 8z" fill="#e11d2a"/></g>
+<rect width="300" height="280" fill="url(#sgs-h)"/>
+<g clip-path="url(#sgs-c)"><g transform="skewX(-16)"><rect class="sgs-sw" x="-60" y="0" width="70" height="300" fill="url(#sgs-s)"/></g></g>
+<rect width="300" height="400" fill="url(#sgs-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
