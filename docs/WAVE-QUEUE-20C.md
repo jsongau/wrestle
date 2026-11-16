@@ -19,8 +19,8 @@ Same Ross brief (docs/ROSS-BRIEF.md), same assembly.
 [>] bob-orton | Cowboy, WrestleMania I, Randy Orton's father, Hall of Fame 2005
 [>] the-godfather | Kama, Nation, IC champion, Hall of Fame 2016
 [x] rey-fenix | Lucha Brothers with Penta, AEW/AAA tag titles, WWE 2025
-[>] raquel-rodriguez | NXT women's champion, Women's tag titles, Judgment Day
+[x] raquel-rodriguez | NXT women's champion, Women's tag titles, Judgment Day
 [x] kris-statlander | TBS champion, AEW women's
 [x] jamie-hayter | AEW women's champion, Revolution 2023
-[ ] ethan-page | All Ego, NXT champion, IC title 2026
-[ ] je-von-evans | NXT breakout, Speed title
+[>] ethan-page | All Ego, NXT champion, IC title 2026
+[>] je-von-evans | NXT breakout, Speed title
