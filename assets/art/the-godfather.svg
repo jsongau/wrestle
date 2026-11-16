@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="gdf-t" id="gdf-r">
+<title id="gdf-t">A dark urn outlined in gold that slowly dims as a heavy gold chain pours from its mouth and drapes to the floor with a glint running down the links, a large and a small gold plate, and six small gold nodes lighting in turn</title>
+<style>
+#gdf-r .gdf-sw{animation:gdf-sw 12s ease-in-out infinite}
+@keyframes gdf-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#gdf-r .gdf-u{animation:gdf-u 12s ease-in-out infinite}
+@keyframes gdf-u{0%,100%{opacity:0.45}50%{opacity:1}}
+#gdf-r .gdf-cr{stroke-dasharray:10 90;animation:gdf-cr 6s linear infinite}
+@keyframes gdf-cr{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+#gdf-r .gdf-ch{transform-origin:126px 102px;animation:gdf-ch 12s ease-in-out infinite}
+@keyframes gdf-ch{0%,100%{transform:rotate(0)}50%{transform:rotate(1.6deg)}}
+#gdf-r .gdf-n{animation:gdf-n 12s ease-in-out infinite}
+@keyframes gdf-n{0%,100%{opacity:0.3}8.3%{opacity:1}26.7%{opacity:0.3}}
+#gdf-r .gdf-pl{animation:gdf-pl 12s ease-in-out infinite}
+@keyframes gdf-pl{0%,100%{opacity:0.45}25%{opacity:1}60%{opacity:0.45}}
+#gdf-r .gdf-gl{animation:gdf-gl 12s ease-in-out infinite}
+@keyframes gdf-gl{0%,45%{transform:translateX(-40px)}80%,100%{transform:translateX(110px)}}
+@media (prefers-reduced-motion:reduce){#gdf-r,#gdf-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="gdf-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="gdf-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="gdf-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="gdf-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="gdf-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="gdf-gg" cx=".36" cy=".5" r=".5"><stop offset="0" stop-color="#e11d2a" stop-opacity=".34"/><stop offset="1" stop-color="#e11d2a" stop-opacity="0"/></radialGradient>
+<radialGradient id="gdf-go" cx=".7" cy=".3" r=".5"><stop offset="0" stop-color="#6b21a8" stop-opacity=".34"/><stop offset="1" stop-color="#6b21a8" stop-opacity="0"/></radialGradient>
+<linearGradient id="gdf-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="gdf-ug" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#20242c"/><stop offset="1" stop-color="#0c0d10"/></linearGradient>
+<clipPath id="gdf-cc"><rect x="186" y="56" width="84" height="36" rx="18"/></clipPath><clipPath id="gdf-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#gdf-k)"><rect width="300" height="400" fill="url(#gdf-g)"/>
+<rect width="300" height="300" fill="url(#gdf-gg)"/><rect width="300" height="300" fill="url(#gdf-go)"/>
+<path d="M18 236H282" stroke="#8c7420" stroke-opacity=".45" stroke-width="1.4"/>
+<ellipse cx="104" cy="220" rx="44" ry="6" fill="#000" fill-opacity=".45"/>
+<g class="gdf-u"><path d="M86.4 214L90.8 205.2C55.6 185.4 57.8 132.6 88.6 119.4L90.8 106.2L82 101.8L126 101.8L117.2 106.2L119.4 119.4C150.2 132.6 152.4 185.4 117.2 205.2L121.6 214Z" fill="url(#gdf-ug)" stroke="url(#gdf-pg)" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M74 170H134M78 156H130" stroke="#8c7420" stroke-width="1.2"/>
+<circle cx="104" cy="96" r="5" fill="url(#gdf-pg)" stroke="#f7e08a"/></g>
+<g class="gdf-ch"><rect x="-8" y="-4" width="16" height="8" rx="4" transform="translate(131.1 101.3) rotate(-5)" fill="none" stroke="#f2cc4b" stroke-width="2.2"/><rect x="-8" y="-1.4" width="16" height="2.8" rx="1.4" transform="translate(141.2 101.3) rotate(4.4)" fill="#8c7420" stroke="#f2cc4b" stroke-width=".8"/><rect x="-8" y="-4" width="16" height="8" rx="4" transform="translate(151.1 102.9) rotate(13.3)" fill="none" stroke="#f2cc4b" stroke-width="2.2"/><rect x="-8" y="-1.4" width="16" height="2.8" rx="1.4" transform="translate(160.8 105.9) rotate(21.3)" fill="#8c7420" stroke="#f2cc4b" stroke-width=".8"/><rect x="-8" y="-4" width="16" height="8" rx="4" transform="translate(170.3 110.3) rotate(28.4)" fill="none" stroke="#f2cc4b" stroke-width="2.2"/><rect x="-8" y="-1.4" width="16" height="2.8" rx="1.4" transform="translate(179.5 116) rotate(34.5)" fill="#8c7420" stroke="#f2cc4b" stroke-width=".8"/><rect x="-8" y="-4" width="16" height="8" rx="4" transform="translate(188.4 122.8) rotate(39.9)" fill="none" stroke="#f2cc4b" stroke-width="2.2"/><rect x="-8" y="-1.4" width="16" height="2.8" rx="1.4" transform="translate(197 130.6) rotate(44.5)" fill="#8c7420" stroke="#f2cc4b" stroke-width=".8"/><rect x="-8" y="-4" width="16" height="8" rx="4" transform="translate(205.2 139.2) rotate(48.5)" fill="none" stroke="#f2cc4b" stroke-width="2.2"/><rect x="-8" y="-1.4" width="16" height="2.8" rx="1.4" transform="translate(213.1 148.7) rotate(52.1)" fill="#8c7420" stroke="#f2cc4b" stroke-width=".8"/><rect x="-8" y="-4" width="16" height="8" rx="4" transform="translate(220.5 158.8) rotate(55.4)" fill="none" stroke="#f2cc4b" stroke-width="2.2"/><rect x="-8" y="-1.4" width="16" height="2.8" rx="1.4" transform="translate(227.4 169.4) rotate(58.3)" fill="#8c7420" stroke="#f2cc4b" stroke-width=".8"/><rect x="-8" y="-4" width="16" height="8" rx="4" transform="translate(233.9 180.5) rotate(61)" fill="none" stroke="#f2cc4b" stroke-width="2.2"/><rect x="-8" y="-1.4" width="16" height="2.8" rx="1.4" transform="translate(239.8 191.8) rotate(63.7)" fill="#8c7420" stroke="#f2cc4b" stroke-width=".8"/><rect x="-8" y="-4" width="16" height="8" rx="4" transform="translate(245.2 203.3) rotate(66.2)" fill="none" stroke="#f2cc4b" stroke-width="2.2"/><rect x="-8" y="-1.4" width="16" height="2.8" rx="1.4" transform="translate(250 214.8) rotate(68.7)" fill="#8c7420" stroke="#f2cc4b" stroke-width=".8"/><rect x="-8" y="-4" width="16" height="8" rx="4" transform="translate(254.2 226.3) rotate(71.3)" fill="none" stroke="#f2cc4b" stroke-width="2.2"/>
+<path class="gdf-cr" pathLength="100" d="M126 102C184 92 236 168 256 232" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"/></g>
+<g class="gdf-pl" style="animation-delay:-12s"><rect x="186" y="56" width="84" height="36" rx="18" fill="url(#gdf-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="191" y="60" width="74" height="28" rx="14" fill="#14161b" stroke="#7a5c12"/><path d="M214 74H242" stroke="#d4af37" stroke-width="2.4" stroke-linecap="round"/></g>
+<g class="gdf-pl" style="animation-delay:-6s"><rect x="216" y="29" width="52" height="22" rx="11" fill="url(#gdf-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="221" y="33" width="42" height="14" rx="7" fill="#14161b" stroke="#7a5c12"/><path d="M235 40H249" stroke="#d4af37" stroke-width="1.8" stroke-linecap="round"/></g>
+<g clip-path="url(#gdf-cc)"><g transform="skewX(-24)"><rect class="gdf-gl" x="180" y="52" width="12" height="44" fill="#fff" fill-opacity=".38"/></g></g>
+<path d="M34 40H134" stroke="#8c7420" stroke-width="1.2"/>
+<circle class="gdf-n" style="animation-delay:-12s" cx="34" cy="40" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="gdf-n" style="animation-delay:-10s" cx="54" cy="40" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="gdf-n" style="animation-delay:-8s" cx="74" cy="40" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="gdf-n" style="animation-delay:-6s" cx="94" cy="40" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="gdf-n" style="animation-delay:-4s" cx="114" cy="40" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="gdf-n" style="animation-delay:-2s" cx="134" cy="40" r="4.4" fill="#d4af37" stroke="#f7e08a"/>
+<rect width="300" height="280" fill="url(#gdf-h)"/>
+<g clip-path="url(#gdf-c)"><g transform="skewX(-16)"><rect class="gdf-sw" x="-60" y="0" width="70" height="300" fill="url(#gdf-s)"/></g></g>
+<rect width="300" height="400" fill="url(#gdf-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

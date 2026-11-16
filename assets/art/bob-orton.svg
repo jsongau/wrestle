@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="bor-t" id="bor-r">
+<title id="bor-t">A corner post with the top rope lit gold, a gold arc lifting off it, over and down into a shockwave, an abstract white cast with wrap bands swinging and flashing at its tip, and three linked gold nodes beside a small gold plate</title>
+<style>
+#bor-r .bor-sw{animation:bor-sw 12s ease-in-out infinite}
+@keyframes bor-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#bor-r .bor-k{stroke-dasharray:100 100;animation:bor-k 12s cubic-bezier(.4,0,.7,1) infinite}
+@keyframes bor-k{0%{stroke-dashoffset:100}48%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#bor-r .bor-hit{transform-box:fill-box;transform-origin:center;animation:bor-hit 12s ease-out infinite}
+@keyframes bor-hit{0%,48%{transform:scale(.4);opacity:0}51%{opacity:.95}78%,100%{transform:scale(1.5);opacity:0}}
+#bor-r .bor-w1{transform-box:fill-box;transform-origin:center;animation:bor-w1 12s ease-out infinite}
+@keyframes bor-w1{0%,48%{transform:scale(.2);opacity:0}50%{opacity:.9}74%,100%{transform:scale(1.5);opacity:0}}
+#bor-r .bor-r1{animation:bor-r1 12s ease-in-out infinite}
+@keyframes bor-r1{0%,100%{opacity:0.5}50%{opacity:1}}
+#bor-r .bor-cs{transform-origin:204.3px 180.1px;animation:bor-cs 8s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes bor-cs{0%,40%,100%{transform:rotate(0)}52%{transform:rotate(-14deg)}58%{transform:rotate(3deg)}66%{transform:rotate(0)}}
+#bor-r .bor-ct{transform-box:fill-box;transform-origin:center;animation:bor-ct 8s ease-out infinite}
+@keyframes bor-ct{0%,50%{transform:scale(.4);opacity:0}53%{opacity:.95}80%,100%{transform:scale(1.5);opacity:0}}
+#bor-r .bor-n{animation:bor-n 12s ease-in-out infinite}
+@keyframes bor-n{0%,100%{opacity:0.35}16.7%{opacity:1}43.3%{opacity:0.35}}
+#bor-r .bor-gl{animation:bor-gl 12s ease-in-out infinite}
+@keyframes bor-gl{0%,45%{transform:translateX(-40px)}80%,100%{transform:translateX(90px)}}
+@media (prefers-reduced-motion:reduce){#bor-r,#bor-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="bor-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="bor-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="bor-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="bor-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="bor-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="bor-gg" cx=".42" cy=".44" r=".56"><stop offset="0" stop-color="#e11d2a" stop-opacity=".36"/><stop offset="1" stop-color="#e11d2a" stop-opacity="0"/></radialGradient>
+<radialGradient id="bor-go" cx=".78" cy=".3" r=".4"><stop offset="0" stop-color="#d4af37" stop-opacity=".26"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="bor-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="bor-cg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f4f5f7"/><stop offset=".6" stop-color="#cfd3dc"/><stop offset="1" stop-color="#8892a0"/></linearGradient>
+<linearGradient id="bor-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="bor-cc"><rect x="216" y="30" width="56" height="24" rx="12"/></clipPath>
+<clipPath id="bor-cl"><rect x="173" y="111" width="118" height="34" rx="17" transform="rotate(-62 232 128)"/></clipPath><clipPath id="bor-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#bor-k)"><rect width="300" height="400" fill="url(#bor-g)"/>
+<rect width="300" height="300" fill="url(#bor-gg)"/><rect width="300" height="300" fill="url(#bor-go)"/>
+<path d="M18 236H282" stroke="#8f1219" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M56 186H150M56 222H150" stroke="#9aa2ad" stroke-opacity=".55" stroke-width="2"/>
+<path class="bor-r1" d="M56 150H150" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round"/>
+<path d="M56 132V236" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="50" y="130" width="12" height="16" rx="3" fill="#e11d2a"/>
+<path d="M56 150C60 26 160 22 176 232" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="bor-k" pathLength="100" d="M56 150C60 26 160 22 176 232" fill="none" stroke="url(#bor-kg)" stroke-width="4.4" stroke-linecap="round"/>
+<ellipse class="bor-w1" cx="176" cy="234" rx="40" ry="6" fill="none" stroke="#ff6b70" stroke-width="1.6"/>
+<g class="bor-hit"><path d="M164.7 225.9L145.9 219.1M167.3 221.8L160 214.9M171.2 219L163.3 200.6M176 218L176 208M180.8 219L188.7 200.6M184.7 221.8L192 214.9M187.3 225.9L206.1 219.1" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/></g>
+<g class="bor-cs"><rect x="173" y="111" width="118" height="34" rx="17" transform="rotate(-62 232 128)" fill="url(#bor-cg)" stroke="#f4f5f7" stroke-width="1.2"/>
+<g clip-path="url(#bor-cl)"><path d="M191.9 156.5l38.8 20.7M197.1 146.8l38.8 20.7M202.2 137.1l38.8 20.7M207.4 127.4l38.8 20.7M212.6 117.7l38.8 20.7M217.7 108l38.8 20.7M222.9 98.2l38.8 20.7M228.1 88.5l38.8 20.7M233.2 78.8l38.8 20.7" stroke="#9aa2ad" stroke-width="1.4" stroke-opacity=".8"/></g>
+<rect x="173" y="111" width="118" height="34" rx="17" transform="rotate(-62 232 128)" fill="none" stroke="#565d68" stroke-width="1"/>
+<g class="bor-ct"><path d="M267.1 78.9L280.1 84.1M262.8 83.3L265.6 89.7M256.7 83.3L251.5 96.3M252.3 79L245.9 81.8M252.3 72.9L239.3 67.7M256.6 68.5L253.8 62.1M262.7 68.5L267.9 55.5M267.1 72.8L273.5 70" stroke="#ff3b48" stroke-width="2" stroke-linecap="round"/></g></g>
+<path d="M40 40H112" stroke="#8c7420" stroke-width="1.4"/>
+<circle class="bor-n" style="animation-delay:-12s" cx="40" cy="40" r="5.5" fill="#d4af37" stroke="#f7e08a" stroke-width="1.2"/><circle class="bor-n" style="animation-delay:-8s" cx="76" cy="40" r="7" fill="#d4af37" stroke="#f7e08a" stroke-width="1.2"/><circle class="bor-n" style="animation-delay:-4s" cx="112" cy="40" r="5.5" fill="#d4af37" stroke="#f7e08a" stroke-width="1.2"/>
+<circle cx="76" cy="40" r="12" fill="none" stroke="#f2cc4b" stroke-width="1.2"/>
+<rect x="216" y="30" width="56" height="24" rx="12" fill="url(#bor-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="221" y="34" width="46" height="16" rx="8" fill="#14161b" stroke="#7a5c12"/><path d="M237 42H251" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/>
+<g clip-path="url(#bor-cc)"><g transform="skewX(-24)"><rect class="bor-gl" x="214" y="26" width="12" height="32" fill="#fff" fill-opacity=".38"/></g></g>
+<rect width="300" height="280" fill="url(#bor-h)"/>
+<g clip-path="url(#bor-c)"><g transform="skewX(-16)"><rect class="bor-sw" x="-60" y="0" width="70" height="300" fill="url(#bor-s)"/></g></g>
+<rect width="300" height="400" fill="url(#bor-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
