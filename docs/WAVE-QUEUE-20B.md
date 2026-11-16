@@ -20,7 +20,7 @@ Same Ross brief (docs/ROSS-BRIEF.md), same assembly.
 [x] nikita-koloff | Russian Nightmare, Magnum feud, Dusty partner, NWA tag titles
 [x] aleister-black | Tommy End, NXT champion, IC title, AEW Malakai Black, WWE return 2025
 [x] bronson-reed | NXT NA champion, Tsunami, main roster, the Vision
-[>] chad-gable | Olympian, American Alpha tag titles, Alpha Academy, El Grande Americano question
+[x] chad-gable | Olympian, American Alpha tag titles, Alpha Academy, El Grande Americano question
 [x] giulia | Stardom, NXT women's champion, women's US title
 [x] jordynne-grace | TNA Knockouts champion, Digital Media, NXT
 [x] dakota-kai | NXT women's tag, Team Kick, Damage CTRL, Women's tag titles
