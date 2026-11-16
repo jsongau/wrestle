@@ -5,7 +5,7 @@ Same Ross brief (docs/ROSS-BRIEF.md), same assembly.
 [ ] = queued, [>] = researching, [x] = committed, [~] = held for a sourcing pass.
 
 [>] road-warrior-hawk | Legion of Doom, Road Warriors, AWA/NWA/WWF tag titles, died 2003 (link /tag-teams/legion-of-doom/)
-[>] road-warrior-animal | Legion of Doom, Road Warriors, Hall of Fame 2011, died 2020
+[x] road-warrior-animal | Legion of Doom, Road Warriors, Hall of Fame 2011, died 2020
 [ ] matt-jackson | Young Bucks, AEW EVP, AEW/ROH/NJPW tag titles (link /tag-teams/the-young-bucks/)
 [ ] nick-jackson | Young Bucks, AEW EVP, Elite, tag records
 [>] jay-briscoe | The Briscoes, ROH world and tag titles, died 2023
