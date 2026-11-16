@@ -6,13 +6,13 @@ Same Ross brief (docs/ROSS-BRIEF.md), same assembly.
 
 [>] road-warrior-hawk | Legion of Doom, Road Warriors, AWA/NWA/WWF tag titles, died 2003 (link /tag-teams/legion-of-doom/)
 [x] road-warrior-animal | Legion of Doom, Road Warriors, Hall of Fame 2011, died 2020
-[ ] matt-jackson | Young Bucks, AEW EVP, AEW/ROH/NJPW tag titles (link /tag-teams/the-young-bucks/)
-[ ] nick-jackson | Young Bucks, AEW EVP, Elite, tag records
+[>] matt-jackson | Young Bucks, AEW EVP, AEW/ROH/NJPW tag titles (link /tag-teams/the-young-bucks/)
+[>] nick-jackson | Young Bucks, AEW EVP, Elite, tag records
 [x] jay-briscoe | The Briscoes, ROH world and tag titles, died 2023
 [x] mark-briscoe | The Briscoes, ROH tag titles, AEW, Jay tribute
-[ ] michael-hayes | Fabulous Freebirds, Badstreet USA, WWE producer, Hall of Fame 2016
-[ ] terry-gordy | Fabulous Freebirds, Miracle Violence Connection, AJPW, died 2001
-[>] ron-simmons | first Black WCW world champion, APA with Bradshaw, Faarooq, Hall of Fame 2012
+[>] michael-hayes | Fabulous Freebirds, Badstreet USA, WWE producer, Hall of Fame 2016
+[>] terry-gordy | Fabulous Freebirds, Miracle Violence Connection, AJPW, died 2001
+[x] ron-simmons | first Black WCW world champion, APA with Bradshaw, Faarooq, Hall of Fame 2012
 [ ] kyle-o-reilly | reDRagon, Undisputed Era, NXT tag titles, AEW
 [ ] superstar-billy-graham | WWWF champion 1977-78, bodybuilder look, Hall of Fame 2004, died 2023
 [ ] nick-bockwinkel | AWA world champion, Heenan client, Hall of Fame 2007, died 2015
