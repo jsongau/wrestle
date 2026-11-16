@@ -8,8 +8,8 @@ Same Ross brief (docs/ROSS-BRIEF.md), same assembly.
 [x] road-warrior-animal | Legion of Doom, Road Warriors, Hall of Fame 2011, died 2020
 [ ] matt-jackson | Young Bucks, AEW EVP, AEW/ROH/NJPW tag titles (link /tag-teams/the-young-bucks/)
 [ ] nick-jackson | Young Bucks, AEW EVP, Elite, tag records
-[>] jay-briscoe | The Briscoes, ROH world and tag titles, died 2023
-[>] mark-briscoe | The Briscoes, ROH tag titles, AEW, Jay tribute
+[x] jay-briscoe | The Briscoes, ROH world and tag titles, died 2023
+[x] mark-briscoe | The Briscoes, ROH tag titles, AEW, Jay tribute
 [ ] michael-hayes | Fabulous Freebirds, Badstreet USA, WWE producer, Hall of Fame 2016
 [ ] terry-gordy | Fabulous Freebirds, Miracle Violence Connection, AJPW, died 2001
 [>] ron-simmons | first Black WCW world champion, APA with Bradshaw, Faarooq, Hall of Fame 2012
