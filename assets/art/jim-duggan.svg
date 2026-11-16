@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="jdg-t" id="jdg-r">
+<title id="jdg-t">A raised wooden plank pumping in time with three red, white and blue arcs that light one after another off its top, three gold marks on the floor with a gold sweep driving off them into a strike, and a small gold crown with a glint</title>
+<style>
+#jdg-r .jdg-sw{animation:jdg-sw 12s ease-in-out infinite}
+@keyframes jdg-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#jdg-r .jdg-pk{transform-origin:88px 214px;animation:jdg-pk 9s ease-in-out infinite}
+@keyframes jdg-pk{0%,100%{transform:rotate(0)}12%{transform:rotate(-5deg)}22%{transform:rotate(0)}34%{transform:rotate(-5deg)}44%{transform:rotate(0)}56%{transform:rotate(-5deg)}66%{transform:rotate(0)}}
+#jdg-r .jdg-c{animation:jdg-c 9s ease-out infinite}
+@keyframes jdg-c{0%,100%{opacity:.15}6%{opacity:1}20%{opacity:.15}}
+#jdg-r .jdg-k{stroke-dasharray:100 100;animation:jdg-k 9s cubic-bezier(.7,0,.2,1) infinite}
+@keyframes jdg-k{0%{stroke-dashoffset:100}78%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#jdg-r .jdg-hit{transform-box:fill-box;transform-origin:center;animation:jdg-hit 9s ease-out infinite}
+@keyframes jdg-hit{0%,86%{transform:scale(.4);opacity:0}89%{opacity:.95}116%,100%{transform:scale(1.5);opacity:0}}
+#jdg-r .jdg-pt{animation:jdg-pt 9s ease-in-out infinite}
+@keyframes jdg-pt{0%,100%{opacity:0.4}16.7%{opacity:1}43.3%{opacity:0.4}}
+#jdg-r .jdg-gl{animation:jdg-gl 9s ease-in-out infinite}
+@keyframes jdg-gl{0%,45%{transform:translateX(-30px)}80%,100%{transform:translateX(90px)}}
+@media (prefers-reduced-motion:reduce){#jdg-r,#jdg-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="jdg-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="jdg-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="jdg-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="jdg-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="jdg-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="jdg-gg" cx=".3" cy=".32" r=".6"><stop offset="0" stop-color="#1e73be" stop-opacity=".34"/><stop offset="1" stop-color="#1e73be" stop-opacity="0"/></radialGradient>
+<radialGradient id="jdg-go" cx=".7" cy=".4" r=".5"><stop offset="0" stop-color="#e11d2a" stop-opacity=".3"/><stop offset="1" stop-color="#e11d2a" stop-opacity="0"/></radialGradient>
+<linearGradient id="jdg-wd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8b078"/><stop offset=".5" stop-color="#a97b48"/><stop offset="1" stop-color="#8a6430"/></linearGradient>
+<linearGradient id="jdg-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="jdg-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="jdg-cc"><path d="M40 72L40 47.5L51 59.8L62 38L73 59.8L84 47.5L84 72Z"/></clipPath><clipPath id="jdg-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#jdg-k)"><rect width="300" height="400" fill="url(#jdg-g)"/>
+<rect width="300" height="300" fill="url(#jdg-gg)"/><rect width="300" height="300" fill="url(#jdg-go)"/>
+<path d="M18 236H282" stroke="#8c7420" stroke-opacity=".45" stroke-width="1.4"/>
+<path class="jdg-c" style="animation-delay:0s" d="M188.3 42.6A22 22 0 0 1 198.4 70.2" fill="none" stroke="#e11d2a" stroke-width="5" stroke-linecap="round"/><path class="jdg-c" style="animation-delay:1s" d="M195.8 28.4A38 38 0 0 1 213.2 76.2" fill="none" stroke="#e8eaed" stroke-width="4" stroke-linecap="round"/><path class="jdg-c" style="animation-delay:2s" d="M203.4 14.3A54 54 0 0 1 228.1 82.2" fill="none" stroke="#5b93d6" stroke-width="3" stroke-linecap="round"/>
+<g class="jdg-pk"><path d="M88 214L172 66" stroke="#3d3423" stroke-width="22" stroke-linecap="round"/>
+<path d="M88 214L172 66" stroke="url(#jdg-wd)" stroke-width="18" stroke-linecap="butt"/>
+<path d="M94 208L170 74M100 212L176 78M86 204L162 70" stroke="#8a6430" stroke-width=".9" stroke-opacity=".8"/>
+<path d="M88 214L172 66" stroke="#f1ebdd" stroke-opacity=".25" stroke-width="2" transform="translate(-6 -3)"/></g>
+<rect class="jdg-pt" style="animation-delay:-9s" x="40" y="231" width="8" height="5" rx="1.5" fill="#d4af37"/><rect class="jdg-pt" style="animation-delay:-6s" x="54" y="231" width="8" height="5" rx="1.5" fill="#d4af37"/><rect class="jdg-pt" style="animation-delay:-3s" x="68" y="231" width="8" height="5" rx="1.5" fill="#d4af37"/>
+<path d="M78 230C132 230 198 214 248 186" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="jdg-k" pathLength="100" d="M78 230C132 230 198 214 248 186" fill="none" stroke="url(#jdg-kg)" stroke-width="4.6" stroke-linecap="round"/>
+<g class="jdg-hit"><path d="M258 186L276 186M255.7 192.4L263.3 198.9M249.7 195.8L252.9 213.6M243 194.7L238 203.3M238.6 189.4L221.7 195.6M238.6 182.6L229.2 179.2M243 177.3L234 161.8M249.7 176.2L251.5 166.3M255.7 179.6L269.4 168" stroke="#ff3b48" stroke-width="2" stroke-linecap="round"/></g>
+<path d="M40 72L40 47.5L51 59.8L62 38L73 59.8L84 47.5L84 72Z" fill="url(#jdg-pg)" stroke="#f7e08a" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="40" y="72" width="44" height="6" rx="2" fill="#8c7420"/>
+<g clip-path="url(#jdg-cc)"><g transform="skewX(-24)"><rect class="jdg-gl" x="30" y="30" width="12" height="48" fill="#fff" fill-opacity=".38"/></g></g>
+<rect width="300" height="280" fill="url(#jdg-h)"/>
+<g clip-path="url(#jdg-c)"><g transform="skewX(-16)"><rect class="jdg-sw" x="-60" y="0" width="70" height="300" fill="url(#jdg-s)"/></g></g>
+<rect width="300" height="400" fill="url(#jdg-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

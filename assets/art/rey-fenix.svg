@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="rfx-t" id="rfx-r">
+<title id="rfx-t">Five tongues of red and gold fire leaning outward like rising wings, a faceted gold shield of symmetric facets above them, and a corner post whose top rope dips as a gold arc springs off it across the fire into a landing shockwave</title>
+<style>
+#rfx-r .rfx-sw{animation:rfx-sw 12s ease-in-out infinite}
+@keyframes rfx-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#rfx-r .rfx-f0{transform-origin:150px 236px;animation:rfx-f0 6.0s ease-in-out infinite}
+@keyframes rfx-f0{0%,50%,100%{transform:scaleY(1)}25%{transform:scaleY(0.9)}75%{transform:scaleY(0.9)}}#rfx-r .rfx-f1{transform-origin:120px 236px;animation:rfx-f1 6.8s ease-in-out infinite}
+@keyframes rfx-f1{0%,50%,100%{transform:scaleY(1)}25%{transform:scaleY(0.9)}75%{transform:scaleY(0.9)}}#rfx-r .rfx-f2{transform-origin:180px 236px;animation:rfx-f2 7.6s ease-in-out infinite}
+@keyframes rfx-f2{0%,50%,100%{transform:scaleY(1)}25%{transform:scaleY(0.9)}75%{transform:scaleY(0.9)}}#rfx-r .rfx-f3{transform-origin:96px 236px;animation:rfx-f3 8.4s ease-in-out infinite}
+@keyframes rfx-f3{0%,50%,100%{transform:scaleY(1)}25%{transform:scaleY(0.9)}75%{transform:scaleY(1)}}#rfx-r .rfx-f4{transform-origin:204px 236px;animation:rfx-f4 9.2s ease-in-out infinite}
+@keyframes rfx-f4{0%,50%,100%{transform:scaleY(1)}25%{transform:scaleY(0.9)}75%{transform:scaleY(1)}}
+#rfx-r .rfx-rp{transform-origin:262px 196px;animation:rfx-rp 12s ease-in-out infinite}
+@keyframes rfx-rp{0%,30%{transform:rotate(0)}38%{transform:rotate(-4deg)}46%,100%{transform:rotate(0)}}
+#rfx-r .rfx-k{stroke-dasharray:100 100;animation:rfx-k 12s cubic-bezier(.4,0,.6,1) infinite}
+@keyframes rfx-k{0%{stroke-dashoffset:100}46%,78%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#rfx-r .rfx-hit{transform-box:fill-box;transform-origin:center;animation:rfx-hit 12s ease-out infinite}
+@keyframes rfx-hit{0%,46%{transform:scale(.4);opacity:0}49%{opacity:.95}76%,100%{transform:scale(1.5);opacity:0}}
+#rfx-r .rfx-w1{transform-box:fill-box;transform-origin:center;animation:rfx-w1 12s ease-out infinite}
+@keyframes rfx-w1{0%,46%{transform:scale(.2);opacity:0}48%{opacity:.9}72%,100%{transform:scale(1.5);opacity:0}}
+#rfx-r .rfx-gl{animation:rfx-gl 12s ease-in-out infinite}
+@keyframes rfx-gl{0%,45%{transform:translateX(-60px)}80%,100%{transform:translateX(90px)}}
+#rfx-r .rfx-mk{animation:rfx-mk 12s ease-in-out infinite}
+@keyframes rfx-mk{0%,100%{opacity:0.6}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#rfx-r,#rfx-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="rfx-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="rfx-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="rfx-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="rfx-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="rfx-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="rfx-gg" cx=".5" cy=".62" r=".5"><stop offset="0" stop-color="#ff5722" stop-opacity=".42"/><stop offset="1" stop-color="#ff5722" stop-opacity="0"/></radialGradient>
+<radialGradient id="rfx-go" cx=".5" cy=".3" r=".5"><stop offset="0" stop-color="#e11d2a" stop-opacity=".2"/><stop offset="1" stop-color="#e11d2a" stop-opacity="0"/></radialGradient>
+<linearGradient id="rfx-fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2cc4b"/><stop offset=".45" stop-color="#ff5722"/><stop offset="1" stop-color="#e11d2a"/></linearGradient>
+<linearGradient id="rfx-pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="rfx-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="rfx-mc"><path d="M150 34L180 50L178 88L150 110L122 88L120 50Z"/></clipPath><clipPath id="rfx-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#rfx-k)"><rect width="300" height="400" fill="url(#rfx-g)"/>
+<rect width="300" height="300" fill="url(#rfx-gg)"/><rect width="300" height="300" fill="url(#rfx-go)"/>
+<path d="M18 236H282" stroke="#8f1219" stroke-opacity=".45" stroke-width="1.4"/>
+<path class="rfx-f0" d="M128 236C128 186.4 142.1 162.8 150 118C155.3 165.2 172 184.1 172 236Z" fill="url(#rfx-fg)" fill-opacity="0.9"/><path class="rfx-f1" d="M102 236C102 195.7 95.5 176.5 102 140C106.3 178.4 138 193.8 138 236Z" fill="url(#rfx-fg)" fill-opacity="0.8"/><path class="rfx-f2" d="M162 236C162 195.7 191.5 176.5 198 140C202.3 178.4 198 193.8 198 236Z" fill="url(#rfx-fg)" fill-opacity="0.8"/><path class="rfx-f3" d="M82 236C82 204.9 61 190.1 66 162C69.4 191.6 110 203.4 110 236Z" fill="url(#rfx-fg)" fill-opacity="0.7"/><path class="rfx-f4" d="M190 236C190 204.9 229 190.1 234 162C237.4 191.6 218 203.4 218 236Z" fill="url(#rfx-fg)" fill-opacity="0.7"/>
+<path d="M141 236C141 211.6 146.8 200 150 178C152.2 201.2 159 210.5 159 236Z" fill="#ffe98a" fill-opacity=".7"/>
+<g class="rfx-mk"><path d="M150 34L180 50L178 88L150 110L122 88L120 50Z" fill="#14161b" stroke="url(#rfx-pg)" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M150 34V110M120 50L150 72L180 50M122 88L150 72L178 88" fill="none" stroke="#8c7420" stroke-width="1.1"/>
+<path d="M150 58L162 72L150 88L138 72Z" fill="#e11d2a" stroke="#ff6b70" stroke-width=".8"/></g>
+<g clip-path="url(#rfx-mc)"><g transform="skewX(-24)"><rect class="rfx-gl" x="118" y="30" width="12" height="84" fill="#fff" fill-opacity=".38"/></g></g>
+<path class="rfx-rp" d="M262 196H160" stroke="#e11d2a" stroke-width="3" stroke-linecap="round"/>
+<path d="M262 178H168" stroke="#e11d2a" stroke-opacity=".5" stroke-width="2"/>
+<path d="M262 150V236" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="256" y="148" width="12" height="16" rx="3" fill="#e11d2a"/>
+<path d="M210 196C202 120 112 96 70 228" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="rfx-k" pathLength="100" d="M210 196C202 120 112 96 70 228" fill="none" stroke="url(#rfx-kg)" stroke-width="4.4" stroke-linecap="round"/>
+<ellipse class="rfx-w1" cx="70" cy="234" rx="34" ry="5.1" fill="none" stroke="#f2cc4b" stroke-width="1.6"/>
+<g class="rfx-hit"><path d="M60.6 222.6L43.7 216.4M62.7 219.1L55.5 212.3M66 216.8L58.9 200.3M70 216L70 206M74 216.8L81.1 200.3M77.3 219.1L84.5 212.3M79.4 222.6L96.3 216.4" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#rfx-h)"/>
+<g clip-path="url(#rfx-c)"><g transform="skewX(-16)"><rect class="rfx-sw" x="-60" y="0" width="70" height="300" fill="url(#rfx-s)"/></g></g>
+<rect width="300" height="400" fill="url(#rfx-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
