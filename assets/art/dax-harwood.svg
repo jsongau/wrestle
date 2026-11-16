@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="dxh-t" id="dxh-r">
+<title id="dxh-t">Three gold plates lighting left to right, a corner post with ropes, and a short lift off the middle rope that turns and drops straight down into the mat</title>
+<style>
+#dxh-r .dxh-sw{animation:dxh-sw 12s ease-in-out infinite}
+@keyframes dxh-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#dxh-r .dxh-pl{animation:dxh-pl 11s ease-in-out infinite}
+@keyframes dxh-pl{0%,100%{opacity:0.35}16.7%{opacity:1}43.3%{opacity:0.35}}
+#dxh-r .dxh-k{stroke-dasharray:100 100;animation:dxh-k 11s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes dxh-k{0%{stroke-dashoffset:100}42%,76%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#dxh-r .dxh-hit{transform-box:fill-box;transform-origin:center;animation:dxh-hit 11s ease-out infinite}
+@keyframes dxh-hit{0%,42%{transform:scale(.4);opacity:0}45%{opacity:.95}72%,100%{transform:scale(1.5);opacity:0}}
+#dxh-r .dxh-w1{transform-box:fill-box;transform-origin:center;animation:dxh-w1 11s ease-out infinite}
+@keyframes dxh-w1{0%,42%{transform:scale(.2);opacity:0}44%{opacity:.9}68%,100%{transform:scale(1.5);opacity:0}}
+#dxh-r .dxh-mr{transform-origin:0px 0px;animation:dxh-mr 11s ease-in-out infinite}
+@keyframes dxh-mr{0%,20%{opacity:.5}26%,40%{opacity:1}48%,100%{opacity:.5}}
+@media (prefers-reduced-motion:reduce){#dxh-r,#dxh-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="dxh-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="dxh-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="dxh-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="dxh-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="dxh-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="dxh-gg" cx=".3" cy=".5" r=".6"><stop offset="0" stop-color="#8f1219" stop-opacity=".5"/><stop offset="1" stop-color="#8f1219" stop-opacity="0"/></radialGradient>
+<radialGradient id="dxh-go" cx=".6" cy=".18" r=".45"><stop offset="0" stop-color="#d4af37" stop-opacity=".3"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="dxh-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="dxh-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a5c12" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><clipPath id="dxh-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#dxh-k)"><rect width="300" height="400" fill="url(#dxh-g)"/>
+<rect width="300" height="300" fill="url(#dxh-gg)"/><rect width="300" height="300" fill="url(#dxh-go)"/>
+<path d="M18 236H282" stroke="#8c7420" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M70 40H230" stroke="#8c7420" stroke-width="1.2"/>
+<g class="dxh-pl" style="animation-delay:-11s"><rect x="73" y="29" width="46" height="22" rx="11" fill="url(#dxh-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="78" y="33" width="36" height="14" rx="7" fill="#14161b" stroke="#7a5c12"/><path d="M89 40H103" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/></g><g class="dxh-pl" style="animation-delay:-7.3s"><rect x="127" y="29" width="46" height="22" rx="11" fill="url(#dxh-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="132" y="33" width="36" height="14" rx="7" fill="#14161b" stroke="#7a5c12"/><path d="M143 40H157" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/></g><g class="dxh-pl" style="animation-delay:-3.7s"><rect x="181" y="29" width="46" height="22" rx="11" fill="url(#dxh-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="186" y="33" width="36" height="14" rx="7" fill="#14161b" stroke="#7a5c12"/><path d="M197 40H211" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/></g>
+<path d="M50 112H282M50 188H282" stroke="#b9c2cb" stroke-opacity=".4" stroke-width="2.2" stroke-linecap="round"/>
+<path class="dxh-mr" d="M50 150H282" stroke="#cdd2da" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M50 66V234" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="44" y="64" width="12" height="16" rx="3" fill="#8f1219"/>
+<path d="M60 150C78 96 128 84 152 104V228" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="dxh-k" pathLength="100" d="M60 150C78 96 128 84 152 104V228" fill="none" stroke="url(#dxh-kg)" stroke-width="4.6" stroke-linecap="round"/>
+<path d="M140 196L152 208L164 196M140 210L152 222L164 210" fill="none" stroke="#d4af37" stroke-opacity=".5" stroke-width="1.6"/>
+<ellipse class="dxh-w1" cx="152" cy="234" rx="38" ry="5.7" fill="none" stroke="#f2cc4b" stroke-width="1.6"/>
+<g class="dxh-hit"><path d="M140.7 227.9L121.9 221.1M143.3 223.8L136 216.9M147.2 221L139.3 202.6M152 220L152 210M156.8 221L164.7 202.6M160.7 223.8L168 216.9M163.3 227.9L182.1 221.1" stroke="#ff3b48" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#dxh-h)"/>
+<g clip-path="url(#dxh-c)"><g transform="skewX(-16)"><rect class="dxh-sw" x="-60" y="0" width="70" height="300" fill="url(#dxh-s)"/></g></g>
+<rect width="300" height="400" fill="url(#dxh-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

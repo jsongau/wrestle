@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="sln-t" id="sln-r">
+<title id="sln-t">A silver crescent moon under a quiet night sky, a steel scaffold with a light running along its top rail, one gold plate with a glint, and a gold bar of three segments lighting in turn</title>
+<style>
+#sln-r .sln-sw{animation:sln-sw 12s ease-in-out infinite}
+@keyframes sln-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#sln-r .sln-mn{animation:sln-mn 12s ease-in-out infinite}
+@keyframes sln-mn{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+#sln-r .sln-mg{animation:sln-mg 12s ease-in-out infinite}
+@keyframes sln-mg{0%,100%{opacity:0.45}50%{opacity:0.9}}
+#sln-r .sln-st{animation:sln-st 6s ease-in-out infinite}
+@keyframes sln-st{0%,100%{opacity:0.2}50%{opacity:1}}
+#sln-r .sln-tr{stroke-dasharray:14 86;animation:sln-tr 12s linear infinite}
+@keyframes sln-tr{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+#sln-r .sln-sg{animation:sln-sg 12s ease-in-out infinite}
+@keyframes sln-sg{0%,100%{opacity:0.35}16.7%{opacity:1}43.3%{opacity:0.35}}
+#sln-r .sln-gl{animation:sln-gl 12s ease-in-out infinite}
+@keyframes sln-gl{0%,45%{transform:translateX(-40px)}80%,100%{transform:translateX(90px)}}
+@media (prefers-reduced-motion:reduce){#sln-r,#sln-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="sln-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="sln-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="sln-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="sln-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="sln-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="sln-gg" cx=".3" cy=".2" r=".5"><stop offset="0" stop-color="#9aa2ad" stop-opacity=".5"/><stop offset="1" stop-color="#9aa2ad" stop-opacity="0"/></radialGradient>
+<radialGradient id="sln-mh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e8eaed" stop-opacity=".5"/><stop offset="1" stop-color="#e8eaed" stop-opacity="0"/></radialGradient>
+<linearGradient id="sln-mc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eaed"/><stop offset=".55" stop-color="#9aa2ad"/><stop offset="1" stop-color="#39414c"/></linearGradient>
+<linearGradient id="sln-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<clipPath id="sln-cc"><rect x="186" y="54" width="56" height="26" rx="13"/></clipPath><clipPath id="sln-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#sln-k)"><rect width="300" height="400" fill="url(#sln-g)"/>
+<rect width="300" height="300" fill="url(#sln-gg)"/>
+<path d="M18 236H282" stroke="#9aa2ad" stroke-opacity=".45" stroke-width="1.4"/>
+<path class="sln-st" style="animation-delay:-0.0s" d="M140 32L141.2 36L140 40L138.8 36ZM136 36L140 34.8L144 36L140 37.2Z" fill="#e8eaed"/><path class="sln-st" style="animation-delay:-1.5s" d="M30 121L30.9 124L30 127L29.1 124ZM27 124L30 123.1L33 124L30 124.9Z" fill="#e8eaed"/><path class="sln-st" style="animation-delay:-3.0s" d="M108 89L108.9 92L108 95L107.1 92ZM105 92L108 91.1L111 92L108 92.9Z" fill="#e8eaed"/><path class="sln-st" style="animation-delay:-4.5s" d="M170 67L170.9 70L170 73L169.1 70ZM167 70L170 69.1L173 70L170 70.9Z" fill="#e8eaed"/>
+<g class="sln-mn"><circle class="sln-mg" cx="68" cy="64" r="44" fill="url(#sln-mh)"/>
+<path d="M54 32A34 34 0 1 1 48 94A27 27 0 1 0 54 32Z" fill="url(#sln-mc)" stroke="#e8eaed" stroke-width="1.2"/></g>
+<rect x="186" y="54" width="56" height="26" rx="13" fill="url(#sln-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="191" y="58" width="46" height="18" rx="9" fill="#14161b" stroke="#7a5c12"/><path d="M206 67H222" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/>
+<g clip-path="url(#sln-cc)"><g transform="skewX(-24)"><rect class="sln-gl" x="180" y="48" width="12" height="38" fill="#fff" fill-opacity=".38"/></g></g>
+<path d="M48 134V236M252 134V236M48 150L72 134M252 150L228 134M48 150L72 178M72 150L48 178M48 180L72 208M72 180L48 208M252 150L228 178M228 150L252 178M252 180L228 208M228 180L252 208" stroke="#9aa2ad" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+<path d="M40 134L50 118L60 134M60 134L70 118L80 134M80 134L90 118L100 134M100 134L110 118L120 134M120 134L130 118L140 134M140 134L150 118L160 134M160 134L170 118L180 134M180 134L190 118L200 134M200 134L210 118L220 134M220 134L230 118L240 134M240 134L250 118L260 134" fill="none" stroke="#9aa2ad" stroke-opacity=".6" stroke-width="1.4"/>
+<path d="M36 118H264M36 134H264" stroke="#cdd2da" stroke-width="3" stroke-linecap="round"/>
+<path class="sln-tr" pathLength="100" d="M36 118H264" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round"/>
+<rect class="sln-sg" style="animation-delay:-12s" x="78" y="196" width="93.2" height="14" rx="2" fill="url(#sln-pg)" stroke="#f7e08a" stroke-width=".8"/><rect class="sln-sg" style="animation-delay:-8s" x="175.2" y="196" width="16.7" height="14" rx="2" fill="url(#sln-pg)" stroke="#f7e08a" stroke-width=".8"/><rect class="sln-sg" style="animation-delay:-4s" x="195.9" y="196" width="26.1" height="14" rx="2" fill="url(#sln-pg)" stroke="#f7e08a" stroke-width=".8"/>
+<rect width="300" height="280" fill="url(#sln-h)"/>
+<g clip-path="url(#sln-c)"><g transform="skewX(-16)"><rect class="sln-sw" x="-60" y="0" width="70" height="300" fill="url(#sln-s)"/></g></g>
+<rect width="300" height="400" fill="url(#sln-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
