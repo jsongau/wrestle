@@ -6,8 +6,8 @@ Same Ross brief (docs/ROSS-BRIEF.md), same assembly.
 
 [x] road-warrior-hawk | Legion of Doom, Road Warriors, AWA/NWA/WWF tag titles, died 2003 (link /tag-teams/legion-of-doom/)
 [x] road-warrior-animal | Legion of Doom, Road Warriors, Hall of Fame 2011, died 2020
-[>] matt-jackson | Young Bucks, AEW EVP, AEW/ROH/NJPW tag titles (link /tag-teams/the-young-bucks/)
-[>] nick-jackson | Young Bucks, AEW EVP, Elite, tag records
+[x] matt-jackson | Young Bucks, AEW EVP, AEW/ROH/NJPW tag titles (link /tag-teams/the-young-bucks/)
+[x] nick-jackson | Young Bucks, AEW EVP, Elite, tag records
 [x] jay-briscoe | The Briscoes, ROH world and tag titles, died 2023
 [x] mark-briscoe | The Briscoes, ROH tag titles, AEW, Jay tribute
 [x] michael-hayes | Fabulous Freebirds, Badstreet USA, WWE producer, Hall of Fame 2016
@@ -18,8 +18,8 @@ Same Ross brief (docs/ROSS-BRIEF.md), same assembly.
 [>] nick-bockwinkel | AWA world champion, Heenan client, Hall of Fame 2007, died 2015
 [>] magnum-ta | NWA US champion, Tully feud, 1986 car accident
 [>] nikita-koloff | Russian Nightmare, Magnum feud, Dusty partner, NWA tag titles
-[ ] aleister-black | Tommy End, NXT champion, IC title, AEW Malakai Black, WWE return 2025
-[ ] bronson-reed | NXT NA champion, Tsunami, main roster, the Vision
+[>] aleister-black | Tommy End, NXT champion, IC title, AEW Malakai Black, WWE return 2025
+[>] bronson-reed | NXT NA champion, Tsunami, main roster, the Vision
 [ ] chad-gable | Olympian, American Alpha tag titles, Alpha Academy, El Grande Americano question
 [ ] giulia | Stardom, NXT women's champion, women's US title
 [ ] jordynne-grace | TNA Knockouts champion, Digital Media, NXT
