@@ -14,7 +14,7 @@ Same Ross brief (docs/ROSS-BRIEF.md), same assembly.
 [>] terry-gordy | Fabulous Freebirds, Miracle Violence Connection, AJPW, died 2001
 [x] ron-simmons | first Black WCW world champion, APA with Bradshaw, Faarooq, Hall of Fame 2012
 [>] kyle-o-reilly | reDRagon, Undisputed Era, NXT tag titles, AEW
-[ ] superstar-billy-graham | WWWF champion 1977-78, bodybuilder look, Hall of Fame 2004, died 2023
+[>] superstar-billy-graham | WWWF champion 1977-78, bodybuilder look, Hall of Fame 2004, died 2023
 [ ] nick-bockwinkel | AWA world champion, Heenan client, Hall of Fame 2007, died 2015
 [ ] magnum-ta | NWA US champion, Tully feud, 1986 car accident
 [ ] nikita-koloff | Russian Nightmare, Magnum feud, Dusty partner, NWA tag titles
@@ -23,4 +23,4 @@ Same Ross brief (docs/ROSS-BRIEF.md), same assembly.
 [ ] chad-gable | Olympian, American Alpha tag titles, Alpha Academy, El Grande Americano question
 [ ] giulia | Stardom, NXT women's champion, women's US title
 [ ] jordynne-grace | TNA Knockouts champion, Digital Media, NXT
-[>] dakota-kai | NXT women's tag, Team Kick, Damage CTRL, Women's tag titles
+[x] dakota-kai | NXT women's tag, Team Kick, Damage CTRL, Women's tag titles
