@@ -664,7 +664,7 @@ _PROTECT = ["Over the Edge", "Cutting Edge", "Razor's Edge", "Razor&#x27;s Edge"
             "Owen Hart Cup", "Owen Hart Foundation",
             "IWGP Intercontinental Championship", "IWGP United States Championship",
             "IWGP United States Heavyweight Championship", "IWGP Intercontinental title", "Team Taz", "Razor Ramon HG", "Razor Ramon Hard Gay",
-            "Ultimate Christian Wrestling", "ZERO1 World Heavyweight Championship", "NWE World Heavyweight Championship", "Hurricane Milton", "Original Midnight Express", "Davey Boy Smith Jr", "Davey Boy Smith, Jr", "Harry Smith", "NWA Intercontinental Tag",
+            "Ultimate Christian Wrestling", "ZERO1 World Heavyweight Championship", "NWE World Heavyweight Championship", "Hurricane Milton", "Original Midnight Express", "Kole and Kane", "Kane (Stevie Ray)", "Victoria González", "Victoria Gonz&aacute;lez", "Victoria Gonzalez", "Davey Boy Smith Jr", "Davey Boy Smith, Jr", "Harry Smith", "NWA Intercontinental Tag",
             "Christian Casanova", "Christian Brigham", "Raven Creed"]
 # Regex protections: another promotion's "World Heavyweight Championship" (CWA, UWA,
 # AWA, International...) must not link to WWE's current title page.
