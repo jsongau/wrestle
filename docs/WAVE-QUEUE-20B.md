@@ -16,8 +16,8 @@ Same Ross brief (docs/ROSS-BRIEF.md), same assembly.
 [x] kyle-o-reilly | reDRagon, Undisputed Era, NXT tag titles, AEW
 [x] superstar-billy-graham | WWWF champion 1977-78, bodybuilder look, Hall of Fame 2004, died 2023
 [x] nick-bockwinkel | AWA world champion, Heenan client, Hall of Fame 2007, died 2015
-[>] magnum-ta | NWA US champion, Tully feud, 1986 car accident
-[>] nikita-koloff | Russian Nightmare, Magnum feud, Dusty partner, NWA tag titles
+[x] magnum-ta | NWA US champion, Tully feud, 1986 car accident
+[x] nikita-koloff | Russian Nightmare, Magnum feud, Dusty partner, NWA tag titles
 [x] aleister-black | Tommy End, NXT champion, IC title, AEW Malakai Black, WWE return 2025
 [x] bronson-reed | NXT NA champion, Tsunami, main roster, the Vision
 [>] chad-gable | Olympian, American Alpha tag titles, Alpha Academy, El Grande Americano question
