@@ -23,7 +23,7 @@ sources: web (verified 2026-11-09)
 
 ## Championships
 ### WWE (as Dash and Dawson / The Revival)
-- NXT Tag Team Championship, 2 reigns. Reign 1: beat Blake and Murphy, aired NXT November 11, 2015; lost to American Alpha April 1, 2016 (TakeOver: Dallas). Reign 2: beat American Alpha at TakeOver: The End, June 8, 2016; lost to DIY in a 2-out-of-3 falls match at TakeOver: Toronto, November 19, 2016. Sources: https://www.wrestlinginc.com/news/2015/11/title-change-on-tonight-episode-of-nxt-603713 ; https://en.wikipedia.org/wiki/NXT_TakeOver:_The_End ; https://www.wwe.com/shows/wwenxt/nxt-takeover-toronto-2016-11-19/article/diy-def-the-revival-for-nxt-tag-team
+- NXT Tag Team Championship, 2 reigns. Reign 1: beat The Vaudevillains (per both Wikipedia biographies; earlier note said Blake and Murphy, who had already lost the belts to the Vaudevillains at TakeOver: Brooklyn), aired NXT November 11, 2015; lost to American Alpha April 1, 2016 (TakeOver: Dallas). Reign 2: beat American Alpha at TakeOver: The End, June 8, 2016; lost to DIY in a 2-out-of-3 falls match at TakeOver: Toronto, November 19, 2016. Sources: https://www.wrestlinginc.com/news/2015/11/title-change-on-tonight-episode-of-nxt-603713 ; https://en.wikipedia.org/wiki/NXT_TakeOver:_The_End ; https://www.wwe.com/shows/wwenxt/nxt-takeover-toronto-2016-11-19/article/diy-def-the-revival-for-nxt-tag-team
 - ⚑ NXT reign 1 date: aired November 11, 2015, taped in October 2015 (spoiler report: https://smarkoutmoment.com/2015/10/wwe-title-change-dash-dawson-win-nxt.html). Page uses the 2015 year only.
 - ⚑ WWE.com NXT tag title history page (https://www.wwe.com/titlehistory/nxt-tag-team-championship) could not be fetched in this session.
 - Revival vs DIY at TakeOver: Toronto was named NXT Match of the Year for 2016. Source: https://en.wikipedia.org/wiki/FTR_(professional_wrestling) (citing WWE.com 2016 NXT Awards). ⚑ secondary citation only.
@@ -59,7 +59,7 @@ sources: web (verified 2026-11-09)
 - August 30, 2026: returned at All In. Source: https://en.wikipedia.org/wiki/FTR_(professional_wrestling)
 
 ## Editorial rules
-- Neither man has a /wrestlers/ page. Do not link their names.
+- Both men now have pages: /wrestlers/dax-harwood/ and /wrestlers/cash-wheeler/ (added 2026-11-16).
 - Use reign counts per title; avoid a single career total.
 - Dax/Cash names in WWE context: Scott Dawson / Dash Wilder.
 

@@ -4,8 +4,8 @@ Jay: "More". Half tag-team members whose team pages already exist (FTR, Rock 'n'
 Same Ross brief (docs/ROSS-BRIEF.md), same assembly.
 [ ] = queued, [>] = researching, [x] = committed, [~] = held for a sourcing pass.
 
-[>] dax-harwood | FTR, The Revival, NXT/Raw/AEW/ROH/AAA/IWGP tag titles (link /tag-teams/ftr/)
-[>] cash-wheeler | FTR, The Revival, tag titles everywhere (link /tag-teams/ftr/)
+[x] dax-harwood | FTR, The Revival, NXT/Raw/AEW/ROH/AAA/IWGP tag titles (link /tag-teams/ftr/)
+[x] cash-wheeler | FTR, The Revival, tag titles everywhere (link /tag-teams/ftr/)
 [x] robert-gibson | Rock 'n' Roll Express, NWA tag titles, Hall of Fame 2017 (link /tag-teams/the-rock-n-roll-express/)
 [x] stan-lane | Midnight Express with Bobby Eaton, Fabulous Ones (link /tag-teams/the-midnight-express/)
 [x] stevie-ray | Harlem Heat, ten WCW tag titles, Hall of Fame 2019 (link /tag-teams/harlem-heat/)
@@ -20,7 +20,7 @@ Same Ross brief (docs/ROSS-BRIEF.md), same assembly.
 [ ] the-godfather | Kama, Nation, IC champion, Hall of Fame 2016
 [x] rey-fenix | Lucha Brothers with Penta, AEW/AAA tag titles, WWE 2025
 [>] raquel-rodriguez | NXT women's champion, Women's tag titles, Judgment Day
-[ ] kris-statlander | TBS champion, AEW women's
-[ ] jamie-hayter | AEW women's champion, Revolution 2023
+[>] kris-statlander | TBS champion, AEW women's
+[>] jamie-hayter | AEW women's champion, Revolution 2023
 [ ] ethan-page | All Ego, NXT champion, IC title 2026
 [ ] je-von-evans | NXT breakout, Speed title
