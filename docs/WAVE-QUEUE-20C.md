@@ -17,7 +17,7 @@ Same Ross brief (docs/ROSS-BRIEF.md), same assembly.
 [x] jimmy-hart | Mouth of the South, Hart Foundation manager, Hall of Fame 2005
 [x] don-muraco | IC champion, first King of the Ring 1985, ECW champion, Hall of Fame 2004
 [>] bob-orton | Cowboy, WrestleMania I, Randy Orton's father, Hall of Fame 2005
-[>] the-godfather | Kama, Nation, IC champion, Hall of Fame 2016
+[x] the-godfather | Kama, Nation, IC champion, Hall of Fame 2016
 [x] rey-fenix | Lucha Brothers with Penta, AEW/AAA tag titles, WWE 2025
 [x] raquel-rodriguez | NXT women's champion, Women's tag titles, Judgment Day
 [x] kris-statlander | TBS champion, AEW women's
