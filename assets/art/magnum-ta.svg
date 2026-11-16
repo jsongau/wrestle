@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="mgt-t" id="mgt-r">
+<title id="mgt-t">A chain-link steel cage wall between two posts with a glint crossing the mesh and a gold light running round its frame, seven red and gold rivets lighting left to right along the top rail, and two gold plates above</title>
+<style>
+#mgt-r .mgt-sw{animation:mgt-sw 12s ease-in-out infinite}
+@keyframes mgt-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#mgt-r .mgt-n{animation:mgt-n 12s ease-in-out infinite}
+@keyframes mgt-n{0%,100%{opacity:0.35}7.1%{opacity:1}24.3%{opacity:0.35}}
+#mgt-r .mgt-pl{animation:mgt-pl 12s ease-in-out infinite}
+@keyframes mgt-pl{0%,100%{opacity:0.4}25%{opacity:1}60%{opacity:0.4}}
+#mgt-r .mgt-tr{stroke-dasharray:12 88;animation:mgt-tr 12s linear infinite}
+@keyframes mgt-tr{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+#mgt-r .mgt-gl{animation:mgt-gl 12s ease-in-out infinite}
+@keyframes mgt-gl{0%,45%{transform:translateX(-60px)}80%,100%{transform:translateX(320px)}}
+#mgt-r .mgt-in{animation:mgt-in 12s ease-in-out infinite}
+@keyframes mgt-in{0%,100%{opacity:0.55}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#mgt-r,#mgt-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="mgt-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="mgt-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="mgt-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="mgt-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="mgt-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="mgt-gg" cx=".3" cy=".5" r=".6"><stop offset="0" stop-color="#1e73be" stop-opacity=".36"/><stop offset="1" stop-color="#1e73be" stop-opacity="0"/></radialGradient>
+<radialGradient id="mgt-go" cx=".5" cy=".56" r=".4"><stop offset="0" stop-color="#d4af37" stop-opacity=".26"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="mgt-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<clipPath id="mgt-cw"><rect x="44" y="86" width="212" height="150"/></clipPath><clipPath id="mgt-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#mgt-k)"><rect width="300" height="400" fill="url(#mgt-g)"/>
+<rect width="300" height="300" fill="url(#mgt-gg)"/><g class="mgt-in"><rect width="300" height="300" fill="url(#mgt-go)"/></g>
+<path d="M18 236H282" stroke="#8c7420" stroke-opacity=".45" stroke-width="1.4"/>
+<g clip-path="url(#mgt-cw)"><path d="M-106 236L44 86M-106 86L44 236M-92 236L58 86M-92 86L58 236M-78 236L72 86M-78 86L72 236M-64 236L86 86M-64 86L86 236M-50 236L100 86M-50 86L100 236M-36 236L114 86M-36 86L114 236M-22 236L128 86M-22 86L128 236M-8 236L142 86M-8 86L142 236M6 236L156 86M6 86L156 236M20 236L170 86M20 86L170 236M34 236L184 86M34 86L184 236M48 236L198 86M48 86L198 236M62 236L212 86M62 86L212 236M76 236L226 86M76 86L226 236M90 236L240 86M90 86L240 236M104 236L254 86M104 86L254 236M118 236L268 86M118 86L268 236M132 236L282 86M132 86L282 236M146 236L296 86M146 86L296 236M160 236L310 86M160 86L310 236M174 236L324 86M174 86L324 236M188 236L338 86M188 86L338 236M202 236L352 86M202 86L352 236M216 236L366 86M216 86L366 236M230 236L380 86M230 86L380 236M244 236L394 86M244 86L394 236M258 236L408 86M258 86L408 236" stroke="#9aa2ad" stroke-opacity=".32" stroke-width="1"/>
+<g transform="skewX(-24)"><rect class="mgt-gl" x="60" y="80" width="16" height="160" fill="#fff" fill-opacity=".22"/></g></g>
+<path d="M44 236V86H256V236" fill="none" stroke="#b9c2cb" stroke-width="3"/>
+<path class="mgt-tr" pathLength="100" d="M44 236V86H256V236" fill="none" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round"/>
+<path d="M44 160H256" stroke="#b9c2cb" stroke-opacity=".5" stroke-width="1.6"/>
+<path d="M44 72V236" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="38" y="70" width="12" height="16" rx="3" fill="#2e5fa3"/><path d="M256 72V236" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="250" y="70" width="12" height="16" rx="3" fill="#2e5fa3"/>
+<circle class="mgt-n" style="animation-delay:-12s" cx="66" cy="86" r="5.2" fill="#e11d2a" stroke="#ff6b70" stroke-width="1.2"/><circle class="mgt-n" style="animation-delay:-10.3s" cx="94" cy="86" r="5.2" fill="#e11d2a" stroke="#ff6b70" stroke-width="1.2"/><circle class="mgt-n" style="animation-delay:-8.6s" cx="122" cy="86" r="5.2" fill="#e11d2a" stroke="#ff6b70" stroke-width="1.2"/><circle class="mgt-n" style="animation-delay:-6.9s" cx="150" cy="86" r="5.2" fill="#d4af37" stroke="#f7e08a" stroke-width="1.2"/><circle class="mgt-n" style="animation-delay:-5.1s" cx="178" cy="86" r="5.2" fill="#d4af37" stroke="#f7e08a" stroke-width="1.2"/><circle class="mgt-n" style="animation-delay:-3.4s" cx="206" cy="86" r="5.2" fill="#d4af37" stroke="#f7e08a" stroke-width="1.2"/><circle class="mgt-n" style="animation-delay:-1.7s" cx="234" cy="86" r="5.2" fill="#e11d2a" stroke="#ff6b70" stroke-width="1.2"/>
+<g class="mgt-pl" style="animation-delay:-12s"><rect x="87" y="30" width="54" height="24" rx="12" fill="url(#mgt-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="92" y="34" width="44" height="16" rx="8" fill="#14161b" stroke="#7a5c12"/><path d="M106 42H122" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/></g><g class="mgt-pl" style="animation-delay:-6s"><rect x="159" y="30" width="54" height="24" rx="12" fill="url(#mgt-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="164" y="34" width="44" height="16" rx="8" fill="#14161b" stroke="#7a5c12"/><path d="M178 42H194" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#mgt-h)"/>
+<g clip-path="url(#mgt-c)"><g transform="skewX(-16)"><rect class="mgt-sw" x="-60" y="0" width="70" height="300" fill="url(#mgt-s)"/></g></g>
+<rect width="300" height="400" fill="url(#mgt-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
