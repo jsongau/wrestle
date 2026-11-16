@@ -307,8 +307,8 @@ DATA = dict(
                       "Intercontinental reign and the Steamboat match made him the company's "
                       "credibility; the tournament win at WrestleMania IV made him its champion."),
             dict(mono="MK", era="WWF &middot; 1989&ndash;1991", name="Macho King",
-                 desc="Crowned after beating Jim Duggan for the King of the Ring lineage crown, with "
-                      "Sensational Sherri replacing Elizabeth. The act ended at WrestleMania VII — "
+                 desc="Took the King of the WWF crown by beating Jim Duggan in 1989, with "
+                      "Sensational Sherri replacing Elizabeth. The act ended at WrestleMania VII: "
                       "career lost to the Ultimate Warrior, Sherri turning on him, and Elizabeth "
                       "coming out of the crowd for the reunion that made grown men cry on camera."),
             dict(mono="WC", era="WCW &middot; 1994&ndash;2000", name="The WCW Savage",
