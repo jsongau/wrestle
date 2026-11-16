@@ -18,8 +18,8 @@ Same Ross brief (docs/ROSS-BRIEF.md), same assembly.
 [ ] don-muraco | IC champion, first King of the Ring 1985, ECW champion, Hall of Fame 2004
 [ ] bob-orton | Cowboy, WrestleMania I, Randy Orton's father, Hall of Fame 2005
 [ ] the-godfather | Kama, Nation, IC champion, Hall of Fame 2016
-[>] rey-fenix | Lucha Brothers with Penta, AEW/AAA tag titles, WWE 2025
-[ ] raquel-rodriguez | NXT women's champion, Women's tag titles, Judgment Day
+[x] rey-fenix | Lucha Brothers with Penta, AEW/AAA tag titles, WWE 2025
+[>] raquel-rodriguez | NXT women's champion, Women's tag titles, Judgment Day
 [ ] kris-statlander | TBS champion, AEW women's
 [ ] jamie-hayter | AEW women's champion, Revolution 2023
 [ ] ethan-page | All Ego, NXT champion, IC title 2026
