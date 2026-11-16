@@ -6,8 +6,8 @@ Same Ross brief (docs/ROSS-BRIEF.md), same assembly.
 
 [>] dax-harwood | FTR, The Revival, NXT/Raw/AEW/ROH/AAA/IWGP tag titles (link /tag-teams/ftr/)
 [>] cash-wheeler | FTR, The Revival, tag titles everywhere (link /tag-teams/ftr/)
-[>] robert-gibson | Rock 'n' Roll Express, NWA tag titles, Hall of Fame 2017 (link /tag-teams/the-rock-n-roll-express/)
-[>] stan-lane | Midnight Express with Bobby Eaton, Fabulous Ones (link /tag-teams/the-midnight-express/)
+[x] robert-gibson | Rock 'n' Roll Express, NWA tag titles, Hall of Fame 2017 (link /tag-teams/the-rock-n-roll-express/)
+[x] stan-lane | Midnight Express with Bobby Eaton, Fabulous Ones (link /tag-teams/the-midnight-express/)
 [>] stevie-ray | Harlem Heat, ten WCW tag titles, Hall of Fame 2019 (link /tag-teams/harlem-heat/)
 [>] ax | Demolition, longest WWF tag reign (link /tag-teams/demolition/)
 [>] smash | Demolition, Repo Man (link /tag-teams/demolition/)
