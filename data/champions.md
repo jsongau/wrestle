@@ -80,7 +80,7 @@ Reign start is the date the title was won, as the promotion recognizes it. Every
 - S16: Fightful, Liv Morgan wins Women's World title at Money in the Bank. https://www.fightful.com/?p=333144
 - S17: Wrestling Inc, Liv Morgan reclaims Women's World Championship at MITB 2026. https://www.wrestlinginc.com/2283147/wwe-money-in-the-bank-2026-liv-morgan-reclaims-womens-world-championship/
 - S18: Wrestling Inc, backstage report on recent Women's World title changes (Vaquer won it at a Chile live event, 28-day reign). https://www.wrestlinginc.com/2284013/wwe-womens-world-title-changes-backstage-report/
-- S19: POST Wrestling, Penta & Je'Von Evans win World Tag Team Championship at Crown Jewel. https://www.postwrestling.com/2026/11/07/penta-jevon-evans-win-world-tag-team-championship-at-wwe-crown-jewel/
+- S19: POST Wrestling, Penta & Je'Von Evans win World Tag Team Championship at Crown Jewel. https://www.postwrestling.com/2026/11/07/penta-je-von-evans-win-world-tag-team-championship-at-wwe-crown-jewel/
 - S20: Wrestling Inc, MFT (with Haku) win triple threat, claim WWE Tag titles on SmackDown. https://www.wrestlinginc.com/2237584/wwe-smackdown-mft-haku-triple-threat-claim-tag-titles/
 - S21: Sacnilk, SmackDown 8/14 results: two titles change hands in Boston. https://www.sacnilk.com/news/wwe-smackdown-results-814-two-titles-change-hands-in-boston
 - S22: Sacnilk, SmackDown Nov 6, 2026 recap (no tag title match). https://www.sacnilk.com/news/wwe-smackdown-results-winners-full-recap-november-6-2026
@@ -138,7 +138,7 @@ Checked with ls on /home/claude/wl/wrestlers/<slug>/ on 2026-11-09.
 | Tiffany Stratton | tiffany-stratton | yes |
 | Liv Morgan | liv-morgan | yes |
 | Penta | penta | yes |
-| Je'Von Evans | jevon-evans | no |
+| Je'Von Evans | je-von-evans | no |
 | Tama Tonga | tama-tonga | no |
 | Talla Tonga | talla-tonga | no |
 | Grayson Waller | grayson-waller | no |

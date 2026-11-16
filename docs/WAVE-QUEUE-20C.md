@@ -23,4 +23,4 @@ Same Ross brief (docs/ROSS-BRIEF.md), same assembly.
 [x] kris-statlander | TBS champion, AEW women's
 [x] jamie-hayter | AEW women's champion, Revolution 2023
 [x] ethan-page | All Ego, NXT champion, IC title 2026
-[>] je-von-evans | NXT breakout, Speed title
+[x] je-von-evans | NXT breakout, Speed title
