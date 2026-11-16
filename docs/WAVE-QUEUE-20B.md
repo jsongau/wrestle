@@ -13,9 +13,9 @@ Same Ross brief (docs/ROSS-BRIEF.md), same assembly.
 [>] michael-hayes | Fabulous Freebirds, Badstreet USA, WWE producer, Hall of Fame 2016
 [>] terry-gordy | Fabulous Freebirds, Miracle Violence Connection, AJPW, died 2001
 [x] ron-simmons | first Black WCW world champion, APA with Bradshaw, Faarooq, Hall of Fame 2012
-[>] kyle-o-reilly | reDRagon, Undisputed Era, NXT tag titles, AEW
+[x] kyle-o-reilly | reDRagon, Undisputed Era, NXT tag titles, AEW
 [>] superstar-billy-graham | WWWF champion 1977-78, bodybuilder look, Hall of Fame 2004, died 2023
-[ ] nick-bockwinkel | AWA world champion, Heenan client, Hall of Fame 2007, died 2015
+[>] nick-bockwinkel | AWA world champion, Heenan client, Hall of Fame 2007, died 2015
 [ ] magnum-ta | NWA US champion, Tully feud, 1986 car accident
 [ ] nikita-koloff | Russian Nightmare, Magnum feud, Dusty partner, NWA tag titles
 [ ] aleister-black | Tommy End, NXT champion, IC title, AEW Malakai Black, WWE return 2025
