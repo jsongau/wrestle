@@ -1,3 +1,7 @@
+## 2026-11-16
+
+- **Three more waves (54 new dossiers):** the rest of the 30-queue (Alexa Bliss, Harley Race and more), a 20-queue of legends and current names (Ultimate Warrior, Bruno Sammartino, Paul Heyman, Toni Storm, Ricochet, Andrade and more), and a tag-team queue for the division Jay loves (Road Warriors, Young Bucks, Briscoes, Freebirds, Ron Simmons, Kyle O'Reilly, Magnum T.A. and Nikita Koloff and more). Every committed dossier now has its own animated key art; Scott and Rick Steiner links now go to their own pages, not the team page; Davey Boy Smith Jr. no longer links to his father; new link aliases (PAC, WALTER, Faarooq, Prince Puma, Kevin Steen and others). Logan Paul stays held for one more sourcing pass.
+
 ## 2026-11-09
 
 - **50-wrestler wave + 14 more:** 64 new sourced dossiers (ECW core, tag-team members, women's legends, AEW and NJPW names), 11 top pages brought to current status, the original 2002-2013 World Heavyweight title added to its page, The Street Profits team page, and safeguards so unfinished pages never get linked or indexed.
