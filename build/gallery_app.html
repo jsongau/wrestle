@@ -476,7 +476,9 @@ button.vg-dr__day--on:hover{border-color:var(--c-gold);background:var(--c-bg-ele
   var SHOWNET = {
     Raw:["Netflix","Mon"], SmackDown:["Peacock","Fri"], NXT:["The CW","Tue"],
     Dynamite:["HBO Max","Wed"], Collision:["HBO Max","Sat"], "iMPACT":["AMC+","Thu"],
-    SummerSlam:["ESPN","Sat"], RAF:["Fox Nation","Sat"]
+    SummerSlam:["ESPN","Sat"], RAF:["Fox Nation","Sat"],
+    "All In":["HBO Max","Sun"], "WrestleDream":["HBO Max","Sat"], "Full Gear":["HBO Max","Sat"],
+    "Crown Jewel":["ESPN","Sat"], "Money in the Bank":["ESPN","Sat"], "Halloween Havoc":["The CW","Sat"]
   };
   var TABNET = {WWE:"RAW // NETFLIX · SMACKDOWN // PEACOCK", AEW:"TBS / TNT · STREAM ON HBO MAX",
                 TNA:"IMPACT · AMC & AMC+", NXT:"NXT · THE CW", RAF:"RAF · FOX NATION"};
@@ -489,8 +491,8 @@ button.vg-dr__day--on:hover{border-color:var(--c-gold);background:var(--c-bg-ele
     {day:"Fri",show:"SmackDown",promo:"WWE",net:"Peacock"},
     {day:"Sat",show:"Collision",promo:"AEW",net:"HBO Max"}
   ];
-  var PLE = {name:"All In: London", when:"2026-08-30T18:00:00Z", venue:"Wembley Stadium · London",
-             dates:"Aug 30", stream:"HBO Max", href:"/events/"};
+  var PLE = {name:"Survivor Series: WarGames", when:"2026-11-28T23:00:00Z", venue:"Daikin Park · Houston",
+             dates:"Nov 28", stream:"ESPN", href:"/events/"};
   var SPECIALS={ /* date -> special; PLE badge on the day rail */
     "2026-07-18":{nm:"SNME",net:"Peacock"},
     "2026-07-26":{nm:"Redemption",net:"HBO Max"},
@@ -500,7 +502,16 @@ button.vg-dr__day--on:hover{border-color:var(--c-gold);background:var(--c-bg-ele
     "2026-09-06":{nm:"SNME",net:"Peacock"},
     "2026-07-11":{nm:"RAF Georgia",net:"Fox Nation"},
     "2026-07-18":{nm:"RAF 11",net:"Fox Nation"},
-    "2026-08-22":{nm:"RAF 12",net:"Fox Nation"}
+    "2026-08-22":{nm:"RAF 12",net:"Fox Nation"},
+    "2026-09-30":{nm:"Tribute to PAC",net:"TBS"},
+    "2026-10-06":{nm:"Grand Slam Paris",net:"HBO Max"},
+    "2026-10-10":{nm:"Money in the Bank",net:"ESPN"},
+    "2026-10-11":{nm:"Bound for Glory",net:"PPV"},
+    "2026-10-17":{nm:"WrestleDream",net:"HBO Max"},
+    "2026-10-31":{nm:"Halloween Havoc",net:"The CW"},
+    "2026-11-07":{nm:"Crown Jewel",net:"ESPN"},
+    "2026-11-14":{nm:"Full Gear",net:"HBO Max"},
+    "2026-11-28":{nm:"Survivor Series",net:"ESPN"}
   };
   var DAYACC={Mon:"--c-wwe",Tue:"--c-nxt",Wed:"--c-aew",Thu:"--c-tna",Fri:"--c-wwe",Sat:"--c-aew"};
   var SHOWACC={Raw:"--c-wwe",SmackDown:"--c-wwe",NXT:"--c-nxt",Dynamite:"--c-aew",Collision:"--c-aew","iMPACT":"--c-tna",RAF:"--c-raf"};
@@ -605,7 +616,9 @@ button.vg-dr__day--on:hover{border-color:var(--c-gold);background:var(--c-bg-ele
       byShow[s].clips.push(c);
     });});
     var order=["SummerSlam","RAF","Raw","NXT","Dynamite","iMPACT","SmackDown","Collision"];
-    return order.filter(function(s){return byShow[s];}).map(function(s){return byShow[s];});
+    /* PLEs and specials (any show not in the weekly grid) lead the week instead of being dropped */
+    var extra=Object.keys(byShow).filter(function(s){return order.indexOf(s)<0;});
+    return extra.concat(order.filter(function(s){return byShow[s];})).map(function(s){return byShow[s];});
   }
   function allClips(wk){ // day-ordered, full-show-highlight first per show
     var out=[];

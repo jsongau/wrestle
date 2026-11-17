@@ -119,3 +119,4 @@ Reign lengths are date math; all match [W].
 
 ## Records (rows used on the page)
 Every row is cited in the sections above. Rows not used: TakeOver: Portland 2020 (she was not in the match), New Year's Evil 2022 (third participant not named), WarGames 2024 (teams not named), December 15, 2025 (year inferred), the 2018 Mae Young Classic (no date), the August 10, 2026 tag loss to Iyo Sky and Sol Ruca (appears only in build/wldata/iyo_sky.py, URL not traced).
+- 2026-11-16: lost the Women's Intercontinental Championship to IYO SKY on Raw (112-day reign). Source: https://www.wrestlinginc.com/2318748/wwe-raw-iyo-sky-raquel-rodriguez-womens-intercontinental-title/ ; WWE video "IYO SKY captures the Women's Intercontinental Title: Raw highlights, Nov. 16, 2026" https://www.youtube.com/watch?v=naX0N39EI4E

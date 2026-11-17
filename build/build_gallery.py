@@ -29,6 +29,8 @@ SHOWNET = {  # show -> (streaming label, url)
   "Dynamite": ("HBO Max", HBOMAX), "Collision": ("HBO Max", HBOMAX), "iMPACT": ("AMC+", AMCPLUS),
   "SummerSlam": ("ESPN", ESPN), "RAF": ("Fox Nation", FOXNATION),
   "Sunday Night's Main Event": ("Peacock", PEACOCK), "All In": ("HBO Max", HBOMAX),
+  "WrestleDream": ("HBO Max", HBOMAX), "Full Gear": ("HBO Max", HBOMAX), "Crown Jewel": ("ESPN", ESPN),
+  "Money in the Bank": ("ESPN", ESPN), "Halloween Havoc": ("The CW", CWAPP),
 }
 def shownet(label):
     return SHOWNET.get(label.split("·")[0].strip(), ("Netflix", NETFLIX))
@@ -47,8 +49,8 @@ WATCHLINKS = {
 ORDER = ["WWE", "AEW", "TNA", "NXT", "RAF"]
 # full creator names + show display names for the media-page one-card-per-show grid
 CREATOR = {"WWE":"WWE","NXT":"WWE","AEW":"All Elite Wrestling","TNA":"TNA Wrestling","NJPW":"New Japan Pro-Wrestling","TKO":"WWE","RAF":"Real American Freestyle"}
-SHOWNAME = {"Raw":"WWE Raw","NXT":"WWE NXT","Dynamite":"AEW Dynamite","iMPACT":"TNA iMPACT","SmackDown":"WWE SmackDown","Collision":"AEW Collision","SummerSlam":"WWE SummerSlam","Sunday Night's Main Event":"WWE Sunday Night's Main Event","All In":"AEW All In: London","RAF":"Real American Freestyle"}
-SHOWORDER = ["SummerSlam","Sunday Night's Main Event","All In","RAF","Raw","NXT","Dynamite","iMPACT","SmackDown","Collision"]
+SHOWNAME = {"Raw":"WWE Raw","NXT":"WWE NXT","Dynamite":"AEW Dynamite","iMPACT":"TNA iMPACT","SmackDown":"WWE SmackDown","Collision":"AEW Collision","SummerSlam":"WWE SummerSlam","Sunday Night's Main Event":"WWE Sunday Night's Main Event","All In":"AEW All In: London","WrestleDream":"AEW WrestleDream","Full Gear":"AEW Full Gear","Crown Jewel":"WWE Crown Jewel","Money in the Bank":"WWE Money in the Bank","Halloween Havoc":"NXT Halloween Havoc","RAF":"Real American Freestyle"}
+SHOWORDER = ["SummerSlam","Sunday Night's Main Event","All In","WrestleDream","Money in the Bank","Halloween Havoc","Crown Jewel","Full Gear","RAF","Raw","NXT","Dynamite","iMPACT","SmackDown","Collision"]
 
 # ---- the recurring weekly TV grid (Mon=0..Sun=6) + dated specials ----
 SCHEDULE = {
@@ -71,10 +73,65 @@ SPECIALS = {  # date -> (company, event, note)  — PLEs/specials on their REAL 
   datetime.date(2026, 7, 11): ("RAF", "RAF Georgia", "Tbilisi · Fox Nation"),
   datetime.date(2026, 7, 18): ("RAF", "RAF 11", "Milwaukee · Fox Nation"),
   datetime.date(2026, 8, 22): ("RAF", "RAF 12", "Cleveland · Fox Nation"),
+  datetime.date(2026, 9, 30): ("AEW", "A Tribute to PAC", "Dynamite special · Pittsburgh · TBS"),
+  datetime.date(2026, 10, 6): ("AEW", "Grand Slam Paris", "Dynamite · Adidas Arena · TBS · HBO Max"),
+  datetime.date(2026, 10, 10): [("WWE", "Money in the Bank", "New Orleans · ESPN"),
+                                ("AEW", "Grand Slam Paris", "Collision · Adidas Arena · TNT · HBO Max")],
+  datetime.date(2026, 10, 11): ("TNA", "Bound for Glory", "Yuengling Center · Tampa"),
+  datetime.date(2026, 10, 17): ("AEW", "WrestleDream", "Orlando · PPV · HBO Max"),
+  datetime.date(2026, 10, 31): ("WWE", "NXT Halloween Havoc", "Orlando · The CW"),
+  datetime.date(2026, 11, 7): ("WWE", "Crown Jewel", "ANB Arena · Riyadh · ESPN"),
+  datetime.date(2026, 11, 14): ("AEW", "Full Gear", "Phoenix · PPV · HBO Max"),
+  datetime.date(2026, 11, 28): ("WWE", "Survivor Series: WarGames", "Daikin Park · Houston · ESPN"),
 }
 CHIPCLS = {"RAF": "raf", "Raw": "wwe", "SmackDown": "wwe", "NXT": "nxt", "Dynamite": "aew", "Collision": "aew", "iMPACT": "tna"}
 
 WEEKS = [
+  {"week":"2026-11-16","label":"Week of November 16, 2026","start":datetime.date(2026,11,16),"promos":{
+     "WWE":[("naX0N39EI4E","2026-11-16","Raw \u00b7 IYO SKY challenges Raquel Rodriguez for the Women's Intercontinental Title"),("YPK4qyhcQm8","2026-11-16","Raw \u00b7 LA Knight vs. The Miz for a spot on Team USA"),("10rpqkf_Xg4","2026-11-16","Raw \u00b7 Rey Mysterio picks Dragon Lee for Team Mexico"),("JopPOvXRX8c","2026-11-16","Raw \u00b7 Fatal Influence target Stephanie Vaquer and Bayley"),("1_0HI5fYQUg","2026-11-16","Raw \u00b7 Oba Femi takes aim at The Vision"),("OAnL_15VvWU","2026-11-16","Raw \u00b7 John Cena explains The John Cena Classic")]
+  }},
+  {"week":"2026-11-09","label":"Week of November 9, 2026","start":datetime.date(2026,11,9),"promos":{
+     "WWE":[("aJkQHuA-xRY","2026-11-09","Raw \u00b7 Full highlights from Greenville"),("xvrX_qGJEUE","2026-11-09","Raw \u00b7 Oba Femi and Bron Breakker clash"),("Bay3Ww0ZMBE","2026-11-09","Raw \u00b7 CM Punk and Cody Rhodes line up Team USA"),("Ix7JZjwTDR8","2026-11-09","Raw \u00b7 Rey Fenix chases an Intercontinental Title shot"),("CCKgz9k7QLc","2026-11-13","SmackDown \u00b7 Full highlights from the November 13 episode"),("pYI4KJpPcQo","2026-11-13","SmackDown \u00b7 Finn B\u00e1lor vs. Gunther"),("QLOlyrpQdXc","2026-11-13","SmackDown \u00b7 The Bloodline challenge The 946 to WarGames")],
+     "AEW":[("zRa_9RotNNg","2026-11-11","Dynamite \u00b7 Jon Moxley and Marina Shafir vs. Jay White and Mercedes Mon\u00e9"),("c6G2JInS_A8","2026-11-11","Dynamite \u00b7 Orange Cassidy vs. David Finlay"),("QAITFb3MXMs","2026-11-14","Full Gear \u00b7 Will Ospreay vs. Kyle Fletcher for the AEW World Championship"),("WXHxiBEHkag","2026-11-14","Full Gear \u00b7 Ilja Dragunov vs. Tommaso Ciampa")],
+     "NXT":[("Va5NGINDLNA","2026-11-10","NXT \u00b7 Full highlights from the November 10 episode"),("Eubvjgwha2Q","2026-11-10","NXT \u00b7 Mason Rook comes for Grayson Waller")],
+     "TNA":[("vBOpR6q58bU","2026-11-12","iMPACT \u00b7 Moose vs. Samuel Shaw as the war with syX escalates")]
+  }},
+  {"week":"2026-11-02","label":"Week of November 2, 2026","start":datetime.date(2026,11,2),"promos":{
+     "WWE":[("SqB3vG388-Y","2026-11-02","Raw \u00b7 Sami Zayn, Roman Reigns and The 946 collide before Crown Jewel"),("f8HtPEBHaAY","2026-11-02","Raw \u00b7 Chad Gable vs. Ethan Page for the Intercontinental Title"),("75EZFe2FVOk","2026-11-06","SmackDown \u00b7 Full SmackDown highlights from Nov. 6"),("FNR3r7NaLr8","2026-11-06","SmackDown \u00b7 Charlotte Flair returns to bring the fight to Jade Cargill"),("Mkbj89YOvTU","2026-11-07","Crown Jewel \u00b7 Full Crown Jewel 2026 highlights from Riyadh"),("DdHUzvlSXnc","2026-11-07","Crown Jewel \u00b7 Roman Reigns vs. Sami Zayn in a Champion vs. Champion match"),("sAT0U5M-lwg","2026-11-07","Crown Jewel \u00b7 Chelsea Green vs. Liv Morgan in a Champion vs. Champion match"),("Ku1mmxs6-eU","2026-11-07","Crown Jewel \u00b7 Penta & Je\u2019Von Evans vs. The Vision for the World Tag Team Titles")],
+     "AEW":[("5vfFjoED0uo","2026-11-04","Dynamite \u00b7 The Men\u2019s Blood and Guts match from Jacksonville"),("ecnoyXbF5F0","2026-11-04","Dynamite \u00b7 The first-ever Women\u2019s Blood and Guts match"),("ADlYEpfYyW8","2026-11-07","Collision \u00b7 Chris Jericho vs. Blake Christian on the Jericho Cruise"),("mRnrmSzDlrA","2026-11-07","Collision \u00b7 Andrade El Idolo vs. Tommaso Ciampa for the National Title at sea")],
+     "NXT":[("nRnVEHSsXSM","2026-11-04","NXT \u00b7 Full NXT highlights from the Wednesday edition"),("h_XxIdl8UUQ","2026-11-04","NXT \u00b7 Grayson Waller vs. CM Punk for the NXT Championship")],
+     "TNA":[("xMuGttlZNBg","2026-11-05","iMPACT \u00b7 A fight for leadership of The System"),("U4-o6EN1RHE","2026-11-05","iMPACT \u00b7 Matt Hardy and Moose team up to battle syX"),("Bz-IkS_SRWQ","2026-11-05","iMPACT \u00b7 Top 10 moments from the Nov. 5 episode")]
+  }},
+  {"week":"2026-10-26","label":"Week of October 26, 2026","start":datetime.date(2026,10,26),"promos":{
+     "WWE":[("0eGXIYO-P1Q","2026-10-26","Raw \u00b7 Full Raw highlights from the road to Crown Jewel"),("YsK4AsNyxbA","2026-10-26","Raw \u00b7 Je\u2019Von Evans confronts Sami Zayn with a WWE Title match at stake"),("7M3_wXsflBs","2026-10-26","Raw \u00b7 Penta and Je\u2019Von Evans set their sights on The Vision for Crown Jewel"),("-V3MW9oek1I","2026-10-30","SmackDown \u00b7 Full SmackDown highlights from Oct. 30"),("h76JfeGwH38","2026-10-30","SmackDown \u00b7 Chelsea Green vs. Nikki Bella for the WWE Women\u2019s Title")],
+     "AEW":[("htIrq90q7os","2026-10-28","Dynamite \u00b7 Persephone vs. Queen Aminata for the TBS Championship on Fright Night"),("AJ4mQSVbrxk","2026-10-28","Dynamite \u00b7 Darby Allin vs. Josh Alexander for the TNT Championship"),("EFIrwCXb42Y","2026-10-28","Dynamite \u00b7 FTR vs. MCMG in Match 3 of their best-of-five series"),("hmBXeSQBU0M","2026-10-31","Collision \u00b7 Ilja Dragunov vs. The Beast Mortos match highlights on Fright Night"),("aoaP-l94iL8","2026-10-31","Collision \u00b7 Tommaso Ciampa vs. Matt Sydal match highlights")],
+     "NXT":[("NZiNpxroQFU","2026-10-27","NXT \u00b7 Full NXT highlights from Oct. 27"),("BtJr4hoOjOM","2026-10-27","NXT \u00b7 IYO SKY confronts NXT Women\u2019s Champion Kelani Jordan"),("6RYUSVFlNK8","2026-10-31","Halloween Havoc \u00b7 Full NXT Halloween Havoc 2026 highlights"),("D1PKUXWpgQQ","2026-10-31","Halloween Havoc \u00b7 CM Punk sets his sights on the NXT Championship")],
+     "TNA":[("mWmg9yxqWOA","2026-10-29","iMPACT \u00b7 The Elegance Brand with the Knockouts TV Title on the line"),("64VDQTCL_qo","2026-10-29","iMPACT \u00b7 The Hardys enter the Slaughterhouse syX match")]
+  }},
+  {"week":"2026-10-19","label":"Week of October 19, 2026","start":datetime.date(2026,10,19),"promos":{
+     "WWE":[("DzI0WJ2wAeA","2026-10-19","Raw \u00b7 Full highlights from the October 19 episode"),("pegduMc7iz0","2026-10-19","Raw \u00b7 Roman Reigns and The Bloodline brawl with The 946"),("o77YX3Y3iHw","2026-10-23","SmackDown \u00b7 Full highlights from the October 23 episode"),("J8-LoOkVlu8","2026-10-23","SmackDown \u00b7 Sami Zayn and Trick Williams in a heated war of words"),("GvTXi9FnYE0","2026-10-23","SmackDown \u00b7 Giulia vs. Blake Monroe in a Street Fight")],
+     "AEW":[("NnH-WQGnWqs","2026-10-21","Dynamite \u00b7 Ilja Dragunov's first AEW match, against Speedball Mike Bailey"),("--UYvkLQ_Zo","2026-10-21","Dynamite \u00b7 Swerve Strickland challenges Hangman Page and Brodido to Texas Death"),("ezbMxvl5sww","2026-10-24","Collision \u00b7 FTR vs. MCMG, Match 2 of their best-of-five series"),("TwjzFHztZwg","2026-10-24","Collision \u00b7 Will Ospreay and Adam Copeland send messages ahead of Blood & Guts")],
+     "NXT":[("goVFi-Teeco","2026-10-20","NXT \u00b7 Full highlights from the October 20 episode"),("3winZfXdUNc","2026-10-20","NXT \u00b7 Grayson Waller and Tony D'Angelo get personal before Halloween Havoc"),("k3GHL0fobTA","2026-10-20","NXT \u00b7 Cruz Montana vs. Dion Lennox, full match")],
+     "TNA":[("U_nNxHDxibU","2026-10-22","iMPACT \u00b7 Top 10 moments from the October 22 episode"),("YjwtCLhHo70","2026-10-22","iMPACT \u00b7 Mustafa Ali vs. Jason Hotch, two out of three falls for the International Title")]
+  }},
+  {"week":"2026-10-12","label":"Week of October 12, 2026","start":datetime.date(2026,10,12),"promos":{
+     "WWE":[("rHKHFFlCpls","2026-10-12","Raw \u00b7 Full highlights from the night after Money in the Bank"),("0xwh2q3TTGU","2026-10-12","Raw \u00b7 Carmelo Hayes returns and links up with The 946"),("8bRNBpRwhVw","2026-10-12","Raw \u00b7 Stephanie Vaquer and Becky Lynch come face to face"),("I7wLECprNmE","2026-10-16","SmackDown \u00b7 Full highlights from the October 16 episode"),("KuekusBw0I0","2026-10-16","SmackDown \u00b7 Trick Williams confronts Sami Zayn, full segment")],
+     "AEW":[("Jmf8Q3birXI","2026-10-14","Dynamite \u00b7 Adam Copeland vs. Josh Alexander in a Clockwork Carnage qualifier"),("Ea83I7d2QKQ","2026-10-14","Collision \u00b7 Ricochet vs. Ace Austin in a Clockwork Carnage qualifier"),("xB07Mxfv2d0","2026-10-17","WrestleDream \u00b7 Eight men, 15 minutes: Clockwork Carnage for the AEW World Title"),("P0TE0pJQBEs","2026-10-17","WrestleDream \u00b7 Mercedes Mon\u00e9 vs. Thekla for the AEW Women's World Title"),("xkr1pp0td8k","2026-10-17","WrestleDream \u00b7 Jon Moxley vs. Mark Davis for the Continental Title")],
+     "NXT":[("RmjVgU9xmic","2026-10-13","NXT \u00b7 Full highlights from the October 13 episode"),("FxSlmVcVrDE","2026-10-13","NXT \u00b7 Tony D'Angelo vs. Myles Borne, No. 1 contender's match"),("cBng8Dx8e-8","2026-10-13","NXT \u00b7 La Catalina puts her title on the line against Kali Armstrong")],
+     "TNA":[("_D58O42useg","2026-10-15","iMPACT \u00b7 Top 10 moments from the October 15 episode"),("ggUNRxJeGus","2026-10-15","iMPACT \u00b7 Ladder match to crown a No. 1 contender for the World Title")]
+  }},
+  {"week":"2026-10-05","label":"Week of October 5, 2026","start":datetime.date(2026,10,5),"promos":{
+     "WWE":[("JKIoKnddk6w","2026-10-05","Raw \u00b7 Full Raw highlights from October 5"),("9PujVmWmMPs","2026-10-05","Raw \u00b7 Stephanie Vaquer\u2019s title defense against Liv Morgan and Becky Lynch is set"),("sI_ybVcAoDg","2026-10-09","SmackDown \u00b7 Full SmackDown highlights from October 9"),("vntAtKBSvTU","2026-10-09","SmackDown \u00b7 Finn B\u00e1lor steps in for Danhausen against Gunther"),("tqKWX4KGCWA","2026-10-10","Money in the Bank \u00b7 Full Money in the Bank 2026 highlights from New Orleans"),("G-7EjvVBAVg","2026-10-10","Money in the Bank \u00b7 Men\u2019s Money in the Bank Ladder Match"),("GnJrAi_JNxs","2026-10-10","Money in the Bank \u00b7 Women\u2019s Money in the Bank Ladder Match")],
+     "AEW":[("9sEIfT6bHxA","2026-10-06","Dynamite \u00b7 Will Ospreay vs. Kazuchika Okada for the AEW World Title in Paris"),("7nxbSmSMg9Q","2026-10-10","Collision \u00b7 Andrade El \u00cddolo vs. Michael Oku for the National Title in Paris"),("kKZYpZcAOJ4","2026-10-10","Collision \u00b7 The Young Bucks vs. The Dogs for the World Tag Team Titles")],
+     "NXT":[("Cbl-XT98afg","2026-10-06","NXT \u00b7 Full NXT highlights from October 6"),("z-Ayr6Rx_kk","2026-10-06","NXT \u00b7 Women\u2019s Title No. 1 Contender\u2019s Battle Royal")],
+     "TNA":[("RJQAPwjSh-g","2026-10-08","iMPACT \u00b7 The Hardys, the Nemeths and Leon Slater have the final say before Bound for Glory")]
+  }},
+  {"week":"2026-09-28","label":"Week of September 28, 2026","start":datetime.date(2026,9,28),"promos":{
+     "WWE":[("5DqLNdXL4KY","2026-09-28","Raw \u00b7 Full Raw highlights from September 28"),("mL_qGBlNlqI","2026-09-28","Raw \u00b7 Bron Breakker goes after Penta and Je\u2019Von Evans"),("4zQriQDeXmo","2026-09-28","Raw \u00b7 The Bloodline and The 946 collide in a wild brawl"),("6oRhs4Rc2-k","2026-10-02","SmackDown \u00b7 Full SmackDown highlights from October 2"),("DneaKLfiW20","2026-10-02","SmackDown \u00b7 Tiffany Stratton fights for a spot in the Money in the Bank ladder match")],
+     "AEW":[("4PiMzesL3mM","2026-09-30","Dynamite \u00b7 Will Ospreay vs. Ricochet on A Tribute to PAC"),("s0E6uWKvuXQ","2026-09-30","Dynamite \u00b7 The Elite vs. The Don Callis Family on A Tribute to PAC"),("6oV6DT_YfSA","2026-10-03","Collision \u00b7 Jon Moxley vs. Jake Doyle"),("KpsVJqa4_sU","2026-10-03","Collision \u00b7 The Death Riders vs. The Bang Bang Gang")],
+     "NXT":[("bl67qUd7Tqc","2026-09-29","NXT \u00b7 Full NXT highlights from September 29"),("R1Q5clsjcVk","2026-09-29","NXT \u00b7 Zaria vs. Thea Hail for the Women\u2019s North American Title")],
+     "TNA":[("BZqCi-nqckE","2026-10-01","iMPACT \u00b7 Order 4 erupt on the road to Bound for Glory"),("jRpujxrW0qU","2026-10-01","iMPACT \u00b7 BDE\u2019s first TNA singles match with a Bound for Glory spot at stake")]
+  }},
   {"week":"2026-09-21","label":"Week of September 21, 2026","start":datetime.date(2026,9,21),"promos":{
      "WWE":[("Eod0YsUxGwQ","2026-09-21","Raw \u00b7 Penta fights off The Judgment Day in Raw highlights from San Antonio"),("Rkr6Yw1WOrI","2026-09-21","Raw \u00b7 Penta qualifies for Money in the Bank after Solo Sikoa\u2019s abduction")],
      "AEW":[("ETANjtz_Rmg","2026-09-23","Dynamite \u00b7 Persephone vs Hyan for the TBS Championship match highlights"),("4DrtpslLWTk","2026-09-23","Dynamite \u00b7 Jon Moxley vs Dezmond Xavier match highlights"),("n682IQt55s4","2026-09-23","Dynamite \u00b7 Cage and Cope, FTR and The Young Bucks preview All Out")],

@@ -175,6 +175,10 @@ ROWS = [
     dict(result="L", date="2026-11-09", promo="WWE", type="tag",
          event="Raw", opponent="Iyo Sky & Becky Lynch",
          stip="With Roxanne Perez; Sky pins her and earns a title shot", title=""),
+    dict(result="L", date="2026-11-16", promo="WWE", landmark=True,
+         event="Raw", opponent="Iyo Sky",
+         stip="Title loss after 112 days; Liv Morgan and Roxanne Perez interfere",
+         title="WWE Women's Intercontinental Championship"),
 ]
 
 DATA = dict(
@@ -187,10 +191,10 @@ DATA = dict(
 
     meta_desc=("Raquel Rodriguez, Raquel Gonz&aacute;lez in NXT: first NXT Women's Tag Team Champion "
                "with Dakota Kai, NXT Women's Champion, six WWE Women's Tag reigns with Aliyah, Liv "
-               "Morgan and Roxanne Perez, and the reigning Women's Intercontinental Champion."),
+               "Morgan and Roxanne Perez, and a 112-day Women's Intercontinental Champion in 2026."),
     og_desc=("Dusty Classic winner, first NXT Women's Tag champion, 202-day NXT Women's Champion, "
-             "six WWE Women's Tag reigns, now Women's IC Champion. Sourced record and titles."),
-    tw_desc="Raquel Rodriguez: 6x WWE Women's Tag champ, first NXT Women's Tag champ, Women's IC champ.",
+             "six WWE Women's Tag reigns, 2026 Women's IC Champion. Sourced record and titles."),
+    tw_desc="Raquel Rodriguez: 6x WWE Women's Tag champ, first NXT Women's Tag champ, former Women's IC champ.",
 
     # ---------------------------------------------------------------- identity bar
     debut_label="EST.",
@@ -215,9 +219,9 @@ DATA = dict(
     hero_kick="Reina Gonz&aacute;lez &middot; Raquel Gonz&aacute;lez &middot; Raquel Rodriguez",
     hero_tag="La Feria, Texas &middot; <em>NXT &middot; SmackDown &middot; Raw &middot; The Judgment Day &middot; 2013&ndash;present</em>",
     now_label="NOW",
-    now_bold="Women's Intercontinental Champion",
-    now_tail=(" &middot; won July 27, 2026 on Raw; booked to defend against Iyo Sky on the "
-              "November 16, 2026 Raw; a member of The Judgment Day"),
+    now_bold="Raw, The Judgment Day",
+    now_tail=(" &middot; lost the Women's Intercontinental title to Iyo Sky on the November 16, "
+              "2026 Raw after 112 days"),
     hstats=[
         dict(value="6",   x=True,  label="WWE Women's Tag reigns"),
         dict(value="1st", x=False, label="NXT Women's Tag champions"),
@@ -259,7 +263,7 @@ DATA = dict(
         "cell activation syndrome cost her early 2024. She came back at Bad Blood in October 2024 by "
         "attacking Ripley and joining The Judgment Day. In 2026 she lost a street fight to Stephanie "
         "Vaquer, pinned two women at once in the Elimination Chamber, and beat Sol Ruca for the "
-        "Intercontinental title. As of November 16, 2026 she still holds it.",
+        "Intercontinental title, which she held for 112 days until Iyo Sky beat her on Raw on November 16, 2026.",
     ],
 
     # ---------------------------------------------------------------- 02 record
@@ -298,8 +302,8 @@ DATA = dict(
         rows=[
             dict(ic="IC", name="WWE Women's Intercontinental Championship", count="1",
                  sub="Won from Sol Ruca on Raw, July 27, 2026 &middot; retained against Ruca on August "
-                     "31 &middot; <b>current</b>, 112 days on November 16, 2026, the night of her "
-                     "booked defense against Iyo Sky"),
+                     "31 &middot; lost to Iyo Sky on Raw, November 16, 2026, "
+                     "after 112 days"),
             dict(ic="T", name="WWE Women's Tag Team Championship", count="6",
                  sub="<b>With Aliyah</b>: August 29 &ndash; September 12, 2022, tournament final over "
                      "Dakota Kai and Iyo Sky, lost to them, 14 days &middot; <b>with Liv Morgan</b>: "
@@ -559,12 +563,12 @@ DATA = dict(
             a_ld="Yes. Raquel Gonzalez won the NXT Women's Championship from Io Shirai on April 7, 2021 and "
                  "held it for 202 days before losing to Mandy Rose on October 26, 2021."),
         dict(
-            q="Is Raquel Rodriguez the Women's Intercontinental Champion?",
-            a="Yes, as of November 16, 2026. She beat Sol Ruca on Raw on July 27, 2026 and retained "
-              "against Ruca on August 31. She was booked to defend against Iyo Sky on the November 16 Raw.",
-            q_ld="Is Raquel Rodriguez the WWE Women's Intercontinental Champion?",
-            a_ld="As of November 16, 2026, Raquel Rodriguez is the WWE Women's Intercontinental Champion. "
-                 "She won the title from Sol Ruca on Raw on July 27, 2026."),
+            q="Is Raquel Rodriguez still the Women's Intercontinental Champion?",
+            a="No. She beat Sol Ruca for it on Raw on July 27, 2026, retained against Ruca on August 31, "
+              "and lost it to Iyo Sky on the November 16, 2026 Raw after 112 days.",
+            q_ld="Is Raquel Rodriguez still the WWE Women's Intercontinental Champion?",
+            a_ld="No. Raquel Rodriguez held the WWE Women's Intercontinental Championship from July 27, "
+                 "2026 until Iyo Sky beat her on Raw on November 16, 2026, a reign of 112 days."),
         dict(
             q="When did Raquel Rodriguez join The Judgment Day?",
             a="At Bad Blood on October 5, 2024, when she returned and attacked Rhea Ripley. Liv Morgan "
