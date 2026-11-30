@@ -75,3 +75,5 @@ Reserved for the other thread, do not build here: james-storm, chris-harris, eri
 - braun-strowman: Wikipedia biography unread; 23 rows thin for a Universal champion. Review depth at assembly; consider a sourcing pass.
 - sensational-sherri: the toxicology/overdose sentence rests on Wikipedia alone. Verify against a second source at assembly or remove it (rule: cause only if officially reported, sourced).
 - Linker aliases: Big Bubba Rogers -> big-boss-man; Sensuous Sherri / Sister Sherri -> sensational-sherri (NOT bare "Sherri"); Mr. Wonderful -> paul-orndorff.
+- PAGE_NOLINK: bandido -> /wrestlers/christian/ (Blake Christian; agent used <wbr>, replace with the proper rule); leon-slater same; eddie-kingston -> /wrestlers/kevin-knight/ (his trainer is a different Kevin Knight); check chris-jericho's Kevin Knight mention.
+- All 52 wrestler research agents have reported. Remaining: factions F2-F6 (10 pages), Mary D-art 2 and 3, then Mary art for the rest of wave E.
