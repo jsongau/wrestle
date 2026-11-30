@@ -79,3 +79,4 @@ Reserved for the other thread, do not build here: james-storm, chris-harris, eri
 - All 52 wrestler research agents have reported. Remaining: factions F2-F6 (10 pages), Mary D-art 2 and 3, then Mary art for the rest of wave E.
 - brodie-lee: TNT reign says 55 days but its own dates (Aug 22 to Oct 7, 2020) give 46, which AEW counts. Fix .md and module to 46.
 - HELD pages vs links: the-undisputed-era links /wrestlers/bobby-fish/; the-heenan-family may link haku; any page linking jimmy-garvin, bobby-fish or rocky-johnson must be rebuilt with the held pages moved out of the tree (or the held pages shipped) so no committed link points at an uncommitted page. Run a dead-link check over the committed tree before commit.
+- build_factions.py patched (2026-11-30): DATA["active"]=True omits dissolutionDate and shows "present" on the hub card. Set active=True on any faction still running (the-elite; check imperium, damage-ctrl, latino-world-order).

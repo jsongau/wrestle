@@ -392,12 +392,16 @@ def jsonld(f):
             role["endDate"] = m["end_iso"]
         members.append(role)
 
+    # An active faction (DATA["active"] = True) has no dissolution date: its
+    # dissolved_iso is only the as-of date, so it must not reach the JSON-LD.
     org = {"@type": "Organization", "@id": u + "#faction", "name": f["name"],
            "url": u, "description": f["ld_description"],
-           "foundingDate": f["founded_iso"], "dissolutionDate": f["dissolved_iso"],
+           "foundingDate": f["founded_iso"],
            "member": members,
            "parentOrganization": {"@type": "Organization", "name": f["promotion_full"]},
            "sameAs": [s["href"] for s in f["sources"]]}
+    if not f.get("active"):
+        org["dissolutionDate"] = f["dissolved_iso"]
     if f.get("alternate_names"):
         org["alternateName"] = f["alternate_names"]
     if f.get("founding_location"):
@@ -738,7 +742,7 @@ def hub_card_for(f):
     # full years, plain hyphen. Rebuild it from the ISO dates so the new cards
     # read the same way as the eight already on the page.
     promo = promo_label(f)
-    y0, y1 = f["founded_iso"][:4], f["dissolved_iso"][:4]
+    y0, y1 = f["founded_iso"][:4], ("present" if f.get("active") else f["dissolved_iso"][:4])
     era = "%s &middot; %s" % (promo, y0 if y0 == y1 else "%s-%s" % (y0, y1))
     return HUB_CARD % (chip_for(promo), esc(promo), f["slug"], name,
                        esc(acronym_for(f["name"])), f["slug"], name, era)
