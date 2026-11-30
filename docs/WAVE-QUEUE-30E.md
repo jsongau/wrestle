@@ -71,3 +71,5 @@ Reserved for the other thread, do not build here: james-storm, chris-harris, eri
 - titles/wwe-tag-team-championship: add London and Kendrick reign, May 21, 2006 to April 20, 2007 (verify).
 - wade-barrett: 2012 World Heavyweight title text deliberately not linked (title page covers a different belt).
 - alexa-bliss (and any page): Survivor Series WarGames 2025 was November 29, 2025, not November 30. Fix the 2025-11-30 record row (verify, then grep the site for the same slip).
+- Linker aliases to add at assembly (from reports): Luke Harper -> brodie-lee; Bad News Barrett / King Barrett / Stu Bennett -> wade-barrett; The Mountie -> jacques-rougeau; Madusa -> alundra-blayze; Marcel Barthel -> ludwig-kaiser; El Hijo del Fantasma / Romeo Malverde -> santos-escobar; Erick Redbeard -> erick-rowan; Meng -> haku; Leon Blade? (skip unless used).
+- braun-strowman: Wikipedia biography unread; 23 rows thin for a Universal champion. Review depth at assembly; consider a sourcing pass.
