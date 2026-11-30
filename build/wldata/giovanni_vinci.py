@@ -1,0 +1,262 @@
+# -*- coding: utf-8 -*-
+"""Giovanni Vinci - dossier data.
+
+Compiled November 30, 2026 FROM data/giovanni-vinci.md. New page. Links Ludwig Kaiser and Imperium, which are being built on another branch.
+
+Status: TNA as Fabian Aichner from May 14, 2026; nothing later found (flagged).
+
+Omissions: no Signature, no walk-out, no feats.
+"""
+
+ROWS = [
+    dict(result='W', date='2013-02-02', promo='IND', event='NEW', opponent='Vicious Impact Power', stip='As Adrian Severe', title='NEW World Heavyweight Championship'),
+    dict(result='L', date='2013-11-02', promo='IND', event='NEW', opponent='Vicious Impact Power', stip='Title loss', title='NEW World Heavyweight Championship'),
+    dict(result='L', date='2017-09-27', promo='NXT', event='NXT', opponent='Kassius Ohno', stip='NXT TV debut', title=''),
+    dict(result='W', date='2020-05-13', promo='NXT', event='NXT', opponent='Matt Riddle & Timothy Thatcher', stip='With Marcel Barthel', title='NXT Tag Team Championship', landmark=True, type='tag'),
+    dict(result='L', date='2020-08-26', promo='NXT', event='NXT', opponent='Breezango', stip='Reign ends at 105 days', title='NXT Tag Team Championship', type='tag'),
+    dict(result='L', date='2020-09-16', promo='NXT', event='NXT', opponent='Breezango', stip='Rematch', title='NXT Tag Team Championship', type='tag'),
+    dict(result='W', date='2021-08-24', promo='NXT', event='NXT', opponent='Grayson Waller & Drake Maverick', stip='With Marcel Barthel', title='', type='tag'),
+    dict(result='W', date='2021-10-26', promo='NXT', event='NXT Halloween Havoc', opponent='MSK', stip='Second reign', title='NXT Tag Team Championship', landmark=True, type='tag'),
+    dict(result='L', date='2022-04-02', promo='NXT', event='NXT Stand & Deliver', opponent='MSK, Creed Brothers', stip='Triple threat; reign ends', title='NXT Tag Team Championship', landmark=True, type='tag'),
+    dict(result='W', date='2022-06-14', promo='NXT', event='NXT', opponent='Guru Raaj', stip='Debut as Giovanni Vinci', title='', landmark=True),
+    dict(result='L', date='2022-08-16', promo='NXT', event='NXT Heatwave', opponent='Carmelo Hayes', stip='Title match', title='NXT North American Championship'),
+    dict(result='L', date='2024-09-06', promo='WWE', event='SmackDown', opponent='Apollo Crews', stip='Lost in three seconds', title=''),
+    dict(result='L', date='2024-09-20', promo='WWE', event='SmackDown', opponent='Apollo Crews', stip='Final televised WWE match', title=''),
+]
+ROWS.sort(key=lambda r: r["date"])
+
+DATA = {'slug': 'giovanni-vinci',
+ 'name': 'Giovanni Vinci',
+ 'realname': 'Fabian Aichner',
+ 'epithet': 'Veni Vidi Vinci',
+ 'hook': 'Record, Titles & Imperium',
+ 'art': 'giovanni-vinci',
+ 'meta_desc': 'Giovanni Vinci, Fabian Aichner of South Tyrol: two-time NXT Tag Team Champion with Marcel '
+              'Barthel in Imperium, Evolve Champion, rejoined Imperium with Gunther and Ludwig Kaiser in '
+              '2022, released by WWE in 2025, TNA in 2026. Sourced.',
+ 'og_desc': 'Imperium, two NXT tag title reigns and a 2026 move to TNA. Every fact sourced.',
+ 'tw_desc': "Giovanni Vinci: Imperium's two-time NXT Tag Team Champion, now in TNA as Fabian Aichner.",
+ 'debut_label': 'EST.',
+ 'debut_year': '2011',
+ 'vitals_tagline': 'Imperium',
+ 'support_note': 'Merch &middot; Watch',
+ 'sp_items': [{'ic': 'TNA',
+               'title': 'TNA Wrestling',
+               'sub': 'Official site',
+               'tag': 'Watch',
+               'href': 'https://tnawrestling.com/'},
+              {'ic': 'W',
+               'title': 'Full biography',
+               'sub': 'Wikipedia',
+               'tag': 'Read',
+               'charity': True,
+               'href': 'https://en.wikipedia.org/wiki/Giovanni_Vinci'}],
+ 'hero_kick': '2&times; NXT Tag Team Champion &middot; Evolve Champion &middot; Imperium',
+ 'hero_tag': 'South Tyrol, Italy &middot; <em>NEW &middot; Evolve &middot; NXT &middot; WWE &middot; TNA '
+             '&middot; 2011&ndash;present</em>',
+ 'now_label': 'NOW',
+ 'now_bold': 'TNA, as Fabian Aichner',
+ 'now_tail': ' &middot; debuted on Thursday Night Impact May 14, 2026 after his February 2025 WWE release',
+ 'hstats': [{'value': '2', 'x': True, 'label': 'NXT Tag Title Reigns'},
+            {'value': '105', 'x': False, 'label': 'Days, First Reign'},
+            {'value': '2022', 'x': False, 'label': 'Rejoined Imperium'},
+            {'value': '2011', 'x': False, 'label': 'Debut'}],
+ 'ghost_link': 'Imperium, twice, then TNA',
+ 'vlabel': 'Est. 2011 &middot; South Tyrol, Italy',
+ 'mono': 'GV',
+ 'overview': ['<b>Giovanni Vinci</b> is Fabian Aichner, born July 21, 1990 in Pfalzen, Italy. He debuted '
+              'on December 9, 2011 as Adrian Severe, won the NEW World Heavyweight Championship in 2013, '
+              'and won the Evolve Championship from Shane Strickland in 2017. WWE announced his signing on '
+              'June 5, 2017.',
+              'In May 2019 he and Marcel Barthel joined Walter and Alexander Wolfe in Imperium. <span '
+              'class="pull" aria-hidden="true"><span class="pull-fig">2&times;</span><span '
+              'class="pull-cap">NXT Tag Team Championship reigns with Marcel Barthel</span></span>He and '
+              'Barthel won the NXT Tag Team Championship from Matt Riddle and Timothy Thatcher on May 13, '
+              '2020 and again from MSK at Halloween Havoc on October 26, 2021. They lost it at Stand & '
+              'Deliver in April 2022.',
+              'He walked out on Barthel on April 5, 2022 and returned that June as Giovanni Vinci. On '
+              'September 3, 2022 at Clash at the Castle he rejoined Imperium with Gunther and Barthel, now '
+              'Ludwig Kaiser. Kaiser attacked him on Raw on April 22, 2024 and removed him from the group.',
+              "WWE released him on February 8, 2025. On May 14, 2026 he debuted on TNA's Thursday Night "
+              'Impact under his real name, Fabian Aichner.'],
+ 'record': {'total': len(ROWS),
+            'full_label': 'Highlight set',
+            'promo_order': ['IND', 'NXT', 'WWE'],
+            'promo_labels': {'IND': 'NEW (Germany)', 'NXT': 'NXT', 'WWE': 'WWE'},
+            'stats': [('2&times;', 'NXT tag titles'),
+                      ('1&times;', 'Evolve'),
+                      ('1&times;', 'NEW World Heavyweight'),
+                      ('13', 'Bouts listed'),
+                      ('2017', 'WWE signing'),
+                      ('2026', 'TNA debut')],
+            'lead': 'Documented bouts from 2013 to 2024, a highlight set and not a career count. Tag rows '
+                    'are with Marcel Barthel. Evolve title changes are in the titles section because the '
+                    'source names the shows but not the dates. No win&ndash;loss total is published. Turn '
+                    'spoilers on to see results.',
+            'rows': ROWS},
+ 'titles': {'stats': [('2&times;', 'NXT Tag Team'),
+                      ('1&times;', 'Evolve'),
+                      ('1&times;', 'NEW World Heavyweight'),
+                      ('1&times;', 'NEW World Tag Team')],
+            'lead': 'Reign lengths are from Wikipedia; WWE.com counts the second NXT reign one day '
+                    'shorter.',
+            'rows': [{'ic': 'NX',
+                      'name': 'NXT Tag Team Championship',
+                      'count': '2',
+                      'sub': 'May 13, 2020, 105 days &middot; Oct 26, 2021 at Halloween Havoc, lost at '
+                             'Stand &amp; Deliver 2022'},
+                     {'ic': 'EV',
+                      'name': 'Evolve Championship',
+                      'count': '1',
+                      'sub': 'From Shane Strickland at Evolve 115 &middot; lost to Austin Theory at Evolve '
+                             '117'},
+                     {'ic': 'NW',
+                      'name': 'NEW World Heavyweight Championship',
+                      'count': '1',
+                      'sub': 'Feb 2, 2013 to Nov 2, 2013'},
+                     {'ic': 'NT',
+                      'name': 'NEW World Tag Team Championship',
+                      'count': '1',
+                      'sub': '2016 tournament with Mexx'}]},
+ 'slot5': {'id': 'factions',
+           'lead': 'Two runs in <a class="opp-link" href="/factions/imperium/">Imperium</a>, with <a '
+                   'class="opp-link" href="/wrestlers/ludwig-kaiser/">Ludwig Kaiser</a> and Gunther.',
+           'cards': [{'era': '2019&ndash;2022, 2022&ndash;2024',
+                      'name': 'Imperium',
+                      'members': 'Gunther, Ludwig Kaiser (Marcel Barthel), Alexander Wolfe, Giovanni Vinci',
+                      'desc': 'Motto: the mat is sacred. Two NXT tag title reigns for Vinci and Barthel.'},
+                     {'era': 'NXT &middot; 2017&ndash;2019',
+                      'name': 'Aichner and Barthel',
+                      'members': 'Fabian Aichner, Marcel Barthel',
+                      'desc': 'Teamed on NXT and NXT UK before Imperium.'}]},
+ 'personas': {'lead': 'Three names.',
+              'cards': [{'mono': 'AS',
+                         'era': '2011&ndash;2016',
+                         'name': 'Adrian Severe',
+                         'desc': 'His debut name at NEW.'},
+                        {'mono': 'FA',
+                         'era': '2016&ndash;2022, 2026',
+                         'name': 'Fabian Aichner',
+                         'desc': 'His real name, used in NXT, Imperium and TNA.'},
+                        {'mono': 'GV',
+                         'era': 'WWE &middot; 2022&ndash;2025',
+                         'name': 'Giovanni Vinci',
+                         'desc': 'Veni Vidi Vinci.'}]},
+ 'career': {'lead': 'From German independents to Imperium and TNA.',
+            'rows': [{'year': '2011', 'title': 'Debut', 'desc': 'As Adrian Severe, December 9.'},
+                     {'year': '2013', 'title': 'NEW champion', 'desc': 'Wins the title February 2.'},
+                     {'year': '2017',
+                      'title': 'Evolve and WWE',
+                      'desc': 'Evolve Championship; WWE contract June 5; NXT debut September 27.'},
+                     {'year': '2019', 'title': 'Imperium', 'desc': 'Joins in May.'},
+                     {'year': '2020', 'title': 'Tag champions', 'desc': 'Win May 13; lose August 26.'},
+                     {'year': '2021',
+                      'title': 'Champions again',
+                      'desc': 'Win at Halloween Havoc October 26.'},
+                     {'year': '2022',
+                      'title': 'Giovanni Vinci',
+                      'desc': 'Lose the titles in April; debut as Vinci June 14; rejoin Imperium September '
+                              '3.'},
+                     {'year': '2024',
+                      'title': 'Out of Imperium',
+                      'desc': 'Kaiser attacks him April 22; last TV match September 20.'},
+                     {'year': '2025', 'title': 'Released', 'desc': 'February 8.'},
+                     {'year': '2026', 'title': 'TNA', 'desc': 'Debut May 14 as Fabian Aichner.'}]},
+ 'rivalries': {'lead': 'The names tied to his run.',
+               'cards': [{'name': 'MSK',
+                          'desc': 'Lost the titles to Imperium at Halloween Havoc 2021 and took them back '
+                                  'at Stand & Deliver 2022.'},
+                         {'name': 'Breezango',
+                          'desc': 'Ended the first NXT tag title reign on August 26, 2020.'},
+                         {'name': 'Ludwig Kaiser',
+                          'desc': 'Partner for years, then the man who threw him out of Imperium on April '
+                                  '22, 2024.'},
+                         {'name': 'Carmelo Hayes',
+                          'desc': 'Kept the NXT North American title against Vinci at Heatwave 2022.'},
+                         {'name': 'Apollo Crews',
+                          'desc': 'Beat him twice in September 2024, once in three seconds.'}]},
+ 'media': {'h2': 'Outside the Ring',
+           'lead': 'Off-camera facts the sources support.',
+           'rows': [{'when': '2016',
+                     'title': 'Cruiserweight Classic',
+                     'kind': 'Tournament',
+                     'desc': 'First-round loss to Jack Gallagher.'},
+                    {'when': '2022',
+                     'title': 'Veni Vidi Vinci',
+                     'kind': 'Character',
+                     'desc': 'Italian-speaking vignettes before his June debut.'}]},
+ 'reference': [{'k': 'Wikipedia',
+                'v': 'Giovanni Vinci',
+                'href': 'https://en.wikipedia.org/wiki/Giovanni_Vinci'},
+               {'k': 'Wikipedia',
+                'v': 'Imperium',
+                'href': 'https://Www.Wikipedia.org/wiki/Imperium_(professional_wrestling)'},
+               {'k': 'WWE.com',
+                'v': 'NXT Tag Team title history',
+                'href': 'https://www.wwe.com/titlehistory/nxt-tag-team-championship'},
+               {'k': 'F4W', 'v': 'TNA status', 'href': 'https://react.f4wonline.com/tag/fabian-aichner/'},
+               {'k': 'Research Dossier', 'v': 'Full career data (.md)', 'href': '/data/giovanni-vinci.md'}],
+ 'faq': [{'q': "What is Giovanni Vinci's real name?",
+          'a': "Giovanni Vinci's real name is Fabian Aichner. He was born July 21, 1990 in Pfalzen, Italy.",
+          'q_ld': "What is Giovanni Vinci's real name?",
+          'a_ld': "Giovanni Vinci's real name is Fabian Aichner. He was born July 21, 1990 in Pfalzen, "
+                  'Italy.'},
+         {'q': 'How many times did Giovanni Vinci win the NXT Tag Team Championship?',
+          'a': 'Giovanni Vinci, as Fabian Aichner, won the NXT Tag Team Championship twice with Marcel '
+               'Barthel: on May 13, 2020 and at Halloween Havoc on October 26, 2021.',
+          'q_ld': 'How many times did Giovanni Vinci win the NXT Tag Team Championship?',
+          'a_ld': 'Giovanni Vinci, as Fabian Aichner, won the NXT Tag Team Championship twice with Marcel '
+                  'Barthel: on May 13, 2020 and at Halloween Havoc on October 26, 2021.'},
+         {'q': 'Who was in Imperium with Giovanni Vinci?',
+          'a': 'Imperium included Gunther (formerly Walter), Ludwig Kaiser (formerly Marcel Barthel), '
+               'Alexander Wolfe and Giovanni Vinci.',
+          'q_ld': 'Who was in Imperium with Giovanni Vinci?',
+          'a_ld': 'Imperium included Gunther (formerly Walter), Ludwig Kaiser (formerly Marcel Barthel), '
+                  'Alexander Wolfe and Giovanni Vinci.'},
+         {'q': 'Why did Giovanni Vinci leave Imperium?',
+          'a': 'Ludwig Kaiser attacked Giovanni Vinci on Raw on April 22, 2024, removing him from '
+               'Imperium.',
+          'q_ld': 'Why did Giovanni Vinci leave Imperium?',
+          'a_ld': 'Ludwig Kaiser attacked Giovanni Vinci on Raw on April 22, 2024, removing him from '
+                  'Imperium.'},
+         {'q': 'When was Giovanni Vinci released by WWE?',
+          'a': 'WWE released Giovanni Vinci on February 8, 2025.',
+          'q_ld': 'When was Giovanni Vinci released by WWE?',
+          'a_ld': 'WWE released Giovanni Vinci on February 8, 2025.'},
+         {'q': 'Is Giovanni Vinci in TNA?',
+          'a': 'Yes. Giovanni Vinci debuted on TNA Thursday Night Impact on May 14, 2026, wrestling under '
+               'his real name, Fabian Aichner.',
+          'q_ld': 'Is Giovanni Vinci in TNA?',
+          'a_ld': 'Yes. Giovanni Vinci debuted on TNA Thursday Night Impact on May 14, 2026, wrestling '
+                  'under his real name, Fabian Aichner.'},
+         {'q': 'Did Giovanni Vinci hold the Evolve Championship?',
+          'a': 'Yes. Fabian Aichner won the Evolve Championship from Shane Strickland at Evolve 115 in '
+               '2017 and lost it to Austin Theory at Evolve 117.',
+          'q_ld': 'Did Giovanni Vinci hold the Evolve Championship?',
+          'a_ld': 'Yes. Fabian Aichner won the Evolve Championship from Shane Strickland at Evolve 115 in '
+                  '2017 and lost it to Austin Theory at Evolve 117.'},
+         {'q': 'Who trained Giovanni Vinci?',
+          'a': 'Alex Wright trained Giovanni Vinci, with later work at the WWE Performance Center.',
+          'q_ld': 'Who trained Giovanni Vinci?',
+          'a_ld': 'Alex Wright trained Giovanni Vinci, with later work at the WWE Performance Center.'}],
+ 'tape': [{'label': 'Real name', 'value': 'Fabian Aichner'},
+          {'label': 'Born', 'value': 'July 21, 1990', 'sub': 'Pfalzen, Italy &middot; age 36'},
+          {'label': 'Billed', 'value': '6 ft 0 in &middot; 220 lb', 'sub': 'From South Tyrol'},
+          {'label': 'Trained by', 'value': 'Alex Wright'},
+          {'label': 'Debut', 'value': 'December 9, 2011', 'sub': 'As Adrian Severe'},
+          {'label': 'Tag partner', 'value': 'Ludwig Kaiser', 'sub': 'As Marcel Barthel'}],
+ 'born_iso': '1990-07-21',
+ 'bornplace': 'Pfalzen, South Tyrol, Italy',
+ 'nationality': 'Italy',
+ 'ld': {'alternateName': ['Fabian Aichner', 'Adrian Severe', 'Imperium'],
+        'award': ['NXT Tag Team Championship (2 reigns, with Marcel Barthel)',
+                  'Evolve Championship (1 reign)',
+                  'NEW World Heavyweight Championship (1 reign)'],
+        'knowsAbout': ['Professional wrestling', 'WWE NXT', 'TNA Wrestling'],
+        'description': 'Giovanni Vinci, real name Fabian Aichner, is an Italian professional wrestler, a '
+                       'two-time NXT Tag Team Champion in Imperium who signed with TNA in 2026.',
+        'sameAs': ['https://en.wikipedia.org/wiki/Giovanni_Vinci']},
+ 'height_imp': '6&#8242;0&#8243;',
+ 'weight_lb': '220',
+ 'height_cm': 183,
+ 'weight_kg': 100}
