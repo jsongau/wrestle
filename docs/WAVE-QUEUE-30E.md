@@ -70,3 +70,4 @@ Reserved for the other thread, do not build here: james-storm, chris-harris, eri
 - Linker: on cody-rhodes, randy-orton, john-cena, cm-punk, kofi-kingston pages "Ted DiBiase" means Jr.; point those mentions at /wrestlers/ted-dibiase-jr/ (they are PAGE_NOLINK for the father today). On /wrestlers/ted-dibiase/, link "Ted Jr." / "Ted DiBiase Jr." to the son.
 - titles/wwe-tag-team-championship: add London and Kendrick reign, May 21, 2006 to April 20, 2007 (verify).
 - wade-barrett: 2012 World Heavyweight title text deliberately not linked (title page covers a different belt).
+- alexa-bliss (and any page): Survivor Series WarGames 2025 was November 29, 2025, not November 30. Fix the 2025-11-30 record row (verify, then grep the site for the same slip).
