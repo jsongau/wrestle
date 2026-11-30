@@ -77,3 +77,4 @@ Reserved for the other thread, do not build here: james-storm, chris-harris, eri
 - Linker aliases: Big Bubba Rogers -> big-boss-man; Sensuous Sherri / Sister Sherri -> sensational-sherri (NOT bare "Sherri"); Mr. Wonderful -> paul-orndorff.
 - PAGE_NOLINK: bandido -> /wrestlers/christian/ (Blake Christian; agent used <wbr>, replace with the proper rule); leon-slater same; eddie-kingston -> /wrestlers/kevin-knight/ (his trainer is a different Kevin Knight); check chris-jericho's Kevin Knight mention.
 - All 52 wrestler research agents have reported. Remaining: factions F2-F6 (10 pages), Mary D-art 2 and 3, then Mary art for the rest of wave E.
+- brodie-lee: TNT reign says 55 days but its own dates (Aug 22 to Oct 7, 2020) give 46, which AEW counts. Fix .md and module to 46.
