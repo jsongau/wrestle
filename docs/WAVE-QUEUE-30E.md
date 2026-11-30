@@ -39,8 +39,8 @@ Runs beside WAVE-QUEUE-20D (5 agents). This wave: 16 wrestler agents (2 each, do
 [>] raymond-rougeau | Fabulous Rougeaus, commentator
 
 ## Factions (build/facdata)
-[ ] nation-of-domination | Faarooq, The Rock, D'Lo Brown, Mark Henry, Kama
-[ ] ministry-of-darkness | Undertaker, Acolytes, Brood
+[>] nation-of-domination | Faarooq, The Rock, D'Lo Brown, Mark Henry, Kama
+[>] ministry-of-darkness | Undertaker, Acolytes, Brood
 [ ] legacy | Randy Orton, Cody Rhodes, Ted DiBiase Jr.
 [ ] the-hurt-business | MVP, Bobby Lashley, Shelton Benjamin, Cedric Alexander
 [ ] the-undisputed-era | Adam Cole, Kyle O'Reilly, Bobby Fish, Roderick Strong
