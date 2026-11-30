@@ -22,7 +22,7 @@ Runs beside WAVE-QUEUE-20D (5 agents). This wave: 16 wrestler agents (2 each, do
 [>] larry-zbyszko | Sammartino feud, AWA champion, Dangerous Alliance, Hall of Fame 2015
 [>] dennis-condrey | original Midnight Express with Bobby Eaton
 [>] haku | Meng, Islanders tag team, Heenan Family, King of the WWF
-[>] rocky-johnson | Soul Patrol, first Black WWF tag champions with Tony Atlas, Hall of Fame 2008, died 2020
+[~] rocky-johnson | HOLD: 1 record row, Wikipedia blocked; needs a sourcing pass. | Soul Patrol, first Black WWF tag champions with Tony Atlas, Hall of Fame 2008, died 2020
 [>] kevin-von-erich | Von Erich family, WCCW, Hall of Fame 2009
 [~] jimmy-garvin | HOLD: only 3 sources opened, real name, birth and "Gorgeous" unsourced; needs a sourcing pass. | Fabulous Freebirds, Gorgeous Jimmy, NWA and WCW tag titles
 [>] aj-lee | longest Divas reign, Divas champion three times, 2025 return
