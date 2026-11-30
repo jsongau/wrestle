@@ -82,6 +82,36 @@ EVENTS = [
         "tickets": "https://www.ticketmaster.com/wwe-tickets/artist/807358",
         "source": "https://www.f4wonline.com/event-guides/wwe-2026-ple-list-ppv-schedule/",
     },
+    {
+        "slug":  "nxt-tlc-2026",
+        "name":  "NXT TLC",
+        "short": "NXT TLC",
+        "start": "2026-12-12T19:00:00-05:00",
+        "when":  "Saturday, Dec 12, 2026",
+        "row":   "Dec 12",
+        "venue": "WWE Performance Center",
+        "city":  "Orlando, FL",
+        "cityshort": "Orlando",
+        "nights": 1,
+        "tickets": "https://www.ticketmaster.com/wwe-tickets/artist/807358",
+        "source": "https://www.fightful.com/?p=336869",
+    },
+    {
+        # Bell time not announced as of 2026-11-30. 7 PM ET is a placeholder;
+        # re-verify and correct once WWE posts the start time.
+        "slug":  "royal-rumble-2027",
+        "name":  "Royal Rumble",
+        "short": "Royal Rumble",
+        "start": "2027-02-06T17:00:00-07:00",
+        "when":  "Saturday, Feb 6, 2027",
+        "row":   "Feb 6",
+        "venue": "State Farm Stadium",
+        "city":  "Glendale, AZ",
+        "cityshort": "Glendale",
+        "nights": 1,
+        "tickets": "https://www.ticketmaster.com/wwe-tickets/artist/807358",
+        "source": "https://www.wrestlinginc.com/2304435/wwe-royal-rumble-2027-date-venue-details-february-6-state-farm-stadium-glendale-arizona/",
+    },
 ]
 
 import datetime as _dt

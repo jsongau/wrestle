@@ -35,6 +35,8 @@ Rules for this file: every claim carries a URL. ⚑ marks a disputed, conflictin
 - October 9, 2026 SmackDown, Lafayette: with Tatum Paxley, standing in for an injured Charlotte Flair, beat Fatal Influence (Fallon Henley and Lainey Reid) for the WWE Women's Tag Team Championship; Paxley pinned Henley with Cemetery Drive. https://www.wrestlinginc.com/2281848/wwe-money-in-the-bank-2026-results/ (via lore-feed/2026-10-05) · https://www.ringsidenews.com/alexa-bliss-reveals-shes-sick-two-months-cant-shake-it
 - ⚑ Date: the Lore Feed tags the item October 10 (the report date); Ringside News gives October 9 (the SmackDown date). Page uses October 9, 2026.
 - October 23, 2026 SmackDown: lost the titles to Michin and B-Fab; Jade Cargill struck Paxley from ringside and Michin pinned Paxley with a Styles Clash. 14 days (computed). https://www.wwe.com/shows/smackdown/2026-10-23/results · https://www.ringsidenews.com/alexa-bliss-reveals-shes-sick-two-months-cant-shake-it
+- November 27, 2026 SmackDown: with Tatum Paxley, won the WWE Women's Tag Team Championship back from Michin and B-Fab; Bliss pinned Michin after Sister Abigail. https://www.wwe.com/shows/smackdown/2026-11-27/results
+- November 28, 2026 Survivor Series: WarGames, Houston: on Team Flair in the women's WarGames match; left the cage hurt before Stephanie Vaquer entered; Team Flair won. https://www.wwe.com/shows/survivor-series-wargames/2026/results
 - November 6, 2026 SmackDown: appeared with Flair in a confrontation involving Cargill, Michin and B-Fab. https://www.ringsidenews.com/alexa-bliss-reveals-shes-sick-two-months-cant-shake-it
 - November 9, 2026: posted on X that she had been "sick non stop for the last 2 months," with a "CONSTANT flu feeling & sinuses." No time off announced and no diagnosis disclosed. https://www.ringsidenews.com/alexa-bliss-reveals-shes-sick-two-months-cant-shake-it
 
@@ -43,7 +45,7 @@ Rules for this file: every claim carries a URL. ⚑ marks a disputed, conflictin
 - ⚑ The research brief listed an NXT women's title among her championships. Wikipedia does not record one. Page states she never held it.
 - SmackDown Women's Championship ×2: won December 4, 2016 at TLC from Becky Lynch, lost February 12, 2017 to Naomi at Elimination Chamber; won February 21, 2017 on SmackDown from Becky Lynch after Naomi vacated, lost April 2, 2017 to Naomi at WrestleMania 33. https://en.wikipedia.org/wiki/Alexa_Bliss · data/becky-lynch.md
 - Raw Women's Championship ×3: won April 30, 2017 at Payback from Bayley, the first woman to hold both the Raw and SmackDown women's titles; lost August 20, 2017 to Sasha Banks at SummerSlam (112 days). Won August 28, 2017 on Raw from Banks; lost April 8, 2018 to Nia Jax at WrestleMania 34 (223 days). Won June 17, 2018 at Money in the Bank by cash-in on Jax; lost August 19, 2018 to Ronda Rousey at SummerSlam (63 days). https://en.wikipedia.org/wiki/Alexa_Bliss · https://africa.espn.com/wwe/story/_/id/19283234/wwe-payback-alexa-bliss-defeats-bayley-win-raw-women-championship · https://www.wwe.com/shows/summerslam/2017/alexa-bliss-sasha-banks-results · https://www.wwe.com/shows/raw/2017-08-28/article/episode-brief-1-wwe-raw-aug-28-2017
-- WWE Women's Tag Team Championship ×5:
+- WWE Women's Tag Team Championship ×6:
   - With Nikki Cross: won August 5, 2019 on Raw; lost October 6, 2019 at Hell in a Cell to The Kabuki Warriors. https://en.wikipedia.org/wiki/Alexa_Bliss · https://www.foxsports.com/stories/wwe/the-kabuki-warriors-def-alexa-bliss-nikki-cross-to-become-the-new-wwe-womens-tag-team-champions
   - ⚑ The opponents for the August 5, 2019 win are not named in the opened text. Not printed.
   - With Nikki Cross: won April 4, 2020, WrestleMania 36 Night 1, from The Kabuki Warriors, 15:05, the first two-time champions in the title's history; lost to Bayley and Sasha Banks on SmackDown, June 5, 2020. https://en.wikipedia.org/wiki/WrestleMania_36 · data/bayley.md · https://www.foxsports.com/articles/wwe/friday-night-smackdown-june-5-2020
@@ -52,6 +54,7 @@ Rules for this file: every claim carries a URL. ⚑ marks a disputed, conflictin
   - ⚑ data/asuka.md lists four Asuka tag reigns and omits this one. Flagged for Asuka's Ross.
   - With Charlotte Flair: won August 2, 2025, SummerSlam Night 1, from Raquel Rodriguez and Roxanne Perez (The Judgment Day); lost November 10, 2025 on Raw to The Kabuki Warriors after Nia Jax and Lash Legend interfered. 100 days. https://en.wikipedia.org/wiki/Alexa_Bliss · /wrestlers/charlotte-flair/ · data/asuka.md (S36 https://www.f4wonline.com/news/wwe/kabuki-warriors-win-womens-tag-team-titles-on-wwe-raw)
   - With Tatum Paxley: won October 9, 2026 on SmackDown from Fatal Influence; lost October 23, 2026 to Michin and B-Fab. https://www.ringsidenews.com/alexa-bliss-reveals-shes-sick-two-months-cant-shake-it · https://www.wwe.com/shows/smackdown/2026-10-23/results
+  - With Tatum Paxley again: won November 27, 2026 on SmackDown from Michin and B-Fab; reigning as of November 30, 2026. https://www.wwe.com/shows/smackdown/2026-11-27/results
   - ⚑ Count: Wikipedia's infobox (revision opened) says 4 reigns. The October 2026 reign makes five; the Lore Feed item calls it her fifth. Page prints 5.
 - WWE 24/7 Championship ×1: won July 18, 2022, lost immediately to Doudrop. https://en.wikipedia.org/wiki/Alexa_Bliss
 - Women's Money in the Bank 2018 winner. https://en.wikipedia.org/wiki/Money_in_the_Bank_(2018)
@@ -128,6 +131,8 @@ Rules for this file: every claim carries a URL. ⚑ marks a disputed, conflictin
 - 2026-09-18 · L · SmackDown, MITB qualifier triple threat, Jacy Jayne pinned her. (status section URLs)
 - 2026-10-09 · W · SmackDown, Fatal Influence, tag titles with Tatum Paxley. (status section URLs)
 - 2026-10-23 · L · SmackDown, Michin and B-Fab. (status section URLs)
+- 2026-11-27 · W · SmackDown, Michin and B-Fab, tag titles regained with Tatum Paxley.
+- 2026-11-28 · W · Survivor Series women's WarGames, Team Flair; Bliss left the cage hurt.
 
 ## Rivalries
 - Becky Lynch: took the SmackDown title from her at TLC 2016 and beat her for the vacant title February 21, 2017. https://en.wikipedia.org/wiki/Alexa_Bliss

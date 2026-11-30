@@ -160,6 +160,13 @@ ROWS = [
          event="SmackDown", opponent="Michin & B-Fab",
          stip="With Tatum Paxley; Cargill struck Paxley from ringside; 14-day reign",
          title="WWE Women's Tag Team Championship"),
+    dict(result="W", date="2026-11-27", promo="WWE", type="tag", landmark=True,
+         event="SmackDown", opponent="Michin & B-Fab",
+         stip="With Tatum Paxley; Sister Abigail on Michin; her sixth tag title reign",
+         title="WWE Women's Tag Team Championship"),
+    dict(result="W", date="2026-11-28", promo="WWE", type="tag",
+         event="Survivor Series: WarGames", opponent="Team Cargill",
+         stip="Women's WarGames for Team Flair; left the cage hurt, and her team won", title=""),
 ]
 
 DATA = dict(
@@ -171,7 +178,7 @@ DATA = dict(
     art="alexa-bliss",
 
     meta_desc=("Alexa Bliss: the first woman to hold both the Raw and SmackDown women's titles, "
-               "three Raw and two SmackDown reigns, Money in the Bank 2018, five Women's Tag Team "
+               "three Raw and two SmackDown reigns, Money in the Bank 2018, six Women's Tag Team "
                "reigns, The Fiend era and Lilly, the 2025 return. Full sourced record and career."),
     og_desc=("Five women's title reigns, the 2018 Money in the Bank cash-in, two tag reigns with "
              "Nikki Cross, The Fiend and Lilly, the Allies of Convenience with Charlotte Flair, and "
@@ -196,17 +203,16 @@ DATA = dict(
     ],
 
     # ---------------------------------------------------------------- hero
-    hero_kick="3&times; Raw &middot; 2&times; SmackDown &middot; Money in the Bank 2018 &middot; five tag title reigns",
+    hero_kick="3&times; Raw &middot; 2&times; SmackDown &middot; Money in the Bank 2018 &middot; six tag title reigns",
     hero_tag="Columbus, Ohio &middot; <em>NXT &middot; SmackDown &middot; Raw &middot; 2013&ndash;present</em>",
     now_label="NOW",
-    now_bold="SmackDown, no championship",
-    now_tail=(" &middot; lost the Women's Tag Team titles with Tatum Paxley on October 23, stood with "
-              "Charlotte Flair on the November 6 SmackDown, and posted on November 9 that she had "
-              "been sick for two months, with no time off announced"),
+    now_bold="SmackDown, WWE Women's Tag Team Champion with Tatum Paxley",
+    now_tail=(" &middot; won the titles back from Michin and B-Fab on the November 27 SmackDown, "
+              "then left the cage hurt in the women's WarGames win the next night"),
     hstats=[
         dict(value="3",    x=True,  label="Raw Women's Titles"),
         dict(value="2",    x=True,  label="SmackDown Women's Titles"),
-        dict(value="5",    x=True,  label="Women's Tag Title Reigns"),
+        dict(value="6",    x=True,  label="Women's Tag Title Reigns"),
         dict(value="2018", x=False, label="Money in the Bank"),
     ],
     ghost_link="From an Ohio cheerleader with no training to the first woman with both brand belts",
@@ -246,7 +252,7 @@ DATA = dict(
         "Team Championship on August 5, 2019, lost it to the Kabuki Warriors, and took it back at "
         "WrestleMania 36 to make them the first two-time champions. She won it again with Asuka in "
         "October 2022, with Charlotte Flair at SummerSlam 2025, and with Tatum Paxley on October 9, "
-        "2026. "
+        "2026, then again with Paxley on November 27, 2026. "
         '<span class="pull" aria-hidden="true"><span class="pull-fig">100</span>'
         '<span class="pull-cap">days as Women&rsquo;s Tag Team Champion with Charlotte Flair, August 2 to November 10, 2025</span></span>'
         "In late 2020 she joined The Fiend, Bray Wyatt's horror character, against Randy Orton. "
@@ -258,8 +264,9 @@ DATA = dict(
         "21. In June 2025 she formed the Allies of Convenience with Flair. They won the tag titles "
         "at SummerSlam and lost them on November 10, 2025. In 2026 she lost the WrestleMania 42 tag "
         "four-way when Paige pinned her. She returned on August 7 beside Flair and the debuting "
-        "Paxley. The Paxley reign lasted 14 days, ending on October 23. On November 9 she wrote on "
-        "X that she had been sick for two months.",
+        "Paxley. The first Paxley reign lasted 14 days, ending on October 23. On November 9 she wrote "
+        "on X that she had been sick for two months. On November 27 she and Paxley won the titles "
+        "back from Michin and B-Fab.",
     ],
 
     # ---------------------------------------------------------------- 02 record
@@ -305,12 +312,12 @@ DATA = dict(
                  sub="December 4, 2016, TLC, from Becky Lynch &middot; lost to Naomi at Elimination "
                      "Chamber, February 12, 2017 &middot; February 21, 2017, SmackDown, from Lynch for "
                      "the title Naomi vacated &middot; lost to Naomi at WrestleMania 33, April 2, 2017"),
-            dict(ic="T", name="WWE Women's Tag Team Championship", count="5",
+            dict(ic="T", name="WWE Women's Tag Team Championship", count="6",
                  sub="With Nikki Cross, August 5, 2019 to October 6, 2019 &middot; with Cross again, "
                      "WrestleMania 36, April 4, 2020 to June 5, 2020 &middot; with Asuka, October 31, "
                      "2022 to Crown Jewel 2022 &middot; with Charlotte Flair, SummerSlam, August 2, 2025 "
                      "to November 10, 2025 (100 days) &middot; with Tatum Paxley, October 9, 2026 to "
-                     "October 23, 2026"),
+                     "October 23, 2026 &middot; with Paxley again, November 27, 2026 to present"),
             dict(ic="MB", name="Women's Money in the Bank", count="1",
                  sub="2018 &middot; won the eight-woman ladder match on June 17 and cashed in the same "
                      "night"),
@@ -422,9 +429,10 @@ DATA = dict(
                  desc="Comes back at the Royal Rumble on February 1 after two years away. Forms the "
                       "Allies of Convenience with Charlotte Flair in June, wins the tag titles at "
                       "SummerSlam on August 2, and loses them on November 10."),
-            dict(year="2026", title="WrestleMania 42 and a fifth tag reign",
+            dict(year="2026", title="WrestleMania 42 and two tag reigns with Paxley",
                  desc="Loses the WrestleMania 42 tag four-way on April 18. Returns on August 7, wins "
-                      "the tag titles with Tatum Paxley on October 9, and loses them on October 23."),
+                      "the tag titles with Tatum Paxley on October 9, loses them on October 23, and wins "
+                      "them back on November 27."),
         ],
     ),
 
@@ -498,8 +506,8 @@ DATA = dict(
                  sub="June 17, 2018, Rosemont: an 18:30 ladder match, then a 35-second cash-in on Nia Jax."),
             dict(name="First two-time Women's Tag Team Champions",
                  sub="With Nikki Cross, WrestleMania 36 Night 1, April 4, 2020, 15:05."),
-            dict(name="Five tag title reigns with four partners",
-                 sub="Nikki Cross twice, Asuka, Charlotte Flair and Tatum Paxley, 2019 to 2026."),
+            dict(name="Six tag title reigns with four partners",
+                 sub="Nikki Cross twice, Asuka, Charlotte Flair and Tatum Paxley twice, 2019 to 2026."),
             dict(name="Second Women's Triple Crown Champion",
                  sub="Per Wikipedia, completed with the August 2019 tag title win."),
             dict(name="Ranked No. 2 in the 2018 PWI Women's 100",
@@ -538,12 +546,12 @@ DATA = dict(
                  "Bayley for the Raw Women's Championship at Payback on April 30, 2017."),
         dict(
             q="How many championships has Alexa Bliss won?",
-            a="Three Raw Women's titles, two SmackDown Women's titles, five Women's Tag Team title "
+            a="Three Raw Women's titles, two SmackDown Women's titles, six Women's Tag Team title "
               "reigns and one 24/7 title, plus the 2018 Women's Money in the Bank contract.",
             q_ld="How many championships has Alexa Bliss won in WWE?",
-            a_ld="As of November 9, 2026, Alexa Bliss has held the Raw Women's Championship three "
+            a_ld="As of November 30, 2026, Alexa Bliss has held the Raw Women's Championship three "
                  "times, the SmackDown Women's Championship twice, the WWE Women's Tag Team "
-                 "Championship five times and the WWE 24/7 Championship once. She also won the 2018 "
+                 "Championship six times and the WWE 24/7 Championship once. She also won the 2018 "
                  "Women's Money in the Bank ladder match."),
         dict(
             q="Did Alexa Bliss ever win the NXT Women's Championship?",
@@ -564,11 +572,11 @@ DATA = dict(
         dict(
             q="Who were Alexa Bliss's tag team partners?",
             a="Nikki Cross for two reigns in 2019 and 2020, Asuka in October 2022, Charlotte Flair "
-              "from August to November 2025, and Tatum Paxley in October 2026.",
+              "from August to November 2025, and Tatum Paxley twice in 2026.",
             q_ld="Who has Alexa Bliss won the WWE Women's Tag Team Championship with?",
-            a_ld="Alexa Bliss has won the WWE Women's Tag Team Championship five times: twice with "
+            a_ld="Alexa Bliss has won the WWE Women's Tag Team Championship six times: twice with "
                  "Nikki Cross (2019 and 2020), once with Asuka (2022), once with Charlotte Flair "
-                 "(2025) and once with Tatum Paxley (2026)."),
+                 "(2025) and twice with Tatum Paxley (2026)."),
         dict(
             q="What was Alexa Bliss's role with The Fiend?",
             a="She joined Bray Wyatt's Fiend character on Raw in late 2020 against Randy Orton and "
@@ -606,16 +614,13 @@ DATA = dict(
                  "Paige pinned Bliss."),
         dict(
             q="What is Alexa Bliss doing in November 2026?",
-            a="She is on SmackDown without a title. She and Tatum Paxley lost the tag titles to Michin "
-              "and B-Fab on October 23. She appeared with Charlotte Flair on the November 6 SmackDown, "
-              "and on November 9 she posted that she had been sick for two months. No time off was "
-              "announced.",
+            a="She is a WWE Women's Tag Team Champion again. She and Tatum Paxley lost the titles to "
+              "Michin and B-Fab on October 23 and won them back on the November 27 SmackDown. The "
+              "next night she left the women's WarGames match hurt before Team Flair won.",
             q_ld="What is Alexa Bliss doing in 2026?",
-            a_ld="As of November 9, 2026, Alexa Bliss is on the SmackDown roster without a "
-                 "championship. She held the WWE Women's Tag Team Championship with Tatum Paxley from "
-                 "October 9 to October 23, 2026, appeared on the November 6 SmackDown with Charlotte "
-                 "Flair, and said on November 9 that she had been sick for two months, with no time "
-                 "off announced."),
+            a_ld="As of November 30, 2026, Alexa Bliss holds the WWE Women's Tag Team Championship "
+                 "with Tatum Paxley. They first held it from October 9 to October 23, 2026, and won "
+                 "it back from Michin and B-Fab on SmackDown on November 27, 2026."),
         dict(
             q="Who is Alexa Bliss married to?",
             a="Singer Ryan Cabrera. They married on April 9, 2022 in Palm Desert, California, and "
@@ -657,7 +662,7 @@ DATA = dict(
         alternateName=["Alexis Kaufman", "Alexis Cabrera", "Lexi Cabrera"],
         award=["Raw Women's Championship (3 reigns, 2017-2018)",
                "SmackDown Women's Championship (2 reigns, 2016-2017)",
-               "WWE Women's Tag Team Championship (5 reigns: Nikki Cross x2, Asuka, Charlotte Flair, Tatum Paxley)",
+               "WWE Women's Tag Team Championship (6 reigns: Nikki Cross x2, Asuka, Charlotte Flair, Tatum Paxley x2)",
                "WWE 24/7 Championship (1 reign, 2022)",
                "Women's Money in the Bank (2018)",
                "WWE Women's Triple Crown Champion",
@@ -667,7 +672,7 @@ DATA = dict(
                     "was the first woman to hold both the Raw and SmackDown Women's Championships, "
                     "holding the Raw title three times and the SmackDown title twice, won the 2018 "
                     "Women's Money in the Bank, and has won the WWE Women's Tag Team Championship "
-                    "five times with Nikki Cross, Asuka, Charlotte Flair and Tatum Paxley. She "
+                    "six times with Nikki Cross, Asuka, Charlotte Flair and Tatum Paxley. She "
                     "worked alongside The Fiend in 2020 and 2021 and returned from maternity leave "
                     "at the 2025 Royal Rumble.",
         sameAs=["https://en.wikipedia.org/wiki/Alexa_Bliss",
