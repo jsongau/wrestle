@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="wbt-t" id="wbt-r">
+<title id="wbt-t">A gold crown with red gems bobbing slightly as a glint passes across it, a gold bar cut in five, and a small gold point with sound arcs swelling out of it in turn</title>
+<style>
+#wbt-r .wbt-sw{animation:wbt-sw 12s ease-in-out infinite}
+@keyframes wbt-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#wbt-r .wbt-cr{transform-origin:150px 128px;animation:wbt-cr 10s ease-in-out infinite}
+@keyframes wbt-cr{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+#wbt-r .wbt-gl{animation:wbt-gl 10s ease-in-out infinite}
+@keyframes wbt-gl{0%,45%{transform:translateX(-60px)}80%,100%{transform:translateX(150px)}}
+#wbt-r .wbt-sg{animation:wbt-sg 14s ease-in-out infinite}
+@keyframes wbt-sg{0%,100%{opacity:0.45}10%{opacity:1}30%{opacity:0.45}}
+#wbt-r .wbt-a{animation:wbt-a 8s ease-in-out infinite}
+@keyframes wbt-a{0%,100%{opacity:0.15}16.7%{opacity:0.9}43.3%{opacity:0.15}}
+@media (prefers-reduced-motion:reduce){#wbt-r,#wbt-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="wbt-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="wbt-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="wbt-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="wbt-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="wbt-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="wbt-gg" cx=".5" cy=".38" r=".56"><stop offset="0" stop-color="#c8102e" stop-opacity=".42"/><stop offset="1" stop-color="#c8102e" stop-opacity="0"/></radialGradient>
+<radialGradient id="wbt-go" cx=".5" cy=".3" r=".36"><stop offset="0" stop-color="#d4af37" stop-opacity=".3"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="wbt-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<clipPath id="wbt-cc"><path d="M92 156L92 111.4L121 133.7L150 94L179 133.7L208 111.4L208 156Z"/></clipPath><clipPath id="wbt-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#wbt-k)"><rect width="300" height="400" fill="url(#wbt-g)"/>
+<rect width="300" height="300" fill="url(#wbt-gg)"/><rect width="300" height="300" fill="url(#wbt-go)"/>
+<path d="M18 236H282" stroke="#c8102e" stroke-opacity=".45" stroke-width="1.4"/>
+<g class="wbt-cr"><path d="M92 156L92 111.4L121 133.7L150 94L179 133.7L208 111.4L208 156Z" fill="url(#wbt-pg)" stroke="#f7e08a" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M92 146H208" stroke="#7a5c12" stroke-width="2"/>
+<circle cx="92" cy="111.4" r="5" fill="#e11d2a"/><circle cx="150" cy="94" r="5" fill="#e11d2a"/><circle cx="208" cy="111.4" r="5" fill="#e11d2a"/>
+<circle cx="116" cy="146" r="3.6" fill="#e11d2a" stroke="#f7e08a" stroke-width=".8"/><circle cx="150" cy="146" r="3.6" fill="#e11d2a" stroke="#f7e08a" stroke-width=".8"/><circle cx="184" cy="146" r="3.6" fill="#e11d2a" stroke="#f7e08a" stroke-width=".8"/>
+<g clip-path="url(#wbt-cc)"><g transform="skewX(-24)"><rect class="wbt-gl" x="80" y="80" width="14" height="90" fill="#fff" fill-opacity=".38"/></g></g></g>
+<rect class="wbt-sg" style="animation-delay:-14s" x="50" y="196" width="41.2" height="9" rx="2" fill="url(#wbt-pg)" stroke="#f7e08a" stroke-width=".8"/><rect class="wbt-sg" style="animation-delay:-11.2s" x="94.2" y="196" width="46.5" height="9" rx="2" fill="url(#wbt-pg)" stroke="#f7e08a" stroke-width=".8"/><rect class="wbt-sg" style="animation-delay:-8.4s" x="143.8" y="196" width="33.1" height="9" rx="2" fill="url(#wbt-pg)" stroke="#f7e08a" stroke-width=".8"/><rect class="wbt-sg" style="animation-delay:-5.6s" x="179.9" y="196" width="27.3" height="9" rx="2" fill="url(#wbt-pg)" stroke="#f7e08a" stroke-width=".8"/><rect class="wbt-sg" style="animation-delay:-2.8s" x="210.2" y="196" width="39.8" height="9" rx="2" fill="url(#wbt-pg)" stroke="#f7e08a" stroke-width=".8"/>
+<circle cx="236" cy="56" r="4" fill="#f2cc4b"/>
+<path class="wbt-a" style="animation-delay:-8s" d="M243.7 46.8A12 12 0 0 1 243.7 65.2" fill="none" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/><path class="wbt-a" style="animation-delay:-5.3s" d="M249.5 39.9A21 21 0 0 1 249.5 72.1" fill="none" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/><path class="wbt-a" style="animation-delay:-2.7s" d="M255.3 33A30 30 0 0 1 255.3 79" fill="none" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/>
+<rect width="300" height="280" fill="url(#wbt-h)"/>
+<g clip-path="url(#wbt-c)"><g transform="skewX(-16)"><rect class="wbt-sw" x="-60" y="0" width="70" height="300" fill="url(#wbt-s)"/></g></g>
+<rect width="300" height="400" fill="url(#wbt-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

@@ -5,52 +5,52 @@ Runs beside WAVE-QUEUE-20D (5 agents). This wave: 16 wrestler agents (2 each, do
 [ ] = queued, [>] = researching, [b] = built, awaiting assembly, [x] = committed, [~] = held or under review.
 
 ## Wrestlers
-[>] braun-strowman | Wyatt Family, Universal champion, WrestleMania 36
-[>] erick-rowan | Wyatt Family, Bludgeon Brothers tag titles
-[>] brodie-lee | Luke Harper, Wyatt Family, Bludgeon Brothers, AEW TNT champion, died 2020
-[>] wade-barrett | Nexus leader, IC champion five times, King Barrett, commentator
-[>] brie-bella | Bella Twins, Divas champion, WrestleMania 42 tag titles with Paige, Hall of Fame 2020
-[>] nikki-bella | Bella Twins, longest Divas reign, Hall of Fame 2020
-[>] ted-dibiase-jr | Legacy, World Tag Team titles with Cody Rhodes
-[>] cedric-alexander | Hurt Business, Cruiserweight champion, tag titles
-[>] roderick-strong | Undisputed Era, NXT tag and NA titles, ROH champion
+[x] braun-strowman | Wyatt Family, Universal champion, WrestleMania 36
+[x] erick-rowan | Wyatt Family, Bludgeon Brothers tag titles
+[x] brodie-lee | Luke Harper, Wyatt Family, Bludgeon Brothers, AEW TNT champion, died 2020
+[x] wade-barrett | Nexus leader, IC champion five times, King Barrett, commentator
+[x] brie-bella | Bella Twins, Divas champion, WrestleMania 42 tag titles with Paige, Hall of Fame 2020
+[x] nikki-bella | Bella Twins, longest Divas reign, Hall of Fame 2020
+[x] ted-dibiase-jr | Legacy, World Tag Team titles with Cody Rhodes
+[x] cedric-alexander | Hurt Business, Cruiserweight champion, tag titles
+[x] roderick-strong | Undisputed Era, NXT tag and NA titles, ROH champion
 [~] bobby-fish | HOLD: Wikipedia blocked, 7 sources, real name, birth, finisher and post-2022 status unsourced; needs a sourcing pass. | reDRagon, Undisputed Era, NXT tag titles
-[>] ludwig-kaiser | Imperium, NXT tag titles, Raw
-[>] santos-escobar | Legado del Fantasma, LWO, NXT Cruiserweight champion
-[>] d-lo-brown | Nation of Domination, European and IC titles
-[>] gangrel | The Brood, Edge and Christian
-[>] larry-zbyszko | Sammartino feud, AWA champion, Dangerous Alliance, Hall of Fame 2015
-[>] dennis-condrey | original Midnight Express with Bobby Eaton
-[>] haku | Meng, Islanders tag team, Heenan Family, King of the WWF
+[x] ludwig-kaiser | Imperium, NXT tag titles, Raw
+[x] santos-escobar | Legado del Fantasma, LWO, NXT Cruiserweight champion
+[x] d-lo-brown | Nation of Domination, European and IC titles
+[x] gangrel | The Brood, Edge and Christian
+[x] larry-zbyszko | Sammartino feud, AWA champion, Dangerous Alliance, Hall of Fame 2015
+[x] dennis-condrey | original Midnight Express with Bobby Eaton
+[x] haku | Meng, Islanders tag team, Heenan Family, King of the WWF
 [~] rocky-johnson | HOLD: 1 record row, Wikipedia blocked; needs a sourcing pass. | Soul Patrol, first Black WWF tag champions with Tony Atlas, Hall of Fame 2008, died 2020
-[>] kevin-von-erich | Von Erich family, WCCW, Hall of Fame 2009
+[x] kevin-von-erich | Von Erich family, WCCW, Hall of Fame 2009
 [~] jimmy-garvin | HOLD: only 3 sources opened, real name, birth and "Gorgeous" unsourced; needs a sourcing pass. | Fabulous Freebirds, Gorgeous Jimmy, NWA and WCW tag titles
-[>] aj-lee | longest Divas reign, Divas champion three times, 2025 return
-[>] michelle-mccool | first Divas champion, Women's champion, LayCool
-[>] sable | Women's champion 1998, Wrestling Classic cover
-[~] wendi-richter | REVIEW: only 5 record rows, decide hold or ship at assembly. | WWF women's champion, Cyndi Lauper era, Hall of Fame 2010
-[>] joe-hendry | TNA World champion, Royal Rumble 2025, NXT
-[>] leon-slater | TNA X Division and World title challenger 2026
-[>] sol-ruca | NXT women's North American champion, Sol Snatcher
-[>] zaria | NXT Women's North American champion
-[>] paul-london | London and Kendrick, WWE tag titles, Cruiserweight
-[>] brian-kendrick | London and Kendrick, Cruiserweight champion, WWE coach
-[>] jacques-rougeau | Fabulous Rougeaus, The Mountie, Quebecers tag titles
-[>] raymond-rougeau | Fabulous Rougeaus, commentator
+[x] aj-lee | longest Divas reign, Divas champion three times, 2025 return
+[x] michelle-mccool | first Divas champion, Women's champion, LayCool
+[x] sable | Women's champion 1998, Wrestling Classic cover
+[~] wendi-richter | HOLD: 5 record rows; held for Jay's call (ship as-is or deepen). Page and art parked in the session scratchpad. | WWF women's champion, Cyndi Lauper era, Hall of Fame 2010
+[x] joe-hendry | TNA World champion, Royal Rumble 2025, NXT
+[x] leon-slater | TNA X Division and World title challenger 2026
+[x] sol-ruca | NXT women's North American champion, Sol Snatcher
+[x] zaria | NXT Women's North American champion
+[x] paul-london | London and Kendrick, WWE tag titles, Cruiserweight
+[x] brian-kendrick | London and Kendrick, Cruiserweight champion, WWE coach
+[x] jacques-rougeau | Fabulous Rougeaus, The Mountie, Quebecers tag titles
+[x] raymond-rougeau | Fabulous Rougeaus, commentator
 
 ## Factions (build/facdata)
-[b] nation-of-domination | Faarooq, The Rock, D'Lo Brown, Mark Henry, Kama
-[b] ministry-of-darkness | Undertaker, Acolytes, Brood
-[>] legacy | Randy Orton, Cody Rhodes, Ted DiBiase Jr.
-[>] the-hurt-business | MVP, Bobby Lashley, Shelton Benjamin, Cedric Alexander
-[>] the-undisputed-era | Adam Cole, Kyle O'Reilly, Bobby Fish, Roderick Strong
-[>] the-wyatt-family | Bray Wyatt, Luke Harper, Erick Rowan, Braun Strowman
-[>] imperium | Gunther, Ludwig Kaiser, Giovanni Vinci, Marcel Barthel
-[>] damage-ctrl | Bayley, Iyo Sky, Dakota Kai, Kairi Sane, Asuka
-[>] the-elite | Kenny Omega, Young Bucks, Hangman Page, Adam Cole
-[>] the-dangerous-alliance | Paul E. Dangerously, Rick Rude, Arn Anderson, Steve Austin, Bobby Eaton, Larry Zbyszko, Madusa
-[>] the-heenan-family | Bobby Heenan and his charges across AWA and WWF
-[>] latino-world-order | Rey Mysterio, Zelina Vega, Santos Escobar, Carlito, Dragon Lee
+[x] nation-of-domination | Faarooq, The Rock, D'Lo Brown, Mark Henry, Kama
+[x] ministry-of-darkness | Undertaker, Acolytes, Brood
+[x] legacy | Randy Orton, Cody Rhodes, Ted DiBiase Jr.
+[x] the-hurt-business | MVP, Bobby Lashley, Shelton Benjamin, Cedric Alexander
+[x] the-undisputed-era | Adam Cole, Kyle O'Reilly, Bobby Fish, Roderick Strong
+[x] the-wyatt-family | Bray Wyatt, Luke Harper, Erick Rowan, Braun Strowman
+[x] imperium | Gunther, Ludwig Kaiser, Giovanni Vinci, Marcel Barthel
+[x] damage-ctrl | Bayley, Iyo Sky, Dakota Kai, Kairi Sane, Asuka
+[x] the-elite | Kenny Omega, Young Bucks, Hangman Page, Adam Cole
+[x] the-dangerous-alliance | Paul E. Dangerously, Rick Rude, Arn Anderson, Steve Austin, Bobby Eaton, Larry Zbyszko, Madusa
+[x] the-heenan-family | Bobby Heenan and his charges across AWA and WWF
+[x] latino-world-order | Rey Mysterio, Zelina Vega, Santos Escobar, Carlito, Dragon Lee
 
 ## Second thread (WAVE-QUEUE-20F, separate session, branch wave-f-20)
 Reserved for the other thread, do not build here: james-storm, chris-harris, eric-young, bushwhacker-luke, bushwhacker-butch, tony-atlas, buddy-roberts, warlord, the-barbarian, giovanni-vinci, grayson-waller, brutus-creed, julius-creed, nathan-frazer, axiom, michin, b-fab, anthony-bowens, max-caster, kyle-fletcher.

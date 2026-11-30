@@ -135,7 +135,7 @@ ROWS = [
          event="Raw", opponent="The Kabuki Warriors (Asuka & Kairi Sane)",
          stip="With Charlotte Flair; the 100-day reign ends after Nia Jax and Lash Legend interfere",
          title="WWE Women's Tag Team Championship"),
-    dict(result="W", date="2025-11-30", promo="WWE", type="tag",
+    dict(result="W", date="2025-11-29", promo="WWE", type="tag",
          event="Survivor Series WarGames", opponent="The opposing WarGames team",
          stip="WarGames, with AJ Lee, Rhea Ripley, Iyo Sky and Charlotte Flair", title=""),
     # ---- 2026

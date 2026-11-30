@@ -35,7 +35,10 @@ ASSET_V = "122a6b76"
 TODAY = datetime.date.today()
 
 def esc(s):
-    return _html.escape(str(s), quote=True) if s is not None else ""
+    # Unescape first: research modules often write entities (&amp;, &middot;,
+    # &ndash;, &aacute;) into fields that are escaped here, which used to render
+    # as literal "&amp;" text. Plain text and entity text now come out the same.
+    return _html.escape(_html.unescape(str(s)), quote=True) if s is not None else ""
 
 def nb(s):
     """Non-breaking spaces, as the template uses in .idn-name and the crumb."""
@@ -173,7 +176,7 @@ def idn(a):
     if a.get("height_imp"): vit.append(a["height_imp"])
     if a.get("weight_lb"):  vit.append("%s&nbsp;LB" % a["weight_lb"])
     if a.get("world_titles"): vit.append("%s&times;&nbsp;WORLD" % a["world_titles"])
-    vit.append("<b>&#10216;&nbsp;%s&nbsp;&#10217;</b>" % nb(a["vitals_tagline"].upper()))
+    vit.append("<b>&#10216;&nbsp;%s&nbsp;&#10217;</b>" % nb(esc(_html.unescape(a["vitals_tagline"]).upper())))
     return ('<div class="idn" id="idn"><div class="idn-in">\n'
       '  <nav class="idn-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">&rsaquo;</span>'
       '<a href="/wrestlers/">Superstars</a><span class="sep">&rsaquo;</span><span class="cur">%s</span></nav>\n'
@@ -355,8 +358,11 @@ def _art_svg(slug):
 def hero(a):
     _h1t, _h1s = hero_name(a["name"])
     hs = "".join(
-        '<div class="hstat"><b><span class="num" data-count="%s">%s</span>%s</b><span>%s</span></div>'
-        % (h["value"], h["value"], '<span class="x">&times;</span>' if h.get("x") else "", esc(h["label"]))
+        # Only a plain number may count up: js animates data-count with parseInt, so
+        # "1st", "No. 4" or "710+" would render as NaN. Those print as static text.
+        '<div class="hstat"><b><span class="num"%s>%s</span>%s</b><span>%s</span></div>'
+        % ((' data-count="%s"' % h["value"]) if re.fullmatch(r"\d[\d,.]*", str(h["value"])) else "",
+           h["value"], '<span class="x">&times;</span>' if h.get("x") else "", esc(h["label"]))
         for h in a["hstats"])
     if a.get("pulse") and a["pulse"].get("handle"):
         fig = fm_figure(a)
@@ -603,8 +609,21 @@ _SELF = None
 _NOLINK = set()
 # Wrestler pages where a name means someone else. Every "Ted DiBiase" on these
 # pages is Ted DiBiase Jr. (Legacy era, 2008-2011), who has no page of his own.
+# Wave 30E aliases (2026-11-30): persona and real names from the new dossiers.
+_LINK_ALIASES.update({
+    "Luke Harper": "brodie-lee", "Mr. Brodie Lee": "brodie-lee",
+    "Bad News Barrett": "wade-barrett", "King Barrett": "wade-barrett", "Stu Bennett": "wade-barrett",
+    "The Mountie": "jacques-rougeau", "Madusa": "alundra-blayze", "Madusa Miceli": "alundra-blayze",
+    "Marcel Barthel": "ludwig-kaiser", "El Hijo del Fantasma": "santos-escobar",
+    "Romeo Malverde": "santos-escobar", "Erick Redbeard": "erick-rowan", "Meng": "haku",
+    "King Haku": "haku", "Big Bubba Rogers": "big-boss-man", "Sensuous Sherri": "sensational-sherri",
+    "Sister Sherri": "sensational-sherri", "Sherri Martel": "sensational-sherri",
+    "Mr. Wonderful": "paul-orndorff", "Ted DiBiase Jr": "ted-dibiase-jr", "Robert Roode": "bobby-roode",
+})
+
 PAGE_NOLINK = {
     "don-muraco":  {"/wrestlers/the-rock/"},
+    "eddie-kingston": {"/wrestlers/kevin-knight/"},
     "john-cena":   {"/wrestlers/ted-dibiase/"},
     "cm-punk":     {"/wrestlers/ted-dibiase/"},
     "cody-rhodes": {"/wrestlers/ted-dibiase/"},
@@ -660,7 +679,7 @@ def _name_index():
 # names. They are masked before linking and restored after.
 _PROTECT = ["Over the Edge", "Cutting Edge", "Razor's Edge", "Razor&#x27;s Edge",
             "Sting Like a Butterfly", "Tables, Ladders", "No Way Out", "Kane&#x27;s debut", "Extreme Elimination Chamber", "Giant Killer", "giant killer",
-            "Ted DiBiase Jr", "Ted DiBiase, Jr", "DiBiase Jr", "Brian Pillman Jr",
+            "Brian Pillman Jr", "Blake Christian", "Dusty Rhodes Tag Team Classic",
             "Queen Victoria", "Victoria, British Columbia", "Victoria, BC", "Victoria Road", "Lake Victoria",
             "Owen Hart Cup", "Owen Hart Foundation",
             "IWGP Intercontinental Championship", "IWGP United States Championship",
@@ -1032,7 +1051,7 @@ def sec_rivalries(n, a):
     r = a["rivalries"]
     cards = "".join(
         '<article class="fac-card"><h3 class="fac-name">%s</h3><p class="fac-desc">%s</p></article>'
-        % (('<a href="/wrestlers/%s/">%s</a>' % (c["slug"], esc(c["name"]))) if c.get("slug") else autolink(esc(c["name"])),
+        % (('<a href="/wrestlers/%s/">%s</a>' % (c["slug"], esc(c["name"]))) if (c.get("slug") and c["slug"] not in _PENDING and os.path.isfile(os.path.join(ROOT, "wrestlers", c["slug"], "index.html"))) else autolink(esc(c["name"])),
            esc(c["desc"])) for c in r["cards"])
     return sec_h(n, "rivalries") + lead(r["lead"]) + '<div class="fac-grid">%s</div></section>' % cards
 

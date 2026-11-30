@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="izd-t" id="izd-r">
+<title id="izd-t">A ball with plain panel seams spiked down across the card along a fading trail into a burst on the floor, a gold bent leg snapping in knee first, and two gold plates lighting in turn, the larger with a glint</title>
+<style>
+#izd-r .izd-sw{animation:izd-sw 12s ease-in-out infinite}
+@keyframes izd-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#izd-r .izd-ba{animation:izd-ba 10s cubic-bezier(.5,0,.9,.6) infinite}
+@keyframes izd-ba{0%{transform:translate(0,0);opacity:0}6%,12%{transform:translate(0,0);opacity:1}40%{transform:translate(112px,144px);opacity:1}46%,100%{transform:translate(112px,144px);opacity:0}}
+#izd-r .izd-bs{transform-origin:0 0;animation:izd-bs 10s linear infinite}
+@keyframes izd-bs{0%,12%{transform:rotate(0)}40%,100%{transform:rotate(300deg)}}
+#izd-r .izd-t{stroke-dasharray:100 100;animation:izd-t 10s ease-in-out infinite}
+@keyframes izd-t{0%,12%{stroke-dashoffset:100}40%,60%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#izd-r .izd-hit{transform-box:fill-box;transform-origin:center;animation:izd-hit 10s ease-out infinite}
+@keyframes izd-hit{0%,40%{transform:scale(.4);opacity:0}43%{opacity:.95}70%,100%{transform:scale(1.5);opacity:0}}
+#izd-r .izd-kn{transform-origin:226px 192px;animation:izd-kn 10s cubic-bezier(.3,0,.3,1) infinite}
+@keyframes izd-kn{0%,52%,100%{transform:translateX(0)}58%{transform:translateX(-16px)}70%{transform:translateX(-4px)}84%{transform:translateX(0)}}
+#izd-r .izd-kh{transform-box:fill-box;transform-origin:center;animation:izd-kh 10s ease-out infinite}
+@keyframes izd-kh{0%,57%{transform:scale(.4);opacity:0}60%{opacity:.95}87%,100%{transform:scale(1.5);opacity:0}}
+#izd-r .izd-pl{animation:izd-pl 12s ease-in-out infinite}
+@keyframes izd-pl{0%,100%{opacity:0.4}25%{opacity:1}60%{opacity:0.4}}
+#izd-r .izd-gl{animation:izd-gl 12s ease-in-out infinite}
+@keyframes izd-gl{0%,45%{transform:translateX(-40px)}80%,100%{transform:translateX(90px)}}
+@media (prefers-reduced-motion:reduce){#izd-r,#izd-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="izd-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="izd-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="izd-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="izd-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="izd-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="izd-gg" cx=".5" cy=".46" r=".56"><stop offset="0" stop-color="#00c765" stop-opacity=".26"/><stop offset="1" stop-color="#00c765" stop-opacity="0"/></radialGradient>
+<radialGradient id="izd-go" cx=".8" cy=".12" r=".4"><stop offset="0" stop-color="#d4af37" stop-opacity=".3"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="izd-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="izd-bl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f5f7"/><stop offset="1" stop-color="#9aa2ad"/></linearGradient>
+<linearGradient id="izd-tg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".15"/><stop offset="1" stop-color="#f4f5f7"/></linearGradient>
+<clipPath id="izd-cc"><rect x="226" y="30" width="56" height="26" rx="13"/></clipPath><clipPath id="izd-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#izd-k)"><rect width="300" height="400" fill="url(#izd-g)"/>
+<rect width="300" height="300" fill="url(#izd-gg)"/><rect width="300" height="300" fill="url(#izd-go)"/>
+<path d="M18 236H282" stroke="#00964b" stroke-opacity=".45" stroke-width="1.4"/>
+<path class="izd-t" pathLength="100" d="M74 70L186 214" stroke="url(#izd-tg)" stroke-width="3" stroke-linecap="round"/>
+<g class="izd-hit"><path d="M174.7 227.9L154.1 220.4M177.3 223.8L170 216.9M181.2 221L172.5 200.8M186 220L186 210M190.8 221L199.5 200.8M194.7 223.8L202 216.9M197.3 227.9L217.9 220.4" stroke="#f2cc4b" stroke-width="2.2" stroke-linecap="round"/></g>
+<g class="izd-ba"><g transform="translate(74 70)"><g class="izd-bs"><circle r="20" fill="url(#izd-bl)" stroke="#f4f5f7" stroke-width="1.2"/>
+<path d="M-18 -8Q0 2 14 -14M-14 14Q-4 0 -6 -19M4 19Q8 2 20 -4" fill="none" stroke="#565d68" stroke-width="1.6" stroke-linecap="round"/></g></g></g>
+<g class="izd-kn"><path d="M290 174L226 192" stroke="url(#izd-pg)" stroke-width="19" stroke-linecap="round"/>
+<path d="M226 192L244 230L262 233" fill="none" stroke="url(#izd-pg)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M290 174L226 192L244 230L262 233" fill="none" stroke="#7a5c12" stroke-width="1" stroke-opacity=".6" stroke-linejoin="round"/></g>
+<g class="izd-kh"><path d="M223.3 195.7L236.3 201M217.9 201.2L221 208.6M210.3 201.3L205 214.3M204.8 195.9L197.4 199M204.7 188.3L191.7 183M210.1 182.8L207 175.4M217.7 182.7L223 169.7M223.2 188.1L230.6 185" stroke="#f2cc4b" stroke-width="1.8" stroke-linecap="round"/></g>
+<g class="izd-pl" style="animation-delay:-12s"><rect x="174" y="33" width="44" height="20" rx="10" fill="url(#izd-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="179" y="37" width="34" height="12" rx="6" fill="#14161b" stroke="#7a5c12"/></g>
+<g class="izd-pl" style="animation-delay:-6s"><rect x="226" y="30" width="56" height="26" rx="13" fill="url(#izd-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="231" y="34" width="46" height="18" rx="9" fill="#14161b" stroke="#7a5c12"/><path d="M244 43H264" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/></g>
+<g clip-path="url(#izd-cc)"><g transform="skewX(-24)"><rect class="izd-gl" x="220" y="26" width="12" height="34" fill="#fff" fill-opacity=".38"/></g></g>
+<rect width="300" height="280" fill="url(#izd-h)"/>
+<g clip-path="url(#izd-c)"><g transform="skewX(-16)"><rect class="izd-sw" x="-60" y="0" width="70" height="300" fill="url(#izd-s)"/></g></g>
+<rect width="300" height="400" fill="url(#izd-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

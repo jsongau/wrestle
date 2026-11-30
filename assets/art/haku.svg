@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="hku-t" id="hku-r">
+<title id="hku-t">A gold crown lowering into place and settling with a burst above a sumo ring drawn as its straw-bale circle with two short starting lines, and two gold plates lighting in turn</title>
+<style>
+#hku-r .hku-sw{animation:hku-sw 12s ease-in-out infinite}
+@keyframes hku-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#hku-r .hku-cr{animation:hku-cr 12s cubic-bezier(.4,0,.3,1) infinite}
+@keyframes hku-cr{0%{transform:translateY(-40px);opacity:0}10%{opacity:1}38%{transform:translateY(3px)}44%,100%{transform:translateY(0)}}
+#hku-r .hku-hit{transform-box:fill-box;transform-origin:center;animation:hku-hit 12s ease-out infinite}
+@keyframes hku-hit{0%,40%{transform:scale(.4);opacity:0}43%{opacity:.95}70%,100%{transform:scale(1.5);opacity:0}}
+#hku-r .hku-pl{animation:hku-pl 12s ease-in-out infinite}
+@keyframes hku-pl{0%,100%{opacity:0.4}25%{opacity:1}60%{opacity:0.4}}
+#hku-r .hku-gl{animation:hku-gl 12s ease-in-out infinite}
+@keyframes hku-gl{0%,45%{transform:translateX(-40px)}80%,100%{transform:translateX(90px)}}
+@media (prefers-reduced-motion:reduce){#hku-r,#hku-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="hku-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="hku-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="hku-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="hku-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="hku-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="hku-gg" cx=".5" cy=".46" r=".56"><stop offset="0" stop-color="#c8102e" stop-opacity=".42"/><stop offset="1" stop-color="#c8102e" stop-opacity="0"/></radialGradient>
+<radialGradient id="hku-go" cx=".5" cy=".26" r=".4"><stop offset="0" stop-color="#d4af37" stop-opacity=".3"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="hku-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<clipPath id="hku-cc"><path d="M100 170L100 131.1L125 150.6L150 116L175 150.6L200 131.1L200 170Z"/></clipPath><clipPath id="hku-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#hku-k)"><rect width="300" height="400" fill="url(#hku-g)"/>
+<rect width="300" height="300" fill="url(#hku-gg)"/><rect width="300" height="300" fill="url(#hku-go)"/>
+<path d="M18 236H282" stroke="#c8102e" stroke-opacity=".45" stroke-width="1.4"/>
+<ellipse cx="150" cy="210" rx="112" ry="24" fill="#2b2a22" fill-opacity=".8"/>
+<ellipse cx="150" cy="210" rx="104" ry="21" fill="none" stroke="#7a6427" stroke-width="9"/>
+<ellipse cx="150" cy="210" rx="104" ry="21" fill="none" stroke="#b0a992" stroke-width="5" stroke-dasharray="15 3"/>
+<path d="M136 204V214M164 204V214" stroke="#e8e8e8" stroke-opacity=".7" stroke-width="2.2" stroke-linecap="round"/>
+<g class="hku-hit"><path d="M112.4 132.3L91.7 124.8M118.3 121.6L108.7 114.3M127.1 113.2L114.4 95.2M138 107.9L134.4 96.4M150 106L150 84M162 107.9L165.6 96.4M172.9 113.2L185.6 95.2M181.7 121.6L191.3 114.3M187.6 132.3L208.3 124.8" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/></g>
+<g class="hku-cr"><path d="M100 170L100 131.1L125 150.6L150 116L175 150.6L200 131.1L200 170Z" fill="url(#hku-pg)" stroke="#f7e08a" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M100 160H200" stroke="#7a5c12" stroke-width="3"/>
+<circle cx="100" cy="131.1" r="4.6" fill="#f7e08a"/><circle cx="150" cy="116" r="4.6" fill="#f7e08a"/><circle cx="200" cy="131.1" r="4.6" fill="#f7e08a"/>
+<g clip-path="url(#hku-cc)"><g transform="skewX(-24)"><rect class="hku-gl" x="110" y="110" width="12" height="64" fill="#fff" fill-opacity=".38"/></g></g></g>
+<g class="hku-pl" style="animation-delay:-12s"><rect x="72" y="31" width="64" height="26" rx="13" fill="url(#hku-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="77" y="35" width="54" height="18" rx="9" fill="#14161b" stroke="#7a5c12"/></g>
+<g class="hku-pl" style="animation-delay:-6s"><rect x="164" y="31" width="64" height="26" rx="13" fill="url(#hku-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="169" y="35" width="54" height="18" rx="9" fill="#14161b" stroke="#7a5c12"/></g>
+<path d="M136 44H164" stroke="#8c7420" stroke-width="1.2"/>
+<rect width="300" height="280" fill="url(#hku-h)"/>
+<g clip-path="url(#hku-c)"><g transform="skewX(-16)"><rect class="hku-sw" x="-60" y="0" width="70" height="300" fill="url(#hku-s)"/></g></g>
+<rect width="300" height="400" fill="url(#hku-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

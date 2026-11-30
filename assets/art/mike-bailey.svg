@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="mbl-t" id="mbl-r">
+<title id="mbl-t">Two truss towers with two cables crossing high over the ring and a gold plate hanging at the crossing, a small gold ball with a streak trail racing down one cable as the plate swings and glints, three gold nodes lighting in turn and blue speed streaks racing right</title>
+<style>
+#mbl-r .mbl-sw{animation:mbl-sw 12s ease-in-out infinite}
+@keyframes mbl-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#mbl-r .mbl-bl{transform-origin:0px 0px;animation:mbl-bl 12s cubic-bezier(.5,0,.9,.6) infinite}
+@keyframes mbl-bl{0%,6%{transform:translate(0,0);opacity:0}10%{opacity:1}40%{transform:translate(118px,39px);opacity:1}46%,100%{transform:translate(118px,39px);opacity:0}}
+#mbl-r .mbl-hit{transform-box:fill-box;transform-origin:center;animation:mbl-hit 12s ease-out infinite}
+@keyframes mbl-hit{0%,40%{transform:scale(.4);opacity:0}43%{opacity:.95}70%,100%{transform:scale(1.5);opacity:0}}
+#mbl-r .mbl-gl{animation:mbl-gl 12s ease-in-out infinite}
+@keyframes mbl-gl{0%,40%{transform:translateX(-40px)}62%,100%{transform:translateX(100px)}}
+#mbl-r .mbl-pl{transform-origin:150px 79px;animation:mbl-pl 12s ease-in-out infinite}
+@keyframes mbl-pl{0%,38%,100%{transform:rotate(0)}44%{transform:rotate(5deg)}50%{transform:rotate(-3deg)}56%{transform:rotate(1deg)}62%{transform:rotate(0)}}
+#mbl-r .mbl-n{animation:mbl-n 12s ease-in-out infinite}
+@keyframes mbl-n{0%,100%{opacity:0.3}16.7%{opacity:1}43.3%{opacity:0.3}}
+#mbl-r .mbl-sk{animation:mbl-sk 6s linear infinite}
+@keyframes mbl-sk{0%,50%{transform:translateX(-60px);opacity:0}10%,60%{opacity:.9}42%,92%,100%{transform:translateX(260px);opacity:0}}
+@media (prefers-reduced-motion:reduce){#mbl-r,#mbl-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="mbl-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="mbl-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="mbl-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="mbl-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="mbl-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="mbl-gg" cx=".4" cy=".46" r=".56"><stop offset="0" stop-color="#1e73be" stop-opacity=".4"/><stop offset="1" stop-color="#1e73be" stop-opacity="0"/></radialGradient>
+<radialGradient id="mbl-go" cx=".5" cy=".22" r=".36"><stop offset="0" stop-color="#d4af37" stop-opacity=".28"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="mbl-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="mbl-tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2cc4b" stop-opacity="0"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="mbl-cc"><rect x="118" y="88" width="64" height="28" rx="14"/></clipPath><clipPath id="mbl-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#mbl-k)"><rect width="300" height="400" fill="url(#mbl-g)"/>
+<rect width="300" height="300" fill="url(#mbl-gg)"/><rect width="300" height="300" fill="url(#mbl-go)"/>
+<path d="M18 236H282" stroke="#2e5fa3" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M28 36V236M36 36V236M28 36L36 48M28 48L36 60M28 60L36 72M28 72L36 84M28 84L36 96M28 96L36 108M28 108L36 120M28 120L36 132M28 132L36 144M28 144L36 156M28 156L36 168M28 168L36 180M28 180L36 192M28 192L36 204M28 204L36 216M28 216L36 228" stroke="#9aa2ad" stroke-opacity=".75" stroke-width="1.4"/><path d="M264 36V236M272 36V236M264 36L272 48M264 48L272 60M264 60L272 72M264 72L272 84M264 84L272 96M264 96L272 108M264 108L272 120M264 120L272 132M264 132L272 144M264 144L272 156M264 156L272 168M264 168L272 180M264 180L272 192M264 192L272 204M264 204L272 216M264 216L272 228" stroke="#9aa2ad" stroke-opacity=".75" stroke-width="1.4"/>
+<path d="M32 40L268 118M268 40L32 118" stroke="#cdd2da" stroke-opacity=".75" stroke-width="1.6"/>
+<rect x="24" y="30" width="16" height="10" rx="2" fill="#2e5fa3"/><rect x="260" y="30" width="16" height="10" rx="2" fill="#2e5fa3"/>
+<g class="mbl-pl"><path d="M150 79V88" stroke="#cdd2da" stroke-width="1.4"/><rect x="118" y="88" width="64" height="28" rx="14" fill="url(#mbl-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="123" y="92" width="54" height="20" rx="10" fill="#14161b" stroke="#7a5c12"/><path d="M138 102H162" stroke="#d4af37" stroke-width="2.2" stroke-linecap="round"/>
+<g clip-path="url(#mbl-cc)"><g transform="skewX(-24)"><rect class="mbl-gl" x="112" y="84" width="12" height="36" fill="#fff" fill-opacity=".38"/></g></g></g>
+<g class="mbl-hit"><path d="M158 79L170 79M155.7 84.7L159.9 88.9M150 87L150 99M144.3 84.7L140.1 88.9M142 79L130 79M144.3 73.3L140.1 69.1M150 71L150 59M155.7 73.3L159.9 69.1" stroke="#f2cc4b" stroke-width="1.8" stroke-linecap="round"/></g>
+<g class="mbl-bl"><g transform="translate(32 40) rotate(18.3)"><path d="M-34 0H-4" stroke="url(#mbl-tg)" stroke-width="5" stroke-linecap="round"/><circle r="6" fill="url(#mbl-pg)" stroke="#f7e08a"/></g></g>
+<path d="M102 152H198" stroke="#8c7420" stroke-width="1.2"/>
+<circle class="mbl-n" style="animation-delay:-12s" cx="102" cy="152" r="5" fill="#d4af37" stroke="#f7e08a"/><circle class="mbl-n" style="animation-delay:-8s" cx="150" cy="152" r="5" fill="#d4af37" stroke="#f7e08a"/><circle class="mbl-n" style="animation-delay:-4s" cx="198" cy="152" r="5" fill="#d4af37" stroke="#f7e08a"/>
+<path class="mbl-sk" style="animation-delay:-0s" d="M18 188h70" stroke="#74d0f4" stroke-width="2" stroke-linecap="round"/><path class="mbl-sk" style="animation-delay:-1.4s" d="M30 198h96" stroke="#74d0f4" stroke-width="2" stroke-linecap="round"/><path class="mbl-sk" style="animation-delay:-2.8s" d="M12 208h58" stroke="#74d0f4" stroke-width="2" stroke-linecap="round"/><path class="mbl-sk" style="animation-delay:-4.2s" d="M40 178h44" stroke="#74d0f4" stroke-width="2" stroke-linecap="round"/>
+<rect width="300" height="280" fill="url(#mbl-h)"/>
+<g clip-path="url(#mbl-c)"><g transform="skewX(-16)"><rect class="mbl-sw" x="-60" y="0" width="70" height="300" fill="url(#mbl-s)"/></g></g>
+<rect width="300" height="400" fill="url(#mbl-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

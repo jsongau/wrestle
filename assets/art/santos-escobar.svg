@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="ses-t" id="ses-r">
+<title id="ses-t">A ladder at centre with rungs lighting from the bottom up, two gold plates sliding in from either side and fusing into one larger plate with a glint on a cord above it, and five gold nodes climbing in turn at left</title>
+<style>
+#ses-r .ses-sw{animation:ses-sw 12s ease-in-out infinite}
+@keyframes ses-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#ses-r .ses-rg{animation:ses-rg 12s ease-in-out infinite}
+@keyframes ses-rg{0%,100%{opacity:0.25}8.3%{opacity:1}26.7%{opacity:0.25}}
+#ses-r .ses-pa{transform-origin:0px 0px;animation:ses-pa 12s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes ses-pa{0%,8%{transform:translateX(-62px);opacity:0}16%{opacity:1}40%{transform:translateX(0);opacity:1}46%,100%{transform:translateX(0);opacity:0}}
+#ses-r .ses-pb{transform-origin:0px 0px;animation:ses-pb 12s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes ses-pb{0%,8%{transform:translateX(62px);opacity:0}16%{opacity:1}40%{transform:translateX(0);opacity:1}46%,100%{transform:translateX(0);opacity:0}}
+#ses-r .ses-pu{transform-origin:150px 78px;animation:ses-pu 12s cubic-bezier(.3,0,.2,1.4) infinite}
+@keyframes ses-pu{0%,38%{transform:scale(.6);opacity:0}46%,90%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:0}}
+#ses-r .ses-gl{animation:ses-gl 12s ease-in-out infinite}
+@keyframes ses-gl{0%,52%{transform:translateX(-40px)}74%,100%{transform:translateX(100px)}}
+#ses-r .ses-n{animation:ses-n 12s ease-in-out infinite}
+@keyframes ses-n{0%,100%{opacity:0.3}10%{opacity:1}30%{opacity:0.3}}
+@media (prefers-reduced-motion:reduce){#ses-r,#ses-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="ses-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="ses-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="ses-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="ses-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="ses-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="ses-gg" cx=".24" cy=".5" r=".5"><stop offset="0" stop-color="#e11d2a" stop-opacity=".34"/><stop offset="1" stop-color="#e11d2a" stop-opacity="0"/></radialGradient>
+<radialGradient id="ses-go" cx=".56" cy=".24" r=".44"><stop offset="0" stop-color="#d4af37" stop-opacity=".34"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="ses-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="ses-lg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f4f5f7"/><stop offset=".5" stop-color="#b9c2cb"/><stop offset="1" stop-color="#565d68"/></linearGradient>
+<clipPath id="ses-cc"><rect x="112" y="62" width="76" height="32" rx="16"/></clipPath><clipPath id="ses-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#ses-k)"><rect width="300" height="400" fill="url(#ses-g)"/>
+<rect width="300" height="300" fill="url(#ses-gg)"/><rect width="300" height="300" fill="url(#ses-go)"/>
+<path d="M18 236H282" stroke="#8f1219" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M150 12V62" stroke="#9aa2ad" stroke-opacity=".6" stroke-width="1.4"/>
+<path class="ses-rg" style="animation-delay:-12s" d="M126 224H174" stroke="#f2cc4b" stroke-width="3.2" stroke-linecap="round"/><path class="ses-rg" style="animation-delay:-10s" d="M126 206H174" stroke="#f2cc4b" stroke-width="3.2" stroke-linecap="round"/><path class="ses-rg" style="animation-delay:-8s" d="M126 188H174" stroke="#f2cc4b" stroke-width="3.2" stroke-linecap="round"/><path class="ses-rg" style="animation-delay:-6s" d="M126 170H174" stroke="#f2cc4b" stroke-width="3.2" stroke-linecap="round"/><path class="ses-rg" style="animation-delay:-4s" d="M126 152H174" stroke="#f2cc4b" stroke-width="3.2" stroke-linecap="round"/><path class="ses-rg" style="animation-delay:-2s" d="M126 134H174" stroke="#f2cc4b" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M126 236V112M174 236V112" stroke="url(#ses-lg)" stroke-width="6" stroke-linecap="round"/>
+<g class="ses-pa"><rect x="124" y="66" width="52" height="24" rx="12" fill="url(#ses-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="129" y="70" width="42" height="16" rx="8" fill="#14161b" stroke="#7a5c12"/></g>
+<g class="ses-pb"><rect x="124" y="66" width="52" height="24" rx="12" fill="url(#ses-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="129" y="70" width="42" height="16" rx="8" fill="#14161b" stroke="#7a5c12"/></g>
+<g class="ses-pu"><rect x="112" y="62" width="76" height="32" rx="16" fill="url(#ses-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="117" y="66" width="66" height="24" rx="12" fill="#14161b" stroke="#7a5c12"/><path d="M134 78H166" stroke="#d4af37" stroke-width="2.6" stroke-linecap="round"/>
+<g clip-path="url(#ses-cc)"><g transform="skewX(-24)"><rect class="ses-gl" x="112" y="58" width="12" height="40" fill="#fff" fill-opacity=".38"/></g></g></g>
+<path d="M48 210V102" stroke="#8c7420" stroke-width="1.2"/>
+<circle class="ses-n" style="animation-delay:-12s" cx="48" cy="208" r="4.0" fill="#d4af37" stroke="#f7e08a"/><circle class="ses-n" style="animation-delay:-9.6s" cx="48" cy="182" r="4.5" fill="#d4af37" stroke="#f7e08a"/><circle class="ses-n" style="animation-delay:-7.2s" cx="48" cy="156" r="5.0" fill="#d4af37" stroke="#f7e08a"/><circle class="ses-n" style="animation-delay:-4.8s" cx="48" cy="130" r="5.5" fill="#d4af37" stroke="#f7e08a"/><circle class="ses-n" style="animation-delay:-2.4s" cx="48" cy="104" r="6.0" fill="#d4af37" stroke="#f7e08a"/>
+<rect width="300" height="280" fill="url(#ses-h)"/>
+<g clip-path="url(#ses-c)"><g transform="skewX(-16)"><rect class="ses-sw" x="-60" y="0" width="70" height="300" fill="url(#ses-s)"/></g></g>
+<rect width="300" height="400" fill="url(#ses-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="lgd-t" id="lgd-r">
+<title id="lgd-t">An abstract backboard and rim with a short net, a gold arc rising to strike the board and kicking back out to a ball where a gold ring flashes, twenty-seven small nodes lighting in a run along the floor, and one gold plate with two pips</title>
+<style>
+#lgd-r .lgd-sw{animation:lgd-sw 12s ease-in-out infinite}
+@keyframes lgd-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#lgd-r .lgd-k{stroke-dasharray:100 100;animation:lgd-k 12s cubic-bezier(.4,0,.5,1) infinite}
+@keyframes lgd-k{0%{stroke-dashoffset:100}46%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#lgd-r .lgd-bd{transform-origin:0px 0px;animation:lgd-bd 12s ease-in-out infinite}
+@keyframes lgd-bd{0%,30%{opacity:.5}33%{opacity:1}44%,100%{opacity:.5}}
+#lgd-r .lgd-hit{transform-box:fill-box;transform-origin:center;animation:lgd-hit 12s ease-out infinite}
+@keyframes lgd-hit{0%,46%{transform:scale(.4);opacity:0}49%{opacity:.95}76%,100%{transform:scale(1.5);opacity:0}}
+#lgd-r .lgd-bl{transform-origin:112px 104px;animation:lgd-bl 12s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes lgd-bl{0%,44%{transform:translateY(-10px)}52%,84%{transform:translateY(0)}100%{transform:translateY(-10px)}}
+#lgd-r .lgd-n{animation:lgd-n 12s linear infinite}
+@keyframes lgd-n{0%,100%{opacity:.25}4%{opacity:1}12%{opacity:.25}}
+#lgd-r .lgd-gl{animation:lgd-gl 12s ease-in-out infinite}
+@keyframes lgd-gl{0%,45%{transform:translateX(-40px)}80%,100%{transform:translateX(100px)}}
+@media (prefers-reduced-motion:reduce){#lgd-r,#lgd-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="lgd-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="lgd-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="lgd-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="lgd-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="lgd-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="lgd-gg" cx=".62" cy=".3" r=".5"><stop offset="0" stop-color="#e6683c" stop-opacity=".3"/><stop offset="1" stop-color="#e6683c" stop-opacity="0"/></radialGradient>
+<radialGradient id="lgd-go" cx=".26" cy=".2" r=".4"><stop offset="0" stop-color="#d4af37" stop-opacity=".28"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="lgd-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="lgd-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".15"/><stop offset="1" stop-color="#ffe98a"/></linearGradient>
+<clipPath id="lgd-cc"><rect x="22" y="26" width="76" height="32" rx="16"/></clipPath><clipPath id="lgd-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#lgd-k)"><rect width="300" height="400" fill="url(#lgd-g)"/>
+<rect width="300" height="300" fill="url(#lgd-gg)"/><rect width="300" height="300" fill="url(#lgd-go)"/>
+<path d="M18 236H282" stroke="#8c7420" stroke-opacity=".45" stroke-width="1.4"/>
+<g class="lgd-bd"><rect x="240" y="66" width="20" height="74" rx="2" fill="#14161b" stroke="#cdd2da" stroke-width="2"/>
+<rect x="244" y="94" width="12" height="20" fill="none" stroke="#e6683c" stroke-width="1.4"/></g>
+<path d="M250 140V236" stroke="#9aa2ad" stroke-width="4" stroke-linecap="round"/>
+<path d="M206 124L212 150M218 126L220 152M230 126L228 152M240 124L234 150M209 136H237" stroke="#cdd2da" stroke-opacity=".55" stroke-width="1.2"/>
+<ellipse cx="223" cy="124" rx="18" ry="4.4" fill="none" stroke="#e6683c" stroke-width="2.6"/>
+<path d="M48 214C80 120 180 70 238 104C200 96 150 96 112 104" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="lgd-k" pathLength="100" d="M48 214C80 120 180 70 238 104C200 96 150 96 112 104" fill="none" stroke="url(#lgd-kg)" stroke-width="4.4" stroke-linecap="round"/>
+<g class="lgd-hit"><circle cx="112" cy="104" r="20" fill="none" stroke="#f2cc4b" stroke-width="1.6"/></g>
+<g class="lgd-bl"><circle cx="112" cy="104" r="11" fill="#e6683c" stroke="#ffa057" stroke-width="1.2"/>
+<path d="M101 104H123M112 93V115M105 96Q110 104 105 112M119 96Q114 104 119 112" fill="none" stroke="#4a2338" stroke-width="1"/></g>
+<circle class="lgd-n" style="animation-delay:-12s" cx="34" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-11.6s" cx="42.6" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-11.1s" cx="51.2" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-10.7s" cx="59.8" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-10.2s" cx="68.4" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-9.8s" cx="77" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-9.3s" cx="85.6" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-8.9s" cx="94.2" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-8.4s" cx="102.8" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-8s" cx="111.4" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-7.6s" cx="120" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-7.1s" cx="128.6" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-6.7s" cx="137.2" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-6.2s" cx="145.8" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-5.8s" cx="154.4" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-5.3s" cx="163" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-4.9s" cx="171.6" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-4.4s" cx="180.2" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-4s" cx="188.8" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-3.6s" cx="197.4" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-3.1s" cx="206" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-2.7s" cx="214.6" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-2.2s" cx="223.2" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-1.8s" cx="231.8" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-1.3s" cx="240.4" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-0.9s" cx="249" cy="226" r="2.4" fill="#f2cc4b"/><circle class="lgd-n" style="animation-delay:-0.4s" cx="257.6" cy="226" r="2.4" fill="#f2cc4b"/>
+<rect x="22" y="26" width="76" height="32" rx="16" fill="url(#lgd-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="27" y="30" width="66" height="24" rx="12" fill="#14161b" stroke="#7a5c12"/><circle cx="53" cy="42" r="3" fill="#d4af37"/><circle cx="67" cy="42" r="3" fill="#d4af37"/>
+<g clip-path="url(#lgd-cc)"><g transform="skewX(-24)"><rect class="lgd-gl" x="16" y="22" width="12" height="40" fill="#fff" fill-opacity=".38"/></g></g>
+<rect width="300" height="280" fill="url(#lgd-h)"/>
+<g clip-path="url(#lgd-c)"><g transform="skewX(-16)"><rect class="lgd-sw" x="-60" y="0" width="70" height="300" fill="url(#lgd-s)"/></g></g>
+<rect width="300" height="400" fill="url(#lgd-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

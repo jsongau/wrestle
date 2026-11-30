@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="zar-t" id="zar-r">
+<title id="zar-t">A flat spinning ring with a gold dot circling it and a gold arc whipping round and down into a red shockwave, a ladder with a gold plate above it that lights, and six gold nodes, two ringed and two linked</title>
+<style>
+#zar-r .zar-sw{animation:zar-sw 12s ease-in-out infinite}
+@keyframes zar-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#zar-r .zar-sx{animation:zar-sx 12s ease-in-out infinite}
+@keyframes zar-sx{0%{transform:translateX(0)}12.5%{transform:translateX(-136px)}25%{transform:translateX(0)}37.5%{transform:translateX(-136px)}50%{transform:translateX(0)}62.5%{transform:translateX(-136px)}75%{transform:translateX(0)}87.5%{transform:translateX(-136px)}100%{transform:translateX(0)}}
+#zar-r .zar-sy{animation:zar-sy 12s ease-in-out infinite}
+@keyframes zar-sy{0%{transform:translateY(0)}6.2%{transform:translateY(18px)}12.5%{transform:translateY(0)}18.8%{transform:translateY(-18px)}25%{transform:translateY(0)}31.2%{transform:translateY(18px)}37.5%{transform:translateY(0)}43.8%{transform:translateY(-18px)}50%{transform:translateY(0)}56.2%{transform:translateY(18px)}62.5%{transform:translateY(0)}68.8%{transform:translateY(-18px)}75%{transform:translateY(0)}81.2%{transform:translateY(18px)}87.5%{transform:translateY(0)}93.8%{transform:translateY(-18px)}100%{transform:translateY(0)}}
+#zar-r .zar-k{stroke-dasharray:100 100;animation:zar-k 12s cubic-bezier(.5,0,.4,1) infinite}
+@keyframes zar-k{0%{stroke-dashoffset:100}54%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#zar-r .zar-hit{transform-box:fill-box;transform-origin:center;animation:zar-hit 12s ease-out infinite}
+@keyframes zar-hit{0%,54%{transform:scale(.4);opacity:0}57%{opacity:.95}84%,100%{transform:scale(1.5);opacity:0}}
+#zar-r .zar-w1{transform-box:fill-box;transform-origin:center;animation:zar-w1 12s ease-out infinite}
+@keyframes zar-w1{0%,54%{transform:scale(.2);opacity:0}56%{opacity:.9}80%,100%{transform:scale(1.5);opacity:0}}
+#zar-r .zar-lp{transform-origin:0px 0px;animation:zar-lp 12s ease-in-out infinite}
+@keyframes zar-lp{0%,58%{opacity:.4}70%,92%{opacity:1}100%{opacity:.4}}
+#zar-r .zar-n{animation:zar-n 12s ease-in-out infinite}
+@keyframes zar-n{0%,100%{opacity:0.3}8.3%{opacity:1}26.7%{opacity:0.3}}
+@media (prefers-reduced-motion:reduce){#zar-r,#zar-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="zar-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="zar-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="zar-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="zar-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="zar-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="zar-gg" cx=".56" cy=".34" r=".56"><stop offset="0" stop-color="#e11d2a" stop-opacity=".36"/><stop offset="1" stop-color="#e11d2a" stop-opacity="0"/></radialGradient>
+<radialGradient id="zar-go" cx=".14" cy=".22" r=".36"><stop offset="0" stop-color="#d4af37" stop-opacity=".22"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="zar-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="zar-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#e11d2a" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><clipPath id="zar-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#zar-k)"><rect width="300" height="400" fill="url(#zar-g)"/>
+<rect width="300" height="300" fill="url(#zar-gg)"/><rect width="300" height="300" fill="url(#zar-go)"/>
+<path d="M18 236H282" stroke="#8f1219" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M38 236L42 104M78 236L74 104M38.4 222.8H77.6M39.1 200.8H76.9M39.7 178.8H76.3M40.4 156.8H75.6M41.1 134.8H74.9M41.7 112.8H74.3" stroke="#9aa2ad" stroke-width="3" stroke-linecap="round"/>
+<path d="M58 64V84" stroke="#565d68" stroke-width="1.2"/>
+<g class="zar-lp"><rect x="27" y="71" width="62" height="26" rx="13" fill="url(#zar-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="32" y="75" width="52" height="18" rx="9" fill="#14161b" stroke="#7a5c12"/><path d="M48 84H68" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/></g>
+<ellipse cx="168" cy="124" rx="68" ry="18" fill="none" stroke="#f2cc4b" stroke-opacity=".4" stroke-width="1.4" stroke-dasharray="4 4"/>
+<ellipse cx="168" cy="124" rx="52" ry="13" fill="none" stroke="#e11d2a" stroke-opacity=".35" stroke-width="1"/>
+<g class="zar-sx"><g class="zar-sy"><circle cx="236" cy="124" r="5.5" fill="#ffe98a"/></g></g>
+<path d="M236 124C236 150 196 160 168 150C128 138 120 190 132 232" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="zar-k" pathLength="100" d="M236 124C236 150 196 160 168 150C128 138 120 190 132 232" fill="none" stroke="url(#zar-kg)" stroke-width="4.6" stroke-linecap="round"/>
+<ellipse class="zar-w1" cx="132" cy="234" rx="38" ry="5.7" fill="none" stroke="#ff6b70" stroke-width="1.6"/>
+<g class="zar-hit"><path d="M120.7 225.9L100.1 218.4M123.3 221.8L116 214.9M127.2 219L118.5 198.8M132 218L132 208M136.8 219L145.5 198.8M140.7 221.8L148 214.9M143.3 225.9L163.9 218.4" stroke="#ff3b48" stroke-width="2.2" stroke-linecap="round"/></g>
+<path d="M176 64L268 24" stroke="#8c7420" stroke-width="1.2"/>
+<circle class="zar-n" style="animation-delay:-12s" cx="176" cy="64" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="zar-n" style="animation-delay:-10s" cx="194" cy="56" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="zar-n" style="animation-delay:-8s" cx="212" cy="48" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="zar-n" style="animation-delay:-6s" cx="232" cy="39" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="zar-n" style="animation-delay:-4s" cx="250" cy="31" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="zar-n" style="animation-delay:-2s" cx="268" cy="23" r="4.4" fill="#d4af37" stroke="#f7e08a"/>
+<circle cx="212" cy="48" r="10" fill="none" stroke="#f2cc4b" stroke-width="1.2"/><circle cx="232" cy="39" r="10" fill="none" stroke="#f2cc4b" stroke-width="1.2"/>
+<path d="M250 31L268 23" stroke="#f2cc4b" stroke-width="3"/>
+<rect width="300" height="280" fill="url(#zar-h)"/>
+<g clip-path="url(#zar-c)"><g transform="skewX(-16)"><rect class="zar-sw" x="-60" y="0" width="70" height="300" fill="url(#zar-s)"/></g></g>
+<rect width="300" height="400" fill="url(#zar-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

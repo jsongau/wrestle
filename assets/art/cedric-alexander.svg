@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="cdx-t" id="cdx-r">
+<title id="cdx-t">Cables strung between truss posts crossing off centre with a gold plate swaying from the crossing, a high gold arc diving off a post into a burst, and a large gold plate with a glint</title>
+<style>
+#cdx-r .cdx-sw{animation:cdx-sw 12s ease-in-out infinite}
+@keyframes cdx-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#cdx-r .cdx-pl{transform-origin:176px 116px;animation:cdx-pl 10s ease-in-out infinite}
+@keyframes cdx-pl{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+#cdx-r .cdx-cb{animation:cdx-cb 10s ease-in-out infinite}
+@keyframes cdx-cb{0%,100%{opacity:0.5}50%{opacity:1}}
+#cdx-r .cdx-k{stroke-dasharray:100 100;animation:cdx-k 10s cubic-bezier(.45,0,.6,1) infinite}
+@keyframes cdx-k{0%{stroke-dashoffset:100}48%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#cdx-r .cdx-hit{transform-box:fill-box;transform-origin:center;animation:cdx-hit 10s ease-out infinite}
+@keyframes cdx-hit{0%,48%{transform:scale(.4);opacity:0}51%{opacity:.95}78%,100%{transform:scale(1.5);opacity:0}}
+#cdx-r .cdx-gl{animation:cdx-gl 12s ease-in-out infinite}
+@keyframes cdx-gl{0%,45%{transform:translateX(-40px)}80%,100%{transform:translateX(100px)}}
+@media (prefers-reduced-motion:reduce){#cdx-r,#cdx-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="cdx-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="cdx-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="cdx-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="cdx-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="cdx-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="cdx-gg" cx=".5" cy=".4" r=".56"><stop offset="0" stop-color="#00c765" stop-opacity=".3"/><stop offset="1" stop-color="#00c765" stop-opacity="0"/></radialGradient>
+<radialGradient id="cdx-go" cx=".2" cy=".7" r=".4"><stop offset="0" stop-color="#d4af37" stop-opacity=".26"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="cdx-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="cdx-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="cdx-cc"><rect x="36" y="182" width="76" height="32" rx="16"/></clipPath><clipPath id="cdx-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#cdx-k)"><rect width="300" height="400" fill="url(#cdx-g)"/>
+<rect width="300" height="300" fill="url(#cdx-gg)"/><rect width="300" height="300" fill="url(#cdx-go)"/>
+<path d="M18 236H282" stroke="#00964b" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M30 92V236M270 92V236" stroke="#b9c2cb" stroke-width="4" stroke-linecap="round"/>
+<path d="M30 92L270 136M270 92L30 152" stroke="#9aa2ad" stroke-width="1.6" stroke-opacity=".6"/>
+<path class="cdx-cb" d="M30 92L270 136M270 92L30 152" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="30" cy="92" r="4" fill="#00c765"/><circle cx="270" cy="92" r="4" fill="#00c765"/>
+<g class="cdx-pl"><path d="M176 116V136" stroke="#e8eaed" stroke-width="1.4"/><rect x="150" y="137" width="52" height="22" rx="11" fill="url(#cdx-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="155" y="141" width="42" height="14" rx="7" fill="#14161b" stroke="#7a5c12"/></g>
+<circle cx="176" cy="116" r="3.4" fill="#f2cc4b" stroke="#f7e08a"/>
+<path d="M262 108C246 40 140 48 112 230" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="cdx-k" pathLength="100" d="M262 108C246 40 140 48 112 230" fill="none" stroke="url(#cdx-kg)" stroke-width="4" stroke-linecap="round"/>
+<g class="cdx-hit"><path d="M100.7 225.9L81.9 219.1M103.3 221.8L96 214.9M107.2 219L99.3 200.6M112 218L112 208M116.8 219L124.7 200.6M120.7 221.8L128 214.9M123.3 225.9L142.1 219.1" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/></g>
+<rect x="36" y="182" width="76" height="32" rx="16" fill="url(#cdx-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="41" y="186" width="66" height="24" rx="12" fill="#14161b" stroke="#7a5c12"/><path d="M62 198H86" stroke="#d4af37" stroke-width="2.2" stroke-linecap="round"/>
+<g clip-path="url(#cdx-cc)"><g transform="skewX(-24)"><rect class="cdx-gl" x="30" y="178" width="12" height="40" fill="#fff" fill-opacity=".38"/></g></g>
+<rect width="300" height="280" fill="url(#cdx-h)"/>
+<g clip-path="url(#cdx-c)"><g transform="skewX(-16)"><rect class="cdx-sw" x="-60" y="0" width="70" height="300" fill="url(#cdx-s)"/></g></g>
+<rect width="300" height="400" fill="url(#cdx-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

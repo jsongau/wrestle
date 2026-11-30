@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="kkn-t" id="kkn-r">
+<title id="kkn-t">A corner post with three ropes and a gold arc leaving the top rope and landing in a shockwave, a flat disc ring turning at the apex, a gold plate with a glint, two gold nodes and gold speed streaks racing right</title>
+<style>
+#kkn-r .kkn-sw{animation:kkn-sw 12s ease-in-out infinite}
+@keyframes kkn-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#kkn-r .kkn-k{stroke-dasharray:100 100;animation:kkn-k 12s cubic-bezier(.4,0,.75,.6) infinite}
+@keyframes kkn-k{0%{stroke-dashoffset:100}46%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#kkn-r .kkn-hit{transform-box:fill-box;transform-origin:center;animation:kkn-hit 12s ease-out infinite}
+@keyframes kkn-hit{0%,46%{transform:scale(.4);opacity:0}49%{opacity:.95}76%,100%{transform:scale(1.5);opacity:0}}
+#kkn-r .kkn-w1{transform-box:fill-box;transform-origin:center;animation:kkn-w1 12s ease-out infinite}
+@keyframes kkn-w1{0%,46%{transform:scale(.2);opacity:0}48%{opacity:.9}72%,100%{transform:scale(1.5);opacity:0}}
+#kkn-r .kkn-r1{animation:kkn-r1 12s ease-in-out infinite}
+@keyframes kkn-r1{0%,100%{opacity:0.5}50%{opacity:1}}
+#kkn-r .kkn-uf{transform-box:fill-box;transform-origin:center;animation:kkn-uf 6s ease-in-out infinite}
+@keyframes kkn-uf{0%,100%{transform:scaleX(1)}25%{transform:scaleX(.35)}50%{transform:scaleX(1)}75%{transform:scaleX(.35)}}
+#kkn-r .kkn-n{animation:kkn-n 12s ease-in-out infinite}
+@keyframes kkn-n{0%,100%{opacity:0.35}25%{opacity:1}60%{opacity:0.35}}
+#kkn-r .kkn-gl{animation:kkn-gl 12s ease-in-out infinite}
+@keyframes kkn-gl{0%,45%{transform:translateX(-40px)}80%,100%{transform:translateX(90px)}}
+#kkn-r .kkn-sk{animation:kkn-sk 6s linear infinite}
+@keyframes kkn-sk{0%,50%{transform:translateX(-60px);opacity:0}10%,60%{opacity:.9}42%,92%,100%{transform:translateX(260px);opacity:0}}
+@media (prefers-reduced-motion:reduce){#kkn-r,#kkn-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="kkn-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="kkn-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="kkn-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="kkn-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="kkn-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="kkn-gg" cx=".6" cy=".44" r=".56"><stop offset="0" stop-color="#d4af37" stop-opacity=".36"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<radialGradient id="kkn-go" cx=".2" cy=".3" r=".4"><stop offset="0" stop-color="#1e73be" stop-opacity=".26"/><stop offset="1" stop-color="#1e73be" stop-opacity="0"/></radialGradient>
+<linearGradient id="kkn-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="kkn-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a5c12" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="kkn-cc"><rect x="206" y="28" width="68" height="30" rx="15"/></clipPath><clipPath id="kkn-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#kkn-k)"><rect width="300" height="400" fill="url(#kkn-g)"/>
+<rect width="300" height="300" fill="url(#kkn-gg)"/><rect width="300" height="300" fill="url(#kkn-go)"/>
+<path d="M18 236H282" stroke="#8c7420" stroke-opacity=".45" stroke-width="1.4"/>
+<path class="kkn-sk" style="animation-delay:-0s" d="M18 188h70" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/><path class="kkn-sk" style="animation-delay:-1.4s" d="M30 198h96" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/><path class="kkn-sk" style="animation-delay:-2.8s" d="M12 208h58" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/><path class="kkn-sk" style="animation-delay:-4.2s" d="M40 178h44" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/>
+<path d="M244 186H160M244 222H160" stroke="#9aa2ad" stroke-opacity=".55" stroke-width="2"/>
+<path class="kkn-r1" d="M244 150H160" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round"/>
+<path d="M244 132V236" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="238" y="130" width="12" height="16" rx="3" fill="#8c7420"/>
+<path d="M244 148C232 40 130 30 92 226" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="kkn-k" pathLength="100" d="M244 148C232 40 130 30 92 226" fill="none" stroke="url(#kkn-kg)" stroke-width="4.6" stroke-linecap="round"/>
+<g class="kkn-uf"><ellipse cx="188" cy="72" rx="22" ry="5.5" fill="none" stroke="#f7e08a" stroke-width="1.6"/><ellipse cx="188" cy="72" rx="9" ry="2.4" fill="#d4af37" fill-opacity=".6"/></g>
+<ellipse class="kkn-w1" cx="92" cy="234" rx="40" ry="6" fill="none" stroke="#f2cc4b" stroke-width="1.6"/>
+<g class="kkn-hit"><path d="M80.7 225.9L60.1 218.4M83.3 221.8L76 214.9M87.2 219L78.5 198.8M92 218L92 208M96.8 219L105.5 198.8M100.7 221.8L108 214.9M103.3 225.9L123.9 218.4" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/></g>
+<rect x="206" y="28" width="68" height="30" rx="15" fill="url(#kkn-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="211" y="32" width="58" height="22" rx="11" fill="#14161b" stroke="#7a5c12"/><path d="M228 43H252" stroke="#d4af37" stroke-width="2.2" stroke-linecap="round"/>
+<g clip-path="url(#kkn-cc)"><g transform="skewX(-24)"><rect class="kkn-gl" x="200" y="24" width="12" height="38" fill="#fff" fill-opacity=".38"/></g></g>
+<path d="M40 44H76" stroke="#8c7420" stroke-width="1.2"/>
+<circle class="kkn-n" style="animation-delay:-12s" cx="40" cy="44" r="5.5" fill="#d4af37" stroke="#f7e08a" stroke-width="1.2"/><circle class="kkn-n" style="animation-delay:-6s" cx="76" cy="44" r="5.5" fill="#d4af37" stroke="#f7e08a" stroke-width="1.2"/>
+<rect width="300" height="280" fill="url(#kkn-h)"/>
+<g clip-path="url(#kkn-c)"><g transform="skewX(-16)"><rect class="kkn-sw" x="-60" y="0" width="70" height="300" fill="url(#kkn-s)"/></g></g>
+<rect width="300" height="400" fill="url(#kkn-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

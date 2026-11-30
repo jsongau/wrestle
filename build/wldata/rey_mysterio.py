@@ -264,10 +264,10 @@ DATA = dict(
                  name="Latino World Order",
                  members="Eddie Guerrero (founder), Rey Mysterio; revived by Mysterio with Santos "
                          "Escobar, Cruz Del Toro, Joaquin Wilde, Zelina Vega",
-                 desc="Eddie Guerrero's WCW faction, revived by Mysterio in WWE in 2022 as a "
+                 desc="Eddie Guerrero's WCW faction, revived by Mysterio in WWE on March 31, 2023 as a "
                       "tribute with a working roster. The LWO gave the 2023-24 SmackDown midcard "
                       "its identity and made Mysterio the standing patron of WWE's lucha "
-                      "generation — the same role the storyline keeps writing for him against "
+                      "generation. It is the same role the storyline keeps writing for him against "
                       "Penta, Dragon Lee and the rest."),
             dict(era="WCW &middot; 1999&ndash;2000",
                  name="Filthy Animals",

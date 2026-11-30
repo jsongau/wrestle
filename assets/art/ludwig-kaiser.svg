@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="lkr-t" id="lkr-r">
+<title id="lkr-t">A large gold node joined by a high arc to a smaller node that lights as a light runs along the arc, a gold plate with a glint, four nodes lighting in turn, a corner post with a swinging tag rope and a gold bar cut in two</title>
+<style>
+#lkr-r .lkr-sw{animation:lkr-sw 12s ease-in-out infinite}
+@keyframes lkr-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#lkr-r .lkr-tr{stroke-dasharray:8 92;animation:lkr-tr 12s linear infinite}
+@keyframes lkr-tr{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+#lkr-r .lkr-sn{transform-origin:0px 0px;animation:lkr-sn 12s ease-in-out infinite}
+@keyframes lkr-sn{0%,86%{opacity:.35}93%,99%{opacity:1}100%{opacity:.35}}
+#lkr-r .lkr-sh{transform-origin:0px 0px;animation:lkr-sh 12s ease-in-out infinite}
+@keyframes lkr-sh{0%,86%{opacity:0}93%,99%{opacity:.9}100%{opacity:0}}
+#lkr-r .lkr-n{animation:lkr-n 12s ease-in-out infinite}
+@keyframes lkr-n{0%,100%{opacity:0.3}12.5%{opacity:1}35%{opacity:0.3}}
+#lkr-r .lkr-tg{transform-origin:248px 138px;animation:lkr-tg 6s ease-in-out infinite}
+@keyframes lkr-tg{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+#lkr-r .lkr-sg{animation:lkr-sg 14s ease-in-out infinite}
+@keyframes lkr-sg{0%,100%{opacity:0.45}25%{opacity:1}60%{opacity:0.45}}
+#lkr-r .lkr-gl{animation:lkr-gl 12s ease-in-out infinite}
+@keyframes lkr-gl{0%,45%{transform:translateX(-40px)}80%,100%{transform:translateX(90px)}}
+@media (prefers-reduced-motion:reduce){#lkr-r,#lkr-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="lkr-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="lkr-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="lkr-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="lkr-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="lkr-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="lkr-gg" cx=".5" cy=".3" r=".56"><stop offset="0" stop-color="#d4af37" stop-opacity=".32"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<radialGradient id="lkr-go" cx=".8" cy=".62" r=".4"><stop offset="0" stop-color="#e11d2a" stop-opacity=".24"/><stop offset="1" stop-color="#e11d2a" stop-opacity="0"/></radialGradient>
+<linearGradient id="lkr-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<clipPath id="lkr-cc"><rect x="118" y="80" width="64" height="28" rx="14"/></clipPath><clipPath id="lkr-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#lkr-k)"><rect width="300" height="400" fill="url(#lkr-g)"/>
+<rect width="300" height="300" fill="url(#lkr-gg)"/><rect width="300" height="300" fill="url(#lkr-go)"/>
+<path d="M18 236H282" stroke="#8c7420" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M54 112C74 30 226 30 246 112" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/>
+<path class="lkr-tr" pathLength="100" d="M54 112C74 30 226 30 246 112" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<circle cx="54" cy="112" r="11" fill="url(#lkr-pg)" stroke="#f7e08a" stroke-width="1.4"/>
+<circle cx="54" cy="112" r="17" fill="none" stroke="#8c7420"/>
+<circle class="lkr-sh" cx="246" cy="112" r="15" fill="none" stroke="#f2cc4b" stroke-width="1.4"/>
+<circle class="lkr-sn" cx="246" cy="112" r="7.5" fill="#d4af37" stroke="#f7e08a" stroke-width="1.2"/>
+<rect x="118" y="80" width="64" height="28" rx="14" fill="url(#lkr-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="123" y="84" width="54" height="20" rx="10" fill="#14161b" stroke="#7a5c12"/><path d="M138 94H162" stroke="#d4af37" stroke-width="2.2" stroke-linecap="round"/>
+<g clip-path="url(#lkr-cc)"><g transform="skewX(-24)"><rect class="lkr-gl" x="112" y="76" width="12" height="36" fill="#fff" fill-opacity=".38"/></g></g>
+<path d="M96 142H204" stroke="#8c7420" stroke-width="1.2"/>
+<circle class="lkr-n" style="animation-delay:-12s" cx="96" cy="142" r="4.6" fill="#d4af37" stroke="#f7e08a"/><circle class="lkr-n" style="animation-delay:-9s" cx="132" cy="142" r="4.6" fill="#d4af37" stroke="#f7e08a"/><circle class="lkr-n" style="animation-delay:-6s" cx="168" cy="142" r="4.6" fill="#d4af37" stroke="#f7e08a"/><circle class="lkr-n" style="animation-delay:-3s" cx="204" cy="142" r="4.6" fill="#d4af37" stroke="#f7e08a"/>
+<path d="M250 186H176M250 222H176" stroke="#9aa2ad" stroke-opacity=".55" stroke-width="2"/>
+<path d="M250 150H176" stroke="#9aa2ad" stroke-opacity=".8" stroke-width="2.2"/>
+<g class="lkr-tg"><path d="M246 140C236 156 240 174 232 194" fill="none" stroke="#e8eaed" stroke-width="3" stroke-linecap="round"/><circle cx="232" cy="196" r="3" fill="#e8eaed"/></g>
+<path d="M250 132V236" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="244" y="130" width="12" height="16" rx="3" fill="#8f1219"/>
+<rect class="lkr-sg" style="animation-delay:-14s" x="34" y="206" width="45.5" height="8" rx="2" fill="url(#lkr-pg)" stroke="#f7e08a" stroke-width=".8"/><rect class="lkr-sg" style="animation-delay:-7s" x="83.5" y="206" width="68.5" height="8" rx="2" fill="url(#lkr-pg)" stroke="#f7e08a" stroke-width=".8"/>
+<rect width="300" height="280" fill="url(#lkr-h)"/>
+<g clip-path="url(#lkr-c)"><g transform="skewX(-16)"><rect class="lkr-sw" x="-60" y="0" width="70" height="300" fill="url(#lkr-s)"/></g></g>
+<rect width="300" height="400" fill="url(#lkr-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

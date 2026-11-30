@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="bkd-t" id="bkd-r">
+<title id="bkd-t">A gold arc that runs off a corner post on the right, flips back over itself and drives down into a shockwave, two gold plates lighting in turn, and a long gold bar arriving from the left edge with a short sliver after it</title>
+<style>
+#bkd-r .bkd-sw{animation:bkd-sw 12s ease-in-out infinite}
+@keyframes bkd-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#bkd-r .bkd-k{stroke-dasharray:100 100;animation:bkd-k 12s cubic-bezier(.45,0,.5,1) infinite}
+@keyframes bkd-k{0%{stroke-dashoffset:100}50%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#bkd-r .bkd-hit{transform-box:fill-box;transform-origin:center;animation:bkd-hit 12s ease-out infinite}
+@keyframes bkd-hit{0%,50%{transform:scale(.4);opacity:0}53%{opacity:.95}80%,100%{transform:scale(1.5);opacity:0}}
+#bkd-r .bkd-w1{transform-box:fill-box;transform-origin:center;animation:bkd-w1 12s ease-out infinite}
+@keyframes bkd-w1{0%,50%{transform:scale(.2);opacity:0}52%{opacity:.9}76%,100%{transform:scale(1.5);opacity:0}}
+#bkd-r .bkd-r1{animation:bkd-r1 12s ease-in-out infinite}
+@keyframes bkd-r1{0%,100%{opacity:0.5}50%{opacity:1}}
+#bkd-r .bkd-lt{animation:bkd-lt 12s linear infinite}
+@keyframes bkd-lt{0%,49%{transform:translateX(0);opacity:0}50%{transform:translateX(0);opacity:1}97%{transform:translateX(286px);opacity:1}98%,100%{transform:translateX(286px);opacity:0}}
+#bkd-r .bkd-pl{animation:bkd-pl 12s ease-in-out infinite}
+@keyframes bkd-pl{0%,100%{opacity:0.4}25%{opacity:1}60%{opacity:0.4}}
+@media (prefers-reduced-motion:reduce){#bkd-r,#bkd-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="bkd-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="bkd-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="bkd-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="bkd-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="bkd-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="bkd-gg" cx=".56" cy=".42" r=".56"><stop offset="0" stop-color="#6b21a8" stop-opacity=".48"/><stop offset="1" stop-color="#6b21a8" stop-opacity="0"/></radialGradient>
+<radialGradient id="bkd-go" cx=".8" cy=".14" r=".4"><stop offset="0" stop-color="#1e73be" stop-opacity=".3"/><stop offset="1" stop-color="#1e73be" stop-opacity="0"/></radialGradient>
+<linearGradient id="bkd-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="bkd-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="bkd-bc"><rect x="0" y="54" width="260" height="8"/></clipPath><clipPath id="bkd-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#bkd-k)"><rect width="300" height="400" fill="url(#bkd-g)"/>
+<rect width="300" height="300" fill="url(#bkd-gg)"/><rect width="300" height="300" fill="url(#bkd-go)"/>
+<path d="M18 236H282" stroke="#6b21a8" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M140 186H244M140 222H244" stroke="#9aa2ad" stroke-opacity=".55" stroke-width="2"/>
+<path class="bkd-r1" d="M140 150H244" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round"/>
+<path d="M244 132V236" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="238" y="130" width="12" height="16" rx="3" fill="#6b21a8"/>
+<path d="M240 136C216 62 114 46 102 112C94 170 158 200 196 232" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="bkd-k" pathLength="100" d="M240 136C216 62 114 46 102 112C94 170 158 200 196 232" fill="none" stroke="url(#bkd-kg)" stroke-width="4.4" stroke-linecap="round"/>
+<ellipse class="bkd-w1" cx="196" cy="234" rx="40" ry="6" fill="none" stroke="#c084fc" stroke-width="1.6"/>
+<g class="bkd-hit"><path d="M184.7 225.9L165.9 219.1M187.3 221.8L180 214.9M191.2 219L183.3 200.6M196 218L196 208M200.8 219L208.7 200.6M204.7 221.8L212 214.9M207.3 225.9L226.1 219.1" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/></g>
+<rect x="0" y="54" width="260" height="8" rx="2" fill="url(#bkd-pg)" stroke="#f7e08a" stroke-width=".8"/><rect x="265" y="54" width="4.7" height="8" rx="1" fill="url(#bkd-pg)" stroke="#f7e08a" stroke-width=".8"/>
+<g clip-path="url(#bkd-bc)"><rect class="bkd-lt" opacity="0" x="-26" y="54" width="24" height="8" fill="#fff" fill-opacity=".7"/></g>
+<g class="bkd-pl" style="animation-delay:-12s"><rect x="180" y="21" width="52" height="22" rx="11" fill="url(#bkd-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="185" y="25" width="42" height="14" rx="7" fill="#14161b" stroke="#7a5c12"/></g>
+<g class="bkd-pl" style="animation-delay:-6s"><rect x="236" y="21" width="52" height="22" rx="11" fill="url(#bkd-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="241" y="25" width="42" height="14" rx="7" fill="#14161b" stroke="#7a5c12"/></g>
+<rect width="300" height="280" fill="url(#bkd-h)"/>
+<g clip-path="url(#bkd-c)"><g transform="skewX(-16)"><rect class="bkd-sw" x="-60" y="0" width="70" height="300" fill="url(#bkd-s)"/></g></g>
+<rect width="300" height="400" fill="url(#bkd-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

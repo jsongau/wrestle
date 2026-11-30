@@ -16,7 +16,7 @@ sources: web (verified 2026-11-09)
 ## Status as of 2026-11-09
 - Inactive. Final match August 2011 (JCW Legends and Icons). Source: https://en.wikipedia.org/wiki/The_Midnight_Express_(professional_wrestling)
 - Bobby Eaton died August 4, 2021, at home in Nashville, Tennessee, age 62. Cause not reported; he died in his sleep. His wife Donna died June 26, 2021. Sources: https://en.wikipedia.org/wiki/Bobby_Eaton ; https://www.si.com/wrestling/2021/08/05/bobby-eaton-midnight-express-death ; https://www.wrestlinginc.com/news/2021/08/pro-wrestling-legend-bobby-eaton-passes-away-at-age-62
-- Dennis Condrey died in March 2026, age 74; reported March 21, 2026; Dax Harwood announced it on Instagram and started a GoFundMe for his widow. Cause not disclosed. Sources: https://www.si.com/fannation/wrestling/wrestling-news/midnight-express-founder-dennis-condrey-dies-at-the-age-of-74 ; https://prowrestling.net/site/2026/03/21/dennis-condrey-of-the-midnight-express-died-at-age-74/
+- Dennis Condrey died in March 2026, age 74 per SI and ProWrestling.net (⚑ Wikipedia and POST Wrestling give 76, matching a February 1, 1950 birth date; see data/dennis-condrey.md); reported March 21, 2026; Dax Harwood announced it on Instagram and started a GoFundMe for his widow. Cause not disclosed. Sources: https://www.si.com/fannation/wrestling/wrestling-news/midnight-express-founder-dennis-condrey-dies-at-the-age-of-74 ; https://prowrestling.net/site/2026/03/21/dennis-condrey-of-the-midnight-express-died-at-age-74/
 - ⚑ Condrey's exact date: prowrestling.net says "Friday night" (March 20, 2026); SI gives no date. Page says March 2026.
 - Stan Lane: listed as living (age 72) on Wikipedia. Source: https://en.wikipedia.org/wiki/Stan_Lane
 

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="tmt-t" id="tmt-r">
+<title id="tmt-t">Two heavy gold rings linked through each other and rocking slowly, seven gold nodes on an arc lighting in turn above them, and a gold bar cut in four</title>
+<style>
+#tmt-r .tmt-sw{animation:tmt-sw 12s ease-in-out infinite}
+@keyframes tmt-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#tmt-r .tmt-rg{transform-origin:150px 150px;animation:tmt-rg 12s ease-in-out infinite}
+@keyframes tmt-rg{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+#tmt-r .tmt-n{animation:tmt-n 14s ease-in-out infinite}
+@keyframes tmt-n{0%,100%{opacity:0.3}7.1%{opacity:1}24.3%{opacity:0.3}}
+#tmt-r .tmt-sg{animation:tmt-sg 14s ease-in-out infinite}
+@keyframes tmt-sg{0%,100%{opacity:0.45}12.5%{opacity:1}35%{opacity:0.45}}
+@media (prefers-reduced-motion:reduce){#tmt-r,#tmt-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="tmt-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="tmt-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="tmt-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="tmt-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="tmt-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="tmt-gg" cx=".5" cy=".44" r=".56"><stop offset="0" stop-color="#e11d2a" stop-opacity=".4"/><stop offset="1" stop-color="#e11d2a" stop-opacity="0"/></radialGradient>
+<radialGradient id="tmt-go" cx=".5" cy=".14" r=".44"><stop offset="0" stop-color="#1e73be" stop-opacity=".3"/><stop offset="1" stop-color="#1e73be" stop-opacity="0"/></radialGradient>
+<linearGradient id="tmt-pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient><clipPath id="tmt-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#tmt-k)"><rect width="300" height="400" fill="url(#tmt-g)"/>
+<rect width="300" height="300" fill="url(#tmt-gg)"/><rect width="300" height="300" fill="url(#tmt-go)"/>
+<path d="M18 236H282" stroke="#e11d2a" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M60 74L90 63L120 54.9L150 52L180 54.9L210 63L240 74" fill="none" stroke="#8c7420" stroke-width="1.2"/><circle class="tmt-n" style="animation-delay:-14s" cx="60" cy="74" r="5" fill="#d4af37" stroke="#f7e08a"/><circle class="tmt-n" style="animation-delay:-12s" cx="90" cy="63" r="5" fill="#d4af37" stroke="#f7e08a"/><circle class="tmt-n" style="animation-delay:-10s" cx="120" cy="54.9" r="5" fill="#d4af37" stroke="#f7e08a"/><circle class="tmt-n" style="animation-delay:-8s" cx="150" cy="52" r="5" fill="#d4af37" stroke="#f7e08a"/><circle class="tmt-n" style="animation-delay:-6s" cx="180" cy="54.9" r="5" fill="#d4af37" stroke="#f7e08a"/><circle class="tmt-n" style="animation-delay:-4s" cx="210" cy="63" r="5" fill="#d4af37" stroke="#f7e08a"/><circle class="tmt-n" style="animation-delay:-2s" cx="240" cy="74" r="5" fill="#d4af37" stroke="#f7e08a"/>
+<g class="tmt-rg"><circle cx="124" cy="150" r="44" fill="none" stroke="#7a5c12" stroke-width="11"/>
+<circle cx="124" cy="150" r="44" fill="none" stroke="url(#tmt-pg)" stroke-width="7"/>
+<circle cx="176" cy="150" r="44" fill="none" stroke="#7a5c12" stroke-width="11"/>
+<circle cx="176" cy="150" r="44" fill="none" stroke="url(#tmt-pg)" stroke-width="7"/>
+<path d="M137.6 108.2A44 44 0 0 1 159.6 124.1" fill="none" stroke="#7a5c12" stroke-width="11"/>
+<path d="M136.1 107.7A44 44 0 0 1 160.5 125.4" fill="none" stroke="url(#tmt-pg)" stroke-width="7"/></g>
+<rect class="tmt-sg" style="animation-delay:-14s" x="80" y="222" width="27.8" height="8" rx="2" fill="url(#tmt-pg)" stroke="#f7e08a" stroke-width=".8"/><rect class="tmt-sg" style="animation-delay:-10.5s" x="110.8" y="222" width="78.7" height="8" rx="2" fill="url(#tmt-pg)" stroke="#f7e08a" stroke-width=".8"/><rect class="tmt-sg" style="animation-delay:-7s" x="192.5" y="222" width="12.6" height="8" rx="2" fill="url(#tmt-pg)" stroke="#f7e08a" stroke-width=".8"/><rect class="tmt-sg" style="animation-delay:-3.5s" x="208.1" y="222" width="11.9" height="8" rx="2" fill="url(#tmt-pg)" stroke="#f7e08a" stroke-width=".8"/>
+<rect width="300" height="280" fill="url(#tmt-h)"/>
+<g clip-path="url(#tmt-c)"><g transform="skewX(-16)"><rect class="tmt-sw" x="-60" y="0" width="70" height="300" fill="url(#tmt-s)"/></g></g>
+<rect width="300" height="400" fill="url(#tmt-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

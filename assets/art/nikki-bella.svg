@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="nkb-t" id="nkb-r">
+<title id="nkb-t">Two identical gold gems that trade places over and under each other and back, half a gold ring cut by the card edge, a long gold bar filling slowly past a flashing tick beside a short sliver, and one bright spark</title>
+<style>
+#nkb-r .nkb-sw{animation:nkb-sw 12s ease-in-out infinite}
+@keyframes nkb-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#nkb-r .nkb-ga{animation:nkb-ga 12s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes nkb-ga{0%,28%{transform:translate(0,0)}39%{transform:translate(38.0px,-30px)}50%,78%{transform:translate(76px,0)}89%{transform:translate(38.0px,30px)}100%{transform:translate(0,0)}}
+#nkb-r .nkb-gb{animation:nkb-gb 12s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes nkb-gb{0%,28%{transform:translate(0,0)}39%{transform:translate(-38.0px,30px)}50%,78%{transform:translate(-76px,0)}89%{transform:translate(-38.0px,-30px)}100%{transform:translate(0,0)}}
+#nkb-r .nkb-hf{animation:nkb-hf 12s ease-in-out infinite}
+@keyframes nkb-hf{0%,100%{opacity:0.6}50%{opacity:1}}
+#nkb-r .nkb-fl{transform-box:fill-box;transform-origin:0 50%;animation:nkb-fl 12s linear infinite}
+@keyframes nkb-fl{0%{transform:scaleX(0)}90%{transform:scaleX(1)}100%{transform:scaleX(1)}}
+#nkb-r .nkb-tk{animation:nkb-tk 12s linear infinite}
+@keyframes nkb-tk{0%,86%{opacity:.35}88%{opacity:1}100%{opacity:.5}}
+#nkb-r .nkb-sp{animation:nkb-sp 6s ease-in-out infinite}
+@keyframes nkb-sp{0%,100%{opacity:0.3}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#nkb-r,#nkb-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="nkb-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="nkb-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="nkb-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="nkb-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="nkb-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="nkb-gg" cx=".54" cy=".42" r=".56"><stop offset="0" stop-color="#f07ac0" stop-opacity=".38"/><stop offset="1" stop-color="#f07ac0" stop-opacity="0"/></radialGradient>
+<radialGradient id="nkb-go" cx=".14" cy=".14" r=".36"><stop offset="0" stop-color="#d4af37" stop-opacity=".26"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="nkb-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient><clipPath id="nkb-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#nkb-k)"><rect width="300" height="400" fill="url(#nkb-g)"/>
+<rect width="300" height="300" fill="url(#nkb-gg)"/><rect width="300" height="300" fill="url(#nkb-go)"/>
+<path d="M18 236H282" stroke="#8c2a66" stroke-opacity=".45" stroke-width="1.4"/>
+<circle class="nkb-hf" cx="12" cy="62" r="36" fill="none" stroke="url(#nkb-pg)" stroke-width="5"/><circle cx="12" cy="62" r="27" fill="none" stroke="#8c7420" stroke-width="1.2"/>
+<ellipse cx="150" cy="150" rx="38" ry="30" fill="none" stroke="#9aa2ad" stroke-opacity=".4" stroke-width="1.2" stroke-dasharray="3 4"/><g transform="translate(112 150)"><g class="nkb-ga"><path d="M0 -20L14.4 0L0 20L-14.4 0Z" fill="url(#nkb-pg)" stroke="#f7e08a" stroke-width="1.4" stroke-linejoin="round"/><path d="M0 -20L0 20M-14.4 0H14.4" stroke="#7a5c12" stroke-width=".8"/></g></g><g transform="translate(188 150)"><g class="nkb-gb"><path d="M0 -20L14.4 0L0 20L-14.4 0Z" fill="url(#nkb-pg)" stroke="#f7e08a" stroke-width="1.4" stroke-linejoin="round"/><path d="M0 -20L0 20M-14.4 0H14.4" stroke="#7a5c12" stroke-width=".8"/></g></g>
+<rect x="40" y="212" width="3.5" height="10" rx="1" fill="url(#nkb-pg)" stroke="#f7e08a" stroke-width=".8"/>
+<rect x="46.5" y="212" width="213.5" height="10" rx="2" fill="#39414c" stroke="#565d68" stroke-width=".8"/>
+<rect class="nkb-fl" x="46.5" y="212" width="213.5" height="10" rx="2" fill="url(#nkb-pg)" stroke="#f7e08a" stroke-width=".8"/>
+<path class="nkb-tk" d="M255.7 205V229" stroke="#f4f5f7" stroke-width="1.4"/>
+<path class="nkb-sp" d="M244 47L247.3 58L244 69L240.7 58ZM233 58L244 54.7L255 58L244 61.3Z" fill="#f7e08a"/>
+<rect width="300" height="280" fill="url(#nkb-h)"/>
+<g clip-path="url(#nkb-c)"><g transform="skewX(-16)"><rect class="nkb-sw" x="-60" y="0" width="70" height="300" fill="url(#nkb-s)"/></g></g>
+<rect width="300" height="400" fill="url(#nkb-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

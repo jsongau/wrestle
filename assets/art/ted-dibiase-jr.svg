@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="tdj-t" id="tdj-r">
+<title id="tdj-t">Three gold nodes rising on a line with a light running up it, a gold plate set with three gems lifting off the middle node and settling above the third, and a gold bar cut in two</title>
+<style>
+#tdj-r .tdj-sw{animation:tdj-sw 12s ease-in-out infinite}
+@keyframes tdj-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#tdj-r .tdj-ln{stroke-dasharray:14 86;animation:tdj-ln 8s linear infinite}
+@keyframes tdj-ln{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+#tdj-r .tdj-mp{animation:tdj-mp 12s cubic-bezier(.45,0,.3,1) infinite}
+@keyframes tdj-mp{0%,12%{transform:translate(-62px,46px);opacity:0}20%{opacity:1}44%,88%{transform:translate(0,0);opacity:1}100%{transform:translate(0,0);opacity:0}}
+#tdj-r .tdj-n{animation:tdj-n 8s ease-in-out infinite}
+@keyframes tdj-n{0%,100%{opacity:0.45}16.7%{opacity:1}43.3%{opacity:0.45}}
+#tdj-r .tdj-sg{animation:tdj-sg 14s ease-in-out infinite}
+@keyframes tdj-sg{0%,100%{opacity:0.45}25%{opacity:1}60%{opacity:0.45}}
+@media (prefers-reduced-motion:reduce){#tdj-r,#tdj-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="tdj-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="tdj-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="tdj-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="tdj-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="tdj-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="tdj-gg" cx=".46" cy=".46" r=".56"><stop offset="0" stop-color="#1e73be" stop-opacity=".36"/><stop offset="1" stop-color="#1e73be" stop-opacity="0"/></radialGradient>
+<radialGradient id="tdj-go" cx=".66" cy=".22" r=".4"><stop offset="0" stop-color="#d4af37" stop-opacity=".3"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="tdj-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient><clipPath id="tdj-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#tdj-k)"><rect width="300" height="400" fill="url(#tdj-g)"/>
+<rect width="300" height="300" fill="url(#tdj-gg)"/><rect width="300" height="300" fill="url(#tdj-go)"/>
+<path d="M18 236H282" stroke="#1e73be" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M64 218L126 172L188 126" stroke="#8c7420" stroke-width="2"/>
+<path class="tdj-ln" pathLength="100" d="M64 218L126 172L188 126" stroke="#f7e08a" stroke-width="2.6" stroke-linecap="round"/>
+<circle class="tdj-n" style="animation-delay:-8s" cx="64" cy="218" r="5.4" fill="#d4af37" stroke="#f7e08a" stroke-width="1.2"/><circle class="tdj-n" style="animation-delay:-5.3s" cx="126" cy="172" r="6.4" fill="#d4af37" stroke="#f7e08a" stroke-width="1.2"/><circle class="tdj-n" style="animation-delay:-2.7s" cx="188" cy="126" r="7.4" fill="#d4af37" stroke="#f7e08a" stroke-width="1.2"/>
+<g class="tdj-mp"><rect x="150" y="74" width="76" height="32" rx="16" fill="url(#tdj-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="155" y="78" width="66" height="24" rx="12" fill="#14161b" stroke="#7a5c12"/>
+<circle cx="168" cy="90" r="3.4" fill="#5aa9ff" stroke="#f7e08a" stroke-width=".8"/><circle cx="188" cy="90" r="4.6" fill="#e11d2a" stroke="#f7e08a" stroke-width=".8"/><circle cx="208" cy="90" r="3.4" fill="#5aa9ff" stroke="#f7e08a" stroke-width=".8"/></g>
+<rect class="tdj-sg" style="animation-delay:-14s" x="30" y="40" width="34.1" height="8" rx="2" fill="url(#tdj-pg)" stroke="#f7e08a" stroke-width=".8"/><rect class="tdj-sg" style="animation-delay:-7s" x="67.1" y="40" width="72.9" height="8" rx="2" fill="url(#tdj-pg)" stroke="#f7e08a" stroke-width=".8"/>
+<rect width="300" height="280" fill="url(#tdj-h)"/>
+<g clip-path="url(#tdj-c)"><g transform="skewX(-16)"><rect class="tdj-sw" x="-60" y="0" width="70" height="300" fill="url(#tdj-s)"/></g></g>
+<rect width="300" height="400" fill="url(#tdj-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

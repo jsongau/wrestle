@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="mjn-t" id="mjn-r">
+<title id="mjn-t">Two corner posts and ring ropes with the top rope snapped in the middle and both frayed ends swaying, a dashed outline of a plate flickering above the break and never filling, a solid gold plate with a glint, and two gold nodes</title>
+<style>
+#mjn-r .mjn-sw{animation:mjn-sw 12s ease-in-out infinite}
+@keyframes mjn-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#mjn-r .mjn-el{transform-origin:56px 150px;animation:mjn-el 8s ease-in-out infinite}
+@keyframes mjn-el{0%,100%{transform:rotate(0)}50%{transform:rotate(5deg)}}
+#mjn-r .mjn-er{transform-origin:250px 150px;animation:mjn-er 8s ease-in-out infinite}
+@keyframes mjn-er{0%,100%{transform:rotate(0)}50%{transform:rotate(-5deg)}}
+#mjn-r .mjn-gh{animation:mjn-gh 6s steps(1) infinite}
+@keyframes mjn-gh{0%,100%{opacity:.55}20%{opacity:.15}24%{opacity:.6}52%{opacity:.1}58%{opacity:.5}}
+#mjn-r .mjn-n{animation:mjn-n 12s ease-in-out infinite}
+@keyframes mjn-n{0%,100%{opacity:0.35}25%{opacity:1}60%{opacity:0.35}}
+#mjn-r .mjn-gl{animation:mjn-gl 12s ease-in-out infinite}
+@keyframes mjn-gl{0%,45%{transform:translateX(-40px)}80%,100%{transform:translateX(90px)}}
+@media (prefers-reduced-motion:reduce){#mjn-r,#mjn-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="mjn-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="mjn-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="mjn-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="mjn-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="mjn-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="mjn-gg" cx=".5" cy=".46" r=".56"><stop offset="0" stop-color="#5aa9ff" stop-opacity=".34"/><stop offset="1" stop-color="#5aa9ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="mjn-go" cx=".2" cy=".14" r=".4"><stop offset="0" stop-color="#f07ac0" stop-opacity=".26"/><stop offset="1" stop-color="#f07ac0" stop-opacity="0"/></radialGradient>
+<linearGradient id="mjn-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<clipPath id="mjn-cc"><rect x="196" y="34" width="64" height="28" rx="14"/></clipPath><clipPath id="mjn-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#mjn-k)"><rect width="300" height="400" fill="url(#mjn-g)"/>
+<rect width="300" height="300" fill="url(#mjn-gg)"/><rect width="300" height="300" fill="url(#mjn-go)"/>
+<path d="M18 236H282" stroke="#5aa9ff" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M56 186H250M56 222H250" stroke="#9aa2ad" stroke-opacity=".6" stroke-width="2"/>
+<g class="mjn-el"><path d="M56 150Q100 152 134 170" fill="none" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round"/>
+<path d="M137 170L144 170M135.5 172.6L137.5 176.1M132.5 172.6L129 178.7M131 170L127 170M132.5 167.4L129 161.3M135.5 167.4L137.5 163.9" stroke="#f2cc4b" stroke-width="1.2" stroke-linecap="round"/></g>
+<g class="mjn-er"><path d="M250 150Q206 152 172 172" fill="none" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round"/>
+<path d="M175 172L182 172M173.5 174.6L175.5 178.1M170.5 174.6L167 180.7M169 172L165 172M170.5 169.4L167 163.3M173.5 169.4L175.5 165.9" stroke="#f2cc4b" stroke-width="1.2" stroke-linecap="round"/></g>
+<path d="M56 132V236" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="50" y="130" width="12" height="16" rx="3" fill="#5aa9ff"/><path d="M250 132V236" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="244" y="130" width="12" height="16" rx="3" fill="#f07ac0"/>
+<rect class="mjn-gh" x="121" y="94" width="64" height="28" rx="14" fill="none" stroke="#f7e08a" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="196" y="34" width="64" height="28" rx="14" fill="url(#mjn-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="201" y="38" width="54" height="20" rx="10" fill="#14161b" stroke="#7a5c12"/><path d="M218 48H238" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/>
+<g clip-path="url(#mjn-cc)"><g transform="skewX(-24)"><rect class="mjn-gl" x="190" y="30" width="12" height="36" fill="#fff" fill-opacity=".38"/></g></g>
+<path d="M42 48H68" stroke="#8c7420" stroke-width="1.2"/>
+<circle class="mjn-n" style="animation-delay:-12s" cx="42" cy="48" r="5.4" fill="#d4af37" stroke="#f7e08a"/><circle class="mjn-n" style="animation-delay:-6s" cx="68" cy="48" r="5.4" fill="#d4af37" stroke="#f7e08a"/>
+<rect width="300" height="280" fill="url(#mjn-h)"/>
+<g clip-path="url(#mjn-c)"><g transform="skewX(-16)"><rect class="mjn-sw" x="-60" y="0" width="70" height="300" fill="url(#mjn-s)"/></g></g>
+<rect width="300" height="400" fill="url(#mjn-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

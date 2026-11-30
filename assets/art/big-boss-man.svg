@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="bbm-t" id="bbm-r">
+<title id="bbm-t">A tall pole with an abstract baton resting flat on its top and a glint running along it, a jail cell of silver bars whose door slides shut as a small gold lock lights, and four gold nodes stepping up above the cell, the last ringed</title>
+<style>
+#bbm-r .bbm-sw{animation:bbm-sw 12s ease-in-out infinite}
+@keyframes bbm-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#bbm-r .bbm-bt{transform-origin:80px 78px;animation:bbm-bt 12s ease-in-out infinite}
+@keyframes bbm-bt{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+#bbm-r .bbm-gl{animation:bbm-gl 12s ease-in-out infinite}
+@keyframes bbm-gl{0%,45%{transform:translateX(-60px)}80%,100%{transform:translateX(150px)}}
+#bbm-r .bbm-dr{transform-origin:0px 0px;animation:bbm-dr 12s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes bbm-dr{0%,12%{transform:translateX(56px)}30%,82%{transform:translateX(0)}96%,100%{transform:translateX(56px)}}
+#bbm-r .bbm-lk{transform-origin:0px 0px;animation:bbm-lk 12s ease-in-out infinite}
+@keyframes bbm-lk{0%,29%{opacity:.2}33%,80%{opacity:1}90%,100%{opacity:.2}}
+#bbm-r .bbm-tr{stroke-dasharray:14 86;animation:bbm-tr 12s linear infinite}
+@keyframes bbm-tr{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+#bbm-r .bbm-n{animation:bbm-n 12s ease-in-out infinite}
+@keyframes bbm-n{0%,100%{opacity:0.3}12.5%{opacity:1}35%{opacity:0.3}}
+@media (prefers-reduced-motion:reduce){#bbm-r,#bbm-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="bbm-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="bbm-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="bbm-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="bbm-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="bbm-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="bbm-gg" cx=".66" cy=".5" r=".5"><stop offset="0" stop-color="#2e5fa3" stop-opacity=".36"/><stop offset="1" stop-color="#2e5fa3" stop-opacity="0"/></radialGradient>
+<radialGradient id="bbm-go" cx=".28" cy=".2" r=".4"><stop offset="0" stop-color="#d4af37" stop-opacity=".3"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="bbm-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="bbm-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a414c"/><stop offset=".5" stop-color="#20242c"/><stop offset="1" stop-color="#0c0d10"/></linearGradient>
+<clipPath id="bbm-cl"><rect x="26" y="65" width="108" height="10" rx="5" transform="rotate(0 80 70)"/></clipPath>
+<clipPath id="bbm-cw"><rect x="142" y="98" width="122" height="140"/></clipPath><clipPath id="bbm-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#bbm-k)"><rect width="300" height="400" fill="url(#bbm-g)"/>
+<rect width="300" height="300" fill="url(#bbm-gg)"/><rect width="300" height="300" fill="url(#bbm-go)"/>
+<path d="M18 236H282" stroke="#2e5fa3" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M80 236V76" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="80" cy="236" rx="22" ry="4" fill="#000" fill-opacity=".45"/>
+<g class="bbm-bt"><rect x="26" y="65" width="108" height="10" rx="5" transform="rotate(0 80 70)" fill="url(#bbm-bg)" stroke="#9aa2ad" stroke-width="1.4"/>
+<g clip-path="url(#bbm-cl)"><path d="M42 60v20M47 60v20M52 60v20" stroke="#565d68" stroke-width="1.6"/>
+<g transform="skewX(-24)"><rect class="bbm-gl" x="60" y="50" width="12" height="40" fill="#fff" fill-opacity=".5"/></g></g></g>
+<path d="M142 236V100H262V236" fill="none" stroke="#b9c2cb" stroke-width="3"/>
+<path class="bbm-tr" pathLength="100" d="M142 236V100H262V236" fill="none" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round"/>
+<path d="M152 100V236M170 100V236M188 100V236" stroke="#9aa2ad" stroke-width="3.4"/>
+<path d="M142 168H200" stroke="#9aa2ad" stroke-opacity=".7" stroke-width="2"/>
+<g clip-path="url(#bbm-cw)"><g class="bbm-dr"><path d="M202 100V236M202 168H262" stroke="#cdd2da" stroke-width="2.4"/>
+<path d="M210 100V236M228 100V236M246 100V236" stroke="#cdd2da" stroke-width="3.4"/>
+<g class="bbm-lk"><rect x="196" y="160" width="12" height="16" rx="3" fill="url(#bbm-pg)" stroke="#f7e08a"/></g></g></g>
+<path d="M170 64L196 56L222 48L248 40" stroke="#8c7420" stroke-width="1.2"/>
+<circle class="bbm-n" style="animation-delay:-12s" cx="170" cy="64" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="bbm-n" style="animation-delay:-9s" cx="196" cy="56" r="4.9" fill="#d4af37" stroke="#f7e08a"/><circle class="bbm-n" style="animation-delay:-6s" cx="222" cy="48" r="5.4" fill="#d4af37" stroke="#f7e08a"/><circle class="bbm-n" style="animation-delay:-3s" cx="248" cy="40" r="5.9" fill="#d4af37" stroke="#f7e08a"/>
+<circle cx="248" cy="40" r="12" fill="none" stroke="#f2cc4b" stroke-width="1.2"/>
+<rect width="300" height="280" fill="url(#bbm-h)"/>
+<g clip-path="url(#bbm-c)"><g transform="skewX(-16)"><rect class="bbm-sw" x="-60" y="0" width="70" height="300" fill="url(#bbm-s)"/></g></g>
+<rect width="300" height="400" fill="url(#bbm-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

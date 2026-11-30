@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="rds-t" id="rds-r">
+<title id="rds-t">Three gold plates in a triangle lighting in turn as a gold line draws round them, a small crown settling over the top plate, and a gold crescent kick sweeping up off the mat into a strike with a red burst</title>
+<style>
+#rds-r .rds-sw{animation:rds-sw 12s ease-in-out infinite}
+@keyframes rds-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#rds-r .rds-tl{stroke-dasharray:100 100;animation:rds-tl 12s linear infinite}
+@keyframes rds-tl{0%{stroke-dashoffset:100}36%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#rds-r .rds-pl{animation:rds-pl 12s ease-in-out infinite}
+@keyframes rds-pl{0%,100%{opacity:0.35}16.7%{opacity:1}43.3%{opacity:0.35}}
+#rds-r .rds-cr{transform-origin:150px 50px;animation:rds-cr 12s cubic-bezier(.3,0,.2,1.3) infinite}
+@keyframes rds-cr{0%,36%{transform:translateY(-14px);opacity:0}46%,84%{transform:translateY(0);opacity:1}94%,100%{transform:translateY(0);opacity:0}}
+#rds-r .rds-k{stroke-dasharray:100 100;animation:rds-k 12s cubic-bezier(.7,0,.2,1) infinite}
+@keyframes rds-k{0%{stroke-dashoffset:100}58%,84%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#rds-r .rds-hit{transform-box:fill-box;transform-origin:center;animation:rds-hit 12s ease-out infinite}
+@keyframes rds-hit{0%,58%{transform:scale(.4);opacity:0}61%{opacity:.95}88%,100%{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){#rds-r,#rds-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="rds-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="rds-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="rds-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="rds-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="rds-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="rds-gg" cx=".3" cy=".62" r=".56"><stop offset="0" stop-color="#e11d2a" stop-opacity=".34"/><stop offset="1" stop-color="#e11d2a" stop-opacity="0"/></radialGradient>
+<radialGradient id="rds-go" cx=".5" cy=".24" r=".44"><stop offset="0" stop-color="#d4af37" stop-opacity=".32"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="rds-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="rds-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a5c12" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient><clipPath id="rds-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#rds-k)"><rect width="300" height="400" fill="url(#rds-g)"/>
+<rect width="300" height="300" fill="url(#rds-gg)"/><rect width="300" height="300" fill="url(#rds-go)"/>
+<path d="M18 236H282" stroke="#8f1219" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M150 74L196 128L104 128Z" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="2"/>
+<path class="rds-tl" pathLength="100" d="M150 74L196 128L104 128Z" fill="none" stroke="#f2cc4b" stroke-width="2" stroke-linejoin="round"/>
+<g class="rds-pl" style="animation-delay:-12s"><rect x="124" y="62" width="52" height="24" rx="12" fill="url(#rds-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="129" y="66" width="42" height="16" rx="8" fill="#14161b" stroke="#7a5c12"/><path d="M142 74H158" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/></g><g class="rds-pl" style="animation-delay:-8s"><rect x="170" y="116" width="52" height="24" rx="12" fill="url(#rds-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="175" y="120" width="42" height="16" rx="8" fill="#14161b" stroke="#7a5c12"/><path d="M188 128H204" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/></g><g class="rds-pl" style="animation-delay:-4s"><rect x="78" y="116" width="52" height="24" rx="12" fill="url(#rds-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="83" y="120" width="42" height="16" rx="8" fill="#14161b" stroke="#7a5c12"/><path d="M96 128H112" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/></g>
+<g class="rds-cr"><path d="M130 56L130 40.2L140 48.1L150 34L160 48.1L170 40.2L170 56Z" fill="url(#rds-pg)" stroke="#f7e08a" stroke-width="1.2" stroke-linejoin="round"/><circle cx="130" cy="40.2" r="2.4" fill="#f7e08a"/><circle cx="150" cy="34" r="2.4" fill="#f7e08a"/><circle cx="170" cy="40.2" r="2.4" fill="#f7e08a"/></g>
+<path d="M50 234C58 207 126 184 238 188" fill="none" stroke="#e11d2a" stroke-opacity="0.2" stroke-width="1.2"/><path d="M56 232C64 214 128 192 228 192" fill="none" stroke="#e11d2a" stroke-opacity="0.1" stroke-width="1.2"/><path d="M62 230C70 221 130 200 218 196" fill="none" stroke="#e11d2a" stroke-opacity="0.1" stroke-width="1.2"/>
+<path d="M44 236C52 200 124 176 248 184" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="rds-k" pathLength="100" d="M44 236C52 200 124 176 248 184" fill="none" stroke="url(#rds-kg)" stroke-width="4.6" stroke-linecap="round"/>
+<g class="rds-hit"><path d="M262 184L278 184M260.1 189.9L265.8 194M255.1 193.5L260 208.7M248.9 193.5L246.7 200.2M243.9 189.9L231 199.3M242 184L235 184M243.9 178.1L231 168.7M248.9 174.5L246.7 167.8M255.1 174.5L260 159.3M260.1 178.1L265.8 174" stroke="#ff3b48" stroke-width="2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#rds-h)"/>
+<g clip-path="url(#rds-c)"><g transform="skewX(-16)"><rect class="rds-sw" x="-60" y="0" width="70" height="300" fill="url(#rds-s)"/></g></g>
+<rect width="300" height="400" fill="url(#rds-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

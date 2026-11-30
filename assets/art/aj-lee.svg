@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="ajl-t" id="ajl-r">
+<title id="ajl-t">A web of eight gold spokes and four rings lighting from the centre outward, a dotted line of hops along the floor with a light skipping along it, a gold plate with a glint, and a gold bar cut in three</title>
+<style>
+#ajl-r .ajl-sw{animation:ajl-sw 12s ease-in-out infinite}
+@keyframes ajl-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#ajl-r .ajl-wb{animation:ajl-wb 10s ease-in-out infinite}
+@keyframes ajl-wb{0%,100%{opacity:0.2}12.5%{opacity:1}35%{opacity:0.2}}
+#ajl-r .ajl-hp{stroke-dasharray:4 96;animation:ajl-hp 8s linear infinite}
+@keyframes ajl-hp{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+#ajl-r .ajl-sg{animation:ajl-sg 14s ease-in-out infinite}
+@keyframes ajl-sg{0%,100%{opacity:0.45}16.7%{opacity:1}43.3%{opacity:0.45}}
+#ajl-r .ajl-gl{animation:ajl-gl 12s ease-in-out infinite}
+@keyframes ajl-gl{0%,45%{transform:translateX(-40px)}80%,100%{transform:translateX(90px)}}
+@media (prefers-reduced-motion:reduce){#ajl-r,#ajl-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="ajl-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="ajl-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="ajl-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="ajl-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="ajl-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="ajl-gg" cx=".58" cy=".36" r=".56"><stop offset="0" stop-color="#6b21a8" stop-opacity=".5"/><stop offset="1" stop-color="#6b21a8" stop-opacity="0"/></radialGradient>
+<radialGradient id="ajl-go" cx=".2" cy=".12" r=".4"><stop offset="0" stop-color="#d4af37" stop-opacity=".28"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="ajl-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<clipPath id="ajl-cc"><rect x="40" y="27" width="60" height="24" rx="12"/></clipPath><clipPath id="ajl-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#ajl-k)"><rect width="300" height="400" fill="url(#ajl-g)"/>
+<rect width="300" height="300" fill="url(#ajl-gg)"/><rect width="300" height="300" fill="url(#ajl-go)"/>
+<path d="M18 244H282" stroke="#6b21a8" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M178 140L178 66M178 140L230.3 87.7M178 140L252 140M178 140L230.3 192.3M178 140L178 214M178 140L125.7 192.3M178 140L104 140M178 140L125.7 87.7" stroke="#d4af37" stroke-opacity=".75" stroke-width="1.4"/>
+<path d="M178 122Q183.9 125.7 190.7 127.3Q192.3 134.1 196 140Q192.3 145.9 190.7 152.7Q183.9 154.3 178 158Q172.1 154.3 165.3 152.7Q163.7 145.9 160 140Q163.7 134.1 165.3 127.3Q172.1 125.7 178 122" fill="none" stroke="#9aa2ad" stroke-opacity=".35" stroke-width="1.2"/><path d="M178 104Q189.8 111.4 203.5 114.5Q206.6 128.2 214 140Q206.6 151.8 203.5 165.5Q189.8 168.6 178 176Q166.2 168.6 152.5 165.5Q149.4 151.8 142 140Q149.4 128.2 152.5 114.5Q166.2 111.4 178 104" fill="none" stroke="#9aa2ad" stroke-opacity=".35" stroke-width="1.2"/><path d="M178 86Q195.8 97.1 216.2 101.8Q220.9 122.2 232 140Q220.9 157.8 216.2 178.2Q195.8 182.9 178 194Q160.2 182.9 139.8 178.2Q135.1 157.8 124 140Q135.1 122.2 139.8 101.8Q160.2 97.1 178 86" fill="none" stroke="#9aa2ad" stroke-opacity=".35" stroke-width="1.2"/><path d="M178 68Q201.7 82.8 228.9 89.1Q235.2 116.3 250 140Q235.2 163.7 228.9 190.9Q201.7 197.2 178 212Q154.3 197.2 127.1 190.9Q120.8 163.7 106 140Q120.8 116.3 127.1 89.1Q154.3 82.8 178 68" fill="none" stroke="#9aa2ad" stroke-opacity=".35" stroke-width="1.2"/>
+<path class="ajl-wb" style="animation-delay:-10s" d="M178 122Q183.9 125.7 190.7 127.3Q192.3 134.1 196 140Q192.3 145.9 190.7 152.7Q183.9 154.3 178 158Q172.1 154.3 165.3 152.7Q163.7 145.9 160 140Q163.7 134.1 165.3 127.3Q172.1 125.7 178 122" fill="none" stroke="#f2cc4b" stroke-width="2" stroke-linejoin="round"/><path class="ajl-wb" style="animation-delay:-7.5s" d="M178 104Q189.8 111.4 203.5 114.5Q206.6 128.2 214 140Q206.6 151.8 203.5 165.5Q189.8 168.6 178 176Q166.2 168.6 152.5 165.5Q149.4 151.8 142 140Q149.4 128.2 152.5 114.5Q166.2 111.4 178 104" fill="none" stroke="#f2cc4b" stroke-width="2" stroke-linejoin="round"/><path class="ajl-wb" style="animation-delay:-5s" d="M178 86Q195.8 97.1 216.2 101.8Q220.9 122.2 232 140Q220.9 157.8 216.2 178.2Q195.8 182.9 178 194Q160.2 182.9 139.8 178.2Q135.1 157.8 124 140Q135.1 122.2 139.8 101.8Q160.2 97.1 178 86" fill="none" stroke="#f2cc4b" stroke-width="2" stroke-linejoin="round"/><path class="ajl-wb" style="animation-delay:-2.5s" d="M178 68Q201.7 82.8 228.9 89.1Q235.2 116.3 250 140Q235.2 163.7 228.9 190.9Q201.7 197.2 178 212Q154.3 197.2 127.1 190.9Q120.8 163.7 106 140Q120.8 116.3 127.1 89.1Q154.3 82.8 178 68" fill="none" stroke="#f2cc4b" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="178" cy="140" r="3.4" fill="#f7e08a"/>
+<path d="M30 236Q50 196 78 236Q98 196 126 236Q146 196 174 236Q194 196 222 236Q242 196 270 236" fill="none" stroke="#c9a6f2" stroke-opacity=".5" stroke-width="1.6" stroke-dasharray="2 6" stroke-linecap="round"/>
+<path class="ajl-hp" pathLength="100" d="M30 236Q50 196 78 236Q98 196 126 236Q146 196 174 236Q194 196 222 236Q242 196 270 236" fill="none" stroke="#f7e08a" stroke-width="7" stroke-linecap="round"/>
+<rect x="40" y="27" width="60" height="24" rx="12" fill="url(#ajl-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="45" y="31" width="50" height="16" rx="8" fill="#14161b" stroke="#7a5c12"/><path d="M60 39H80" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/>
+<g clip-path="url(#ajl-cc)"><g transform="skewX(-24)"><rect class="ajl-gl" x="34" y="23" width="12" height="32" fill="#fff" fill-opacity=".38"/></g></g>
+<rect class="ajl-sg" style="animation-delay:-14s" x="34" y="64" width="65.4" height="8" rx="2" fill="url(#ajl-pg)" stroke="#f7e08a" stroke-width=".8"/><rect class="ajl-sg" style="animation-delay:-9.3s" x="102.4" y="64" width="10.6" height="8" rx="2" fill="url(#ajl-pg)" stroke="#f7e08a" stroke-width=".8"/><rect class="ajl-sg" style="animation-delay:-4.7s" x="116" y="64" width="14" height="8" rx="2" fill="url(#ajl-pg)" stroke="#f7e08a" stroke-width=".8"/>
+<rect width="300" height="280" fill="url(#ajl-h)"/>
+<g clip-path="url(#ajl-c)"><g transform="skewX(-16)"><rect class="ajl-sw" x="-60" y="0" width="70" height="300" fill="url(#ajl-s)"/></g></g>
+<rect width="300" height="400" fill="url(#ajl-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

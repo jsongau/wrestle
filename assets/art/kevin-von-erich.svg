@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="kvo-t" id="kvo-r">
+<title id="kvo-t">A corner post with the top rope lit gold, a gold arc leaving it high and flattening into a wide shockwave, two bare footprints lighting in turn, a gold bar cut in five segments, and one gold plate with a glint</title>
+<style>
+#kvo-r .kvo-sw{animation:kvo-sw 12s ease-in-out infinite}
+@keyframes kvo-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#kvo-r .kvo-k{stroke-dasharray:100 100;animation:kvo-k 13s cubic-bezier(.45,0,.7,.6) infinite}
+@keyframes kvo-k{0%{stroke-dashoffset:100}46%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#kvo-r .kvo-hit{transform-box:fill-box;transform-origin:center;animation:kvo-hit 13s ease-out infinite}
+@keyframes kvo-hit{0%,46%{transform:scale(.4);opacity:0}49%{opacity:.95}76%,100%{transform:scale(1.5);opacity:0}}
+#kvo-r .kvo-w1{transform-box:fill-box;transform-origin:center;animation:kvo-w1 13s ease-out infinite}
+@keyframes kvo-w1{0%,46%{transform:scale(.2);opacity:0}48%{opacity:.9}72%,100%{transform:scale(1.5);opacity:0}}
+#kvo-r .kvo-r1{animation:kvo-r1 13s ease-in-out infinite}
+@keyframes kvo-r1{0%,100%{opacity:0.5}50%{opacity:1}}
+#kvo-r .kvo-ft{animation:kvo-ft 6.5s ease-in-out infinite}
+@keyframes kvo-ft{0%,100%{opacity:0.2}25%{opacity:0.95}60%{opacity:0.2}}
+#kvo-r .kvo-sg{animation:kvo-sg 14s ease-in-out infinite}
+@keyframes kvo-sg{0%,100%{opacity:0.35}10%{opacity:1}30%{opacity:0.35}}
+#kvo-r .kvo-gl{animation:kvo-gl 13s ease-in-out infinite}
+@keyframes kvo-gl{0%,45%{transform:translateX(-40px)}80%,100%{transform:translateX(90px)}}
+@media (prefers-reduced-motion:reduce){#kvo-r,#kvo-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="kvo-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="kvo-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="kvo-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="kvo-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="kvo-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="kvo-gg" cx=".3" cy=".5" r=".56"><stop offset="0" stop-color="#1e73be" stop-opacity=".36"/><stop offset="1" stop-color="#1e73be" stop-opacity="0"/></radialGradient>
+<radialGradient id="kvo-go" cx=".76" cy=".3" r=".42"><stop offset="0" stop-color="#d4af37" stop-opacity=".3"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="kvo-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="kvo-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="kvo-cc"><rect x="208" y="28" width="64" height="28" rx="14"/></clipPath><clipPath id="kvo-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#kvo-k)"><rect width="300" height="400" fill="url(#kvo-g)"/>
+<rect width="300" height="300" fill="url(#kvo-gg)"/><rect width="300" height="300" fill="url(#kvo-go)"/>
+<path d="M18 236H282" stroke="#2e5fa3" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M60 186H146M60 222H146" stroke="#9aa2ad" stroke-opacity=".55" stroke-width="2"/>
+<path class="kvo-r1" d="M60 150H146" stroke="#f2cc4b" stroke-width="3" stroke-linecap="round"/>
+<path d="M60 132V236" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="54" y="130" width="12" height="16" rx="3" fill="#2e5fa3"/>
+<path d="M60 148C76 30 178 30 200 226" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="kvo-k" pathLength="100" d="M60 148C76 30 178 30 200 226" fill="none" stroke="url(#kvo-kg)" stroke-width="4.6" stroke-linecap="round"/>
+<ellipse class="kvo-w1" cx="200" cy="234" rx="52" ry="7.8" fill="none" stroke="#5b93d6" stroke-width="2"/>
+<g class="kvo-hit"><path d="M188.7 225.9L168.1 218.4M190.5 222.7L182.5 216.6M193.1 220.2L180.5 202.1M196.4 218.6L193.4 209M200 218L200 196M203.6 218.6L206.6 209M206.9 220.2L219.5 202.1M209.5 222.7L217.5 216.6M211.3 225.9L231.9 218.4" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/></g>
+<g class="kvo-ft" style="animation-delay:-6.5s" fill="#e8eaed"><path d="M236 202.2C244.8 202.2 243.5 188.5 243.5 181C243.5 172.2 238.5 169.8 233.5 171C228.5 172.2 228.5 182.2 229.8 189.8C231 198.5 229.8 202.2 236 202.2Z"/><circle cx="241.8" cy="165.5" r="2.9"/><circle cx="237" cy="162.8" r="2.5"/><circle cx="232.8" cy="163.2" r="2.2"/><circle cx="229.2" cy="165.5" r="2"/><circle cx="226.8" cy="168.8" r="1.8"/></g>
+<g class="kvo-ft" style="animation-delay:-3.2s" fill="#e8eaed"><path d="M260 166.2C251.2 166.2 252.5 152.5 252.5 145C252.5 136.2 257.5 133.8 262.5 135C267.5 136.2 267.5 146.2 266.2 153.8C265 162.5 266.2 166.2 260 166.2Z"/><circle cx="254.2" cy="129.5" r="2.9"/><circle cx="259" cy="126.8" r="2.5"/><circle cx="263.2" cy="127.2" r="2.2"/><circle cx="266.8" cy="129.5" r="2"/><circle cx="269.2" cy="132.8" r="1.8"/></g>
+<rect class="kvo-sg" style="animation-delay:-14s" x="30" y="38" width="17.6" height="8" rx="2" fill="url(#kvo-pg)" stroke="#f7e08a" stroke-width=".8"/><rect class="kvo-sg" style="animation-delay:-11.2s" x="50.6" y="38" width="18" height="8" rx="2" fill="url(#kvo-pg)" stroke="#f7e08a" stroke-width=".8"/><rect class="kvo-sg" style="animation-delay:-8.4s" x="71.6" y="38" width="3.8" height="8" rx="2" fill="url(#kvo-pg)" stroke="#f7e08a" stroke-width=".8"/><rect class="kvo-sg" style="animation-delay:-5.6s" x="78.5" y="38" width="25.1" height="8" rx="2" fill="url(#kvo-pg)" stroke="#f7e08a" stroke-width=".8"/><rect class="kvo-sg" style="animation-delay:-2.8s" x="106.5" y="38" width="23.5" height="8" rx="2" fill="url(#kvo-pg)" stroke="#f7e08a" stroke-width=".8"/>
+<rect x="208" y="28" width="64" height="28" rx="14" fill="url(#kvo-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="213" y="32" width="54" height="20" rx="10" fill="#14161b" stroke="#7a5c12"/><path d="M228 42H252" stroke="#d4af37" stroke-width="2.2" stroke-linecap="round"/>
+<g clip-path="url(#kvo-cc)"><g transform="skewX(-24)"><rect class="kvo-gl" x="202" y="24" width="12" height="36" fill="#fff" fill-opacity=".38"/></g></g>
+<rect width="300" height="280" fill="url(#kvo-h)"/>
+<g clip-path="url(#kvo-c)"><g transform="skewX(-16)"><rect class="kvo-sw" x="-60" y="0" width="70" height="300" fill="url(#kvo-s)"/></g></g>
+<rect width="300" height="400" fill="url(#kvo-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

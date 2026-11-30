@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="tpx-t" id="tpx-r">
+<title id="tpx-t">A plain six-sided casket whose lid swings slightly open letting out a purple light, a barbell lifting and settling over two gold nodes, a three-part bar with its short middle segment lit, and two small gold plates lighting in turn</title>
+<style>
+#tpx-r .tpx-sw{animation:tpx-sw 12s ease-in-out infinite}
+@keyframes tpx-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#tpx-r .tpx-ld{transform-origin:73px 160px;animation:tpx-ld 12s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes tpx-ld{0%,30%,90%,100%{transform:scaleX(1)}46%,74%{transform:scaleX(.62)}}
+#tpx-r .tpx-in{animation:tpx-in 12s ease-in-out infinite}
+@keyframes tpx-in{0%,100%{opacity:0.25}50%{opacity:1}}
+#tpx-r .tpx-bb{transform-origin:232px 150px;animation:tpx-bb 8s ease-in-out infinite}
+@keyframes tpx-bb{0%,30%,100%{transform:translateY(0)}45%,60%{transform:translateY(-22px)}70%{transform:translateY(2px)}78%{transform:translateY(0)}}
+#tpx-r .tpx-n{animation:tpx-n 8s ease-in-out infinite}
+@keyframes tpx-n{0%,100%{opacity:0.35}25%{opacity:1}60%{opacity:0.35}}
+#tpx-r .tpx-tr{animation:tpx-tr 6s ease-in-out infinite}
+@keyframes tpx-tr{0%,100%{opacity:0.55}50%{opacity:1}}
+#tpx-r .tpx-pl{animation:tpx-pl 12s ease-in-out infinite}
+@keyframes tpx-pl{0%,100%{opacity:0.4}25%{opacity:1}60%{opacity:0.4}}
+@media (prefers-reduced-motion:reduce){#tpx-r,#tpx-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="tpx-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="tpx-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="tpx-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="tpx-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="tpx-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="tpx-gg" cx=".36" cy=".42" r=".56"><stop offset="0" stop-color="#6b21a8" stop-opacity=".6"/><stop offset="1" stop-color="#6b21a8" stop-opacity="0"/></radialGradient>
+<radialGradient id="tpx-go" cx=".8" cy=".12" r=".36"><stop offset="0" stop-color="#d4af37" stop-opacity=".24"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="tpx-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="tpx-cs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#20242c"/><stop offset="1" stop-color="#0c0d10"/></linearGradient>
+<radialGradient id="tpx-ig" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#c084fc" stop-opacity=".9"/><stop offset="1" stop-color="#6b21a8" stop-opacity=".2"/></radialGradient><clipPath id="tpx-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#tpx-k)"><rect width="300" height="400" fill="url(#tpx-g)"/>
+<rect width="300" height="300" fill="url(#tpx-gg)"/><rect width="300" height="300" fill="url(#tpx-go)"/>
+<path d="M18 236H282" stroke="#6b21a8" stroke-opacity=".45" stroke-width="1.4"/>
+<ellipse cx="104" cy="236" rx="48" ry="5" fill="#000" fill-opacity=".45"/>
+<path d="M82 90L126 90L140 126L130 232L78 232L68 126Z" fill="url(#tpx-cs)" stroke="#8c7420" stroke-width="1.4" stroke-linejoin="round"/>
+<path class="tpx-in" d="M85.1 97L122.9 97L135 129.4L126.4 224.8L81.6 224.8L73 129.4Z" fill="url(#tpx-ig)"/>
+<g class="tpx-ld"><path d="M85.1 97L122.9 97L135 129.4L126.4 224.8L81.6 224.8L73 129.4Z" fill="url(#tpx-cs)" stroke="url(#tpx-pg)" stroke-width="2" stroke-linejoin="round"/>
+<path d="M90 120H118M86 200H122" stroke="#8c7420" stroke-width="1.2"/></g>
+<g class="tpx-bb"><path d="M180 150H284" stroke="#cfd3dc" stroke-width="4" stroke-linecap="round"/>
+<rect x="190" y="128" width="9" height="44" rx="2" fill="url(#tpx-pg)" stroke="#f7e08a"/><rect x="200" y="134" width="7" height="32" rx="2" fill="#8c7420" stroke="#f7e08a" stroke-width=".8"/>
+<rect x="265" y="128" width="9" height="44" rx="2" fill="url(#tpx-pg)" stroke="#f7e08a"/><rect x="257" y="134" width="7" height="32" rx="2" fill="#8c7420" stroke="#f7e08a" stroke-width=".8"/></g>
+<circle class="tpx-n" style="animation-delay:-8s" cx="216" cy="192" r="5" fill="#d4af37" stroke="#f7e08a"/><circle class="tpx-n" style="animation-delay:-4s" cx="248" cy="192" r="5" fill="#d4af37" stroke="#f7e08a"/>
+<rect x="40" y="36" width="103.6" height="10" rx="2" fill="#39414c" stroke="#565d68" stroke-width=".8"/><rect class="tpx-tr" x="146.6" y="36" width="16.5" height="10" rx="2" fill="url(#tpx-pg)" stroke="#f7e08a" stroke-width=".8"/><rect x="166" y="36" width="94" height="10" rx="2" fill="#39414c" stroke="#565d68" stroke-width=".8"/>
+<g class="tpx-pl" style="animation-delay:-12s"><rect x="185" y="216" width="42" height="20" rx="10" fill="url(#tpx-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="190" y="220" width="32" height="12" rx="6" fill="#14161b" stroke="#7a5c12"/></g><g class="tpx-pl" style="animation-delay:-6s"><rect x="233" y="216" width="42" height="20" rx="10" fill="url(#tpx-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="238" y="220" width="32" height="12" rx="6" fill="#14161b" stroke="#7a5c12"/></g>
+<rect width="300" height="280" fill="url(#tpx-h)"/>
+<g clip-path="url(#tpx-c)"><g transform="skewX(-16)"><rect class="tpx-sw" x="-60" y="0" width="70" height="300" fill="url(#tpx-s)"/></g></g>
+<rect width="300" height="400" fill="url(#tpx-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

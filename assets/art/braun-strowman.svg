@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="bst-t" id="bst-r">
+<title id="bst-t">A heavy gold arc that charges in low, lifts and drives down to the mat sending out four shockwaves in turn, thirteen gold nodes on an arc lighting in turn, and a large gold plate with a glint over a smaller one</title>
+<style>
+#bst-r .bst-sw{animation:bst-sw 12s ease-in-out infinite}
+@keyframes bst-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#bst-r .bst-k{stroke-dasharray:100 100;animation:bst-k 12s cubic-bezier(.5,0,.4,1) infinite}
+@keyframes bst-k{0%{stroke-dashoffset:100}50%,82%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#bst-r .bst-hit{transform-box:fill-box;transform-origin:center;animation:bst-hit 12s ease-out infinite}
+@keyframes bst-hit{0%,50%{transform:scale(.4);opacity:0}53%{opacity:.95}80%,100%{transform:scale(1.5);opacity:0}}
+#bst-r .bst-w0{transform-box:fill-box;transform-origin:center;animation:bst-w0 12s ease-out infinite}
+@keyframes bst-w0{0%,52%{transform:scale(.2);opacity:0}54%{opacity:.9}78%,100%{transform:scale(1.5);opacity:0}}
+#bst-r .bst-w1{transform-box:fill-box;transform-origin:center;animation:bst-w1 12s ease-out infinite}
+@keyframes bst-w1{0%,58%{transform:scale(.2);opacity:0}60%{opacity:.9}84%,100%{transform:scale(1.5);opacity:0}}
+#bst-r .bst-w2{transform-box:fill-box;transform-origin:center;animation:bst-w2 12s ease-out infinite}
+@keyframes bst-w2{0%,64%{transform:scale(.2);opacity:0}66%{opacity:.9}90%,100%{transform:scale(1.5);opacity:0}}
+#bst-r .bst-w3{transform-box:fill-box;transform-origin:center;animation:bst-w3 12s ease-out infinite}
+@keyframes bst-w3{0%,70%{transform:scale(.2);opacity:0}72%{opacity:.9}96%,100%{transform:scale(1.5);opacity:0}}
+#bst-r .bst-n{animation:bst-n 13s ease-in-out infinite}
+@keyframes bst-n{0%,100%{opacity:0.3}3.8%{opacity:1}17.7%{opacity:0.3}}
+#bst-r .bst-gl{animation:bst-gl 12s ease-in-out infinite}
+@keyframes bst-gl{0%,45%{transform:translateX(-40px)}80%,100%{transform:translateX(90px)}}
+@media (prefers-reduced-motion:reduce){#bst-r,#bst-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="bst-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="bst-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="bst-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="bst-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="bst-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="bst-gg" cx=".48" cy=".5" r=".56"><stop offset="0" stop-color="#1e73be" stop-opacity=".4"/><stop offset="1" stop-color="#1e73be" stop-opacity="0"/></radialGradient>
+<radialGradient id="bst-go" cx=".5" cy=".12" r=".42"><stop offset="0" stop-color="#d4af37" stop-opacity=".26"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="bst-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="bst-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="bst-cc"><rect x="214" y="104" width="64" height="30" rx="15"/></clipPath><clipPath id="bst-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#bst-k)"><rect width="300" height="400" fill="url(#bst-g)"/>
+<rect width="300" height="300" fill="url(#bst-gg)"/><rect width="300" height="300" fill="url(#bst-go)"/>
+<path d="M18 236H282" stroke="#1e73be" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M34 62L53.3 57.9L72.7 54L92 50.7L111.3 48.1L130.7 46.5L150 46L169.3 46.5L188.7 48.1L208 50.7L227.3 54L246.7 57.9L266 62" fill="none" stroke="#8c7420" stroke-width="1.2"/><circle class="bst-n" style="animation-delay:-13s" cx="34" cy="62" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="bst-n" style="animation-delay:-12s" cx="53.3" cy="57.9" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="bst-n" style="animation-delay:-11s" cx="72.7" cy="54" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="bst-n" style="animation-delay:-10s" cx="92" cy="50.7" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="bst-n" style="animation-delay:-9s" cx="111.3" cy="48.1" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="bst-n" style="animation-delay:-8s" cx="130.7" cy="46.5" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="bst-n" style="animation-delay:-7s" cx="150" cy="46" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="bst-n" style="animation-delay:-6s" cx="169.3" cy="46.5" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="bst-n" style="animation-delay:-5s" cx="188.7" cy="48.1" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="bst-n" style="animation-delay:-4s" cx="208" cy="50.7" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="bst-n" style="animation-delay:-3s" cx="227.3" cy="54" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="bst-n" style="animation-delay:-2s" cx="246.7" cy="57.9" r="4.4" fill="#d4af37" stroke="#f7e08a"/><circle class="bst-n" style="animation-delay:-1s" cx="266" cy="62" r="4.4" fill="#d4af37" stroke="#f7e08a"/>
+<path d="M34 226C52 140 154 104 200 232" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="bst-k" pathLength="100" d="M34 226C52 140 154 104 200 232" fill="none" stroke="url(#bst-kg)" stroke-width="6" stroke-linecap="round"/>
+<ellipse class="bst-w0" cx="200" cy="234" rx="22" ry="3.3" fill="none" stroke="#f2cc4b" stroke-width="1.6"/><ellipse class="bst-w1" cx="200" cy="234" rx="31" ry="4.6" fill="none" stroke="#5aa9ff" stroke-width="1.6"/><ellipse class="bst-w2" cx="200" cy="234" rx="40" ry="6" fill="none" stroke="#f2cc4b" stroke-width="1.6"/><ellipse class="bst-w3" cx="200" cy="234" rx="49" ry="7.3" fill="none" stroke="#5aa9ff" stroke-width="1.6"/>
+<g class="bst-hit"><path d="M188.7 225.9L168.1 218.4M191.3 221.8L182.5 213.5M195.2 219L186.5 198.8M200 218L200 206M204.8 219L213.5 198.8M208.7 221.8L217.5 213.5M211.3 225.9L231.9 218.4" stroke="#f2cc4b" stroke-width="2.2" stroke-linecap="round"/></g>
+<rect x="214" y="104" width="64" height="30" rx="15" fill="url(#bst-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="219" y="108" width="54" height="22" rx="11" fill="#14161b" stroke="#7a5c12"/><path d="M236 119H256" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/>
+<g clip-path="url(#bst-cc)"><g transform="skewX(-24)"><rect class="bst-gl" x="208" y="100" width="12" height="38" fill="#fff" fill-opacity=".38"/></g></g>
+<rect x="224" y="148" width="44" height="20" rx="10" fill="url(#bst-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="229" y="152" width="34" height="12" rx="6" fill="#14161b" stroke="#7a5c12"/>
+<rect width="300" height="280" fill="url(#bst-h)"/>
+<g clip-path="url(#bst-c)"><g transform="skewX(-16)"><rect class="bst-sw" x="-60" y="0" width="70" height="300" fill="url(#bst-s)"/></g></g>
+<rect width="300" height="400" fill="url(#bst-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

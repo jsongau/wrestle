@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="lzb-t" id="lzb-r">
+<title id="lzb-t">A chessboard in perspective with alternate squares tinted gold, an abstract gold king sliding one square on the diagonal toward a ghost outline and back, a dial whose hand sweeps a sixteen-minute arc in gold, and two gold plates, the second ringed</title>
+<style>
+#lzb-r .lzb-sw{animation:lzb-sw 12s ease-in-out infinite}
+@keyframes lzb-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#lzb-r .lzb-kg2{transform-origin:0px 0px;animation:lzb-kg2 14s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes lzb-kg2{0%,18%{transform:translate(0,0)}34%,70%{transform:translate(29.3px,-14.5px)}86%,100%{transform:translate(0,0)}}
+#lzb-r .lzb-hd{transform-origin:68px 84px;animation:lzb-hd 14s linear infinite}
+@keyframes lzb-hd{0%,10%{transform:rotate(0)}60%,86%{transform:rotate(96deg)}98%,100%{transform:rotate(0)}}
+#lzb-r .lzb-k{stroke-dasharray:100 100;animation:lzb-k 14s linear infinite}
+@keyframes lzb-k{0%,10%{stroke-dashoffset:100}60%,86%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#lzb-r .lzb-gh{animation:lzb-gh 14s ease-in-out infinite}
+@keyframes lzb-gh{0%,100%{opacity:0.15}50%{opacity:0.6}}
+#lzb-r .lzb-pl{animation:lzb-pl 14s ease-in-out infinite}
+@keyframes lzb-pl{0%,100%{opacity:0.45}25%{opacity:1}60%{opacity:0.45}}
+#lzb-r .lzb-rg{transform-origin:0px 0px;animation:lzb-rg 14s ease-in-out infinite}
+@keyframes lzb-rg{0%,50%{opacity:.25}62%,90%{opacity:1}100%{opacity:.25}}
+#lzb-r .lzb-gl{animation:lzb-gl 14s ease-in-out infinite}
+@keyframes lzb-gl{0%,45%{transform:translateX(-40px)}80%,100%{transform:translateX(100px)}}
+@media (prefers-reduced-motion:reduce){#lzb-r,#lzb-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="lzb-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="lzb-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="lzb-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="lzb-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="lzb-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="lzb-gg" cx=".5" cy=".5" r=".56"><stop offset="0" stop-color="#d4af37" stop-opacity=".3"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<radialGradient id="lzb-go" cx=".2" cy=".24" r=".42"><stop offset="0" stop-color="#e11d2a" stop-opacity=".28"/><stop offset="1" stop-color="#e11d2a" stop-opacity="0"/></radialGradient>
+<linearGradient id="lzb-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="lzb-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a5c12" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="lzb-cc"><rect x="220" y="80" width="60" height="26" rx="13"/></clipPath><clipPath id="lzb-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#lzb-k)"><rect width="300" height="400" fill="url(#lzb-g)"/>
+<rect width="300" height="300" fill="url(#lzb-gg)"/><rect width="300" height="300" fill="url(#lzb-go)"/>
+<path d="M92 178L111.3 178L102.2 190L78.3 190ZM130.7 178L150 178L150 190L126.1 190ZM169.3 178L188.7 178L197.8 190L173.9 190ZM102.2 190L126.1 190L120.8 204L91.6 204ZM150 190L173.9 190L179.2 204L150 204ZM197.8 190L221.7 190L237.6 204L208.4 204ZM62.4 204L91.6 204L80.2 219L45.3 219ZM120.8 204L150 204L150 219L115.1 219ZM179.2 204L208.4 204L219.8 219L184.9 219ZM80.2 219L115.1 219L108.7 236L67.3 236ZM150 219L184.9 219L191.3 236L150 236ZM219.8 219L254.7 219L274 236L232.7 236Z" fill="#d4af37" fill-opacity=".16"/><path d="M111.3 178L130.7 178L126.1 190L102.2 190ZM150 178L169.3 178L173.9 190L150 190ZM188.7 178L208 178L221.7 190L197.8 190ZM78.3 190L102.2 190L91.6 204L62.4 204ZM126.1 190L150 190L150 204L120.8 204ZM173.9 190L197.8 190L208.4 204L179.2 204ZM91.6 204L120.8 204L115.1 219L80.2 219ZM150 204L179.2 204L184.9 219L150 219ZM208.4 204L237.6 204L254.7 219L219.8 219ZM45.3 219L80.2 219L67.3 236L26 236ZM115.1 219L150 219L150 236L108.7 236ZM184.9 219L219.8 219L232.7 236L191.3 236Z" fill="#0c0d10" fill-opacity=".6"/>
+<path d="M92 178H208M78.3 190H221.7M62.4 204H237.6M45.3 219H254.7M26 236H274M92 178L26 236M111.3 178L67.3 236M130.7 178L108.7 236M150 178L150 236M169.3 178L191.3 236M188.7 178L232.7 236M208 178L274 236" stroke="#8c7420" stroke-opacity=".6" stroke-width="1"/>
+<path class="lzb-gh" d="M147.3 202H179.3V196H174.3L170.3 168H173.3V162H153.3V168H156.3L152.3 196H147.3ZM152.3 162.0L152.3 151.2L157.8 156.6L163.3 147L168.8 156.6L174.3 151.2L174.3 162.0Z" fill="none" stroke="#f2cc4b" stroke-width="1.2" stroke-dasharray="3 3"/>
+<ellipse cx="134" cy="216.5" rx="18" ry="3" fill="#000" fill-opacity=".5"/>
+<g class="lzb-kg2"><path d="M118 216.5H150V210.5H145L141 182.5H144V176.5H124V182.5H127L123 210.5H118ZM123 176.5L123 165.7L128.5 171.1L134.0 161.5L139.5 171.1L145 165.7L145 176.5Z" fill="url(#lzb-pg)" stroke="#f7e08a" stroke-width="1.2" stroke-linejoin="round"/></g>
+<circle cx="68" cy="84" r="44" fill="#0c0d10" fill-opacity=".7" stroke="url(#lzb-pg)" stroke-width="2"/>
+<path d="M68 50L68 45M85 54.6L87.5 50.2M97.4 67L101.8 64.5M102 84L107 84M97.4 101L101.8 103.5M85 113.4L87.5 117.8M68 118L68 123M51 113.4L48.5 117.8M38.6 101L34.2 103.5M34 84L29 84M38.6 67L34.2 64.5M51 54.6L48.5 50.2" stroke="#8c7420" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M68 46V53" stroke="#f2cc4b" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M68 56A28 28 0 0 1 95.8 86.9" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="4"/>
+<path class="lzb-k" pathLength="100" d="M68 56A28 28 0 0 1 95.8 86.9" fill="none" stroke="url(#lzb-kg)" stroke-width="4" stroke-linecap="round"/>
+<g class="lzb-hd"><path d="M68 90V54" stroke="#e8eaed" stroke-width="2.4" stroke-linecap="round"/></g>
+<circle cx="68" cy="84" r="4" fill="url(#lzb-pg)" stroke="#f7e08a"/>
+<g class="lzb-pl" style="animation-delay:-14s"><rect x="214" y="40" width="56" height="24" rx="12" fill="url(#lzb-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="219" y="44" width="46" height="16" rx="8" fill="#14161b" stroke="#7a5c12"/><path d="M234 52H250" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/></g>
+<g class="lzb-pl" style="animation-delay:-7s"><rect x="222" y="81" width="56" height="24" rx="12" fill="url(#lzb-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="227" y="85" width="46" height="16" rx="8" fill="#14161b" stroke="#7a5c12"/><path d="M242 93H258" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/></g>
+<rect class="lzb-rg" x="215" y="74" width="70" height="38" rx="19" fill="none" stroke="#f2cc4b" stroke-width="1.4"/>
+<g clip-path="url(#lzb-cc)"><g transform="skewX(-24)"><rect class="lzb-gl" x="214" y="76" width="12" height="34" fill="#fff" fill-opacity=".38"/></g></g>
+<rect width="300" height="280" fill="url(#lzb-h)"/>
+<g clip-path="url(#lzb-c)"><g transform="skewX(-16)"><rect class="lzb-sw" x="-60" y="0" width="70" height="300" fill="url(#lzb-s)"/></g></g>
+<rect width="300" height="400" fill="url(#lzb-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

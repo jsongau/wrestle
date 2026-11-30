@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="jqr-t" id="jqr-r">
+<title id="jqr-t">An abstract megaphone sending gold sound arcs toward a dashed-outline gold plate that lights and drains back to an outline, an abstract hockey stick with a silver shaft and taped blade, and three gold plates lighting in turn</title>
+<style>
+#jqr-r .jqr-sw{animation:jqr-sw 12s ease-in-out infinite}
+@keyframes jqr-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#jqr-r .jqr-rv{animation:jqr-rv 12s ease-in-out infinite}
+@keyframes jqr-rv{0%,22%{opacity:.18}30%,52%{opacity:1}64%,100%{opacity:.18}}
+#jqr-r .jqr-w{transform-box:fill-box;transform-origin:left center;animation:jqr-w 12s ease-out infinite}
+@keyframes jqr-w{0%,4%{opacity:0;transform:scale(.6)}10%{opacity:.9}30%,100%{opacity:0;transform:scale(1.2)}}
+#jqr-r .jqr-mg{transform-origin:40px 62px;animation:jqr-mg 12s ease-in-out infinite}
+@keyframes jqr-mg{0%,100%{transform:rotate(0)}10%,24%{transform:rotate(-3deg)}}
+#jqr-r .jqr-q{animation:jqr-q 12s ease-in-out infinite}
+@keyframes jqr-q{0%,100%{opacity:0.3}16.7%{opacity:1}43.3%{opacity:0.3}}
+#jqr-r .jqr-st{transform-origin:156px 214px;animation:jqr-st 12s ease-in-out infinite}
+@keyframes jqr-st{0%,100%{transform:rotate(0)}50%{transform:rotate(-2.5deg)}}
+@media (prefers-reduced-motion:reduce){#jqr-r,#jqr-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="jqr-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="jqr-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="jqr-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="jqr-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="jqr-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="jqr-gg" cx=".24" cy=".4" r=".56"><stop offset="0" stop-color="#e11d2a" stop-opacity=".36"/><stop offset="1" stop-color="#e11d2a" stop-opacity="0"/></radialGradient>
+<radialGradient id="jqr-go" cx=".76" cy=".22" r=".4"><stop offset="0" stop-color="#d4af37" stop-opacity=".28"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="jqr-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="jqr-sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f5f7"/><stop offset=".6" stop-color="#b9c2cb"/><stop offset="1" stop-color="#565d68"/></linearGradient><clipPath id="jqr-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#jqr-k)"><rect width="300" height="400" fill="url(#jqr-g)"/>
+<rect width="300" height="300" fill="url(#jqr-gg)"/><rect width="300" height="300" fill="url(#jqr-go)"/>
+<path d="M18 236H282" stroke="#8f1219" stroke-opacity=".45" stroke-width="1.4"/>
+<g class="jqr-mg"><path d="M40 57L102 43V81L40 67Z" fill="#14161b" stroke="#d4af37" stroke-width="1.8" stroke-linejoin="round"/><ellipse cx="102" cy="62" rx="5" ry="19" fill="#20242c" stroke="#f2cc4b" stroke-width="1.4"/><path d="M54 68l-4 16" stroke="#9aa2ad" stroke-width="4" stroke-linecap="round"/></g>
+<path class="jqr-w" style="animation-delay:-12s" d="M111.2 54.3A12 12 0 0 1 111.2 69.7" fill="none" stroke="#f2cc4b" stroke-width="1.8" stroke-linecap="round"/><path class="jqr-w" style="animation-delay:-10.8s" d="M118.9 47.9A22 22 0 0 1 118.9 76.1" fill="none" stroke="#f2cc4b" stroke-width="1.8" stroke-linecap="round"/><path class="jqr-w" style="animation-delay:-9.6s" d="M126.5 41.4A32 32 0 0 1 126.5 82.6" fill="none" stroke="#f2cc4b" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="184" y="45" width="84" height="34" rx="17" fill="none" stroke="#8c7420" stroke-width="1.4" stroke-dasharray="4 3"/><g class="jqr-rv"><rect x="184" y="45" width="84" height="34" rx="17" fill="url(#jqr-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="189" y="49" width="74" height="26" rx="13" fill="#14161b" stroke="#7a5c12"/><path d="M211.7 62H240.3" stroke="#d4af37" stroke-width="2.4" stroke-linecap="round"/></g>
+<g class="jqr-st"><path d="M70 116L156 214Q160 222 170 222H214" fill="none" stroke="url(#jqr-sg)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M184 222H206" stroke="#d4af37" stroke-width="8"/><path d="M188 218v8M195 218v8M202 218v8" stroke="#7a5c12" stroke-width="1.2"/>
+<path d="M76 122L84 131" stroke="#20242c" stroke-width="9" stroke-linecap="round"/></g>
+<g class="jqr-q" style="animation-delay:-12s"><rect x="208" y="106" width="56" height="24" rx="12" fill="url(#jqr-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="213" y="110" width="46" height="16" rx="8" fill="#14161b" stroke="#7a5c12"/><path d="M228 118H244" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/></g><g class="jqr-q" style="animation-delay:-8s"><rect x="208" y="140" width="56" height="24" rx="12" fill="url(#jqr-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="213" y="144" width="46" height="16" rx="8" fill="#14161b" stroke="#7a5c12"/><path d="M228 152H244" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/></g><g class="jqr-q" style="animation-delay:-4s"><rect x="208" y="174" width="56" height="24" rx="12" fill="url(#jqr-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="213" y="178" width="46" height="16" rx="8" fill="#14161b" stroke="#7a5c12"/><path d="M228 186H244" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/></g>
+<rect width="300" height="280" fill="url(#jqr-h)"/>
+<g clip-path="url(#jqr-c)"><g transform="skewX(-16)"><rect class="jqr-sw" x="-60" y="0" width="70" height="300" fill="url(#jqr-s)"/></g></g>
+<rect width="300" height="400" fill="url(#jqr-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="brd-t" id="brd-r">
+<title id="brd-t">A gold market line climbing in steps across faint chart rules and flaring at its high point, a short stack of gold coins with the top one catching the light, a large gold plate with a glint, and a gold bar cut in two</title>
+<style>
+#brd-r .brd-sw{animation:brd-sw 12s ease-in-out infinite}
+@keyframes brd-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#brd-r .brd-k{stroke-dasharray:100 100;animation:brd-k 12s cubic-bezier(.4,0,.6,1) infinite}
+@keyframes brd-k{0%{stroke-dashoffset:100}46%,82%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#brd-r .brd-hit{transform-box:fill-box;transform-origin:center;animation:brd-hit 12s ease-out infinite}
+@keyframes brd-hit{0%,46%{transform:scale(.4);opacity:0}49%{opacity:.95}76%,100%{transform:scale(1.5);opacity:0}}
+#brd-r .brd-cn{animation:brd-cn 12s ease-in-out infinite}
+@keyframes brd-cn{0%,100%{opacity:0.4}50%{opacity:1}}
+#brd-r .brd-sg{animation:brd-sg 14s ease-in-out infinite}
+@keyframes brd-sg{0%,100%{opacity:0.45}25%{opacity:1}60%{opacity:0.45}}
+#brd-r .brd-gl{animation:brd-gl 12s ease-in-out infinite}
+@keyframes brd-gl{0%,45%{transform:translateX(-40px)}80%,100%{transform:translateX(100px)}}
+@media (prefers-reduced-motion:reduce){#brd-r,#brd-r *{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="brd-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="brd-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="brd-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="brd-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="brd-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="brd-gg" cx=".4" cy=".46" r=".56"><stop offset="0" stop-color="#1e73be" stop-opacity=".36"/><stop offset="1" stop-color="#1e73be" stop-opacity="0"/></radialGradient>
+<radialGradient id="brd-go" cx=".8" cy=".14" r=".4"><stop offset="0" stop-color="#d4af37" stop-opacity=".3"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient>
+<linearGradient id="brd-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="brd-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4af37" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="brd-cc"><rect x="184" y="34" width="84" height="36" rx="18"/></clipPath><clipPath id="brd-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#brd-k)"><rect width="300" height="400" fill="url(#brd-g)"/>
+<rect width="300" height="300" fill="url(#brd-gg)"/><rect width="300" height="300" fill="url(#brd-go)"/>
+<path d="M18 236H282" stroke="#1e73be" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M30 112H200M30 152H200M30 192H200" stroke="#9aa2ad" stroke-opacity=".18" stroke-width="1" stroke-dasharray="3 5"/>
+<path d="M40 218L66 198L86 208L112 172L134 184L160 140L180 152L204 112" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="brd-k" pathLength="100" d="M40 218L66 198L86 208L112 172L134 184L160 140L180 152L204 112" fill="none" stroke="url(#brd-kg)" stroke-width="3.6" stroke-linecap="round"/>
+<circle cx="66" cy="198" r="2.6" fill="#f2cc4b"/><circle cx="86" cy="208" r="2.6" fill="#f2cc4b"/><circle cx="112" cy="172" r="2.6" fill="#f2cc4b"/><circle cx="134" cy="184" r="2.6" fill="#f2cc4b"/><circle cx="160" cy="140" r="2.6" fill="#f2cc4b"/><circle cx="180" cy="152" r="2.6" fill="#f2cc4b"/>
+<g class="brd-hit"><path d="M212 112L230 112M210.5 116.7L218.6 122.6M206.5 119.6L212 136.7M201.5 119.6L198.4 129.1M197.5 116.7L183 127.3M196 112L186 112M197.5 107.3L183 96.7M201.5 104.4L198.4 94.9M206.5 104.4L212 87.3M210.5 107.3L218.6 101.4" stroke="#f2cc4b" stroke-width="2" stroke-linecap="round"/></g>
+<ellipse cx="248" cy="226" rx="22" ry="6" fill="url(#brd-pg)" stroke="#7a5c12"/><ellipse cx="248" cy="217" rx="22" ry="6" fill="url(#brd-pg)" stroke="#7a5c12"/><ellipse cx="248" cy="208" rx="22" ry="6" fill="url(#brd-pg)" stroke="#7a5c12"/><ellipse cx="248" cy="199" rx="22" ry="6" fill="url(#brd-pg)" stroke="#7a5c12"/>
+<ellipse class="brd-cn" cx="248" cy="199" rx="22" ry="6" fill="#f7e08a" stroke="#f2cc4b"/>
+<rect x="184" y="34" width="84" height="36" rx="18" fill="url(#brd-pg)" stroke="#f7e08a" stroke-width="1.3"/><rect x="189" y="38" width="74" height="28" rx="14" fill="#14161b" stroke="#7a5c12"/><path d="M212 52H240" stroke="#d4af37" stroke-width="2.4" stroke-linecap="round"/>
+<g clip-path="url(#brd-cc)"><g transform="skewX(-24)"><rect class="brd-gl" x="178" y="30" width="12" height="44" fill="#fff" fill-opacity=".38"/></g></g>
+<rect class="brd-sg" style="animation-delay:-14s" x="184" y="84" width="56.5" height="8" rx="2" fill="url(#brd-pg)" stroke="#f7e08a" stroke-width=".8"/><rect class="brd-sg" style="animation-delay:-7s" x="243.5" y="84" width="24.5" height="8" rx="2" fill="url(#brd-pg)" stroke="#f7e08a" stroke-width=".8"/>
+<rect width="300" height="280" fill="url(#brd-h)"/>
+<g clip-path="url(#brd-c)"><g transform="skewX(-16)"><rect class="brd-sw" x="-60" y="0" width="70" height="300" fill="url(#brd-s)"/></g></g>
+<rect width="300" height="400" fill="url(#brd-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
