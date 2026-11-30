@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="bro-t" id="bro-r">
+<title id="bro-t">Two swept wings opening above the ropes and a low sweeping arc along the mat</title>
+<style>
+#bro-r .bro-sw{animation:bro-sw 11s ease-in-out infinite}
+@keyframes bro-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#bro-r .bro-k{stroke-dasharray:100 100;animation:bro-k 11s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes bro-k{0%{stroke-dashoffset:100}42%,76%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#bro-r .bro-hit{transform-box:fill-box;transform-origin:center;animation:bro-hit 11s ease-out infinite}
+@keyframes bro-hit{0%,42%{transform:scale(.4);opacity:0}45%{opacity:.95}72%,100%{transform:scale(1.5);opacity:0}}
+#bro-r .bro-pl{animation:bro-pl 11s ease-in-out infinite}
+@keyframes bro-pl{0%,100%{opacity:.35}20%{opacity:1}45%{opacity:.35}}
+#bro-r .bro-rot{transform-box:fill-box;transform-origin:center;animation:bro-rot 11s linear infinite}
+@keyframes bro-rot{to{transform:rotate(360deg)}}
+#bro-r .bro-bob{animation:bro-bob 11s ease-in-out infinite}
+@keyframes bro-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){#bro-r,#bro-r *{animation:none!important}#bro-r .bro-k{stroke-dashoffset:0}#bro-r .bro-hit{opacity:.6;transform:none}}
+</style>
+<defs>
+<radialGradient id="bro-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="bro-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="bro-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="bro-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="bro-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="bro-gg" cx=".3" cy=".5" r=".6"><stop offset="0" stop-color="#8f1219" stop-opacity=".45"/><stop offset="1" stop-color="#8f1219" stop-opacity="0"/></radialGradient>
+<linearGradient id="bro-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="bro-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a5c12" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="bro-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#bro-k)"><rect width="300" height="400" fill="url(#bro-g)"/>
+<rect width="300" height="300" fill="url(#bro-gg)"/>
+<path d="M18 236H282" stroke="#8c7420" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M24 112H276M24 150H276M24 188H276" stroke="#b9c2cb" stroke-opacity=".28" stroke-width="2" stroke-linecap="round"/><g class="bro-pl"><path d="M150 96C120 70 82 66 52 78C84 84 112 96 150 116Z" fill="url(#bro-pg)"/></g><g class="bro-pl" style="animation-delay:-1s"><path d="M150 96C180 70 218 66 248 78C216 84 188 96 150 116Z" fill="url(#bro-pg)"/></g><path d="M60 228C110 206 190 206 240 226" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="bro-k" pathLength="100" d="M60 228C110 206 190 206 240 226" fill="none" stroke="url(#bro-kg)" stroke-width="5" stroke-linecap="round"/><g class="bro-hit"><path d="M142.5 211.3L129.3 206.5 M144.3 208.3L134.4 198.4 M147.3 206.5L142.5 193.3 M150.0 206.0L150.0 192.0 M152.7 206.5L157.5 193.3 M155.7 208.3L165.6 198.4 M157.5 211.3L170.7 206.5" stroke="#ff3b48" stroke-width="2.2" stroke-linecap="round"/></g><ellipse class="bro-hit" cx="150" cy="216" rx="36" ry="5.5" fill="none" stroke="#f2cc4b" stroke-width="1.6"/>
+<rect width="300" height="280" fill="url(#bro-h)"/>
+<g clip-path="url(#bro-c)"><g transform="skewX(-16)"><rect class="bro-sw" x="-60" y="0" width="70" height="300" fill="url(#bro-s)"/></g></g>
+<rect width="300" height="400" fill="url(#bro-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

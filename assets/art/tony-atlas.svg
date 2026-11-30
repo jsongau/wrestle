@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="tat-t" id="tat-r">
+<title id="tat-t">A loaded barbell lifting overhead and two gold title plates lighting in turn</title>
+<style>
+#tat-r .tat-sw{animation:tat-sw 12s ease-in-out infinite}
+@keyframes tat-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#tat-r .tat-k{stroke-dasharray:100 100;animation:tat-k 12s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes tat-k{0%{stroke-dashoffset:100}42%,76%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#tat-r .tat-hit{transform-box:fill-box;transform-origin:center;animation:tat-hit 12s ease-out infinite}
+@keyframes tat-hit{0%,42%{transform:scale(.4);opacity:0}45%{opacity:.95}72%,100%{transform:scale(1.5);opacity:0}}
+#tat-r .tat-pl{animation:tat-pl 12s ease-in-out infinite}
+@keyframes tat-pl{0%,100%{opacity:.35}20%{opacity:1}45%{opacity:.35}}
+#tat-r .tat-rot{transform-box:fill-box;transform-origin:center;animation:tat-rot 12s linear infinite}
+@keyframes tat-rot{to{transform:rotate(360deg)}}
+#tat-r .tat-bob{animation:tat-bob 12s ease-in-out infinite}
+@keyframes tat-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){#tat-r,#tat-r *{animation:none!important}#tat-r .tat-k{stroke-dashoffset:0}#tat-r .tat-hit{opacity:.6;transform:none}}
+</style>
+<defs>
+<radialGradient id="tat-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="tat-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="tat-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="tat-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="tat-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="tat-gg" cx=".3" cy=".5" r=".6"><stop offset="0" stop-color="#8f1219" stop-opacity=".45"/><stop offset="1" stop-color="#8f1219" stop-opacity="0"/></radialGradient>
+<linearGradient id="tat-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="tat-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a5c12" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="tat-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#tat-k)"><rect width="300" height="400" fill="url(#tat-g)"/>
+<rect width="300" height="300" fill="url(#tat-gg)"/>
+<path d="M18 236H282" stroke="#8c7420" stroke-opacity=".45" stroke-width="1.4"/>
+<g class="tat-bob"><path d="M58 92H242" stroke="#cdd2da" stroke-width="5" stroke-linecap="round"/><rect x="56" y="70" width="14" height="44" rx="3" fill="#8f1219"/><rect x="74" y="76" width="10" height="32" rx="3" fill="#8f1219"/><rect x="230" y="70" width="14" height="44" rx="3" fill="#8f1219"/><rect x="216" y="76" width="10" height="32" rx="3" fill="#8f1219"/></g><g class="tat-pl"><rect x="88" y="168" width="54" height="26" rx="13" fill="url(#tat-pg)" stroke="#f7e08a"/></g><g class="tat-pl" style="animation-delay:-6s"><rect x="158" y="168" width="54" height="26" rx="13" fill="url(#tat-pg)" stroke="#f7e08a"/></g><polygon points="115.0,174.0 116.7,178.6 121.7,178.8 117.8,181.9 119.1,186.7 115.0,183.9 110.9,186.7 112.2,181.9 108.3,178.8 113.3,178.6" fill="#14161b"/><polygon points="185.0,174.0 186.7,178.6 191.7,178.8 187.8,181.9 189.1,186.7 185.0,183.9 180.9,186.7 182.2,181.9 178.3,178.8 183.3,178.6" fill="#14161b"/>
+<rect width="300" height="280" fill="url(#tat-h)"/>
+<g clip-path="url(#tat-c)"><g transform="skewX(-16)"><rect class="tat-sw" x="-60" y="0" width="70" height="300" fill="url(#tat-s)"/></g></g>
+<rect width="300" height="400" fill="url(#tat-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

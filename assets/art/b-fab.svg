@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="bfb-t" id="bfb-r">
+<title id="bfb-t">A spotlight starburst over a cut diamond, pulsing on a dark stage</title>
+<style>
+#bfb-r .bfb-sw{animation:bfb-sw 12s ease-in-out infinite}
+@keyframes bfb-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#bfb-r .bfb-k{stroke-dasharray:100 100;animation:bfb-k 12s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes bfb-k{0%{stroke-dashoffset:100}42%,76%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#bfb-r .bfb-hit{transform-box:fill-box;transform-origin:center;animation:bfb-hit 12s ease-out infinite}
+@keyframes bfb-hit{0%,42%{transform:scale(.4);opacity:0}45%{opacity:.95}72%,100%{transform:scale(1.5);opacity:0}}
+#bfb-r .bfb-pl{animation:bfb-pl 12s ease-in-out infinite}
+@keyframes bfb-pl{0%,100%{opacity:.35}20%{opacity:1}45%{opacity:.35}}
+#bfb-r .bfb-rot{transform-box:fill-box;transform-origin:center;animation:bfb-rot 12s linear infinite}
+@keyframes bfb-rot{to{transform:rotate(360deg)}}
+#bfb-r .bfb-bob{animation:bfb-bob 12s ease-in-out infinite}
+@keyframes bfb-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){#bfb-r,#bfb-r *{animation:none!important}#bfb-r .bfb-k{stroke-dashoffset:0}#bfb-r .bfb-hit{opacity:.6;transform:none}}
+</style>
+<defs>
+<radialGradient id="bfb-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="bfb-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="bfb-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="bfb-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="bfb-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="bfb-gg" cx=".3" cy=".5" r=".6"><stop offset="0" stop-color="#8f1219" stop-opacity=".45"/><stop offset="1" stop-color="#8f1219" stop-opacity="0"/></radialGradient>
+<linearGradient id="bfb-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="bfb-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a5c12" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="bfb-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#bfb-k)"><rect width="300" height="400" fill="url(#bfb-g)"/>
+<rect width="300" height="300" fill="url(#bfb-gg)"/>
+<path d="M18 236H282" stroke="#8c7420" stroke-opacity=".45" stroke-width="1.4"/>
+<g class="bfb-rot"><path d="M150 96L150 30" stroke="#f2cc4b" stroke-opacity=".35" stroke-width="2"/><path d="M150 96L197 49" stroke="#f2cc4b" stroke-opacity=".35" stroke-width="2"/><path d="M150 96L216 96" stroke="#f2cc4b" stroke-opacity=".35" stroke-width="2"/><path d="M150 96L197 143" stroke="#f2cc4b" stroke-opacity=".35" stroke-width="2"/><path d="M150 96L150 162" stroke="#f2cc4b" stroke-opacity=".35" stroke-width="2"/><path d="M150 96L103 143" stroke="#f2cc4b" stroke-opacity=".35" stroke-width="2"/><path d="M150 96L84 96" stroke="#f2cc4b" stroke-opacity=".35" stroke-width="2"/><path d="M150 96L103 49" stroke="#f2cc4b" stroke-opacity=".35" stroke-width="2"/></g><g class="bfb-pl"><path d="M150 66L180 96L150 136L120 96Z" fill="url(#bfb-pg)"/><path d="M120 96H180M136 80L150 136L164 80" fill="none" stroke="#7a5c12"/></g><path d="M60 214C110 196 190 196 240 214" fill="none" stroke="#8f1219" stroke-width="3"/>
+<rect width="300" height="280" fill="url(#bfb-h)"/>
+<g clip-path="url(#bfb-c)"><g transform="skewX(-16)"><rect class="bfb-sw" x="-60" y="0" width="70" height="300" fill="url(#bfb-s)"/></g></g>
+<rect width="300" height="400" fill="url(#bfb-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

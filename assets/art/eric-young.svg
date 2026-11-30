@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="ery-t" id="ery-r">
+<title id="ery-t">A stage spotlight cone and a straight vertical drop, the piledriver that won his first world title</title>
+<style>
+#ery-r .ery-sw{animation:ery-sw 12s ease-in-out infinite}
+@keyframes ery-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#ery-r .ery-k{stroke-dasharray:100 100;animation:ery-k 12s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes ery-k{0%{stroke-dashoffset:100}42%,76%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#ery-r .ery-hit{transform-box:fill-box;transform-origin:center;animation:ery-hit 12s ease-out infinite}
+@keyframes ery-hit{0%,42%{transform:scale(.4);opacity:0}45%{opacity:.95}72%,100%{transform:scale(1.5);opacity:0}}
+#ery-r .ery-pl{animation:ery-pl 12s ease-in-out infinite}
+@keyframes ery-pl{0%,100%{opacity:.35}20%{opacity:1}45%{opacity:.35}}
+#ery-r .ery-rot{transform-box:fill-box;transform-origin:center;animation:ery-rot 12s linear infinite}
+@keyframes ery-rot{to{transform:rotate(360deg)}}
+#ery-r .ery-bob{animation:ery-bob 12s ease-in-out infinite}
+@keyframes ery-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){#ery-r,#ery-r *{animation:none!important}#ery-r .ery-k{stroke-dashoffset:0}#ery-r .ery-hit{opacity:.6;transform:none}}
+</style>
+<defs>
+<radialGradient id="ery-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="ery-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="ery-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="ery-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="ery-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="ery-gg" cx=".3" cy=".5" r=".6"><stop offset="0" stop-color="#8f1219" stop-opacity=".45"/><stop offset="1" stop-color="#8f1219" stop-opacity="0"/></radialGradient>
+<linearGradient id="ery-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="ery-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a5c12" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="ery-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#ery-k)"><rect width="300" height="400" fill="url(#ery-g)"/>
+<rect width="300" height="300" fill="url(#ery-gg)"/>
+<path d="M18 236H282" stroke="#8c7420" stroke-opacity=".45" stroke-width="1.4"/>
+<path class="ery-pl" d="M150 24L92 236H208Z" fill="#f2cc4b" fill-opacity=".08"/><circle cx="150" cy="26" r="9" fill="url(#ery-pg)"/><path d="M150 58C150 100 150 160 150 226" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="ery-k" pathLength="100" d="M150 58C150 100 150 160 150 226" fill="none" stroke="url(#ery-kg)" stroke-width="6" stroke-linecap="round"/><path d="M138 70L150 58L162 70M138 84L150 72L162 84" fill="none" stroke="#d4af37" stroke-opacity=".5" stroke-width="1.6"/><g class="ery-hit"><path d="M142.5 225.3L129.3 220.5 M144.3 222.3L134.4 212.4 M147.3 220.5L142.5 207.3 M150.0 220.0L150.0 206.0 M152.7 220.5L157.5 207.3 M155.7 222.3L165.6 212.4 M157.5 225.3L170.7 220.5" stroke="#ff3b48" stroke-width="2.2" stroke-linecap="round"/></g><ellipse class="ery-hit" cx="150" cy="230" rx="36" ry="5.5" fill="none" stroke="#f2cc4b" stroke-width="1.6"/>
+<rect width="300" height="280" fill="url(#ery-h)"/>
+<g clip-path="url(#ery-c)"><g transform="skewX(-16)"><rect class="ery-sw" x="-60" y="0" width="70" height="300" fill="url(#ery-s)"/></g></g>
+<rect width="300" height="400" fill="url(#ery-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

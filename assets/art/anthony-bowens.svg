@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="abw-t" id="abw-r">
+<title id="abw-t">Two long gold blades crossing at a pivot, opening and closing like the scissor pose</title>
+<style>
+#abw-r .abw-sw{animation:abw-sw 12s ease-in-out infinite}
+@keyframes abw-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#abw-r .abw-k{stroke-dasharray:100 100;animation:abw-k 12s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes abw-k{0%{stroke-dashoffset:100}42%,76%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#abw-r .abw-hit{transform-box:fill-box;transform-origin:center;animation:abw-hit 12s ease-out infinite}
+@keyframes abw-hit{0%,42%{transform:scale(.4);opacity:0}45%{opacity:.95}72%,100%{transform:scale(1.5);opacity:0}}
+#abw-r .abw-pl{animation:abw-pl 12s ease-in-out infinite}
+@keyframes abw-pl{0%,100%{opacity:.35}20%{opacity:1}45%{opacity:.35}}
+#abw-r .abw-rot{transform-box:fill-box;transform-origin:center;animation:abw-rot 12s linear infinite}
+@keyframes abw-rot{to{transform:rotate(360deg)}}
+#abw-r .abw-bob{animation:abw-bob 12s ease-in-out infinite}
+@keyframes abw-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){#abw-r,#abw-r *{animation:none!important}#abw-r .abw-k{stroke-dashoffset:0}#abw-r .abw-hit{opacity:.6;transform:none}}
+</style>
+<defs>
+<radialGradient id="abw-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="abw-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="abw-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="abw-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="abw-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="abw-gg" cx=".3" cy=".5" r=".6"><stop offset="0" stop-color="#8f1219" stop-opacity=".45"/><stop offset="1" stop-color="#8f1219" stop-opacity="0"/></radialGradient>
+<linearGradient id="abw-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="abw-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a5c12" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="abw-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#abw-k)"><rect width="300" height="400" fill="url(#abw-g)"/>
+<rect width="300" height="300" fill="url(#abw-gg)"/>
+<path d="M18 236H282" stroke="#8c7420" stroke-opacity=".45" stroke-width="1.4"/>
+<g class="abw-bob"><path d="M72 64L196 188" stroke="url(#abw-pg)" stroke-width="8" stroke-linecap="round"/><path d="M228 64L104 188" stroke="url(#abw-pg)" stroke-width="8" stroke-linecap="round"/><circle cx="150" cy="126" r="8" fill="#14161b" stroke="#f7e08a" stroke-width="2"/></g><circle class="abw-pl" cx="200" cy="194" r="16" fill="none" stroke="#8f1219" stroke-width="5"/><circle class="abw-pl" style="animation-delay:-6s" cx="100" cy="194" r="16" fill="none" stroke="#8f1219" stroke-width="5"/>
+<rect width="300" height="280" fill="url(#abw-h)"/>
+<g clip-path="url(#abw-c)"><g transform="skewX(-16)"><rect class="abw-sw" x="-60" y="0" width="70" height="300" fill="url(#abw-s)"/></g></g>
+<rect width="300" height="400" fill="url(#abw-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

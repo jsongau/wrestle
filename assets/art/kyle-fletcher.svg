@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="kfl-t" id="kfl-r">
+<title id="kfl-t">A wide diving arc off the top rope under the Southern Cross, landing with a flash</title>
+<style>
+#kfl-r .kfl-sw{animation:kfl-sw 11s ease-in-out infinite}
+@keyframes kfl-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#kfl-r .kfl-k{stroke-dasharray:100 100;animation:kfl-k 11s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes kfl-k{0%{stroke-dashoffset:100}42%,76%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#kfl-r .kfl-hit{transform-box:fill-box;transform-origin:center;animation:kfl-hit 11s ease-out infinite}
+@keyframes kfl-hit{0%,42%{transform:scale(.4);opacity:0}45%{opacity:.95}72%,100%{transform:scale(1.5);opacity:0}}
+#kfl-r .kfl-pl{animation:kfl-pl 11s ease-in-out infinite}
+@keyframes kfl-pl{0%,100%{opacity:.35}20%{opacity:1}45%{opacity:.35}}
+#kfl-r .kfl-rot{transform-box:fill-box;transform-origin:center;animation:kfl-rot 11s linear infinite}
+@keyframes kfl-rot{to{transform:rotate(360deg)}}
+#kfl-r .kfl-bob{animation:kfl-bob 11s ease-in-out infinite}
+@keyframes kfl-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){#kfl-r,#kfl-r *{animation:none!important}#kfl-r .kfl-k{stroke-dashoffset:0}#kfl-r .kfl-hit{opacity:.6;transform:none}}
+</style>
+<defs>
+<radialGradient id="kfl-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="kfl-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="kfl-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="kfl-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="kfl-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="kfl-gg" cx=".3" cy=".5" r=".6"><stop offset="0" stop-color="#8f1219" stop-opacity=".45"/><stop offset="1" stop-color="#8f1219" stop-opacity="0"/></radialGradient>
+<linearGradient id="kfl-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="kfl-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a5c12" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="kfl-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#kfl-k)"><rect width="300" height="400" fill="url(#kfl-g)"/>
+<rect width="300" height="300" fill="url(#kfl-gg)"/>
+<path d="M18 236H282" stroke="#8c7420" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M24 112H276M24 150H276M24 188H276" stroke="#b9c2cb" stroke-opacity=".28" stroke-width="2" stroke-linecap="round"/><polygon class="kfl-pl" points="220.0,39.0 221.7,43.6 226.7,43.8 222.8,46.9 224.1,51.7 220.0,48.9 215.9,51.7 217.2,46.9 213.3,43.8 218.3,43.6" fill="url(#kfl-pg)"/><polygon class="kfl-pl" style="animation-delay:-3s" points="244.0,60.0 245.5,64.0 249.7,64.1 246.4,66.8 247.5,70.9 244.0,68.5 240.5,70.9 241.6,66.8 238.3,64.1 242.5,64.0" fill="url(#kfl-pg)"/><polygon class="kfl-pl" style="animation-delay:-6s" points="204.0,64.0 205.5,68.0 209.7,68.1 206.4,70.8 207.5,74.9 204.0,72.5 200.5,74.9 201.6,70.8 198.3,68.1 202.5,68.0" fill="url(#kfl-pg)"/><polygon class="kfl-pl" style="animation-delay:-9s" points="226.0,84.0 228.0,89.3 233.6,89.5 229.2,93.0 230.7,98.5 226.0,95.4 221.3,98.5 222.8,93.0 218.4,89.5 224.0,89.3" fill="url(#kfl-pg)"/><path d="M40 70V234" stroke="#b9c2cb" stroke-width="5" stroke-linecap="round"/><rect x="34" y="68" width="12" height="16" rx="3" fill="#8f1219"/><path d="M46 112C96 40 170 60 196 218" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="kfl-k" pathLength="100" d="M46 112C96 40 170 60 196 218" fill="none" stroke="url(#kfl-kg)" stroke-width="5" stroke-linecap="round"/><g class="kfl-hit"><path d="M188.5 217.3L175.3 212.5 M190.3 214.3L180.4 204.4 M193.3 212.5L188.5 199.3 M196.0 212.0L196.0 198.0 M198.7 212.5L203.5 199.3 M201.7 214.3L211.6 204.4 M203.5 217.3L216.7 212.5" stroke="#ff3b48" stroke-width="2.2" stroke-linecap="round"/></g><ellipse class="kfl-hit" cx="196" cy="222" rx="36" ry="5.5" fill="none" stroke="#f2cc4b" stroke-width="1.6"/>
+<rect width="300" height="280" fill="url(#kfl-h)"/>
+<g clip-path="url(#kfl-c)"><g transform="skewX(-16)"><rect class="kfl-sw" x="-60" y="0" width="70" height="300" fill="url(#kfl-s)"/></g></g>
+<rect width="300" height="400" fill="url(#kfl-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="tbb-t" id="tbb-r">
+<title id="tbb-t">A band of tapa cloth triangles and a big boot arc landing with a flash</title>
+<style>
+#tbb-r .tbb-sw{animation:tbb-sw 12s ease-in-out infinite}
+@keyframes tbb-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#tbb-r .tbb-k{stroke-dasharray:100 100;animation:tbb-k 12s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes tbb-k{0%{stroke-dashoffset:100}42%,76%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#tbb-r .tbb-hit{transform-box:fill-box;transform-origin:center;animation:tbb-hit 12s ease-out infinite}
+@keyframes tbb-hit{0%,42%{transform:scale(.4);opacity:0}45%{opacity:.95}72%,100%{transform:scale(1.5);opacity:0}}
+#tbb-r .tbb-pl{animation:tbb-pl 12s ease-in-out infinite}
+@keyframes tbb-pl{0%,100%{opacity:.35}20%{opacity:1}45%{opacity:.35}}
+#tbb-r .tbb-rot{transform-box:fill-box;transform-origin:center;animation:tbb-rot 12s linear infinite}
+@keyframes tbb-rot{to{transform:rotate(360deg)}}
+#tbb-r .tbb-bob{animation:tbb-bob 12s ease-in-out infinite}
+@keyframes tbb-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){#tbb-r,#tbb-r *{animation:none!important}#tbb-r .tbb-k{stroke-dashoffset:0}#tbb-r .tbb-hit{opacity:.6;transform:none}}
+</style>
+<defs>
+<radialGradient id="tbb-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="tbb-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="tbb-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="tbb-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="tbb-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="tbb-gg" cx=".3" cy=".5" r=".6"><stop offset="0" stop-color="#8f1219" stop-opacity=".45"/><stop offset="1" stop-color="#8f1219" stop-opacity="0"/></radialGradient>
+<linearGradient id="tbb-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="tbb-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a5c12" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="tbb-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#tbb-k)"><rect width="300" height="400" fill="url(#tbb-g)"/>
+<rect width="300" height="300" fill="url(#tbb-gg)"/>
+<path d="M18 236H282" stroke="#8c7420" stroke-opacity=".45" stroke-width="1.4"/>
+<path class="tbb-pl" style="animation-delay:-0.0s" d="M34 70L51 46L68 70Z" fill="url(#tbb-pg)"/><path class="tbb-pl" style="animation-delay:-0.9s" d="M68 70L85 46L102 70Z" fill="url(#tbb-pg)"/><path class="tbb-pl" style="animation-delay:-1.8s" d="M102 70L119 46L136 70Z" fill="url(#tbb-pg)"/><path class="tbb-pl" style="animation-delay:-2.7s" d="M136 70L153 46L170 70Z" fill="url(#tbb-pg)"/><path class="tbb-pl" style="animation-delay:-3.6s" d="M170 70L187 46L204 70Z" fill="url(#tbb-pg)"/><path class="tbb-pl" style="animation-delay:-4.5s" d="M204 70L221 46L238 70Z" fill="url(#tbb-pg)"/><path class="tbb-pl" style="animation-delay:-5.4s" d="M238 70L255 46L272 70Z" fill="url(#tbb-pg)"/><path d="M30 74H272M30 42H272" stroke="#8c7420" stroke-width="1.2"/><path d="M48 214C76 150 150 124 222 140" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="tbb-k" pathLength="100" d="M48 214C76 150 150 124 222 140" fill="none" stroke="url(#tbb-kg)" stroke-width="5.4" stroke-linecap="round"/><g class="tbb-hit"><path d="M218.5 137.3L205.3 132.5 M220.3 134.3L210.4 124.4 M223.3 132.5L218.5 119.3 M226.0 132.0L226.0 118.0 M228.7 132.5L233.5 119.3 M231.7 134.3L241.6 124.4 M233.5 137.3L246.7 132.5" stroke="#ff3b48" stroke-width="2.2" stroke-linecap="round"/></g><ellipse class="tbb-hit" cx="226" cy="142" rx="36" ry="5.5" fill="none" stroke="#f2cc4b" stroke-width="1.6"/>
+<rect width="300" height="280" fill="url(#tbb-h)"/>
+<g clip-path="url(#tbb-c)"><g transform="skewX(-16)"><rect class="tbb-sw" x="-60" y="0" width="70" height="300" fill="url(#tbb-s)"/></g></g>
+<rect width="300" height="400" fill="url(#tbb-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

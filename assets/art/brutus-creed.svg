@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="brc-t" id="brc-r">
+<title id="brc-t">An amateur wrestling mat circle, a gold diamond and a spinning arc around the center</title>
+<style>
+#brc-r .brc-sw{animation:brc-sw 12s ease-in-out infinite}
+@keyframes brc-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#brc-r .brc-k{stroke-dasharray:100 100;animation:brc-k 12s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes brc-k{0%{stroke-dashoffset:100}42%,76%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#brc-r .brc-hit{transform-box:fill-box;transform-origin:center;animation:brc-hit 12s ease-out infinite}
+@keyframes brc-hit{0%,42%{transform:scale(.4);opacity:0}45%{opacity:.95}72%,100%{transform:scale(1.5);opacity:0}}
+#brc-r .brc-pl{animation:brc-pl 12s ease-in-out infinite}
+@keyframes brc-pl{0%,100%{opacity:.35}20%{opacity:1}45%{opacity:.35}}
+#brc-r .brc-rot{transform-box:fill-box;transform-origin:center;animation:brc-rot 12s linear infinite}
+@keyframes brc-rot{to{transform:rotate(360deg)}}
+#brc-r .brc-bob{animation:brc-bob 12s ease-in-out infinite}
+@keyframes brc-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){#brc-r,#brc-r *{animation:none!important}#brc-r .brc-k{stroke-dashoffset:0}#brc-r .brc-hit{opacity:.6;transform:none}}
+</style>
+<defs>
+<radialGradient id="brc-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="brc-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="brc-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="brc-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="brc-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="brc-gg" cx=".3" cy=".5" r=".6"><stop offset="0" stop-color="#8f1219" stop-opacity=".45"/><stop offset="1" stop-color="#8f1219" stop-opacity="0"/></radialGradient>
+<linearGradient id="brc-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="brc-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a5c12" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="brc-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#brc-k)"><rect width="300" height="400" fill="url(#brc-g)"/>
+<rect width="300" height="300" fill="url(#brc-gg)"/>
+<path d="M18 236H282" stroke="#8c7420" stroke-opacity=".45" stroke-width="1.4"/>
+<ellipse cx="150" cy="190" rx="110" ry="30" fill="none" stroke="#8f1219" stroke-width="3"/><ellipse cx="150" cy="190" rx="34" ry="9" fill="none" stroke="#cdd2da" stroke-opacity=".5"/><g class="brc-bob"><path d="M150 50L186 96L150 142L114 96Z" fill="url(#brc-pg)"/><path d="M114 96H186M150 50L134 96L150 142L166 96Z" fill="none" stroke="#7a5c12"/></g><path d="M70 170C60 120 120 150 150 186C186 150 244 128 232 172" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="brc-k" pathLength="100" d="M70 170C60 120 120 150 150 186C186 150 244 128 232 172" fill="none" stroke="url(#brc-kg)" stroke-width="4.4" stroke-linecap="round"/>
+<rect width="300" height="280" fill="url(#brc-h)"/>
+<g clip-path="url(#brc-c)"><g transform="skewX(-16)"><rect class="brc-sw" x="-60" y="0" width="70" height="300" fill="url(#brc-s)"/></g></g>
+<rect width="300" height="400" fill="url(#brc-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-labelledby="nfz-t" id="nfz-r">
+<title id="nfz-t">A rotating spiral high above the ropes and a falling arc that lands with a flash</title>
+<style>
+#nfz-r .nfz-sw{animation:nfz-sw 10s ease-in-out infinite}
+@keyframes nfz-sw{0%{transform:translateX(-120px)}55%,100%{transform:translateX(480px)}}
+#nfz-r .nfz-k{stroke-dasharray:100 100;animation:nfz-k 10s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes nfz-k{0%{stroke-dashoffset:100}42%,76%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+#nfz-r .nfz-hit{transform-box:fill-box;transform-origin:center;animation:nfz-hit 10s ease-out infinite}
+@keyframes nfz-hit{0%,42%{transform:scale(.4);opacity:0}45%{opacity:.95}72%,100%{transform:scale(1.5);opacity:0}}
+#nfz-r .nfz-pl{animation:nfz-pl 10s ease-in-out infinite}
+@keyframes nfz-pl{0%,100%{opacity:.35}20%{opacity:1}45%{opacity:.35}}
+#nfz-r .nfz-rot{transform-box:fill-box;transform-origin:center;animation:nfz-rot 10s linear infinite}
+@keyframes nfz-rot{to{transform:rotate(360deg)}}
+#nfz-r .nfz-bob{animation:nfz-bob 10s ease-in-out infinite}
+@keyframes nfz-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){#nfz-r,#nfz-r *{animation:none!important}#nfz-r .nfz-k{stroke-dashoffset:0}#nfz-r .nfz-hit{opacity:.6;transform:none}}
+</style>
+<defs>
+<radialGradient id="nfz-g" cx=".5" cy=".22" r=".62"><stop offset="0" stop-color="#f2cc4b" stop-opacity=".16"/><stop offset="1" stop-color="#f2cc4b" stop-opacity="0"/></radialGradient>
+<linearGradient id="nfz-f" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0a0b0d" stop-opacity="0"/><stop offset=".7" stop-color="#0a0b0d" stop-opacity=".96"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+<linearGradient id="nfz-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="nfz-h" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#fff" fill-opacity=".06"/></pattern>
+<clipPath id="nfz-c"><rect width="300" height="280"/></clipPath>
+<radialGradient id="nfz-gg" cx=".3" cy=".5" r=".6"><stop offset="0" stop-color="#8f1219" stop-opacity=".45"/><stop offset="1" stop-color="#8f1219" stop-opacity="0"/></radialGradient>
+<linearGradient id="nfz-pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5c12"/></linearGradient>
+<linearGradient id="nfz-kg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7a5c12" stop-opacity=".15"/><stop offset="1" stop-color="#f2cc4b"/></linearGradient>
+<clipPath id="nfz-k"><rect x="10.5" y="10.5" width="279" height="379" rx="12"/></clipPath>
+</defs>
+<rect width="300" height="400" fill="#0a0b0d"/>
+<g clip-path="url(#nfz-k)"><rect width="300" height="400" fill="url(#nfz-g)"/>
+<rect width="300" height="300" fill="url(#nfz-gg)"/>
+<path d="M18 236H282" stroke="#8c7420" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M24 112H276M24 150H276M24 188H276" stroke="#b9c2cb" stroke-opacity=".28" stroke-width="2" stroke-linecap="round"/><g class="nfz-rot"><path d="M150 70m-34 0a34 34 0 1 1 68 0a24 24 0 1 1-48 0a14 14 0 1 1 28 0" fill="none" stroke="url(#nfz-pg)" stroke-width="4"/></g><path d="M150 104C190 120 196 170 168 220" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/><path class="nfz-k" pathLength="100" d="M150 104C190 120 196 170 168 220" fill="none" stroke="url(#nfz-kg)" stroke-width="4.6" stroke-linecap="round"/><g class="nfz-hit"><path d="M158.5 219.3L145.3 214.5 M160.3 216.3L150.4 206.4 M163.3 214.5L158.5 201.3 M166.0 214.0L166.0 200.0 M168.7 214.5L173.5 201.3 M171.7 216.3L181.6 206.4 M173.5 219.3L186.7 214.5" stroke="#ff3b48" stroke-width="2.2" stroke-linecap="round"/></g><ellipse class="nfz-hit" cx="166" cy="224" rx="36" ry="5.5" fill="none" stroke="#f2cc4b" stroke-width="1.6"/>
+<rect width="300" height="280" fill="url(#nfz-h)"/>
+<g clip-path="url(#nfz-c)"><g transform="skewX(-16)"><rect class="nfz-sw" x="-60" y="0" width="70" height="300" fill="url(#nfz-s)"/></g></g>
+<rect width="300" height="400" fill="url(#nfz-f)"/>
+</g><rect x="10.5" y="10.5" width="279" height="379" rx="12" fill="none" stroke="#d4af37" stroke-opacity=".38"/>
+<path d="M22 10.5h40M238 389.5h40" stroke="#f2cc4b" stroke-opacity=".7"/>
+</svg>
