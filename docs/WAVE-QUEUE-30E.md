@@ -35,8 +35,8 @@ Runs beside WAVE-QUEUE-20D (5 agents). This wave: 16 wrestler agents (2 each, do
 [>] zaria | NXT Women's North American champion
 [>] paul-london | London and Kendrick, WWE tag titles, Cruiserweight
 [>] brian-kendrick | London and Kendrick, Cruiserweight champion, WWE coach
-[ ] jacques-rougeau | Fabulous Rougeaus, The Mountie, Quebecers tag titles
-[ ] raymond-rougeau | Fabulous Rougeaus, commentator
+[>] jacques-rougeau | Fabulous Rougeaus, The Mountie, Quebecers tag titles
+[>] raymond-rougeau | Fabulous Rougeaus, commentator
 
 ## Factions (build/facdata)
 [ ] nation-of-domination | Faarooq, The Rock, D'Lo Brown, Mark Henry, Kama
@@ -51,3 +51,6 @@ Runs beside WAVE-QUEUE-20D (5 agents). This wave: 16 wrestler agents (2 each, do
 [ ] the-dangerous-alliance | Paul E. Dangerously, Rick Rude, Arn Anderson, Steve Austin, Bobby Eaton, Larry Zbyszko, Madusa
 [ ] the-heenan-family | Bobby Heenan and his charges across AWA and WWF
 [ ] latino-world-order | Rey Mysterio, Zelina Vega, Santos Escobar, Carlito, Dragon Lee
+
+## Second thread (WAVE-QUEUE-20F, separate session, branch wave-f-20)
+Reserved for the other thread, do not build here: james-storm, chris-harris, eric-young, bushwhacker-luke, bushwhacker-butch, tony-atlas, buddy-roberts, warlord, the-barbarian, giovanni-vinci, grayson-waller, brutus-creed, julius-creed, nathan-frazer, axiom, michin, b-fab, anthony-bowens, max-caster, kyle-fletcher.
