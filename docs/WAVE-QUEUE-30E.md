@@ -2,7 +2,7 @@
 
 Jay: "fan out 30 agents and do more wrestlers and factions in great detail and design detailed pages for them just like our standard".
 Runs beside WAVE-QUEUE-20D (5 agents). This wave: 16 wrestler agents (2 each, docs/ROSS-BRIEF.md), 6 faction agents (2 each, docs/ROSS-BRIEF-FACTION.md), 3 Mary key-art agents for wave 20D. Wave 30E key art follows as its modules land. Session cap is 20 agents at once, so [ ] rows launch as slots free.
-[ ] = queued, [>] = researching, [x] = committed, [~] = held for a sourcing pass.
+[ ] = queued, [>] = researching, [b] = built, awaiting assembly, [x] = committed, [~] = held or under review.
 
 ## Wrestlers
 [>] braun-strowman | Wyatt Family, Universal champion, WrestleMania 36
@@ -28,7 +28,7 @@ Runs beside WAVE-QUEUE-20D (5 agents). This wave: 16 wrestler agents (2 each, do
 [>] aj-lee | longest Divas reign, Divas champion three times, 2025 return
 [>] michelle-mccool | first Divas champion, Women's champion, LayCool
 [>] sable | Women's champion 1998, Wrestling Classic cover
-[>] wendi-richter | WWF women's champion, Cyndi Lauper era, Hall of Fame 2010
+[~] wendi-richter | REVIEW: only 5 record rows, decide hold or ship at assembly. | WWF women's champion, Cyndi Lauper era, Hall of Fame 2010
 [>] joe-hendry | TNA World champion, Royal Rumble 2025, NXT
 [>] leon-slater | TNA X Division and World title challenger 2026
 [>] sol-ruca | NXT women's North American champion, Sol Snatcher
@@ -39,8 +39,8 @@ Runs beside WAVE-QUEUE-20D (5 agents). This wave: 16 wrestler agents (2 each, do
 [>] raymond-rougeau | Fabulous Rougeaus, commentator
 
 ## Factions (build/facdata)
-[>] nation-of-domination | Faarooq, The Rock, D'Lo Brown, Mark Henry, Kama
-[>] ministry-of-darkness | Undertaker, Acolytes, Brood
+[b] nation-of-domination | Faarooq, The Rock, D'Lo Brown, Mark Henry, Kama
+[b] ministry-of-darkness | Undertaker, Acolytes, Brood
 [>] legacy | Randy Orton, Cody Rhodes, Ted DiBiase Jr.
 [>] the-hurt-business | MVP, Bobby Lashley, Shelton Benjamin, Cedric Alexander
 [>] the-undisputed-era | Adam Cole, Kyle O'Reilly, Bobby Fish, Roderick Strong
