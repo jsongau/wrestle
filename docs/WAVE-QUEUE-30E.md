@@ -67,3 +67,6 @@ Reserved for the other thread, do not build here: james-storm, chris-harris, eri
 - larry-zbyszko: link /factions/the-dangerous-alliance/ once that page lands (rebuild picks it up).
 - ludwig-kaiser: REMOVE the pending May 2026 misdemeanor charge from the page (not career-defining, pending, partly headline-sourced; brief says keep legal matters out). Keep it out of the .md page copy too; the .md may note it was omitted. No 2026 match rows: review depth before commit. Note he wrestles as El Grande Americano (matches the "Americano" clip label).
 - Mary D-art 1 now covers D1+D3 wrestlers (11 slugs); D-art 2 to cover lash-legend, big-boss-man, paul-orndorff, sensational-sherri, alundra-blayze; D-art 3 to cover bandido, mike-bailey, kevin-knight, tyler-bate.
+- Linker: on cody-rhodes, randy-orton, john-cena, cm-punk, kofi-kingston pages "Ted DiBiase" means Jr.; point those mentions at /wrestlers/ted-dibiase-jr/ (they are PAGE_NOLINK for the father today). On /wrestlers/ted-dibiase/, link "Ted Jr." / "Ted DiBiase Jr." to the son.
+- titles/wwe-tag-team-championship: add London and Kendrick reign, May 21, 2006 to April 20, 2007 (verify).
+- wade-barrett: 2012 World Heavyweight title text deliberately not linked (title page covers a different belt).
