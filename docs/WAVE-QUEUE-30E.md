@@ -73,3 +73,5 @@ Reserved for the other thread, do not build here: james-storm, chris-harris, eri
 - alexa-bliss (and any page): Survivor Series WarGames 2025 was November 29, 2025, not November 30. Fix the 2025-11-30 record row (verify, then grep the site for the same slip).
 - Linker aliases to add at assembly (from reports): Luke Harper -> brodie-lee; Bad News Barrett / King Barrett / Stu Bennett -> wade-barrett; The Mountie -> jacques-rougeau; Madusa -> alundra-blayze; Marcel Barthel -> ludwig-kaiser; El Hijo del Fantasma / Romeo Malverde -> santos-escobar; Erick Redbeard -> erick-rowan; Meng -> haku; Leon Blade? (skip unless used).
 - braun-strowman: Wikipedia biography unread; 23 rows thin for a Universal champion. Review depth at assembly; consider a sourcing pass.
+- sensational-sherri: the toxicology/overdose sentence rests on Wikipedia alone. Verify against a second source at assembly or remove it (rule: cause only if officially reported, sourced).
+- Linker aliases: Big Bubba Rogers -> big-boss-man; Sensuous Sherri / Sister Sherri -> sensational-sherri (NOT bare "Sherri"); Mr. Wonderful -> paul-orndorff.
