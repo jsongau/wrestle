@@ -45,8 +45,8 @@ Runs beside WAVE-QUEUE-20D (5 agents). This wave: 16 wrestler agents (2 each, do
 [>] the-hurt-business | MVP, Bobby Lashley, Shelton Benjamin, Cedric Alexander
 [>] the-undisputed-era | Adam Cole, Kyle O'Reilly, Bobby Fish, Roderick Strong
 [>] the-wyatt-family | Bray Wyatt, Luke Harper, Erick Rowan, Braun Strowman
-[ ] imperium | Gunther, Ludwig Kaiser, Giovanni Vinci, Marcel Barthel
-[ ] damage-ctrl | Bayley, Iyo Sky, Dakota Kai, Kairi Sane, Asuka
+[>] imperium | Gunther, Ludwig Kaiser, Giovanni Vinci, Marcel Barthel
+[>] damage-ctrl | Bayley, Iyo Sky, Dakota Kai, Kairi Sane, Asuka
 [ ] the-elite | Kenny Omega, Young Bucks, Hangman Page, Adam Cole
 [ ] the-dangerous-alliance | Paul E. Dangerously, Rick Rude, Arn Anderson, Steve Austin, Bobby Eaton, Larry Zbyszko, Madusa
 [ ] the-heenan-family | Bobby Heenan and his charges across AWA and WWF
@@ -54,3 +54,12 @@ Runs beside WAVE-QUEUE-20D (5 agents). This wave: 16 wrestler agents (2 each, do
 
 ## Second thread (WAVE-QUEUE-20F, separate session, branch wave-f-20)
 Reserved for the other thread, do not build here: james-storm, chris-harris, eric-young, bushwhacker-luke, bushwhacker-butch, tony-atlas, buddy-roberts, warlord, the-barbarian, giovanni-vinci, grayson-waller, brutus-creed, julius-creed, nathan-frazer, axiom, michin, b-fab, anthony-bowens, max-caster, kyle-fletcher.
+
+## Assembly fix list (collected from agent reports)
+- Linker: protect "Dusty Rhodes Tag Team Classic" so Dusty Rhodes is not linked inside it (seen on tatum-paxley).
+- Linker: "Mercedes Moné" does not auto-link in plain text; check the alias (seen on stephanie-vaquer).
+- Leon Slater page: "Blake Christian" kept with one entity-encoded letter to dodge the Christian auto-link; replace with a proper _PROTECT entry.
+- liv-morgan page: the WrestleMania 42 Vaquer line has em dashes; fix in the module.
+- titles/tna-world-championship: FAQ "as of November 9" should move forward; holder Leon Slater since Bound for Glory, Oct 11, 2026.
+- titles/nxt-championship: add Joe Hendry (Feb 3, 2026) to the champions list (verify first).
+- WarGames 2026 women's winner: WWE.com says Team Flair; Vaquer's Wikipedia says Fatal Influence. Pages follow WWE.com.
