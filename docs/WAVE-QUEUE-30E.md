@@ -47,10 +47,10 @@ Runs beside WAVE-QUEUE-20D (5 agents). This wave: 16 wrestler agents (2 each, do
 [>] the-wyatt-family | Bray Wyatt, Luke Harper, Erick Rowan, Braun Strowman
 [>] imperium | Gunther, Ludwig Kaiser, Giovanni Vinci, Marcel Barthel
 [>] damage-ctrl | Bayley, Iyo Sky, Dakota Kai, Kairi Sane, Asuka
-[ ] the-elite | Kenny Omega, Young Bucks, Hangman Page, Adam Cole
-[ ] the-dangerous-alliance | Paul E. Dangerously, Rick Rude, Arn Anderson, Steve Austin, Bobby Eaton, Larry Zbyszko, Madusa
-[ ] the-heenan-family | Bobby Heenan and his charges across AWA and WWF
-[ ] latino-world-order | Rey Mysterio, Zelina Vega, Santos Escobar, Carlito, Dragon Lee
+[>] the-elite | Kenny Omega, Young Bucks, Hangman Page, Adam Cole
+[>] the-dangerous-alliance | Paul E. Dangerously, Rick Rude, Arn Anderson, Steve Austin, Bobby Eaton, Larry Zbyszko, Madusa
+[>] the-heenan-family | Bobby Heenan and his charges across AWA and WWF
+[>] latino-world-order | Rey Mysterio, Zelina Vega, Santos Escobar, Carlito, Dragon Lee
 
 ## Second thread (WAVE-QUEUE-20F, separate session, branch wave-f-20)
 Reserved for the other thread, do not build here: james-storm, chris-harris, eric-young, bushwhacker-luke, bushwhacker-butch, tony-atlas, buddy-roberts, warlord, the-barbarian, giovanni-vinci, grayson-waller, brutus-creed, julius-creed, nathan-frazer, axiom, michin, b-fab, anthony-bowens, max-caster, kyle-fletcher.
@@ -63,3 +63,5 @@ Reserved for the other thread, do not build here: james-storm, chris-harris, eri
 - titles/tna-world-championship: FAQ "as of November 9" should move forward; holder Leon Slater since Bound for Glory, Oct 11, 2026.
 - titles/nxt-championship: add Joe Hendry (Feb 3, 2026) to the champions list (verify first).
 - WarGames 2026 women's winner: WWE.com says Team Flair; Vaquer's Wikipedia says Fatal Influence. Pages follow WWE.com.
+- Dennis Condrey died March 20, 2026, age 76 (Wikipedia, POST Wrestling). data/the-midnight-express.md, data/bobby-eaton.md, data/stan-lane.md say 74: correct them and their pages.
+- larry-zbyszko: link /factions/the-dangerous-alliance/ once that page lands (rebuild picks it up).
