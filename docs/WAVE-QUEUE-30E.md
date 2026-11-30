@@ -24,7 +24,7 @@ Runs beside WAVE-QUEUE-20D (5 agents). This wave: 16 wrestler agents (2 each, do
 [>] haku | Meng, Islanders tag team, Heenan Family, King of the WWF
 [>] rocky-johnson | Soul Patrol, first Black WWF tag champions with Tony Atlas, Hall of Fame 2008, died 2020
 [>] kevin-von-erich | Von Erich family, WCCW, Hall of Fame 2009
-[>] jimmy-garvin | Fabulous Freebirds, Gorgeous Jimmy, NWA and WCW tag titles
+[~] jimmy-garvin | HOLD: only 3 sources opened, real name, birth and "Gorgeous" unsourced; needs a sourcing pass. | Fabulous Freebirds, Gorgeous Jimmy, NWA and WCW tag titles
 [>] aj-lee | longest Divas reign, Divas champion three times, 2025 return
 [>] michelle-mccool | first Divas champion, Women's champion, LayCool
 [>] sable | Women's champion 1998, Wrestling Classic cover
@@ -41,10 +41,10 @@ Runs beside WAVE-QUEUE-20D (5 agents). This wave: 16 wrestler agents (2 each, do
 ## Factions (build/facdata)
 [>] nation-of-domination | Faarooq, The Rock, D'Lo Brown, Mark Henry, Kama
 [>] ministry-of-darkness | Undertaker, Acolytes, Brood
-[ ] legacy | Randy Orton, Cody Rhodes, Ted DiBiase Jr.
-[ ] the-hurt-business | MVP, Bobby Lashley, Shelton Benjamin, Cedric Alexander
-[ ] the-undisputed-era | Adam Cole, Kyle O'Reilly, Bobby Fish, Roderick Strong
-[ ] the-wyatt-family | Bray Wyatt, Luke Harper, Erick Rowan, Braun Strowman
+[>] legacy | Randy Orton, Cody Rhodes, Ted DiBiase Jr.
+[>] the-hurt-business | MVP, Bobby Lashley, Shelton Benjamin, Cedric Alexander
+[>] the-undisputed-era | Adam Cole, Kyle O'Reilly, Bobby Fish, Roderick Strong
+[>] the-wyatt-family | Bray Wyatt, Luke Harper, Erick Rowan, Braun Strowman
 [ ] imperium | Gunther, Ludwig Kaiser, Giovanni Vinci, Marcel Barthel
 [ ] damage-ctrl | Bayley, Iyo Sky, Dakota Kai, Kairi Sane, Asuka
 [ ] the-elite | Kenny Omega, Young Bucks, Hangman Page, Adam Cole
