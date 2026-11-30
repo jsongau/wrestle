@@ -14,7 +14,7 @@ Runs beside WAVE-QUEUE-20D (5 agents). This wave: 16 wrestler agents (2 each, do
 [>] ted-dibiase-jr | Legacy, World Tag Team titles with Cody Rhodes
 [>] cedric-alexander | Hurt Business, Cruiserweight champion, tag titles
 [>] roderick-strong | Undisputed Era, NXT tag and NA titles, ROH champion
-[>] bobby-fish | reDRagon, Undisputed Era, NXT tag titles
+[~] bobby-fish | HOLD: Wikipedia blocked, 7 sources, real name, birth, finisher and post-2022 status unsourced; needs a sourcing pass. | reDRagon, Undisputed Era, NXT tag titles
 [>] ludwig-kaiser | Imperium, NXT tag titles, Raw
 [>] santos-escobar | Legado del Fantasma, LWO, NXT Cruiserweight champion
 [>] d-lo-brown | Nation of Domination, European and IC titles
