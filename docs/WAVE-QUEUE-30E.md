@@ -65,3 +65,5 @@ Reserved for the other thread, do not build here: james-storm, chris-harris, eri
 - WarGames 2026 women's winner: WWE.com says Team Flair; Vaquer's Wikipedia says Fatal Influence. Pages follow WWE.com.
 - Dennis Condrey died March 20, 2026, age 76 (Wikipedia, POST Wrestling). data/the-midnight-express.md, data/bobby-eaton.md, data/stan-lane.md say 74: correct them and their pages.
 - larry-zbyszko: link /factions/the-dangerous-alliance/ once that page lands (rebuild picks it up).
+- ludwig-kaiser: REMOVE the pending May 2026 misdemeanor charge from the page (not career-defining, pending, partly headline-sourced; brief says keep legal matters out). Keep it out of the .md page copy too; the .md may note it was omitted. No 2026 match rows: review depth before commit. Note he wrestles as El Grande Americano (matches the "Americano" clip label).
+- Mary D-art 1 now covers D1+D3 wrestlers (11 slugs); D-art 2 to cover lash-legend, big-boss-man, paul-orndorff, sensational-sherri, alundra-blayze; D-art 3 to cover bandido, mike-bailey, kevin-knight, tyler-bate.
