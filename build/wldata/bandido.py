@@ -173,6 +173,10 @@ ROWS = [
     dict(result="D", date="2026-11-26", promo="AEW",
          event="Collision", opponent="Konosuke Takeshita",
          stip="Continental Classic, Blue League. 20-minute time-limit draw", title=""),
+    dict(result="L", date="2026-12-04", promo="ROH", landmark=True,
+         event="Final Battle, San Antonio", opponent="Mark Davis, Hechicero, Beast Mortos, Matt Sydal, Marcus Mathers",
+         stip="Survival of the Fittest elimination match; Davis pinned him. Ends a 607-day reign",
+         title="ROH World Championship"),
 ]
 
 DATA = dict(
@@ -186,7 +190,7 @@ DATA = dict(
     meta_desc=("Bandido: the masked Torreon luchador who won PWG's Battle of Los Angeles, holds "
                "the record for combined days as ROH World Champion, and won AEW tag gold as "
                "Brodido. Sourced record and his 2026 Continental Classic standing."),
-    og_desc=("Two ROH World title reigns, a record 710-plus combined days, AEW tag gold with "
+    og_desc=("Two ROH World title reigns, a record 759 combined days, AEW tag gold with "
              "Brody King, and a 2026 Continental Classic run."),
     tw_desc="Bandido: 2 ROH World reigns, the combined-days record, AEW tag gold. The sourced record.",
 
@@ -211,12 +215,12 @@ DATA = dict(
     hero_tag="Torreón, Coahuila, Mexico &middot; <em>Mexican independents 2011&ndash;, ROH 2019&ndash;, "
              "AEW 2022&ndash;present</em>",
     now_label="NOW",
-    now_bold="ROH World Champion",
-    now_tail=(" &middot; second in the Continental Classic Blue League, 1-0-1 with 4 points, "
-              "after the November 26, 2026 Collision"),
+    now_bold="AEW and ROH, former ROH World Champion",
+    now_tail=(" &middot; lost the title to Mark Davis at Final Battle on December 4, 2026, ending a "
+              "607-day reign"),
     hstats=[
         dict(value="2",    x=True,  label="ROH World Titles"),
-        dict(value="710+", x=False, label="Combined Days as ROH Champion"),
+        dict(value="759", x=False, label="Combined Days as ROH Champion"),
         dict(value="90",   x=False, label="Day AEW Tag Reign"),
         dict(value="2019", x=False, label="Battle of Los Angeles"),
     ],
@@ -273,7 +277,8 @@ DATA = dict(
         "Kofi at Grand Slam Paris on October 6. With Hangman Adam Page and Brody King he also held the "
         "AEW World Trios Championship twice, from August 5 to 30 and from October 17 until Swerve "
         "Strickland, Kofi and Austin Creed won it in a Texas Death match at Full Gear on November 14. "
-        "As of November 30, 2026 he is still ROH World Champion. "
+        "He lost the ROH World title to Mark Davis in a Survival of the Fittest elimination match "
+        "at Final Battle in San Antonio on December 4, 2026, ending a 607-day reign. "
         "In the Continental Classic he beat Hangman Adam Page on November 18 and drew Konosuke "
         "Takeshita over 20 minutes on November 26, which put him second in the Blue League with 4 "
         "points, behind Jay White.",
@@ -287,7 +292,7 @@ DATA = dict(
         promo_labels={"AEW": "AEW", "ROH": "ROH", "IND": "Mexico, CMLL &amp; independents"},
         stats=[
             ("2&times;", "ROH World titles"),
-            ("710+",     "Combined ROH days"),
+            ("759",      "Combined ROH days"),
             ("19",       "Defenses, reign two (Wrestling Inc)"),
             ("1&times;", "AEW tag title"),
             ("2&times;", "AEW Trios titles"),
@@ -305,7 +310,7 @@ DATA = dict(
     titles=dict(
         stats=[
             ("2",    "ROH World reigns"),
-            ("710+", "Combined ROH days (record)"),
+            ("759", "Combined ROH days (record)"),
             ("90",   "AEW tag reign (days)"),
             ("2",    "AEW Trios reigns"),
         ],
@@ -314,8 +319,9 @@ DATA = dict(
             dict(ic="R", name="ROH World Championship", count="2",
                  sub="July 11, 2021, beat Rush at Best in the World &middot; 152 days, vacated "
                      "December 10, 2021 &middot; April 6, 2025, beat Chris Jericho in a Title vs. "
-                     "Mask match at Dynasty &middot; <b>current</b> as of November 30, 2026 &middot; "
-                     "combined days passed Jay Lethal's record of 707 in October 2026"),
+                     "Mask match at Dynasty &middot; lost to Mark Davis at Final Battle, December 4, 2026, "
+                     "after 607 days &middot; combined days passed Jay Lethal's record of 707 in "
+                     "October 2026"),
             dict(ic="T", name="AEW World Tag Team Championship", count="1",
                  sub="With Brody King as Brodido &middot; August 24, 2025, Forbidden Door, over FTR "
                      "and The Hurt Syndicate &middot; <b>90 days</b>, lost to FTR at Full Gear on "
@@ -489,11 +495,12 @@ DATA = dict(
     faq=[
         dict(
             q="Is Bandido still ROH World Champion?",
-            a="Yes, as of November 30, 2026. His second reign began on <b>April 6, 2025</b> at "
-              "Dynasty. No title change was found in searches on November 30, 2026.",
+            a="No. Mark Davis won the title at Final Battle on <b>December 4, 2026</b>, in a Survival "
+              "of the Fittest elimination match. Bandido's second reign had begun on April 6, 2025 "
+              "at Dynasty and lasted 607 days.",
             q_ld="Is Bandido still ROH World Champion?",
-            a_ld="Yes. As of November 30, 2026, Bandido is the ROH World Champion. His second reign "
-                 "began when he beat Chris Jericho at AEW Dynasty on April 6, 2025."),
+            a_ld="No. Bandido lost the ROH World Championship to Mark Davis at ROH Final Battle on "
+                 "December 4, 2026, ending a 607-day reign that began at AEW Dynasty on April 6, 2025."),
         dict(
             q="How is Bandido doing in the 2026 Continental Classic?",
             a="He is in the Blue League. He beat Hangman Adam Page on November 18 and drew Konosuke "
@@ -506,7 +513,7 @@ DATA = dict(
         dict(
             q="Who has held the ROH World title the longest in total?",
             a="Bandido. He passed Jay Lethal's 707 combined days in October 2026. Wikipedia counts "
-              "his total as <b>710 or more</b> days over two reigns. Samoa Joe still holds the "
+              "his total at 710 or more days while the reign ran; by the dates the two reigns add to <b>759</b> days (152 and 607). Samoa Joe still holds the "
               "longest single reign, 645 days.",
             q_ld="Who has held the ROH World Championship for the most combined days?",
             a_ld="Bandido holds the record for most combined days as ROH World Champion, passing Jay "
@@ -589,7 +596,7 @@ DATA = dict(
     weight_kg=96,
     ld=dict(
         alternateName=["El Bandido", "Magnifico II", "Cielito"],
-        award=["ROH World Championship (2 reigns, 2021; 2025-present)",
+        award=["ROH World Championship (2 reigns, 2021; 2025-2026)",
                "AEW World Tag Team Championship (1 reign, with Brody King, 2025)",
                "AEW World Trios Championship (2 reigns, with Hangman Adam Page and Brody King, 2026)",
                "PWG World Championship (1 reign, 2019-2022)",

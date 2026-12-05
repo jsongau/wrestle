@@ -1,5 +1,6 @@
 ## 2026-11-16
 
+- 2026-12-05: Week of Nov 30 gallery and Lore Feed (ROH Final Battle, Ospreay vacates), Bronson Reed memorial update, Bandido title loss, AEW title page set to vacant.
 - 2026-11-30 (later): 48 new wrestler dossiers with key art and 12 faction pages; generator fixes for double-escaped entities, NaN stats and held-page links.
 - 2026-11-30: Gallery weeks of Nov 16 (full) and Nov 23 with Survivor Series, Lore Feed Nov 16-29 plus Crown Jewel, next event moved to NXT TLC with Royal Rumble 2027 queued, Alexa Bliss tag title regained.
 - **Round two (20 more):** tag-team members whose team pages already existed (FTR, Rock 'n' Roll Express, Midnight Express, Harlem Heat, Demolition, Lucha Brothers), legends (Ivan Koloff, Hacksaw Jim Duggan, Jimmy Hart, Don Muraco, Brutus Beefcake, Cowboy Bob Orton, The Godfather) and current names (Raquel Rodriguez, Kris Statlander, Jamie Hayter, Ethan Page, Je'Von Evans). FTR page now links both men and carries the Briscoes trilogy; Young Bucks page links both brothers; key art for every committed dossier; linker guards for Bob Orton Sr, Victoria Gonzalez, Kole and Kane; Randy Savage Macho King crown wording fixed.

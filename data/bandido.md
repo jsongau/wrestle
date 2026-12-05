@@ -135,3 +135,7 @@ Research note: the web-fetch budget ran out at the start of this pass and the di
 - https://www.tpww.net/2026/11/aew-dynamite-thanksgiving-eve-2026-notes-updated-2026-continental-classic-standings-athena-appars-don-callis-tells-ilja-dragunov-he-wants-answer-on-him-joining-don-callis-family-mjf-vs-will-ospre/
 - https://www.wrestlingattitude.com/2026/11/continental-classic-2026-standings-collision-2.html
 - https://prowrestling.net/site/2026/11/27/aew-collision-results-11-26-murphys-review-of-konosuke-takeshita-vs-bandido-brody-king-vs-ricochet-and-tommaso-ciampa-vs-nick-wayne-in-continental-classic-matches/
+
+
+## Update 2026-12-05
+- Lost the ROH World Championship to Mark Davis at ROH Final Battle, San Antonio, December 4, 2026, in a Survival of the Fittest elimination match (also Hechicero, Beast Mortos, Matt Sydal, Marcus Mathers). Ends a 607-day reign. https://www.postwrestling.com/2026/12/05/roh-final-battle-2026-results-mark-davis-becomes-roh-world-champion-after-survival-of-the-fittest/ · https://www.pwmania.com/roh-final-battle-results-december-4-2026

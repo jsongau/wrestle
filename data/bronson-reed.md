@@ -165,3 +165,9 @@ Short source keys:
 - https://www.wrestlinginc.com/2310130/wwe-crown-jewel-2026-jevon-evans-penta-vision-bron-breakker-austin-theory-beat-world-tag-team-title/
 - https://sportsnaut.com/wwe/bronson-reed-has-another-injury-why-wwe-must-once-for-all-end-the-vision
 - https://www.wrestlinginc.com/2314205/bronson-reed-injuries-wwe-crown-jewel-2026-lacerated-kidney/
+
+
+## Death
+- Died November 27, 2026, age 38. WWE: "passed away earlier today at the age of 38 due to medical complications" (article dated 11/27/2026, 7:30pm ET). https://www.wwe.com/article/jermaine-haley-also-known-as-bronson-reed-passes-away
+- Also reported: Wrestling Inc https://www.wrestlinginc.com/2329933/bronson-reed-dead-wwe-38/ · Fightful https://www.fightful.com/?p=341108 · TV Insider https://www.tvinsider.com/1306067/jermaine-haley-dead-wwe-wrestler-bronson-reed/
+- No further cause stated by WWE; the page does not connect it to the reported Crown Jewel injuries.

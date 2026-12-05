@@ -92,9 +92,9 @@ DATA = dict(
     hook="Record & Titles",
 
     meta_desc=("Will Ospreay won the AEW World Championship from Kenny Omega at All In: London on "
-               "August 30, 2026 — his first reign. Full record, titles, factions, records and "
+               "August 30, 2026 and vacated it on December 2, 2026. Full record, titles, factions, records and "
                "career, from BritWres to Wembley."),
-    og_desc=("The Aerial Assassin: AEW World Champion as of August 30, 2026, former IWGP World "
+    og_desc=("The Aerial Assassin: AEW World Champion from August 30 to December 2, 2026, former IWGP World "
              "Heavyweight Champion, two-time BOSJ winner and the most five-star-rated wrestler "
              "in Observer history."),
     tw_desc="The Aerial Assassin: AEW World Champion, crowned at Wembley on August 30, 2026.",
@@ -123,8 +123,9 @@ DATA = dict(
     hero_tag="London, England &middot; <em>BritWres &middot; RevPro &middot; NJPW &middot; AEW &middot; "
              "2012&ndash;present</em>",
     now_label="NOW",
-    now_bold="AEW World Champion — first reign",
-    now_tail=" &middot; beat Kenny Omega in 34 minutes at All In: London, Wembley Stadium, August 30, 2026",
+    now_bold="AEW, out injured",
+    now_tail=(" &middot; vacated the AEW World Championship on the December 2, 2026 Dynamite after "
+              "failing medical clearance following Full Gear"),
     hstats=[
         dict(value="54",  x=False, label="Five-Star Matches"),
         dict(value="6.5", x=False, label="Highest Meltzer Rating"),
@@ -197,7 +198,7 @@ DATA = dict(
         promo_order=["AEW", "NJPW"],
         promo_labels={"AEW": "AEW", "NJPW": "NJPW"},
         stats=[
-            ("1",    "AEW World reign, current"),
+            ("1",    "AEW World reign"),
             ("54",   "Five-star matches"),
             ("6.5",  "Meltzer peak (Danielson)"),
             ("2&times;", "Best of the Super Juniors"),
@@ -241,8 +242,8 @@ DATA = dict(
               "are not invented."),
         rows=[
             dict(ic="A", name="AEW World Championship", count="1",
-                 sub="August 30, 2026 &ndash; present &middot; def. Kenny Omega at All In: London, "
-                     "Wembley Stadium &middot; his first reign, won in his home country"),
+                 sub="August 30 &ndash; December 2, 2026 &middot; def. Kenny Omega at All In: London, "
+                     "Wembley Stadium &middot; vacated on Dynamite when he was not medically cleared"),
             dict(ic="I", name="AEW International Championship", count="2",
                  sub="May 26 &ndash; July 17, 2024 (def. Roderick Strong at Double or Nothing, lost "
                      "to MJF on Dynamite 250) &middot; August 25 &ndash; October 12, 2024 (def. MJF "
@@ -496,13 +497,15 @@ DATA = dict(
     faq=[
         dict(
             q="Is Will Ospreay the AEW World Champion?",
-            a="Yes. He beat Kenny Omega in the main event of All In: London at Wembley Stadium on "
-              "August 30, 2026 &mdash; a 34-minute match &mdash; for his first AEW World Championship "
+            a="Not anymore. He vacated the title on the December 2, 2026 Dynamite because he was "
+              "not medically cleared after Full Gear. He had won it when he beat Kenny Omega in the main event of All In: London at Wembley Stadium on "
+              "August 30, 2026, a 34-minute match, for his first AEW World Championship "
               "reign. He entered with United Empire allies Francesco Akira, HENARE and Callum Newman, "
               "and Omega handed him the belt afterward. It is his second world championship overall, "
               "after the IWGP World Heavyweight title in 2021.",
             q_ld="Is Will Ospreay the AEW World Champion?",
-            a_ld="Yes. Will Ospreay defeated Kenny Omega in the main event of AEW All In: London at "
+            a_ld="No. Will Ospreay vacated the AEW World Championship on December 2, 2026 because he "
+                 "was not medically cleared. He had defeated Kenny Omega in the main event of AEW All In: London at "
                  "Wembley Stadium on August 30, 2026 to win the AEW World Championship. It is his "
                  "first AEW World Championship reign and his second world title overall, after the "
                  "IWGP World Heavyweight Championship he won in April 2021."),
@@ -569,8 +572,8 @@ DATA = dict(
         dict(label="Signature", value="Hidden Blade &middot; Storm Breaker &middot; Os-Cutter "
                                       "&middot; Tiger Driver &rsquo;91",
              sub="The Os-Cutter defined the junior years; the Hidden Blade ends matches now"),
-        dict(label="Current title", value="AEW World Championship",
-             sub="Won August 30, 2026 at All In: London &mdash; first reign"),
+        dict(label="Last title", value="AEW World Championship",
+             sub="August 30 to December 2, 2026, vacated"),
         dict(label="Family", value="Engaged to Alex Windsor",
              sub="Since June 2025 per Wikipedia; she won AEW women&rsquo;s tag gold on the same "
                  "Wembley card"),
@@ -587,7 +590,7 @@ DATA = dict(
     ld=dict(
         alternateName=["William Peter Charles Ospreay", "The Aerial Assassin",
                        "The Commonwealth Kingpin", "The Billy GOAT"],
-        award=["AEW World Championship (1 reign, current, won August 30, 2026)",
+        award=["AEW World Championship (1 reign, August 30 to December 2, 2026, vacated)",
                "IWGP World Heavyweight Championship (1 reign, 2021, first British holder)",
                "AEW International Championship (2 reigns)",
                "IWGP United States Championship (2 reigns)",
@@ -601,9 +604,9 @@ DATA = dict(
         knowsAbout=["Professional wrestling", "High-flying wrestling", "New Japan Pro-Wrestling",
                     "All Elite Wrestling", "United Empire", "Revolution Pro Wrestling",
                     "British wrestling"],
-        description="Will Ospreay is an English professional wrestler and the current AEW World "
-                    "Champion, having defeated Kenny Omega at All In: London at Wembley Stadium on "
-                    "August 30, 2026. A two-time Best of the Super Juniors winner and former IWGP "
+        description="Will Ospreay is an English professional wrestler and a former AEW World "
+                    "Champion. He defeated Kenny Omega at All In: London at Wembley Stadium on "
+                    "August 30, 2026 and vacated the title on December 2, 2026. A two-time Best of the Super Juniors winner and former IWGP "
                     "World Heavyweight Champion, he holds the record for the most matches rated "
                     "five stars or higher by the Wrestling Observer's Dave Meltzer, with a "
                     "confirmed 6.5-star match against Bryan Danielson in 2024.",

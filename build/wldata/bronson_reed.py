@@ -4,7 +4,8 @@
 Compiled November 16, 2026, FROM data/bronson-reed.md (every claim is sourced
 there). New page: no old Wrestle Lore page existed to harvest.
 
-Status was searched, not recalled: as of 2026-11-16 he is on Raw with The
+Updated 2026-12-05: WWE announced his death on November 27, 2026 (medical
+complications, no further cause). Earlier status note: as of 2026-11-16 he was on Raw with The
 Vision and injured. At Crown Jewel (November 7, 2026, Riyadh) Oba Femi sent him
 off the stage through a table. Wrestling Inc, relaying F4W, reports broken ribs
 and a lacerated kidney; WWE has not confirmed it. His last documented match is
@@ -159,11 +160,11 @@ DATA = dict(
     # ---------------------------------------------------------------- hero
     hero_kick="NXT North American Champion 2021 &middot; Andre the Giant Battle Royal 2024 &middot; The Vision",
     hero_tag="Adelaide, South Australia &middot; billed from Black Forest &middot; <em>Australia &middot; NXT "
-             "&middot; NJPW &middot; Impact &middot; WWE &middot; 2007&ndash;present</em>",
-    now_label="NOW",
-    now_bold="WWE Raw, injured",
-    now_tail=(" &middot; with The Vision; reported broken ribs and a lacerated kidney after "
-              "Oba Femi sent him through a table at Crown Jewel on November 7, 2026"),
+             "&middot; NJPW &middot; Impact &middot; WWE &middot; 2007&ndash;2026</em>",
+    now_label="1988&ndash;2026",
+    now_bold="Died November 27, 2026, at 38",
+    now_tail=(" &middot; WWE announced that Jermaine Haley died that day of medical "
+              "complications. No further cause was given"),
     hstats=[
         dict(value="1",    x=True,  label="NXT N.A. Title"),
         dict(value="42",   x=False, label="Days as Champion"),
@@ -227,9 +228,9 @@ DATA = dict(
         "He tore his distal biceps on Raw on February 23, 2026 and missed WrestleMania 42. He "
         "came back on September 6 and hit Oba Femi with four Tsunamis. Femi kicked out of the "
         "Tsunami and pinned him at Money in the Bank on October 10. At Crown Jewel on November "
-        "7, Femi threw him off the stage through a table. As of November 16, 2026 he is "
-        "injured. The reported damage is broken ribs and a lacerated kidney, which WWE has not "
-        "confirmed.",
+        "7, Femi threw him off the stage through a table. On November 27, 2026, WWE announced "
+        "that Jermaine Haley had died that day at 38 of medical complications. WWE gave no "
+        "further cause.",
     ],
 
     # ---------------------------------------------------------------- 02 record
@@ -352,9 +353,9 @@ DATA = dict(
             dict(year="2025", title="The Vision",
                  desc="Returns May 24, beats Reigns in Perth October 11, turns on Rollins "
                       "October 13, wins WarGames November 29."),
-            dict(year="2026", title="Biceps, Femi, injury",
+            dict(year="2026", title="Biceps, Femi, his death",
                  desc="Biceps tear February 23, return September 6, Money in the Bank loss "
-                      "October 10, hurt at Crown Jewel November 7."),
+                      "October 10, Crown Jewel angle November 7. He died on November 27."),
         ],
     ),
 
@@ -436,6 +437,8 @@ DATA = dict(
              href="https://www.fightful.com/wrestling/bronson-reed-defeats-roman-reigns-in-australian-street-fight-at-wwe-crown-jewel-perth/"),
         dict(k="Wrestling Inc.", v="Money in the Bank 2026 vs Oba Femi",
              href="https://wrestlinginc.com/2283145/wwe-money-in-the-bank-2026-oba-femi-bronson-reed-pins-kick-out-tsunami/"),
+        dict(k="WWE.com", v="His death, November 27, 2026",
+             href="https://www.wwe.com/article/jermaine-haley-also-known-as-bronson-reed-passes-away"),
         dict(k="Wrestling Inc.", v="Crown Jewel 2026 injuries",
              href="https://www.wrestlinginc.com/2314205/bronson-reed-injuries-wwe-crown-jewel-2026-lacerated-kidney/"),
         dict(k="Research Dossier", v="Full career data (.md)", href="/data/bronson-reed.md"),
@@ -509,14 +512,13 @@ DATA = dict(
             a_ld="Bronson Reed won the Andre the Giant Memorial Battle Royal on WWE SmackDown on "
                  "April 5, 2024."),
         dict(
-            q="Is Bronson Reed injured in November 2026?",
-            a="Yes. Oba Femi threw him off the stage through a table at Crown Jewel on November 7, "
-              "2026. Reports say broken ribs and a lacerated kidney. WWE has not confirmed the "
-              "injury or given a timeline.",
-            q_ld="What is Bronson Reed's status in November 2026?",
-            a_ld="As of November 16, 2026, Bronson Reed was injured after WWE Crown Jewel on "
-                 "November 7, with reported broken ribs and a lacerated kidney. His last match "
-                 "was a loss to Oba Femi at Money in the Bank on October 10, 2026."),
+            q="Did Bronson Reed die?",
+            a="Yes. WWE announced on November 27, 2026 that Jermaine Haley, known as Bronson Reed, "
+              "had died that day at 38 due to medical complications. WWE gave no further cause.",
+            q_ld="When did Bronson Reed die?",
+            a_ld="Jermaine Haley, known as Bronson Reed, died on November 27, 2026 at age 38. WWE "
+                 "said the cause was medical complications. His last match was a loss to Oba Femi "
+                 "at Money in the Bank on October 10, 2026."),
     ],
 
     # ---------------------------------------------------------------- rail
